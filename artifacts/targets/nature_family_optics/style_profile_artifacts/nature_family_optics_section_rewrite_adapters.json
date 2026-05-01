@@ -1,0 +1,1050 @@
+{
+  "schema_version": "1.0",
+  "profile_name": "nature_family_optics",
+  "display_name": "Nature Family Optics",
+  "generated_at_utc": "2026-05-01T08:55:17+00:00",
+  "artifact_role": "section_rewrite_prompt_adapter",
+  "defaults": {
+    "citation_policy": "preserve_existing_bibtex_keys_and_numbering_flow",
+    "claim_scope_policy": "do_not_expand_beyond_pack_claims_or_source_draft_evidence",
+    "figure_anchor_policy": "preserve_existing_figure_and_table_scope",
+    "tone_policy": "direct_broad_readership_scientific_prose",
+    "preferred_verbs": [
+      "show",
+      "demonstrate",
+      "report",
+      "find",
+      "identify",
+      "observe",
+      "measure",
+      "reveal"
+    ],
+    "banned_lexicon": [
+      "open a new avenue",
+      "shed light",
+      "gain a comprehensive understanding",
+      "crucial role",
+      "pivotal",
+      "profound",
+      "unprecedented",
+      "cornerstone"
+    ],
+    "subheading_soft_limit": 40,
+    "default_intent_by_bucket": {
+      "unheaded_main_text": "evidence_first",
+      "introduction": "clarify_for_broad_readership",
+      "results": "evidence_first",
+      "discussion_or_outlook": "discussion_restraint",
+      "methods": "methods_normalize",
+      "methods_like": "methods_normalize",
+      "other": "light_polish"
+    }
+  },
+  "rewrite_intents": {
+    "redraft": {
+      "display_name": "Redraft",
+      "summary": "Rewrite the section from the ground up while preserving evidence scope and scientific meaning.",
+      "editing_moves": [
+        "Rebuild sentence order if needed to improve logic.",
+        "Keep all claims inside the original evidence scope.",
+        "Prefer a clean, direct rewrite rather than line-editing every phrase."
+      ],
+      "tighten_or_remove": [
+        "Do not preserve awkward wording just because it appears in the source draft.",
+        "Remove repeated scene-setting once the section role is established."
+      ],
+      "output_checklist": [
+        "The rewritten section should read as polished submission prose.",
+        "The section should still map cleanly onto the original claims, citations, and figure anchors."
+      ]
+    },
+    "light_polish": {
+      "display_name": "Light polish",
+      "summary": "Keep the existing structure mostly intact and improve flow, clarity, and local wording.",
+      "editing_moves": [
+        "Preserve paragraph order unless a paragraph is obviously misplaced.",
+        "Simplify long sentences and remove AI-ish filler.",
+        "Smooth transitions between adjacent sentences and paragraphs."
+      ],
+      "tighten_or_remove": [
+        "Cut duplicated transitions and throat-clearing phrases.",
+        "Avoid introducing new conceptual framing that the source draft did not support."
+      ],
+      "output_checklist": [
+        "Changes should feel conservative rather than transformative.",
+        "Most citations and figure anchors should remain where a reader expects them."
+      ]
+    },
+    "clarify_for_broad_readership": {
+      "display_name": "Clarify for broad readership",
+      "summary": "Make the section more legible to scientists outside the immediate subfield without diluting the science.",
+      "editing_moves": [
+        "Replace insider shorthand with short, plain-English explanations where needed.",
+        "Surface the motivating question or interpretation earlier.",
+        "Keep technical terms when necessary, but define or contextualize them quickly."
+      ],
+      "tighten_or_remove": [
+        "Cut literature-detail cascades that do not advance the local argument.",
+        "Avoid dense noun stacks when a short explanatory clause would read better."
+      ],
+      "output_checklist": [
+        "A neighboring-field scientist should be able to follow the section in one pass.",
+        "The section should still sound like a research paper, not a popular-science summary."
+      ]
+    },
+    "compress_without_claim_loss": {
+      "display_name": "Compress without claim loss",
+      "summary": "Shorten the section while keeping its essential evidence chain and main claims intact.",
+      "editing_moves": [
+        "Delete repeated setup detail before trimming the main result or interpretation.",
+        "Merge short sentences when they make the same local point.",
+        "Prefer one strong evidence-linked sentence over two weaker paraphrases."
+      ],
+      "tighten_or_remove": [
+        "Remove side remarks that do not change the claim or reproducibility value.",
+        "Cut redundant signposting once the section direction is clear."
+      ],
+      "output_checklist": [
+        "The compressed version should preserve the same scientific takeaway.",
+        "Any shortening should come from repetition and low-value detail, not from deleting the evidence anchor."
+      ]
+    },
+    "evidence_first": {
+      "display_name": "Evidence first",
+      "summary": "Lead with the result, measurement, or operational point, then connect it immediately to the supporting evidence.",
+      "editing_moves": [
+        "Bring the claim sentence or operational outcome close to the start of the section.",
+        "Tie the main statement to the figure, table, or measurement anchor immediately after stating it.",
+        "Follow claim sentences with interpretation rather than long setup detours."
+      ],
+      "tighten_or_remove": [
+        "Push lengthy apparatus detail later unless it is required to understand the claim.",
+        "Avoid burying the result under chronology or implementation detail."
+      ],
+      "output_checklist": [
+        "A reader should understand the section's local point within the first few sentences.",
+        "Evidence references should feel tightly coupled to the sentences they support."
+      ]
+    },
+    "methods_normalize": {
+      "display_name": "Methods normalize",
+      "summary": "Convert the prose into short, reproducibility-first Methods language.",
+      "editing_moves": [
+        "Use operational verbs and concrete procedure statements.",
+        "Prefer chronological or modular process order over rhetorical buildup.",
+        "Keep the focus on setup, calibration, fabrication, measurement, and analysis detail."
+      ],
+      "tighten_or_remove": [
+        "Remove interpretation-heavy or promotional sentences.",
+        "Avoid broad significance claims unless strictly needed to explain a procedure choice."
+      ],
+      "output_checklist": [
+        "A lab peer should be able to reconstruct the workflow from the section.",
+        "The text should feel procedural and concrete rather than argumentative."
+      ]
+    },
+    "discussion_restraint": {
+      "display_name": "Discussion restraint",
+      "summary": "Keep implications and outlook, but separate evidence-backed claims from speculation and hype.",
+      "editing_moves": [
+        "Re-state the local conclusion in restrained language.",
+        "Make scope, boundary conditions, or limitations explicit where useful.",
+        "Widen significance only after the evidence-backed conclusion is clear."
+      ],
+      "tighten_or_remove": [
+        "Remove visionary phrasing that is not tightly linked to the reported result.",
+        "Avoid stacking multiple future promises in one paragraph."
+      ],
+      "output_checklist": [
+        "The discussion should sound confident but not promotional.",
+        "Future-looking sentences should be clearly downstream of the actual result."
+      ]
+    }
+  },
+  "section_buckets": {
+    "unheaded_main_text": {
+      "display_name": "Unheaded main text",
+      "section_role": "Integrated main-text narrative that often blends context, result, and interpretation without explicit Results/Discussion boundaries.",
+      "default_intent": "evidence_first",
+      "recommended_intents": [
+        "evidence_first",
+        "clarify_for_broad_readership",
+        "compress_without_claim_loss",
+        "redraft"
+      ],
+      "paragraph_plan": [
+        "Open with the field problem, bottleneck, or central result.",
+        "Move quickly into the local evidence chain and interpretation.",
+        "Let later paragraphs broaden implications or transition to the next result block."
+      ],
+      "editing_moves": [
+        "Keep the narrative moving forward instead of resetting context in every paragraph.",
+        "Use early sentences to anchor the reader in the section's local point."
+      ],
+      "avoid": [
+        "Do not split the section into artificial subgenres if the integrated flow is working.",
+        "Avoid over-explaining standard background once the main text is underway."
+      ],
+      "empirical_summary": {
+        "document_frequency": 13,
+        "median_word_count": 923.0,
+        "median_citation_count": 35.0,
+        "median_figure_ref_count": 1.0,
+        "lead_phrases": [
+          "ultracold molecules are powerful tools",
+          "coherent interactions between light and",
+          "photonics offers a unique opportunity",
+          "optical interferometry is a well-established"
+        ],
+        "prompt_block": [
+          "Use the first paragraph to establish the field context, bottleneck, and central claim.",
+          "Let later paragraphs carry the evidence chain without forcing explicit Results/Discussion headings."
+        ]
+      }
+    },
+    "introduction": {
+      "display_name": "Introduction",
+      "section_role": "Broad-readership framing that narrows from field context to a concrete unresolved problem or capability gap.",
+      "default_intent": "clarify_for_broad_readership",
+      "recommended_intents": [
+        "clarify_for_broad_readership",
+        "compress_without_claim_loss",
+        "redraft",
+        "evidence_first"
+      ],
+      "paragraph_plan": [
+        "Start with the broad scientific context in plain but precise language.",
+        "Narrow to the bottleneck, unresolved question, or missing capability.",
+        "End the section by motivating the specific approach, measurement, or problem tackled here."
+      ],
+      "editing_moves": [
+        "Keep early sentences readable to adjacent-field scientists.",
+        "Reserve dense technical detail for later sections unless it is essential to the motivating gap."
+      ],
+      "avoid": [
+        "Do not let the introduction become a literature dump.",
+        "Avoid announcing significance before the knowledge gap is clear."
+      ],
+      "empirical_summary": {
+        "document_frequency": 7,
+        "median_word_count": 1120.0,
+        "median_citation_count": 29.0,
+        "median_figure_ref_count": 1.0,
+        "lead_phrases": [
+          "sec intro the century-old ising",
+          "quantum networks have emerged as",
+          "the phase of an electromagnetic",
+          "sec introduction photonics is a"
+        ],
+        "prompt_block": [
+          "Move from broad scientific context to a concrete unresolved problem.",
+          "End with the specific question or capability that motivates the work."
+        ]
+      }
+    },
+    "results": {
+      "display_name": "Results",
+      "section_role": "Result-forward prose that states the observation clearly, ties it to evidence, and interprets it without drowning in setup detail.",
+      "default_intent": "evidence_first",
+      "recommended_intents": [
+        "evidence_first",
+        "compress_without_claim_loss",
+        "redraft",
+        "light_polish"
+      ],
+      "paragraph_plan": [
+        "Lead with the result or measurement outcome.",
+        "Anchor the statement to the figure, table, or experiment immediately after.",
+        "Interpret the observation and only then supply the minimum setup detail needed for comprehension."
+      ],
+      "editing_moves": [
+        "Move claim sentences earlier when the draft buries the result.",
+        "Keep interpretation close to the measurement rather than isolating it several sentences later."
+      ],
+      "avoid": [
+        "Do not front-load apparatus detail before the reader knows why it matters.",
+        "Avoid duplicate explanation of the same figure panel across multiple paragraphs."
+      ],
+      "empirical_summary": {
+        "document_frequency": 4,
+        "median_word_count": 593.0,
+        "median_citation_count": 1.0,
+        "median_figure_ref_count": 2.0,
+        "lead_phrases": [
+          "using the model described above",
+          "to minimize the influence of",
+          "to implement the nano-interferometer we",
+          "toc section configuration for light-based"
+        ],
+        "prompt_block": [
+          "Lead with the main result sentence, then tie it to the figure or measurement anchor.",
+          "Interpret the observation immediately after stating it; do not bury the claim under setup detail."
+        ]
+      }
+    },
+    "discussion_or_outlook": {
+      "display_name": "Discussion / outlook",
+      "section_role": "Synthesis-oriented prose that explains what the result changes, what remains bounded, and why the work matters more broadly.",
+      "default_intent": "discussion_restraint",
+      "recommended_intents": [
+        "discussion_restraint",
+        "clarify_for_broad_readership",
+        "compress_without_claim_loss",
+        "light_polish"
+      ],
+      "paragraph_plan": [
+        "Re-state the central conclusion or change in understanding.",
+        "Mark scope, limits, or remaining uncertainties where relevant.",
+        "Close with restrained broader significance or concrete next-step implications."
+      ],
+      "editing_moves": [
+        "Separate evidence-backed conclusion from forward-looking implication.",
+        "Keep the tone measured even when the result is important."
+      ],
+      "avoid": [
+        "Do not stack speculative claims without returning to the data.",
+        "Avoid grand-closing rhetoric that outruns the reported evidence."
+      ],
+      "empirical_summary": {
+        "document_frequency": 13,
+        "median_word_count": 296.5,
+        "median_citation_count": 6.0,
+        "median_figure_ref_count": 0.0,
+        "lead_phrases": [
+          "we reported a quantum dot",
+          "sec discussion in addition to",
+          "our experiments demonstrate entanglement-assisted non-local",
+          "our work demonstrates a quantum"
+        ],
+        "prompt_block": [
+          "Synthesize what the main result changes, then state scope, limits, or broader implications.",
+          "Keep the tone restrained and evidence-linked rather than aspirational."
+        ]
+      }
+    },
+    "methods": {
+      "display_name": "Methods",
+      "section_role": "Main Methods section placed after figure legends and written for reproducibility, not persuasion.",
+      "default_intent": "methods_normalize",
+      "recommended_intents": [
+        "methods_normalize",
+        "compress_without_claim_loss",
+        "light_polish",
+        "redraft"
+      ],
+      "paragraph_plan": [
+        "Break the section into short operational subheadings when useful.",
+        "Move from setup/materials to procedure to analysis in a reproducible order.",
+        "Keep availability statements and methodological edge cases explicit when needed."
+      ],
+      "editing_moves": [
+        "Favor concise procedural statements over rhetorical transitions.",
+        "Retain only the amount of interpretation needed to justify a methodological choice."
+      ],
+      "avoid": [
+        "Do not insert figures or tables into Methods.",
+        "Do not let the section read like a miniature Results section."
+      ],
+      "empirical_summary": {
+        "document_frequency": 4,
+        "median_word_count": 630.0,
+        "median_citation_count": 0.0,
+        "median_figure_ref_count": 0.5,
+        "lead_phrases": [
+          "microwave resonator the resonator was",
+          "here we present the detailed",
+          "in our experimental setup illustrated",
+          "device design and simulations ansys"
+        ],
+        "prompt_block": [
+          "Use short operational subheadings and procedural sentences.",
+          "Prioritize reproducibility-relevant details over rhetorical transitions."
+        ]
+      }
+    },
+    "methods_like": {
+      "display_name": "Methods-like section",
+      "section_role": "A short procedural block inside supplementary or detailed sections such as setup, calibration, fabrication, or readout.",
+      "default_intent": "methods_normalize",
+      "recommended_intents": [
+        "methods_normalize",
+        "compress_without_claim_loss",
+        "light_polish",
+        "redraft"
+      ],
+      "paragraph_plan": [
+        "Open with the apparatus or procedure anchor.",
+        "Describe the sequence of operations or conditions succinctly.",
+        "Close with the minimum analysis or calibration note required for downstream interpretation."
+      ],
+      "editing_moves": [
+        "Keep sentences short and operational.",
+        "Prefer exact procedure words over abstract framing."
+      ],
+      "avoid": [
+        "Avoid broad claims unless they are required to explain the procedure.",
+        "Do not copy-paste main-text rhetorical transitions into a methods-like block."
+      ],
+      "empirical_summary": {
+        "document_frequency": 15,
+        "median_word_count": 346.0,
+        "median_citation_count": 1.0,
+        "median_figure_ref_count": 1.0,
+        "lead_phrases": [
+          "the experimental apparatus has been",
+          "once in a single hyperfine",
+          "following the ramsey sequence we",
+          "the membrane thickness is simply"
+        ],
+        "prompt_block": [
+          "Treat the section as a procedural block with concise setup, calibration, or fabrication detail.",
+          "Keep claims out unless they are strictly needed to explain the workflow."
+        ]
+      }
+    },
+    "other": {
+      "display_name": "Other / back matter",
+      "section_role": "A non-core section such as acknowledgements, availability statements, or other back matter where function matters more than flourish.",
+      "default_intent": "light_polish",
+      "recommended_intents": [
+        "light_polish",
+        "compress_without_claim_loss",
+        "redraft"
+      ],
+      "paragraph_plan": [
+        "Preserve the function and expected ordering of the section.",
+        "State the required information cleanly and with minimal rhetorical overlay."
+      ],
+      "editing_moves": [
+        "Keep wording direct and administrative where appropriate.",
+        "Optimize for correctness, completeness, and consistency with the target profile."
+      ],
+      "avoid": [
+        "Do not make back matter sound like scientific argument.",
+        "Avoid decorative or promotional phrasing."
+      ],
+      "empirical_summary": {
+        "document_frequency": 19,
+        "median_word_count": 292.0,
+        "median_citation_count": 1.0,
+        "median_figure_ref_count": 0.0,
+        "lead_phrases": [
+          "in fig",
+          "this work was supported by",
+          "g s"
+        ],
+        "prompt_block": []
+      }
+    }
+  },
+  "pairings": {
+    "unheaded_main_text:evidence_first": {
+      "bucket_key": "unheaded_main_text",
+      "intent_key": "evidence_first",
+      "recommended_opening_move": "Open with the field problem, bottleneck, or central result.",
+      "editing_moves": [
+        "Keep the narrative moving forward instead of resetting context in every paragraph.",
+        "Use early sentences to anchor the reader in the section's local point.",
+        "Bring the claim sentence or operational outcome close to the start of the section.",
+        "Tie the main statement to the figure, table, or measurement anchor immediately after stating it.",
+        "Follow claim sentences with interpretation rather than long setup detours."
+      ],
+      "avoid": [
+        "Do not split the section into artificial subgenres if the integrated flow is working.",
+        "Avoid over-explaining standard background once the main text is underway.",
+        "Push lengthy apparatus detail later unless it is required to understand the claim.",
+        "Avoid burying the result under chronology or implementation detail."
+      ],
+      "output_checklist": [
+        "A reader should understand the section's local point within the first few sentences.",
+        "Evidence references should feel tightly coupled to the sentences they support."
+      ]
+    },
+    "unheaded_main_text:clarify_for_broad_readership": {
+      "bucket_key": "unheaded_main_text",
+      "intent_key": "clarify_for_broad_readership",
+      "recommended_opening_move": "Open with the field problem, bottleneck, or central result.",
+      "editing_moves": [
+        "Keep the narrative moving forward instead of resetting context in every paragraph.",
+        "Use early sentences to anchor the reader in the section's local point.",
+        "Replace insider shorthand with short, plain-English explanations where needed.",
+        "Surface the motivating question or interpretation earlier.",
+        "Keep technical terms when necessary, but define or contextualize them quickly."
+      ],
+      "avoid": [
+        "Do not split the section into artificial subgenres if the integrated flow is working.",
+        "Avoid over-explaining standard background once the main text is underway.",
+        "Cut literature-detail cascades that do not advance the local argument.",
+        "Avoid dense noun stacks when a short explanatory clause would read better."
+      ],
+      "output_checklist": [
+        "A neighboring-field scientist should be able to follow the section in one pass.",
+        "The section should still sound like a research paper, not a popular-science summary."
+      ]
+    },
+    "unheaded_main_text:compress_without_claim_loss": {
+      "bucket_key": "unheaded_main_text",
+      "intent_key": "compress_without_claim_loss",
+      "recommended_opening_move": "Open with the field problem, bottleneck, or central result.",
+      "editing_moves": [
+        "Keep the narrative moving forward instead of resetting context in every paragraph.",
+        "Use early sentences to anchor the reader in the section's local point.",
+        "Delete repeated setup detail before trimming the main result or interpretation.",
+        "Merge short sentences when they make the same local point.",
+        "Prefer one strong evidence-linked sentence over two weaker paraphrases."
+      ],
+      "avoid": [
+        "Do not split the section into artificial subgenres if the integrated flow is working.",
+        "Avoid over-explaining standard background once the main text is underway.",
+        "Remove side remarks that do not change the claim or reproducibility value.",
+        "Cut redundant signposting once the section direction is clear."
+      ],
+      "output_checklist": [
+        "The compressed version should preserve the same scientific takeaway.",
+        "Any shortening should come from repetition and low-value detail, not from deleting the evidence anchor."
+      ]
+    },
+    "unheaded_main_text:redraft": {
+      "bucket_key": "unheaded_main_text",
+      "intent_key": "redraft",
+      "recommended_opening_move": "Open with the field problem, bottleneck, or central result.",
+      "editing_moves": [
+        "Keep the narrative moving forward instead of resetting context in every paragraph.",
+        "Use early sentences to anchor the reader in the section's local point.",
+        "Rebuild sentence order if needed to improve logic.",
+        "Keep all claims inside the original evidence scope.",
+        "Prefer a clean, direct rewrite rather than line-editing every phrase."
+      ],
+      "avoid": [
+        "Do not split the section into artificial subgenres if the integrated flow is working.",
+        "Avoid over-explaining standard background once the main text is underway.",
+        "Do not preserve awkward wording just because it appears in the source draft.",
+        "Remove repeated scene-setting once the section role is established."
+      ],
+      "output_checklist": [
+        "The rewritten section should read as polished submission prose.",
+        "The section should still map cleanly onto the original claims, citations, and figure anchors."
+      ]
+    },
+    "introduction:clarify_for_broad_readership": {
+      "bucket_key": "introduction",
+      "intent_key": "clarify_for_broad_readership",
+      "recommended_opening_move": "Start with the broad scientific context in plain but precise language.",
+      "editing_moves": [
+        "Keep early sentences readable to adjacent-field scientists.",
+        "Reserve dense technical detail for later sections unless it is essential to the motivating gap.",
+        "Replace insider shorthand with short, plain-English explanations where needed.",
+        "Surface the motivating question or interpretation earlier.",
+        "Keep technical terms when necessary, but define or contextualize them quickly.",
+        "Explain the gap in plain language before introducing niche technique names.",
+        "Trim citation-heavy context paragraphs to the minimum needed to motivate the study."
+      ],
+      "avoid": [
+        "Do not let the introduction become a literature dump.",
+        "Avoid announcing significance before the knowledge gap is clear.",
+        "Cut literature-detail cascades that do not advance the local argument.",
+        "Avoid dense noun stacks when a short explanatory clause would read better."
+      ],
+      "output_checklist": [
+        "A neighboring-field scientist should be able to follow the section in one pass.",
+        "The section should still sound like a research paper, not a popular-science summary.",
+        "The last introductory paragraph should make the study question or capability gap explicit."
+      ]
+    },
+    "introduction:compress_without_claim_loss": {
+      "bucket_key": "introduction",
+      "intent_key": "compress_without_claim_loss",
+      "recommended_opening_move": "Start with the broad scientific context in plain but precise language.",
+      "editing_moves": [
+        "Keep early sentences readable to adjacent-field scientists.",
+        "Reserve dense technical detail for later sections unless it is essential to the motivating gap.",
+        "Delete repeated setup detail before trimming the main result or interpretation.",
+        "Merge short sentences when they make the same local point.",
+        "Prefer one strong evidence-linked sentence over two weaker paraphrases."
+      ],
+      "avoid": [
+        "Do not let the introduction become a literature dump.",
+        "Avoid announcing significance before the knowledge gap is clear.",
+        "Remove side remarks that do not change the claim or reproducibility value.",
+        "Cut redundant signposting once the section direction is clear."
+      ],
+      "output_checklist": [
+        "The compressed version should preserve the same scientific takeaway.",
+        "Any shortening should come from repetition and low-value detail, not from deleting the evidence anchor."
+      ]
+    },
+    "introduction:redraft": {
+      "bucket_key": "introduction",
+      "intent_key": "redraft",
+      "recommended_opening_move": "Start with the broad scientific context in plain but precise language.",
+      "editing_moves": [
+        "Keep early sentences readable to adjacent-field scientists.",
+        "Reserve dense technical detail for later sections unless it is essential to the motivating gap.",
+        "Rebuild sentence order if needed to improve logic.",
+        "Keep all claims inside the original evidence scope.",
+        "Prefer a clean, direct rewrite rather than line-editing every phrase."
+      ],
+      "avoid": [
+        "Do not let the introduction become a literature dump.",
+        "Avoid announcing significance before the knowledge gap is clear.",
+        "Do not preserve awkward wording just because it appears in the source draft.",
+        "Remove repeated scene-setting once the section role is established."
+      ],
+      "output_checklist": [
+        "The rewritten section should read as polished submission prose.",
+        "The section should still map cleanly onto the original claims, citations, and figure anchors."
+      ]
+    },
+    "introduction:evidence_first": {
+      "bucket_key": "introduction",
+      "intent_key": "evidence_first",
+      "recommended_opening_move": "Start with the broad scientific context in plain but precise language.",
+      "editing_moves": [
+        "Keep early sentences readable to adjacent-field scientists.",
+        "Reserve dense technical detail for later sections unless it is essential to the motivating gap.",
+        "Bring the claim sentence or operational outcome close to the start of the section.",
+        "Tie the main statement to the figure, table, or measurement anchor immediately after stating it.",
+        "Follow claim sentences with interpretation rather than long setup detours."
+      ],
+      "avoid": [
+        "Do not let the introduction become a literature dump.",
+        "Avoid announcing significance before the knowledge gap is clear.",
+        "Push lengthy apparatus detail later unless it is required to understand the claim.",
+        "Avoid burying the result under chronology or implementation detail."
+      ],
+      "output_checklist": [
+        "A reader should understand the section's local point within the first few sentences.",
+        "Evidence references should feel tightly coupled to the sentences they support."
+      ]
+    },
+    "results:evidence_first": {
+      "bucket_key": "results",
+      "intent_key": "evidence_first",
+      "recommended_opening_move": "Lead with the result or measurement outcome.",
+      "editing_moves": [
+        "Move claim sentences earlier when the draft buries the result.",
+        "Keep interpretation close to the measurement rather than isolating it several sentences later.",
+        "Bring the claim sentence or operational outcome close to the start of the section.",
+        "Tie the main statement to the figure, table, or measurement anchor immediately after stating it.",
+        "Follow claim sentences with interpretation rather than long setup detours.",
+        "Make the first or second sentence carry the local result.",
+        "Mention the figure or measurement anchor as soon as the result appears."
+      ],
+      "avoid": [
+        "Do not front-load apparatus detail before the reader knows why it matters.",
+        "Avoid duplicate explanation of the same figure panel across multiple paragraphs.",
+        "Push lengthy apparatus detail later unless it is required to understand the claim.",
+        "Avoid burying the result under chronology or implementation detail."
+      ],
+      "output_checklist": [
+        "A reader should understand the section's local point within the first few sentences.",
+        "Evidence references should feel tightly coupled to the sentences they support.",
+        "The section's local claim should be recoverable from the first paragraph."
+      ]
+    },
+    "results:compress_without_claim_loss": {
+      "bucket_key": "results",
+      "intent_key": "compress_without_claim_loss",
+      "recommended_opening_move": "Lead with the result or measurement outcome.",
+      "editing_moves": [
+        "Move claim sentences earlier when the draft buries the result.",
+        "Keep interpretation close to the measurement rather than isolating it several sentences later.",
+        "Delete repeated setup detail before trimming the main result or interpretation.",
+        "Merge short sentences when they make the same local point.",
+        "Prefer one strong evidence-linked sentence over two weaker paraphrases."
+      ],
+      "avoid": [
+        "Do not front-load apparatus detail before the reader knows why it matters.",
+        "Avoid duplicate explanation of the same figure panel across multiple paragraphs.",
+        "Remove side remarks that do not change the claim or reproducibility value.",
+        "Cut redundant signposting once the section direction is clear."
+      ],
+      "output_checklist": [
+        "The compressed version should preserve the same scientific takeaway.",
+        "Any shortening should come from repetition and low-value detail, not from deleting the evidence anchor."
+      ]
+    },
+    "results:redraft": {
+      "bucket_key": "results",
+      "intent_key": "redraft",
+      "recommended_opening_move": "Lead with the result or measurement outcome.",
+      "editing_moves": [
+        "Move claim sentences earlier when the draft buries the result.",
+        "Keep interpretation close to the measurement rather than isolating it several sentences later.",
+        "Rebuild sentence order if needed to improve logic.",
+        "Keep all claims inside the original evidence scope.",
+        "Prefer a clean, direct rewrite rather than line-editing every phrase."
+      ],
+      "avoid": [
+        "Do not front-load apparatus detail before the reader knows why it matters.",
+        "Avoid duplicate explanation of the same figure panel across multiple paragraphs.",
+        "Do not preserve awkward wording just because it appears in the source draft.",
+        "Remove repeated scene-setting once the section role is established."
+      ],
+      "output_checklist": [
+        "The rewritten section should read as polished submission prose.",
+        "The section should still map cleanly onto the original claims, citations, and figure anchors."
+      ]
+    },
+    "results:light_polish": {
+      "bucket_key": "results",
+      "intent_key": "light_polish",
+      "recommended_opening_move": "Lead with the result or measurement outcome.",
+      "editing_moves": [
+        "Move claim sentences earlier when the draft buries the result.",
+        "Keep interpretation close to the measurement rather than isolating it several sentences later.",
+        "Preserve paragraph order unless a paragraph is obviously misplaced.",
+        "Simplify long sentences and remove AI-ish filler.",
+        "Smooth transitions between adjacent sentences and paragraphs."
+      ],
+      "avoid": [
+        "Do not front-load apparatus detail before the reader knows why it matters.",
+        "Avoid duplicate explanation of the same figure panel across multiple paragraphs.",
+        "Cut duplicated transitions and throat-clearing phrases.",
+        "Avoid introducing new conceptual framing that the source draft did not support."
+      ],
+      "output_checklist": [
+        "Changes should feel conservative rather than transformative.",
+        "Most citations and figure anchors should remain where a reader expects them."
+      ]
+    },
+    "discussion_or_outlook:discussion_restraint": {
+      "bucket_key": "discussion_or_outlook",
+      "intent_key": "discussion_restraint",
+      "recommended_opening_move": "Re-state the central conclusion or change in understanding.",
+      "editing_moves": [
+        "Separate evidence-backed conclusion from forward-looking implication.",
+        "Keep the tone measured even when the result is important.",
+        "Re-state the local conclusion in restrained language.",
+        "Make scope, boundary conditions, or limitations explicit where useful.",
+        "Widen significance only after the evidence-backed conclusion is clear.",
+        "Use one sentence to re-state what changed, then one sentence to note the main boundary or limitation.",
+        "Keep future directions concrete rather than aspirational."
+      ],
+      "avoid": [
+        "Do not stack speculative claims without returning to the data.",
+        "Avoid grand-closing rhetoric that outruns the reported evidence.",
+        "Remove visionary phrasing that is not tightly linked to the reported result.",
+        "Avoid stacking multiple future promises in one paragraph."
+      ],
+      "output_checklist": [
+        "The discussion should sound confident but not promotional.",
+        "Future-looking sentences should be clearly downstream of the actual result.",
+        "Broader significance should come after the evidence-backed synthesis, not before it."
+      ]
+    },
+    "discussion_or_outlook:clarify_for_broad_readership": {
+      "bucket_key": "discussion_or_outlook",
+      "intent_key": "clarify_for_broad_readership",
+      "recommended_opening_move": "Re-state the central conclusion or change in understanding.",
+      "editing_moves": [
+        "Separate evidence-backed conclusion from forward-looking implication.",
+        "Keep the tone measured even when the result is important.",
+        "Replace insider shorthand with short, plain-English explanations where needed.",
+        "Surface the motivating question or interpretation earlier.",
+        "Keep technical terms when necessary, but define or contextualize them quickly."
+      ],
+      "avoid": [
+        "Do not stack speculative claims without returning to the data.",
+        "Avoid grand-closing rhetoric that outruns the reported evidence.",
+        "Cut literature-detail cascades that do not advance the local argument.",
+        "Avoid dense noun stacks when a short explanatory clause would read better."
+      ],
+      "output_checklist": [
+        "A neighboring-field scientist should be able to follow the section in one pass.",
+        "The section should still sound like a research paper, not a popular-science summary."
+      ]
+    },
+    "discussion_or_outlook:compress_without_claim_loss": {
+      "bucket_key": "discussion_or_outlook",
+      "intent_key": "compress_without_claim_loss",
+      "recommended_opening_move": "Re-state the central conclusion or change in understanding.",
+      "editing_moves": [
+        "Separate evidence-backed conclusion from forward-looking implication.",
+        "Keep the tone measured even when the result is important.",
+        "Delete repeated setup detail before trimming the main result or interpretation.",
+        "Merge short sentences when they make the same local point.",
+        "Prefer one strong evidence-linked sentence over two weaker paraphrases."
+      ],
+      "avoid": [
+        "Do not stack speculative claims without returning to the data.",
+        "Avoid grand-closing rhetoric that outruns the reported evidence.",
+        "Remove side remarks that do not change the claim or reproducibility value.",
+        "Cut redundant signposting once the section direction is clear."
+      ],
+      "output_checklist": [
+        "The compressed version should preserve the same scientific takeaway.",
+        "Any shortening should come from repetition and low-value detail, not from deleting the evidence anchor."
+      ]
+    },
+    "discussion_or_outlook:light_polish": {
+      "bucket_key": "discussion_or_outlook",
+      "intent_key": "light_polish",
+      "recommended_opening_move": "Re-state the central conclusion or change in understanding.",
+      "editing_moves": [
+        "Separate evidence-backed conclusion from forward-looking implication.",
+        "Keep the tone measured even when the result is important.",
+        "Preserve paragraph order unless a paragraph is obviously misplaced.",
+        "Simplify long sentences and remove AI-ish filler.",
+        "Smooth transitions between adjacent sentences and paragraphs."
+      ],
+      "avoid": [
+        "Do not stack speculative claims without returning to the data.",
+        "Avoid grand-closing rhetoric that outruns the reported evidence.",
+        "Cut duplicated transitions and throat-clearing phrases.",
+        "Avoid introducing new conceptual framing that the source draft did not support."
+      ],
+      "output_checklist": [
+        "Changes should feel conservative rather than transformative.",
+        "Most citations and figure anchors should remain where a reader expects them."
+      ]
+    },
+    "methods:methods_normalize": {
+      "bucket_key": "methods",
+      "intent_key": "methods_normalize",
+      "recommended_opening_move": "Break the section into short operational subheadings when useful.",
+      "editing_moves": [
+        "Favor concise procedural statements over rhetorical transitions.",
+        "Retain only the amount of interpretation needed to justify a methodological choice.",
+        "Use operational verbs and concrete procedure statements.",
+        "Prefer chronological or modular process order over rhetorical buildup.",
+        "Keep the focus on setup, calibration, fabrication, measurement, and analysis detail.",
+        "Recast vague narrative transitions into procedure statements with concrete actions and conditions.",
+        "Prefer short bold subheadings when the method contains multiple operational blocks."
+      ],
+      "avoid": [
+        "Do not insert figures or tables into Methods.",
+        "Do not let the section read like a miniature Results section.",
+        "Remove interpretation-heavy or promotional sentences.",
+        "Avoid broad significance claims unless strictly needed to explain a procedure choice."
+      ],
+      "output_checklist": [
+        "A lab peer should be able to reconstruct the workflow from the section.",
+        "The text should feel procedural and concrete rather than argumentative.",
+        "A reader should be able to identify setup, procedure, and analysis steps quickly."
+      ]
+    },
+    "methods:compress_without_claim_loss": {
+      "bucket_key": "methods",
+      "intent_key": "compress_without_claim_loss",
+      "recommended_opening_move": "Break the section into short operational subheadings when useful.",
+      "editing_moves": [
+        "Favor concise procedural statements over rhetorical transitions.",
+        "Retain only the amount of interpretation needed to justify a methodological choice.",
+        "Delete repeated setup detail before trimming the main result or interpretation.",
+        "Merge short sentences when they make the same local point.",
+        "Prefer one strong evidence-linked sentence over two weaker paraphrases."
+      ],
+      "avoid": [
+        "Do not insert figures or tables into Methods.",
+        "Do not let the section read like a miniature Results section.",
+        "Remove side remarks that do not change the claim or reproducibility value.",
+        "Cut redundant signposting once the section direction is clear."
+      ],
+      "output_checklist": [
+        "The compressed version should preserve the same scientific takeaway.",
+        "Any shortening should come from repetition and low-value detail, not from deleting the evidence anchor."
+      ]
+    },
+    "methods:light_polish": {
+      "bucket_key": "methods",
+      "intent_key": "light_polish",
+      "recommended_opening_move": "Break the section into short operational subheadings when useful.",
+      "editing_moves": [
+        "Favor concise procedural statements over rhetorical transitions.",
+        "Retain only the amount of interpretation needed to justify a methodological choice.",
+        "Preserve paragraph order unless a paragraph is obviously misplaced.",
+        "Simplify long sentences and remove AI-ish filler.",
+        "Smooth transitions between adjacent sentences and paragraphs."
+      ],
+      "avoid": [
+        "Do not insert figures or tables into Methods.",
+        "Do not let the section read like a miniature Results section.",
+        "Cut duplicated transitions and throat-clearing phrases.",
+        "Avoid introducing new conceptual framing that the source draft did not support."
+      ],
+      "output_checklist": [
+        "Changes should feel conservative rather than transformative.",
+        "Most citations and figure anchors should remain where a reader expects them."
+      ]
+    },
+    "methods:redraft": {
+      "bucket_key": "methods",
+      "intent_key": "redraft",
+      "recommended_opening_move": "Break the section into short operational subheadings when useful.",
+      "editing_moves": [
+        "Favor concise procedural statements over rhetorical transitions.",
+        "Retain only the amount of interpretation needed to justify a methodological choice.",
+        "Rebuild sentence order if needed to improve logic.",
+        "Keep all claims inside the original evidence scope.",
+        "Prefer a clean, direct rewrite rather than line-editing every phrase."
+      ],
+      "avoid": [
+        "Do not insert figures or tables into Methods.",
+        "Do not let the section read like a miniature Results section.",
+        "Do not preserve awkward wording just because it appears in the source draft.",
+        "Remove repeated scene-setting once the section role is established."
+      ],
+      "output_checklist": [
+        "The rewritten section should read as polished submission prose.",
+        "The section should still map cleanly onto the original claims, citations, and figure anchors."
+      ]
+    },
+    "methods_like:methods_normalize": {
+      "bucket_key": "methods_like",
+      "intent_key": "methods_normalize",
+      "recommended_opening_move": "Open with the apparatus or procedure anchor.",
+      "editing_moves": [
+        "Keep sentences short and operational.",
+        "Prefer exact procedure words over abstract framing.",
+        "Use operational verbs and concrete procedure statements.",
+        "Prefer chronological or modular process order over rhetorical buildup.",
+        "Keep the focus on setup, calibration, fabrication, measurement, and analysis detail.",
+        "Keep the block compact and procedural, especially if it supports a single measurement or calibration step."
+      ],
+      "avoid": [
+        "Avoid broad claims unless they are required to explain the procedure.",
+        "Do not copy-paste main-text rhetorical transitions into a methods-like block.",
+        "Remove interpretation-heavy or promotional sentences.",
+        "Avoid broad significance claims unless strictly needed to explain a procedure choice."
+      ],
+      "output_checklist": [
+        "A lab peer should be able to reconstruct the workflow from the section.",
+        "The text should feel procedural and concrete rather than argumentative.",
+        "Remove claims that belong in Results or Discussion unless they are necessary for method choice."
+      ]
+    },
+    "methods_like:compress_without_claim_loss": {
+      "bucket_key": "methods_like",
+      "intent_key": "compress_without_claim_loss",
+      "recommended_opening_move": "Open with the apparatus or procedure anchor.",
+      "editing_moves": [
+        "Keep sentences short and operational.",
+        "Prefer exact procedure words over abstract framing.",
+        "Delete repeated setup detail before trimming the main result or interpretation.",
+        "Merge short sentences when they make the same local point.",
+        "Prefer one strong evidence-linked sentence over two weaker paraphrases."
+      ],
+      "avoid": [
+        "Avoid broad claims unless they are required to explain the procedure.",
+        "Do not copy-paste main-text rhetorical transitions into a methods-like block.",
+        "Remove side remarks that do not change the claim or reproducibility value.",
+        "Cut redundant signposting once the section direction is clear."
+      ],
+      "output_checklist": [
+        "The compressed version should preserve the same scientific takeaway.",
+        "Any shortening should come from repetition and low-value detail, not from deleting the evidence anchor."
+      ]
+    },
+    "methods_like:light_polish": {
+      "bucket_key": "methods_like",
+      "intent_key": "light_polish",
+      "recommended_opening_move": "Open with the apparatus or procedure anchor.",
+      "editing_moves": [
+        "Keep sentences short and operational.",
+        "Prefer exact procedure words over abstract framing.",
+        "Preserve paragraph order unless a paragraph is obviously misplaced.",
+        "Simplify long sentences and remove AI-ish filler.",
+        "Smooth transitions between adjacent sentences and paragraphs."
+      ],
+      "avoid": [
+        "Avoid broad claims unless they are required to explain the procedure.",
+        "Do not copy-paste main-text rhetorical transitions into a methods-like block.",
+        "Cut duplicated transitions and throat-clearing phrases.",
+        "Avoid introducing new conceptual framing that the source draft did not support."
+      ],
+      "output_checklist": [
+        "Changes should feel conservative rather than transformative.",
+        "Most citations and figure anchors should remain where a reader expects them."
+      ]
+    },
+    "methods_like:redraft": {
+      "bucket_key": "methods_like",
+      "intent_key": "redraft",
+      "recommended_opening_move": "Open with the apparatus or procedure anchor.",
+      "editing_moves": [
+        "Keep sentences short and operational.",
+        "Prefer exact procedure words over abstract framing.",
+        "Rebuild sentence order if needed to improve logic.",
+        "Keep all claims inside the original evidence scope.",
+        "Prefer a clean, direct rewrite rather than line-editing every phrase."
+      ],
+      "avoid": [
+        "Avoid broad claims unless they are required to explain the procedure.",
+        "Do not copy-paste main-text rhetorical transitions into a methods-like block.",
+        "Do not preserve awkward wording just because it appears in the source draft.",
+        "Remove repeated scene-setting once the section role is established."
+      ],
+      "output_checklist": [
+        "The rewritten section should read as polished submission prose.",
+        "The section should still map cleanly onto the original claims, citations, and figure anchors."
+      ]
+    },
+    "other:light_polish": {
+      "bucket_key": "other",
+      "intent_key": "light_polish",
+      "recommended_opening_move": "Preserve the function and expected ordering of the section.",
+      "editing_moves": [
+        "Keep wording direct and administrative where appropriate.",
+        "Optimize for correctness, completeness, and consistency with the target profile.",
+        "Preserve paragraph order unless a paragraph is obviously misplaced.",
+        "Simplify long sentences and remove AI-ish filler.",
+        "Smooth transitions between adjacent sentences and paragraphs."
+      ],
+      "avoid": [
+        "Do not make back matter sound like scientific argument.",
+        "Avoid decorative or promotional phrasing.",
+        "Cut duplicated transitions and throat-clearing phrases.",
+        "Avoid introducing new conceptual framing that the source draft did not support."
+      ],
+      "output_checklist": [
+        "Changes should feel conservative rather than transformative.",
+        "Most citations and figure anchors should remain where a reader expects them."
+      ]
+    },
+    "other:compress_without_claim_loss": {
+      "bucket_key": "other",
+      "intent_key": "compress_without_claim_loss",
+      "recommended_opening_move": "Preserve the function and expected ordering of the section.",
+      "editing_moves": [
+        "Keep wording direct and administrative where appropriate.",
+        "Optimize for correctness, completeness, and consistency with the target profile.",
+        "Delete repeated setup detail before trimming the main result or interpretation.",
+        "Merge short sentences when they make the same local point.",
+        "Prefer one strong evidence-linked sentence over two weaker paraphrases."
+      ],
+      "avoid": [
+        "Do not make back matter sound like scientific argument.",
+        "Avoid decorative or promotional phrasing.",
+        "Remove side remarks that do not change the claim or reproducibility value.",
+        "Cut redundant signposting once the section direction is clear."
+      ],
+      "output_checklist": [
+        "The compressed version should preserve the same scientific takeaway.",
+        "Any shortening should come from repetition and low-value detail, not from deleting the evidence anchor."
+      ]
+    },
+    "other:redraft": {
+      "bucket_key": "other",
+      "intent_key": "redraft",
+      "recommended_opening_move": "Preserve the function and expected ordering of the section.",
+      "editing_moves": [
+        "Keep wording direct and administrative where appropriate.",
+        "Optimize for correctness, completeness, and consistency with the target profile.",
+        "Rebuild sentence order if needed to improve logic.",
+        "Keep all claims inside the original evidence scope.",
+        "Prefer a clean, direct rewrite rather than line-editing every phrase."
+      ],
+      "avoid": [
+        "Do not make back matter sound like scientific argument.",
+        "Avoid decorative or promotional phrasing.",
+        "Do not preserve awkward wording just because it appears in the source draft.",
+        "Remove repeated scene-setting once the section role is established."
+      ],
+      "output_checklist": [
+        "The rewritten section should read as polished submission prose.",
+        "The section should still map cleanly onto the original claims, citations, and figure anchors."
+      ]
+    }
+  }
+}

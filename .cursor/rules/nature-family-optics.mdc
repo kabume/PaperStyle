@@ -1,0 +1,16 @@
+---
+description: Nature-family optics adapter generated from the canonical style profile.
+globs:
+  - "*.tex"
+alwaysApply: false
+---
+
+Use the `nature_family_optics` style profile when editing Nature-family optics manuscripts.
+
+- Keep titles within ~75 characters.
+- Keep the summary paragraph within ~200 words.
+- Keep figure legends under 300 words.
+- Put Methods after figure legends.
+- Avoid `\input` and `\include` in final submission packaging.
+- Prefer direct verbs and avoid inflated phrases such as: open a new avenue, shed light, gain a comprehensive understanding, crucial role, pivotal.
+- For section rewrites, follow the generated adapter reference at `skills/nature-family-optics/references/section_rewrite_adapters.md`.

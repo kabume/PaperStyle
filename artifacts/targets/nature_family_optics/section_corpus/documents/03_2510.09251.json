@@ -1,0 +1,537 @@
+{
+  "document_id": "03_2510.09251",
+  "kind": "empirical_paper",
+  "priority_class": "empirical_examples",
+  "source_files": {
+    "paper_dir": "data/targets/nature_family_optics/raw_sources/03_2510.09251",
+    "source_dir": "data/targets/nature_family_optics/raw_sources/03_2510.09251/source",
+    "main_tex": "data/targets/nature_family_optics/raw_sources/03_2510.09251/source/main_arXiv.tex",
+    "resolved_includes": [
+      "main.bbl"
+    ],
+    "skipped_supplementary_includes": []
+  },
+  "paper_metadata": {
+    "rank": 3,
+    "title": "A quantum-coherent photon–emitter interface in the original telecom band",
+    "doi": "https://doi.org/10.1038/s41565-026-02156-7",
+    "journal": {
+      "name": "Nature Nanotechnology",
+      "openalex_source_id": "https://openalex.org/S7822423",
+      "publication_date": "2026-04-27"
+    },
+    "openalex": {
+      "id": "https://openalex.org/W4417127561"
+    },
+    "topic_filter": {
+      "label": "photonics",
+      "reason": "title-match: photonics"
+    },
+    "arxiv": {
+      "id": "2510.09251",
+      "versioned_id": "2510.09251v1",
+      "title": "A quantum-coherent photon--emitter interface in the original telecom band",
+      "published": "2025-10-10T10:41:57Z",
+      "updated": "2025-10-10T10:41:57Z",
+      "doi": null,
+      "categories": [
+        "physics.optics",
+        "quant-ph"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2510.09251",
+      "source_url": "https://arxiv.org/e-print/2510.09251",
+      "source_mime_type": "application/gzip",
+      "source_verified": true
+    },
+    "matching": {
+      "title_match_score": 1.0
+    }
+  },
+  "download_metadata": {
+    "downloaded_at_utc": "2026-05-01T08:31:27+00:00",
+    "archive_path": "data/targets/nature_family_optics/raw_sources/03_2510.09251/source_archive.tar.gz",
+    "archive_kind": "tar.gz",
+    "observed_content_type": "application/gzip",
+    "sha256": "2e6a324a6d52ddce5432e04d5e329ce4b6cb4e9b91ad2cca53ce0c4b5a1acb0d",
+    "extracted_dir": "data/targets/nature_family_optics/raw_sources/03_2510.09251/source",
+    "extracted_file_count": 17,
+    "reused_existing": true
+  },
+  "main_file_detection": {
+    "selected_main_tex": "data/targets/nature_family_optics/raw_sources/03_2510.09251/source/main_arXiv.tex",
+    "selected_score": 248.0,
+    "selected_score_breakdown": {
+      "title_present": 80.0,
+      "abstract_present": 50.0,
+      "section_count": 33.0,
+      "uses_input_bonus": 10.0,
+      "main_name_bonus": 15.0,
+      "supplement_penalty": 0.0,
+      "title_similarity": 60.0
+    },
+    "candidates": [
+      {
+        "path": "data/targets/nature_family_optics/raw_sources/03_2510.09251/source/main_arXiv.tex",
+        "title": "A quantum-coherent photon--emitter interface in the original telecom band",
+        "has_abstract": true,
+        "uses_input": true,
+        "section_count": 11,
+        "score": 248.0
+      },
+      {
+        "path": "data/targets/nature_family_optics/raw_sources/03_2510.09251/source/supplementary_arXiv.tex",
+        "title": "Supplementary Information for \\\\ A quantum-coherent photon--emitter interface in the original telecom band",
+        "has_abstract": false,
+        "uses_input": true,
+        "section_count": 4,
+        "score": 124.1429
+      }
+    ]
+  },
+  "latex_metadata": {
+    "documentclass": {
+      "class_name": "revtex4-2",
+      "options": [
+        "aps",
+        "prx",
+        "superscriptaddress",
+        "floatfix",
+        "longbibliography",
+        "reprint",
+        "hidelinks"
+      ],
+      "raw_options": "\n  aps,\n  prx,\n  superscriptaddress,\n  floatfix,\n  \n  longbibliography,\n  reprint,\n  hidelinks\n"
+    },
+    "packages": [
+      {
+        "packages": [
+          "newtxtext",
+          "newtxmath",
+          "bm"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "graphicx"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "siunitx",
+          "dcolumn",
+          "xcolor",
+          "url"
+        ],
+        "options": []
+      }
+    ],
+    "comment_directives": [
+      "preprint,",
+      "Introduction  %%%%%",
+      "\\bibliography{references}",
+      "ACKNOWLEDGEMENTS %%%%%%%%%%%%%%%"
+    ],
+    "keywords_latex": null,
+    "keywords_text": "",
+    "uses_input_or_include": true
+  },
+  "content": {
+    "title_latex": "A quantum-coherent photon--emitter interface in the original telecom band",
+    "title_text": "A quantum-coherent photon--emitter interface in the original telecom band",
+    "abstract_latex": "Quantum dots stand out as the most advanced and versatile light-matter interface available today. Their ability to deliver high-quality, high-rate, and pure photons has set benchmarks that far surpass other emitters. Yet, a critical frontier has remained elusive: achieving these exceptional capabilities at telecom wavelengths, bridging the gap to fiber-optic infrastructure and scalable silicon photonics. Overcoming this challenge demands high-quality quantum materials and devices which, despite extensive efforts, have not been realized yet. Here, we demonstrate waveguide-integrated quantum dots and realize a fully quantum-coherent photon-emitter interface operating in the original telecommunication band. The quality is assessed by recording transform-limited linewidths only 8~\\% broader than the inverse lifetime and bright 41.7~MHz emission rate under 80~MHz $\\pi$-pulse excitation, unlocking the full potential of quantum dots for scalable quantum networks.",
+    "abstract_text": "Quantum dots stand out as the most advanced and versatile light-matter interface available today. Their ability to deliver high-quality, high-rate, and pure photons has set benchmarks that far surpass other emitters. Yet, a critical frontier has remained elusive: achieving these exceptional capabilities at telecom wavelengths, bridging the gap to fiber-optic infrastructure and scalable silicon photonics. Overcoming this challenge demands high-quality quantum materials and devices which, despite extensive efforts, have not been realized yet. Here, we demonstrate waveguide-integrated quantum dots and realize a fully quantum-coherent photon-emitter interface operating in the original telecommunication band. The quality is assessed by recording transform-limited linewidths only 8 \\% broader than the inverse lifetime and bright 41.7 MHz emission rate under 80 MHz -pulse excitation, unlocking the full potential of quantum dots for scalable quantum networks.",
+    "abstract_source": "abstract_environment",
+    "front_matter": {
+      "pre_section_latex": "Photonics offers a unique opportunity in quantum technology: as the sole viable approach for interconnecting distant quantum systems, it enables the realization of scalable quantum networks by encoding qubits in telecom-wavelength photons \\cite{wang2025scalable,yin2017satellite,wang2020integrated}. Secure digital data encryption can be realized using quantum key distribution (QKD) protocols, which---in combination with coherent single-photon sources---provide a pathway to scalable hardware for the quantum internet \\cite{lu2021quantum,uppu2021Quantum‑dot‑based}, such as quantum repeaters \\cite{azuma2015all,borregaard2020one} and device-independent QKD (DI-QKD) \\cite{kolodynski2020device}. Furthermore, scalable, high-fidelity, and high-rate photon sources are the key missing-link for large-scale photonic fault-tolerant quantum computing (FTQC)  \\cite{psiquantum2025manufacturable}, and deterministic photon-emitter interfaces provide a highly promising approach \\cite{chan2025practical} that is intimately connected to quantum materials growth and device development constituting a growing area of interdisciplinary scientific exploration \\cite{de2021materials}.\n\nSelf-assembled indium arsenide (InAs) quantum dots (QDs) are among the most mature and well-studied quantum emitters \\cite{lodahl2015Interfacing}, known for their unmatched quality in terms of deterministic light-matter interface, emission purity, narrow linewidths, indistinguishability and efficiency \\cite{uppu2020scalable,tomm2021bright,ding2025high}. Yet, a major long-standing hurdle to the development of a scalable quantum technology based on QDs is their operation at the near-infrared $~$930~nm wavelength, which has so far made these emitters incompatible both with standard low-loss silica fibre optics for long-distance communication as well as with silicon photonic integrated circuits. Efforts to push the emission wavelengths of QDs to the telecommunication bands \\cite{alloing2005growth,holewa2025solid,nawrath2023bright,joos2024coherently,srocka2020deterministically} have so far resulted in low efficiency, high blinking, incoherent emission and poor indistinguishability, which precludes their adoption in advanced quantum applications such as measurement-based FTQC, DI-QKD and more. Similarly, alternative solid-state telecom emitters, such as T-/G-centers in Si \\cite{komza2024indistinguishable,simmons2024scalable}, erbium ions \\cite{ourari2023indistinguishable} and 2D materials \\cite{zhao2021site}, while presenting other advantages such as long-lived quantum memories, fall prohibitively short in emission efficiency and quantum coherence due to uncontrolled noise processes and non-radiative decay channels combined with very long radiative lifetimes. \n\nIn every photonic quantum-information protocol, coherence is the key element to achieve high-fidelity operation: it is relevant for applications that require multi-photon interference as well as for non-linear light-matter interactions. In quantum emitters, coherence is directly revealed by measuring the linewidth of the optical transitions, thereby probing the stability across hundreds of excitation-emission cycles \\cite{uppu2020scalable,ding2025high}. The optical linewidth is broadened by all noise processes, from pure phonon-induced dephasing to slow spectral diffusion. Transform-limited linewidths, i.e., transitions limited by the inverse lifetime ($\\Gamma\\simeq(2\\pi\\tau)^{-1}$), therefore enable a high coherent photon-emitter cooperativity when realized in nanophotonic devices such as waveguides and cavities \\cite{borregaard2019quantum,kuhlmann2015transform}. While photonic nanostructures can strongly enhance the emission into the mode via Purcell enhancement \\cite{manga2007single},  non-radiative recombination, dephasing rates and spectral diffusion are fundamentally rooted in the material design, quality, and processing, which is where near-infrared QDs traditionally excel.\n\nHere, we report for the first time self-assembled InAs QDs emitting in the original telecommunication band (or O-band, 1260--1360 nm), with characteristics matching their 930-nm-wavelength counterparts both in terms of quantum coherence, near-lifetime limited optical linewidths, and efficiency. We developed a state-of-the-art molecular-beam epitaxial growth process of high-quality QDs in suspended GaAs waveguides and employ $p$-$i$-$n$ diode junctions to suppress charge noise. The native integration of our light-matter interface with waveguides directly enables complex photonic integrated circuits including compatibility with silicon photonics.\n\n\n\\begin{figure*}\n    \\centering\n    \\includegraphics[width=0.9\\textwidth]{gfx/figure-1.pdf}\n    \\caption{\n        \\textbf{Telecom quantum dots in a gated photonic crystal waveguide.}\n        \\textbf{a}, Scanning electron micrograph of a photonic nanostructure with lattice constant, $a=\\SI{338}{nm}$, hosting gated telecom quantum dots. Inset: Scanning transmission electron microscope  cross-section of the GaAs membrane in the QD area, showing defect-free epitaxial growth.  \n        \\textbf{b}, Resonance fluorescence (RF) map under continuous wave excitation. The white circle at ($-\\SI{355}{mV}$, 1297.726~nm, 231.013~THz) indicates the main resonance considered.\n    }\n    \\label{fig:1}\n\\end{figure*}",
+      "pre_section_text": "Photonics offers a unique opportunity in quantum technology: as the sole viable approach for interconnecting distant quantum systems, it enables the realization of scalable quantum networks by encoding qubits in telecom-wavelength photons [CITATION:wang2025scalable,yin2017satellite,wang2020integrated]. Secure digital data encryption can be realized using quantum key distribution (QKD) protocols, which---in combination with coherent single-photon sources---provide a pathway to scalable hardware for the quantum internet [CITATION:lu2021quantum,uppu2021Quantum‑dot‑based], such as quantum repeaters [CITATION:azuma2015all,borregaard2020one] and device-independent QKD (DI-QKD) [CITATION:kolodynski2020device]. Furthermore, scalable, high-fidelity, and high-rate photon sources are the key missing-link for large-scale photonic fault-tolerant quantum computing (FTQC) [CITATION:psiquantum2025manufacturable], and deterministic photon-emitter interfaces provide a highly promising approach [CITATION:chan2025practical] that is intimately connected to quantum materials growth and device development constituting a growing area of interdisciplinary scientific exploration [CITATION:de2021materials]. Self-assembled indium arsenide (InAs) quantum dots (QDs) are among the most mature and well-studied quantum emitters [CITATION:lodahl2015Interfacing], known for their unmatched quality in terms of deterministic light-matter interface, emission purity, narrow linewidths, indistinguishability and efficiency [CITATION:uppu2020scalable,tomm2021bright,ding2025high]. Yet, a major long-standing hurdle to the development of a scalable quantum technology based on QDs is their operation at the near-infrared 930 nm wavelength, which has so far made these emitters incompatible both with standard low-loss silica fibre optics for long-distance communication as well as with silicon photonic integrated circuits. Efforts to push the emission wavelengths of QDs to the telecommunication bands [CITATION:alloing2005growth,holewa2025solid,nawrath2023bright,joos2024coherently,srocka2020deterministically] have so far resulted in low efficiency, high blinking, incoherent emission and poor indistinguishability, which precludes their adoption in advanced quantum applications such as measurement-based FTQC, DI-QKD and more. Similarly, alternative solid-state telecom emitters, such as T-/G-centers in Si [CITATION:komza2024indistinguishable,simmons2024scalable], erbium ions [CITATION:ourari2023indistinguishable] and 2D materials [CITATION:zhao2021site], while presenting other advantages such as long-lived quantum memories, fall prohibitively short in emission efficiency and quantum coherence due to uncontrolled noise processes and non-radiative decay channels combined with very long radiative lifetimes. In every photonic quantum-information protocol, coherence is the key element to achieve high-fidelity operation: it is relevant for applications that require multi-photon interference as well as for non-linear light-matter interactions. In quantum emitters, coherence is directly revealed by measuring the linewidth of the optical transitions, thereby probing the stability across hundreds of excitation-emission cycles [CITATION:uppu2020scalable,ding2025high]. The optical linewidth is broadened by all noise processes, from pure phonon-induced dephasing to slow spectral diffusion. Transform-limited linewidths, i.e., transitions limited by the inverse lifetime ( (2 )^ -1 ), therefore enable a high coherent photon-emitter cooperativity when realized in nanophotonic devices such as waveguides and cavities [CITATION:borregaard2019quantum,kuhlmann2015transform]. While photonic nanostructures can strongly enhance the emission into the mode via Purcell enhancement [CITATION:manga2007single], non-radiative recombination, dephasing rates and spectral diffusion are fundamentally rooted in the material design, quality, and processing, which is where near-infrared QDs traditionally excel. Here, we report for the first time self-assembled InAs QDs emitting in the original telecommunication band (or O-band, 1260--1360 nm), with characteristics matching their 930-nm-wavelength counterparts both in terms of quantum coherence, near-lifetime limited optical linewidths, and efficiency. We developed a state-of-the-art molecular-beam epitaxial growth process of high-quality QDs in suspended GaAs waveguides and employ p - i - n diode junctions to suppress charge noise. The native integration of our light-matter interface with waveguides directly enables complex photonic integrated circuits including compatibility with silicon photonics. gfx/figure-1.pdf Telecom quantum dots in a gated photonic crystal waveguide. a, Scanning electron micrograph of a photonic nanostructure with lattice constant, a=338 nm , hosting gated telecom quantum dots. Inset: Scanning transmission electron microscope cross-section of the GaAs membrane in the QD area, showing defect-free epitaxial growth. b, Resonance fluorescence (RF) map under continuous wave excitation. The white circle at ( -355 mV , 1297.726 nm, 231.013 THz) indicates the main resonance considered. fig:1",
+      "pre_section_word_count": 604,
+      "lead_paragraph_latex": "Photonics offers a unique opportunity in quantum technology: as the sole viable approach for interconnecting distant quantum systems, it enables the realization of scalable quantum networks by encoding qubits in telecom-wavelength photons \\cite{wang2025scalable,yin2017satellite,wang2020integrated}. Secure digital data encryption can be realized using quantum key distribution (QKD) protocols, which---in combination with coherent single-photon sources---provide a pathway to scalable hardware for the quantum internet \\cite{lu2021quantum,uppu2021Quantum‑dot‑based}, such as quantum repeaters \\cite{azuma2015all,borregaard2020one} and device-independent QKD (DI-QKD) \\cite{kolodynski2020device}. Furthermore, scalable, high-fidelity, and high-rate photon sources are the key missing-link for large-scale photonic fault-tolerant quantum computing (FTQC)  \\cite{psiquantum2025manufacturable}, and deterministic photon-emitter interfaces provide a highly promising approach \\cite{chan2025practical} that is intimately connected to quantum materials growth and device development constituting a growing area of interdisciplinary scientific exploration \\cite{de2021materials}.",
+      "lead_paragraph_text": "Photonics offers a unique opportunity in quantum technology: as the sole viable approach for interconnecting distant quantum systems, it enables the realization of scalable quantum networks by encoding qubits in telecom-wavelength photons [CITATION:wang2025scalable,yin2017satellite,wang2020integrated]. Secure digital data encryption can be realized using quantum key distribution (QKD) protocols, which---in combination with coherent single-photon sources---provide a pathway to scalable hardware for the quantum internet [CITATION:lu2021quantum,uppu2021Quantum‑dot‑based], such as quantum repeaters [CITATION:azuma2015all,borregaard2020one] and device-independent QKD (DI-QKD) [CITATION:kolodynski2020device]. Furthermore, scalable, high-fidelity, and high-rate photon sources are the key missing-link for large-scale photonic fault-tolerant quantum computing (FTQC) [CITATION:psiquantum2025manufacturable], and deterministic photon-emitter interfaces provide a highly promising approach [CITATION:chan2025practical] that is intimately connected to quantum materials growth and device development constituting a growing area of interdisciplinary scientific exploration [CITATION:de2021materials].",
+      "lead_paragraph_word_count": 121,
+      "lead_paragraph_is_bold": false
+    },
+    "sections": [
+      {
+        "level": "implicit_section",
+        "starred": false,
+        "heading_latex": "Unheaded main text",
+        "heading_text": "Unheaded main text",
+        "label": null,
+        "content_latex": "Photonics offers a unique opportunity in quantum technology: as the sole viable approach for interconnecting distant quantum systems, it enables the realization of scalable quantum networks by encoding qubits in telecom-wavelength photons \\cite{wang2025scalable,yin2017satellite,wang2020integrated}. Secure digital data encryption can be realized using quantum key distribution (QKD) protocols, which---in combination with coherent single-photon sources---provide a pathway to scalable hardware for the quantum internet \\cite{lu2021quantum,uppu2021Quantum‑dot‑based}, such as quantum repeaters \\cite{azuma2015all,borregaard2020one} and device-independent QKD (DI-QKD) \\cite{kolodynski2020device}. Furthermore, scalable, high-fidelity, and high-rate photon sources are the key missing-link for large-scale photonic fault-tolerant quantum computing (FTQC)  \\cite{psiquantum2025manufacturable}, and deterministic photon-emitter interfaces provide a highly promising approach \\cite{chan2025practical} that is intimately connected to quantum materials growth and device development constituting a growing area of interdisciplinary scientific exploration \\cite{de2021materials}.\n\nSelf-assembled indium arsenide (InAs) quantum dots (QDs) are among the most mature and well-studied quantum emitters \\cite{lodahl2015Interfacing}, known for their unmatched quality in terms of deterministic light-matter interface, emission purity, narrow linewidths, indistinguishability and efficiency \\cite{uppu2020scalable,tomm2021bright,ding2025high}. Yet, a major long-standing hurdle to the development of a scalable quantum technology based on QDs is their operation at the near-infrared $~$930~nm wavelength, which has so far made these emitters incompatible both with standard low-loss silica fibre optics for long-distance communication as well as with silicon photonic integrated circuits. Efforts to push the emission wavelengths of QDs to the telecommunication bands \\cite{alloing2005growth,holewa2025solid,nawrath2023bright,joos2024coherently,srocka2020deterministically} have so far resulted in low efficiency, high blinking, incoherent emission and poor indistinguishability, which precludes their adoption in advanced quantum applications such as measurement-based FTQC, DI-QKD and more. Similarly, alternative solid-state telecom emitters, such as T-/G-centers in Si \\cite{komza2024indistinguishable,simmons2024scalable}, erbium ions \\cite{ourari2023indistinguishable} and 2D materials \\cite{zhao2021site}, while presenting other advantages such as long-lived quantum memories, fall prohibitively short in emission efficiency and quantum coherence due to uncontrolled noise processes and non-radiative decay channels combined with very long radiative lifetimes. \n\nIn every photonic quantum-information protocol, coherence is the key element to achieve high-fidelity operation: it is relevant for applications that require multi-photon interference as well as for non-linear light-matter interactions. In quantum emitters, coherence is directly revealed by measuring the linewidth of the optical transitions, thereby probing the stability across hundreds of excitation-emission cycles \\cite{uppu2020scalable,ding2025high}. The optical linewidth is broadened by all noise processes, from pure phonon-induced dephasing to slow spectral diffusion. Transform-limited linewidths, i.e., transitions limited by the inverse lifetime ($\\Gamma\\simeq(2\\pi\\tau)^{-1}$), therefore enable a high coherent photon-emitter cooperativity when realized in nanophotonic devices such as waveguides and cavities \\cite{borregaard2019quantum,kuhlmann2015transform}. While photonic nanostructures can strongly enhance the emission into the mode via Purcell enhancement \\cite{manga2007single},  non-radiative recombination, dephasing rates and spectral diffusion are fundamentally rooted in the material design, quality, and processing, which is where near-infrared QDs traditionally excel.\n\nHere, we report for the first time self-assembled InAs QDs emitting in the original telecommunication band (or O-band, 1260--1360 nm), with characteristics matching their 930-nm-wavelength counterparts both in terms of quantum coherence, near-lifetime limited optical linewidths, and efficiency. We developed a state-of-the-art molecular-beam epitaxial growth process of high-quality QDs in suspended GaAs waveguides and employ $p$-$i$-$n$ diode junctions to suppress charge noise. The native integration of our light-matter interface with waveguides directly enables complex photonic integrated circuits including compatibility with silicon photonics.\n\n\n\\begin{figure*}\n    \\centering\n    \\includegraphics[width=0.9\\textwidth]{gfx/figure-1.pdf}\n    \\caption{\n        \\textbf{Telecom quantum dots in a gated photonic crystal waveguide.}\n        \\textbf{a}, Scanning electron micrograph of a photonic nanostructure with lattice constant, $a=\\SI{338}{nm}$, hosting gated telecom quantum dots. Inset: Scanning transmission electron microscope  cross-section of the GaAs membrane in the QD area, showing defect-free epitaxial growth.  \n        \\textbf{b}, Resonance fluorescence (RF) map under continuous wave excitation. The white circle at ($-\\SI{355}{mV}$, 1297.726~nm, 231.013~THz) indicates the main resonance considered.\n    }\n    \\label{fig:1}\n\\end{figure*}",
+        "content_text": "Photonics offers a unique opportunity in quantum technology: as the sole viable approach for interconnecting distant quantum systems, it enables the realization of scalable quantum networks by encoding qubits in telecom-wavelength photons [CITATION:wang2025scalable,yin2017satellite,wang2020integrated]. Secure digital data encryption can be realized using quantum key distribution (QKD) protocols, which---in combination with coherent single-photon sources---provide a pathway to scalable hardware for the quantum internet [CITATION:lu2021quantum,uppu2021Quantum‑dot‑based], such as quantum repeaters [CITATION:azuma2015all,borregaard2020one] and device-independent QKD (DI-QKD) [CITATION:kolodynski2020device]. Furthermore, scalable, high-fidelity, and high-rate photon sources are the key missing-link for large-scale photonic fault-tolerant quantum computing (FTQC) [CITATION:psiquantum2025manufacturable], and deterministic photon-emitter interfaces provide a highly promising approach [CITATION:chan2025practical] that is intimately connected to quantum materials growth and device development constituting a growing area of interdisciplinary scientific exploration [CITATION:de2021materials]. Self-assembled indium arsenide (InAs) quantum dots (QDs) are among the most mature and well-studied quantum emitters [CITATION:lodahl2015Interfacing], known for their unmatched quality in terms of deterministic light-matter interface, emission purity, narrow linewidths, indistinguishability and efficiency [CITATION:uppu2020scalable,tomm2021bright,ding2025high]. Yet, a major long-standing hurdle to the development of a scalable quantum technology based on QDs is their operation at the near-infrared 930 nm wavelength, which has so far made these emitters incompatible both with standard low-loss silica fibre optics for long-distance communication as well as with silicon photonic integrated circuits. Efforts to push the emission wavelengths of QDs to the telecommunication bands [CITATION:alloing2005growth,holewa2025solid,nawrath2023bright,joos2024coherently,srocka2020deterministically] have so far resulted in low efficiency, high blinking, incoherent emission and poor indistinguishability, which precludes their adoption in advanced quantum applications such as measurement-based FTQC, DI-QKD and more. Similarly, alternative solid-state telecom emitters, such as T-/G-centers in Si [CITATION:komza2024indistinguishable,simmons2024scalable], erbium ions [CITATION:ourari2023indistinguishable] and 2D materials [CITATION:zhao2021site], while presenting other advantages such as long-lived quantum memories, fall prohibitively short in emission efficiency and quantum coherence due to uncontrolled noise processes and non-radiative decay channels combined with very long radiative lifetimes. In every photonic quantum-information protocol, coherence is the key element to achieve high-fidelity operation: it is relevant for applications that require multi-photon interference as well as for non-linear light-matter interactions. In quantum emitters, coherence is directly revealed by measuring the linewidth of the optical transitions, thereby probing the stability across hundreds of excitation-emission cycles [CITATION:uppu2020scalable,ding2025high]. The optical linewidth is broadened by all noise processes, from pure phonon-induced dephasing to slow spectral diffusion. Transform-limited linewidths, i.e., transitions limited by the inverse lifetime ( (2 )^ -1 ), therefore enable a high coherent photon-emitter cooperativity when realized in nanophotonic devices such as waveguides and cavities [CITATION:borregaard2019quantum,kuhlmann2015transform]. While photonic nanostructures can strongly enhance the emission into the mode via Purcell enhancement [CITATION:manga2007single], non-radiative recombination, dephasing rates and spectral diffusion are fundamentally rooted in the material design, quality, and processing, which is where near-infrared QDs traditionally excel. Here, we report for the first time self-assembled InAs QDs emitting in the original telecommunication band (or O-band, 1260--1360 nm), with characteristics matching their 930-nm-wavelength counterparts both in terms of quantum coherence, near-lifetime limited optical linewidths, and efficiency. We developed a state-of-the-art molecular-beam epitaxial growth process of high-quality QDs in suspended GaAs waveguides and employ p - i - n diode junctions to suppress charge noise. The native integration of our light-matter interface with waveguides directly enables complex photonic integrated circuits including compatibility with silicon photonics. gfx/figure-1.pdf Telecom quantum dots in a gated photonic crystal waveguide. a, Scanning electron micrograph of a photonic nanostructure with lattice constant, a=338 nm , hosting gated telecom quantum dots. Inset: Scanning transmission electron microscope cross-section of the GaAs membrane in the QD area, showing defect-free epitaxial growth. b, Resonance fluorescence (RF) map under continuous wave excitation. The white circle at ( -355 mV , 1297.726 nm, 231.013 THz) indicates the main resonance considered. fig:1",
+        "citation_keys": [
+          "wang2025scalable",
+          "yin2017satellite",
+          "wang2020integrated",
+          "lu2021quantum",
+          "uppu2021Quantum‑dot‑based",
+          "azuma2015all",
+          "borregaard2020one",
+          "kolodynski2020device",
+          "psiquantum2025manufacturable",
+          "chan2025practical",
+          "de2021materials",
+          "lodahl2015Interfacing",
+          "uppu2020scalable",
+          "tomm2021bright",
+          "ding2025high",
+          "alloing2005growth",
+          "holewa2025solid",
+          "nawrath2023bright",
+          "joos2024coherently",
+          "srocka2020deterministically",
+          "komza2024indistinguishable",
+          "simmons2024scalable",
+          "ourari2023indistinguishable",
+          "zhao2021site",
+          "borregaard2019quantum",
+          "kuhlmann2015transform",
+          "manga2007single"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 604,
+        "section_origin": "implicit_pre_section",
+        "section_id": "01"
+      },
+      {
+        "level": "section",
+        "starred": true,
+        "heading_latex": "Results",
+        "heading_text": "Results",
+        "label": null,
+        "content_latex": "",
+        "content_text": "",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 0,
+        "section_origin": "latex_command",
+        "section_id": "02"
+      },
+      {
+        "level": "subsection",
+        "starred": true,
+        "heading_latex": "Quantum-coherent single-photon devices",
+        "heading_text": "Quantum-coherent single-photon devices",
+        "label": null,
+        "content_latex": "To shift the wavelength to \\SI{1.3}{\\micro\\m} while retaining ultra-low noise, we developed high-quality pseudomorphic growth that avoids dislocations, which are known sources of charge noise and dark decay channels. This was done by embedding the InAs QDs in a 7~nm In$_{0.3}$Ga$_{0.7}$As quantum well, which relaxes the vertical strain across the QDs. This makes the QDs taller than standard QDs, shifting their fundamental transition-energy to approximately 1~eV.\nThe larger QD size additionally benefits their use as spin-photon interfaces since the hyperfine coupling of the electron spin to the nuclear bath is reduced \\cite{warburton2013single}.\nAn important correlation between high optical brightness and low surface roughness was found during the material growth development process, which directly enabled the optimized process used for our devices. Moreover, we combine high-quality growth with electrical control of QDs to suppress charge noise \\cite{kuhlmann2013charge}. Details about the growth process, the sample design and fabrication are provided in the Methods section.\n\nFigure~\\ref{fig:1}\\textbf{a} shows the device used in the experiment, consisting of a photonic crystal waveguide interfaced to a suspended nanobeam \\cite{arcari2014near} and a focusing grating coupler \\cite{zhou2018high} designed for operation at 1310 nm under cryogenic conditions.\nThe self-assembled QDs are embedded in the suspended GaAs membranes with electrical contacts to control the emission wavelength via Stark-tuning.\nThe images show the dislocation-free crystal growth and high-quality sample fabrication, and we extract a low propagation loss of $(3.5\\pm0.7)$~dB/mm in the doped nanobeam waveguide, which corresponds to only 100 mdB in our \\SI{30}{\\micro\\m} circuit (see Methods).\nSince telecom QDs are spectrally much farther from the GaAs bandgap edge compared to the standard 930~nm QDs, electro-absorption \\cite{wang2021electroabsorption} is highly reduced, and allows operation at low voltages and low currents, compatible with complementary metal-oxide semiconductor (CMOS) levels.\n\n\\begin{figure*}\n    \\centering\n    \\includegraphics[width=0.9\\textwidth]{gfx/figure-2.pdf}\n    \\caption{\n        \\textbf{Coherent single-photon emission from telecom quantum dots.}\n        \\textbf{a}, Resonance fluorescence of a quantum dot (neutral exciton) featuring a transform-limited linewidth. The fit is a Lorentzian with full-width half-maximum of $\\Gamma_{RF}$ = $1.15(5)$~GHz. \\textbf{b}, Time-resolved fluorescence of the emission line in A, with lifetime $\\tau = 150(2)$~ps, corresponding to a Fourier-transformed-limited linewidth of $\\gamma_1=1.08(1)$~GHz. A slow background, which contributes to $\\sim1$\\% of the total count rate, with a decay time of $3.1(1)$~ns is observed, likely stemming from background emission of neighboring QDs. \n        \\textbf{c}, Statistical distribution of the mean linewidth of the 19 quantum dots in Fig.~1\\textbf{b} with overall average linewidth 0.8~GHz. Insets: Additional RF scans with $\\lambda=1297.640$~nm, $V_g=-369$~mV, and $0.26(1)$~GHz linewidth (top) and $\\lambda=1297.665$~nm, $V_g=-350$~mV, and $0.53(4)$~GHz linewidth (bottom).\n        \\textbf{d}, Detected counts as a function of laser pulse power, resulting in a peak rate of 3.9~MHz into the detector at $\\pi$-pulse. Inset: Rabi oscillations obtained with a narrow (1.5~GHz) etalon filter demonstrating coherent nature of the quantum emitter.\n    }\n    \\label{fig:2}\n\\end{figure*}\n\nWe employ resonance fluorescence (RF) spectroscopy to characterize the QDs (see Methods). Figure~\\ref{fig:1}\\textbf{b} shows a map of the RF signal as a function of the applied bias and excitation laser wavelength, where multiple sub-GHz narrow-linewidth transitions are observed. The emission frequency can be tuned over a wide 400~GHz bandwidth at a rate of 3.5--5.0~GHz/mV, which is key to scale up the platform using multiple emitters \\cite{papon2023independent,tiranov2023collective} that requires compensating the inhomogeneous broadening.\n\nThe emitter coherence is tested by comparing the RF full-width half maximum $\\Gamma_\\text{RF}$ of a given transition to the corresponding lifetime-limited linewidth $\\gamma_1$. In the presence of a pure dephasing rate $\\gamma_\\text{dp}$, the corresponding RF linewidth is a Lorentzian, broadened by $\\Gamma_\\text{RF} = \\gamma_1 + 2\\gamma_\\text{dp}$ \\cite{lodahl2015Interfacing}. So far, RF measurements on telecom emitters have resulted in broad Gaussian (or Voigt) lineshapes, limited by spectral diffusion and bounding the coherence between individual photons.\nFigure~2\\textbf{a} shows a single RF scan across a neutral exciton with a fixed applied bias of $-\\SI{355}{mV}$ where each data point is acquired with a 0.1~s integration time after stepping the CW laser in \\SI{0.5}{pm} steps. Such a slow scan does not exhibit signature of spectral diffusion over the whole acquisition and results in a Lorentzian shape with a linewidth of $(1.15 \\pm 0.05)$ GHz. To extract the natural linewidth we perform time-resolved photoluminescence of the same line with a pulsed laser (Fig.~2\\textbf{b}), resulting in a lifetime $\\tau = 150(2)$~ps or $\\gamma = (2\\pi\\tau)^{-1} = (1.08 \\pm 0.01)$ GHz, which immediately implies that dephasing is widely suppressed in this sample. The relatively fast decay of this QD, compared to the average of QDs tested can be explained by a moderate Purcell enhancement ($\\sim5$--10) due to the slow-light effect in the PhC waveguide.\n\nFigure~2\\textbf{c} shows a histogram of the average linewidth extracted as fits across 19 transitions traced in Fig.~1\\textbf{b}. We consistently observe narrow linewidths with an average of \\SI{0.8}{GHz} across all lines and the two insets show two example narrow lines of \\SI{0.53(4)}{GHz} and \\SI{0.26(1)}{GHz} from different QDs.\nSince the spontaneous emission rate depends on the location of the QD in the waveguide as well as the spectral proximity to the PhC bandedge, we observe a variation in linewidths even for the same QD.\n\nThe QDs are driven with a resonant 10-ps long $\\pi$-pulse to achieve full population inversion, providing an accurate measurement of the maximum attainable photon rate. We collect the photons via the focused grating coupler and measure independently the losses of each optical component in the path to extract the collection efficiency of the single-photon source. Fig.~\\ref{fig:2}\\textbf{d} shows the power-dependent count-rate measured on the detector when exciting the source with a 80~MHz repetition rate. A maximum count rate of 3.9~MHz at $\\pi$-area pulse is recorded at the detector (efficiency of 70~\\%). Normalizing by the loss of the grating filter and detector, we estimate 7.6~MHz photon counts in the fiber.\nWe estimate the losses in the collection due to the grating coupler, free-space optics and fiber coupling  to be 18.2~\\%, i.e.  the GaAs device produces a rate of 41.7~MHz (efficiency of 52~\\%) highly coherent single photons. This is on par with the efficiencies reported for 930~nm wavelength devices \\cite{tomm2021bright,uppu2020scalable,ding2025high} but widely exceeding the state-of-the-art for telecom emitters. Moreover, we observe clear Rabi oscillations with power (inset of Fig.~\\ref{fig:2}\\textbf{d}) which confirm the high quantum coherence of the emitter.\n\n\\begin{figure}\n\\centering\n    \\includegraphics[width=0.45\\textwidth]{gfx/figure-3.pdf}\n   \\caption{\n        \\textbf{State-of-the-art of telecom quantum emitters.}\n        Values of photon collection efficiency and linewidth broadening. The data is reported from a survey of the literature, where different excitation schemes are used as well as different nanostructures. The label indicates the material platform. References: \\textcolor[rgb]{0.996,0.496,0.055}{$\\diamond$} \\cite{zahidy2024quantum}, \\textcolor[rgb]{0.172,0.625,0.172}{$\\lhd$} \\cite{nawrath2019coherence}, \\textcolor[rgb]{0.836,0.152,0.156}{$\\rhd$} \\cite{hauser2025deterministic}, \\textcolor[rgb]{0.578,0.402,0.738}{$\\blacksquare$} \\cite{joos2024coherently}, \\textcolor[rgb]{0.547,0.336,0.293}{$\\nabla$} \\cite{nawrath2023bright}, \\textcolor[rgb]{0.887,0.465,0.758}{$\\oplus$} \\cite{holewa2024high}, \\textcolor[rgb]{0.496,0.496,0.496}{$\\otimes$} \\cite{srocka2020deterministically}, \\textcolor[rgb]{0.734,0.738,0.133}{$\\ast$} \\cite{komza2024indistinguishable}, \\textcolor[rgb]{0.090,0.742,0.809}{$\\vee$} \\cite{ourari2023indistinguishable}. Details are given in Supplementary Table~S2.}\n    \\label{fig:3}\n\\end{figure}\n\nA comparison with other solid-state sources is provided in Fig.~\\ref{fig:3}, where we plot reported linewidth broadening ($\\Gamma / \\gamma_1$) and source efficiency (defined as photon rate divided by repetition rate of the excitation laser) and the corresponding material system reported in the literature (for a full list of references and details, see the Supplementary Information). A perfect quantum-coherent light-matter interface exhibits Fourier transform-limited linewidths, i.e., $\\Gamma/\\gamma_1=1$. Once this is achieved, improving the efficiency towards unity is a photonic engineering task from enhancing the emitter-mode coupling to reducing circuit losses \\cite{psiquantum2025manufacturable,aghaee2025scaling}.\n\nThis analysis clearly shows how the O-band QDs reported in this work outperform all other emitters and platforms, including standard near-infrared frequency-converted QDs \\cite{da_lio2022pure}. \nThe ultimate benchmark of the QD sources is the threshold for fault-tolerant photonic quantum computing. Recently a blueprint for QD sources  was analyzed \\cite{chan2025practical} and thresholds established for this specific architecture tolerating approximately 10~\\% loss and few percent of linewidth broadening. These demanding requirements appear to be compatible with the ultra-low-noise QD telecom platform presented here.",
+        "content_text": "To shift the wavelength to 1.3 while retaining ultra-low noise, we developed high-quality pseudomorphic growth that avoids dislocations, which are known sources of charge noise and dark decay channels. This was done by embedding the InAs QDs in a 7 nm In _ 0.3 Ga _ 0.7 As quantum well, which relaxes the vertical strain across the QDs. This makes the QDs taller than standard QDs, shifting their fundamental transition-energy to approximately 1 eV. The larger QD size additionally benefits their use as spin-photon interfaces since the hyperfine coupling of the electron spin to the nuclear bath is reduced [CITATION:warburton2013single]. An important correlation between high optical brightness and low surface roughness was found during the material growth development process, which directly enabled the optimized process used for our devices. Moreover, we combine high-quality growth with electrical control of QDs to suppress charge noise [CITATION:kuhlmann2013charge]. Details about the growth process, the sample design and fabrication are provided in the Methods section. Figure [REF:fig:1]a shows the device used in the experiment, consisting of a photonic crystal waveguide interfaced to a suspended nanobeam [CITATION:arcari2014near] and a focusing grating coupler [CITATION:zhou2018high] designed for operation at 1310 nm under cryogenic conditions. The self-assembled QDs are embedded in the suspended GaAs membranes with electrical contacts to control the emission wavelength via Stark-tuning. The images show the dislocation-free crystal growth and high-quality sample fabrication, and we extract a low propagation loss of (3.5 0.7) dB/mm in the doped nanobeam waveguide, which corresponds to only 100 mdB in our 30 circuit (see Methods). Since telecom QDs are spectrally much farther from the GaAs bandgap edge compared to the standard 930 nm QDs, electro-absorption [CITATION:wang2021electroabsorption] is highly reduced, and allows operation at low voltages and low currents, compatible with complementary metal-oxide semiconductor (CMOS) levels. gfx/figure-2.pdf Coherent single-photon emission from telecom quantum dots. a, Resonance fluorescence of a quantum dot (neutral exciton) featuring a transform-limited linewidth. The fit is a Lorentzian with full-width half-maximum of _ RF = 1.15(5) GHz. b, Time-resolved fluorescence of the emission line in A, with lifetime = 150(2) ps, corresponding to a Fourier-transformed-limited linewidth of _1=1.08(1) GHz. A slow background, which contributes to 1 \\% of the total count rate, with a decay time of 3.1(1) ns is observed, likely stemming from background emission of neighboring QDs. c, Statistical distribution of the mean linewidth of the 19 quantum dots in Fig. 1b with overall average linewidth 0.8 GHz. Insets: Additional RF scans with =1297.640 nm, V_g=-369 mV, and 0.26(1) GHz linewidth (top) and =1297.665 nm, V_g=-350 mV, and 0.53(4) GHz linewidth (bottom). d, Detected counts as a function of laser pulse power, resulting in a peak rate of 3.9 MHz into the detector at -pulse. Inset: Rabi oscillations obtained with a narrow (1.5 GHz) etalon filter demonstrating coherent nature of the quantum emitter. fig:2 We employ resonance fluorescence (RF) spectroscopy to characterize the QDs (see Methods). Figure [REF:fig:1]b shows a map of the RF signal as a function of the applied bias and excitation laser wavelength, where multiple sub-GHz narrow-linewidth transitions are observed. The emission frequency can be tuned over a wide 400 GHz bandwidth at a rate of 3.5--5.0 GHz/mV, which is key to scale up the platform using multiple emitters [CITATION:papon2023independent,tiranov2023collective] that requires compensating the inhomogeneous broadening. The emitter coherence is tested by comparing the RF full-width half maximum _RF of a given transition to the corresponding lifetime-limited linewidth _1 . In the presence of a pure dephasing rate _dp , the corresponding RF linewidth is a Lorentzian, broadened by _RF = _1 + 2 _dp [CITATION:lodahl2015Interfacing]. So far, RF measurements on telecom emitters have resulted in broad Gaussian (or Voigt) lineshapes, limited by spectral diffusion and bounding the coherence between individual photons. Figure 2a shows a single RF scan across a neutral exciton with a fixed applied bias of -355 mV where each data point is acquired with a 0.1 s integration time after stepping the CW laser in 0.5 pm steps. Such a slow scan does not exhibit signature of spectral diffusion over the whole acquisition and results in a Lorentzian shape with a linewidth of (1.15 0.05) GHz. To extract the natural linewidth we perform time-resolved photoluminescence of the same line with a pulsed laser (Fig. 2b), resulting in a lifetime = 150(2) ps or = (2 )^ -1 = (1.08 0.01) GHz, which immediately implies that dephasing is widely suppressed in this sample. The relatively fast decay of this QD, compared to the average of QDs tested can be explained by a moderate Purcell enhancement ( 5 --10) due to the slow-light effect in the PhC waveguide. Figure 2c shows a histogram of the average linewidth extracted as fits across 19 transitions traced in Fig. 1b. We consistently observe narrow linewidths with an average of 0.8 GHz across all lines and the two insets show two example narrow lines of 0.53(4) GHz and 0.26(1) GHz from different QDs. Since the spontaneous emission rate depends on the location of the QD in the waveguide as well as the spectral proximity to the PhC bandedge, we observe a variation in linewidths even for the same QD. The QDs are driven with a resonant 10-ps long -pulse to achieve full population inversion, providing an accurate measurement of the maximum attainable photon rate. We collect the photons via the focused grating coupler and measure independently the losses of each optical component in the path to extract the collection efficiency of the single-photon source. Fig. [REF:fig:2]d shows the power-dependent count-rate measured on the detector when exciting the source with a 80 MHz repetition rate. A maximum count rate of 3.9 MHz at -area pulse is recorded at the detector (efficiency of 70 \\%). Normalizing by the loss of the grating filter and detector, we estimate 7.6 MHz photon counts in the fiber. We estimate the losses in the collection due to the grating coupler, free-space optics and fiber coupling to be 18.2 \\%, i.e. the GaAs device produces a rate of 41.7 MHz (efficiency of 52 \\%) highly coherent single photons. This is on par with the efficiencies reported for 930 nm wavelength devices [CITATION:tomm2021bright,uppu2020scalable,ding2025high] but widely exceeding the state-of-the-art for telecom emitters. Moreover, we observe clear Rabi oscillations with power (inset of Fig. [REF:fig:2]d) which confirm the high quantum coherence of the emitter. gfx/figure-3.pdf State-of-the-art of telecom quantum emitters. Values of photon collection efficiency and linewidth broadening. The data is reported from a survey of the literature, where different excitation schemes are used as well as different nanostructures. The label indicates the material platform. References: 0.996,0.496,0.055 [CITATION:zahidy2024quantum], 0.172,0.625,0.172 [CITATION:nawrath2019coherence], 0.836,0.152,0.156 [CITATION:hauser2025deterministic], 0.578,0.402,0.738 [CITATION:joos2024coherently], 0.547,0.336,0.293 [CITATION:nawrath2023bright], 0.887,0.465,0.758 [CITATION:holewa2024high], 0.496,0.496,0.496 [CITATION:srocka2020deterministically], 0.734,0.738,0.133 [CITATION:komza2024indistinguishable], 0.090,0.742,0.809 [CITATION:ourari2023indistinguishable]. Details are given in Supplementary Table S2. fig:3 A comparison with other solid-state sources is provided in Fig. [REF:fig:3], where we plot reported linewidth broadening ( / _1 ) and source efficiency (defined as photon rate divided by repetition rate of the excitation laser) and the corresponding material system reported in the literature (for a full list of references and details, see the Supplementary Information). A perfect quantum-coherent light-matter interface exhibits Fourier transform-limited linewidths, i.e., / _1=1 . Once this is achieved, improving the efficiency towards unity is a photonic engineering task from enhancing the emitter-mode coupling to reducing circuit losses [CITATION:psiquantum2025manufacturable,aghaee2025scaling]. This analysis clearly shows how the O-band QDs reported in this work outperform all other emitters and platforms, including standard near-infrared frequency-converted QDs [CITATION:da_lio2022pure]. The ultimate benchmark of the QD sources is the threshold for fault-tolerant photonic quantum computing. Recently a blueprint for QD sources was analyzed [CITATION:chan2025practical] and thresholds established for this specific architecture tolerating approximately 10 \\% loss and few percent of linewidth broadening. These demanding requirements appear to be compatible with the ultra-low-noise QD telecom platform presented here.",
+        "citation_keys": [
+          "warburton2013single",
+          "kuhlmann2013charge",
+          "arcari2014near",
+          "zhou2018high",
+          "wang2021electroabsorption",
+          "papon2023independent",
+          "tiranov2023collective",
+          "lodahl2015Interfacing",
+          "tomm2021bright",
+          "uppu2020scalable",
+          "ding2025high",
+          "zahidy2024quantum",
+          "nawrath2019coherence",
+          "hauser2025deterministic",
+          "joos2024coherently",
+          "nawrath2023bright",
+          "holewa2024high",
+          "srocka2020deterministically",
+          "komza2024indistinguishable",
+          "ourari2023indistinguishable",
+          "psiquantum2025manufacturable",
+          "aghaee2025scaling",
+          "da_lio2022pure",
+          "chan2025practical"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [
+          "fig:1",
+          "fig:2",
+          "fig:3"
+        ],
+        "table_refs": [],
+        "word_count_text": 1293,
+        "section_origin": "latex_command",
+        "section_id": "03"
+      },
+      {
+        "level": "subsection",
+        "starred": true,
+        "heading_latex": "Demonstration of single-photon source operation",
+        "heading_text": "Demonstration of single-photon source operation",
+        "label": null,
+        "content_latex": "A known issue in previous demonstrations of telecom solid-state emitters is the presence of strong and fast blinking and Auger processes \\cite{kurzmann2016auger}. Proximity to defects causes the random escape of charge carriers, that greatly enhances non-radiative decay. Mitigating this effect is crucial for high quantum efficiency towards achieving bright single-photon sources. In the following, we characterize blinking and  multi-photon contamination in our device by recording auto-correlation histograms $g^{(2)}(\\tau)$ in a Hanbury Brown and Twiss setup under pulsed resonant $\\pi$-pulse excitation.\n\nFigure~\\ref{fig:4}\\textbf{a} and \\ref{fig:4}\\textbf{b} show the measured $g^{(2)}(\\tau)$ for the QD studied in Fig.~\\ref{fig:2} at short and long time-scales, respectively.  We do not observe blinking at short time-scales, crucial for applications where multiple consecutive photons are required, e.g., for a temporally de-multiplexed source \\cite{sund2023high}.\nBy integrating the area under the first 10'000 side peaks on both sides we observe weak residual blinking as a single exponential component with just 5~\\% amplitude at a \\SI{31}{\\micro\\s} time scale. The blinking strength represents the off-on ratio of the emitter, i.e., our emitter is on during 95~\\% of the time. Importantly, the blinking timescale is much longer than the radiative decay such that the blinking does not affect the ability to produce a long stream of uninterrupted back-to-back single photons. For comparison, common blinking strengths reported for telecom emitters are $>100$~\\% \\cite{hauser2025deterministic,komza2024indistinguishable}, which results in fundamentally bounded low quantum efficiencies $<50$\\%.\n\nThe inset of Fig.~\\ref{fig:4}\\textbf{a} shows the raw anti-bunching at zero delay without any background subtraction and the integrated area in a 1.5~ns ($\\pm5~\\tau$) window, which includes $99.3$~\\% of the emitted photons. This is compared to the area in the same window for far-away peaks yielding a $g^{(2)}(0)=0.061(2)$. Here, the residual counts in $g^{(2)}(\\tau)$ originate primarily from leakage of the pump laser into the waveguide mode due to imperfect extinction in our setup.\nNon-resonant excitation schemes such as $p$-shell and phonon assisted excitation allow trivial suppression of the pump laser through spectral filtering to unlock excellent $g^{(2)}(0)$ (applicable for simple QKD such as the BB84 protocol where coherence is not required), but the additional transitions required before the resonant decay introduce jitter, which in turn reduces the coherence across the full envelope \\cite{lodahl2015Interfacing}. To illustrate this point we include in the Supplementary Information a non-resonant measurement with $g^{(2)}(0)=0.016$ where effectively all counts occur within a $\\pm5~\\tau$ window.\n\nFigure~\\ref{fig:4}\\textbf{c} shows two-photon interference using a Hong-Ou-Mandel (HOM) apparatus with adjustable polarization control between the two paths. HOM visibility provides a way to assess the indistinguishability between consecutive photon wave-packets. Assuming a pure dephasing model (consistent with oberved Lorentzian linewidths), the indistinguishability is given by $V_\\text{HOM} = \\frac{\\gamma_1}{\\gamma_1+2\\gamma_\\text{dp}}$, which for the QD of Fig.~\\ref{fig:2}\\textbf{a}, results in $V_\\text{HOM} = 0.92\\pm 0.04$. We extract the visibility by comparing the area under the central peak, $A_0$, to half the area of far-away peaks, $A_\\infty$, and calculate the raw visibility as $V_\\text{raw}=1-(2 A_0/A_\\infty)$. We obtain a lower bound of $V_\\text{raw} = (83.8 \\pm 0.1)\\%$ over the same 1.5~ns ($\\pm5\\tau$) integration window.\nSuch raw HOM visibility far exceeds previously reported values for telecom emitters under resonance fluorescence.\n\n\\begin{figure*}\n    \\centering\n    \\includegraphics[width=0.9\\textwidth]{gfx/figure-4.pdf}\n    \\caption{\n        \\textbf{Single-photon source operation.}\n        \\textbf{a}, Raw auto-correlation measurement $g^{(2)}(\\tau)$ confirming single-photon emission. Inset: Zoom around the central peak in the range $\\pm5\\tau$, i.e., including $99.3$ \\% of the collected photons. The area of the peak is normalized to that of the infinitely far-away side peaks, yielding a $g^{(2)}(0)=0.0610(2)$.\n        \\textbf{b}, Relative areas of side-peaks at long time-scales, showing the low-levels of blinking from a high-quality quantum emitter.\n        \\textbf{c}, Measurement of coincidence counts in a Hong-Ou-Mandel setup for parallel (indistinguishable) and perpendicular (fully distinguishable) configurations.\n        \\textbf{d}, Zoom around the central normalized peak. The raw visibility $V_\\text{raw} = (83.8 \\pm 0.1)$~\\% is calculated over a $\\pm750$ ps window, corresponding to $\\sim5\\tau$, i.e., including $99.3$ \\% of the collected photons.\n        }\n    \\label{fig:4}\n\\end{figure*}\n\nSupplementary Fig.~S4 shows a resonant HOM measurement on a different QD, corroborating that the coherent nature observed is generic in the sample and due to excellent growth quality. The observed transform-limited linewidths provide strong evidence that the observed HOM indistinguishability is currently only limited by experimental instrumentation and not by fundamental dephasing processes, which have instead been fully suppressed.\n\nFigure~\\ref{fig:4}\\textbf{d} illustrates the interference at short delays between the co- and cross-polarized case, and a reduction of the entire envelope can be observed.\nImportantly, we do not perform post-selection of the coherent photons, e.g., by time-gating the recorded events, which is possible but would compromise the count rate, severely restricting impact and applications. The discrepancy between the measured $V_\\text{raw}$ and the dephasing-induced limit $V_\\text{HOM}$ is to be attributed entirely to setup imperfections, such as the leakage of two-photon component from the excitation laser, i.e., by the value of $g^{(2)}(0)$.\nWe note that it is possible to correct $V_\\text{raw}$ for $g^{(2)}(\\tau)$ to reach $V_\\text{HOM}$ but this does not change the fundamental emitter properties governed by the linewidth \\cite{gonzalez2025two}.",
+        "content_text": "A known issue in previous demonstrations of telecom solid-state emitters is the presence of strong and fast blinking and Auger processes [CITATION:kurzmann2016auger]. Proximity to defects causes the random escape of charge carriers, that greatly enhances non-radiative decay. Mitigating this effect is crucial for high quantum efficiency towards achieving bright single-photon sources. In the following, we characterize blinking and multi-photon contamination in our device by recording auto-correlation histograms g^ (2) ( ) in a Hanbury Brown and Twiss setup under pulsed resonant -pulse excitation. Figure [REF:fig:4]a and [REF:fig:4]b show the measured g^ (2) ( ) for the QD studied in Fig. [REF:fig:2] at short and long time-scales, respectively. We do not observe blinking at short time-scales, crucial for applications where multiple consecutive photons are required, e.g., for a temporally de-multiplexed source [CITATION:sund2023high]. By integrating the area under the first 10'000 side peaks on both sides we observe weak residual blinking as a single exponential component with just 5 \\% amplitude at a 31 time scale. The blinking strength represents the off-on ratio of the emitter, i.e., our emitter is on during 95 \\% of the time. Importantly, the blinking timescale is much longer than the radiative decay such that the blinking does not affect the ability to produce a long stream of uninterrupted back-to-back single photons. For comparison, common blinking strengths reported for telecom emitters are >100 \\% [CITATION:hauser2025deterministic,komza2024indistinguishable], which results in fundamentally bounded low quantum efficiencies <50 \\%. The inset of Fig. [REF:fig:4]a shows the raw anti-bunching at zero delay without any background subtraction and the integrated area in a 1.5 ns ( 5 ) window, which includes 99.3 \\% of the emitted photons. This is compared to the area in the same window for far-away peaks yielding a g^ (2) (0)=0.061(2) . Here, the residual counts in g^ (2) ( ) originate primarily from leakage of the pump laser into the waveguide mode due to imperfect extinction in our setup. Non-resonant excitation schemes such as p -shell and phonon assisted excitation allow trivial suppression of the pump laser through spectral filtering to unlock excellent g^ (2) (0) (applicable for simple QKD such as the BB84 protocol where coherence is not required), but the additional transitions required before the resonant decay introduce jitter, which in turn reduces the coherence across the full envelope [CITATION:lodahl2015Interfacing]. To illustrate this point we include in the Supplementary Information a non-resonant measurement with g^ (2) (0)=0.016 where effectively all counts occur within a 5 window. Figure [REF:fig:4]c shows two-photon interference using a Hong-Ou-Mandel (HOM) apparatus with adjustable polarization control between the two paths. HOM visibility provides a way to assess the indistinguishability between consecutive photon wave-packets. Assuming a pure dephasing model (consistent with oberved Lorentzian linewidths), the indistinguishability is given by V_HOM = \\gamma_1 _1+2 _dp , which for the QD of Fig. [REF:fig:2]a, results in V_HOM = 0.92 0.04 . We extract the visibility by comparing the area under the central peak, A_0 , to half the area of far-away peaks, A_ , and calculate the raw visibility as V_raw=1-(2 A_0/A_ ) . We obtain a lower bound of V_raw = (83.8 0.1)\\% over the same 1.5 ns ( 5 ) integration window. Such raw HOM visibility far exceeds previously reported values for telecom emitters under resonance fluorescence. gfx/figure-4.pdf Single-photon source operation. a, Raw auto-correlation measurement g^ (2) ( ) confirming single-photon emission. Inset: Zoom around the central peak in the range 5 , i.e., including 99.3 \\% of the collected photons. The area of the peak is normalized to that of the infinitely far-away side peaks, yielding a g^ (2) (0)=0.0610(2) . b, Relative areas of side-peaks at long time-scales, showing the low-levels of blinking from a high-quality quantum emitter. c, Measurement of coincidence counts in a Hong-Ou-Mandel setup for parallel (indistinguishable) and perpendicular (fully distinguishable) configurations. d, Zoom around the central normalized peak. The raw visibility V_raw = (83.8 0.1) \\% is calculated over a 750 ps window, corresponding to 5 , i.e., including 99.3 \\% of the collected photons. fig:4 Supplementary Fig. S4 shows a resonant HOM measurement on a different QD, corroborating that the coherent nature observed is generic in the sample and due to excellent growth quality. The observed transform-limited linewidths provide strong evidence that the observed HOM indistinguishability is currently only limited by experimental instrumentation and not by fundamental dephasing processes, which have instead been fully suppressed. Figure [REF:fig:4]d illustrates the interference at short delays between the co- and cross-polarized case, and a reduction of the entire envelope can be observed. Importantly, we do not perform post-selection of the coherent photons, e.g., by time-gating the recorded events, which is possible but would compromise the count rate, severely restricting impact and applications. The discrepancy between the measured V_raw and the dephasing-induced limit V_HOM is to be attributed entirely to setup imperfections, such as the leakage of two-photon component from the excitation laser, i.e., by the value of g^ (2) (0) . We note that it is possible to correct V_raw for g^ (2) ( ) to reach V_HOM but this does not change the fundamental emitter properties governed by the linewidth [CITATION:gonzalez2025two].",
+        "citation_keys": [
+          "kurzmann2016auger",
+          "sund2023high",
+          "hauser2025deterministic",
+          "komza2024indistinguishable",
+          "lodahl2015Interfacing",
+          "gonzalez2025two"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [
+          "fig:4",
+          "fig:2"
+        ],
+        "table_refs": [],
+        "word_count_text": 853,
+        "section_origin": "latex_command",
+        "section_id": "04"
+      },
+      {
+        "level": "section",
+        "starred": true,
+        "heading_latex": "Discussion",
+        "heading_text": "Discussion",
+        "label": null,
+        "content_latex": "We reported a quantum dot based photon-emitter interface in the original telecom band (O-band), exhibiting Fourier-limited optical linewidths, low blinking, high count rate and high indistinguishability. This is the first time that a telecom photon-emitter interface is developed with performance specs en route to the demanding requirements of fault tolerant photonic quantum computing. \n\nThe results presented in this work lay the foundation of a new generation of photonic quantum systems ranging from deterministic photon-photon nonlinear devices to spin-photon interfaces and cluster-state generation, now made compatible with low-loss optical fibers and silicon photonics. The potential is significant: low-loss fibers ($\\sim0.32$ dB/km) enable storing more than a thousand O-band photons with $<2$~\\% loss (for example, a 300-m-long fiber offers around \\SI{1.5}{\\micro\\s} delay time, which roughly corresponds to 1500 photons at 1~GHz repetition rate), significantly extending the operation time for feed-forward operations or loop-based boson sampling architectures \\cite{aghaee2025scaling}. Furthermore, employing heterogeneous integration techniques, such as micro-transfer printing or wafer bonding \\cite{zhang2019iii,davanco2017heterogeneous,salamon2025electrical}, QDs can be directly integrated into silicon-on-insulator photonic integrated circuits, offering a mature, CMOS-compatible, and industry-ready technology that benefits from the advantage of well-established commercial foundries. \nAnother important direction is that O-band operation also enables direct deployment in passive optical network and data centers \\cite{bernal202412} without resorting to bulky and expensive frequency conversion setups, offering near-zero dispersion in short- and intermediate-range urban quantum networks where the O-band enjoys little signal contamination from adjacent datacom fibers.\nFinally, the availability of emitters at the telecom wavelengths opens a whole new paradigm of opportunities for the development of GaAs-based quantum photonic integrated circuits, with losses approaching 1~dB/cm \\cite{ottaviano2016,chang2020}, compatibility with superconducting single-photon detectors \\cite{sprengers2011waveguide}, and a native linear electro-optic coefficient, together enabling light generation, high-speed modulation, and detection in a single circuit platform \\cite{uppu2021Quantum‑dot‑based}.",
+        "content_text": "We reported a quantum dot based photon-emitter interface in the original telecom band (O-band), exhibiting Fourier-limited optical linewidths, low blinking, high count rate and high indistinguishability. This is the first time that a telecom photon-emitter interface is developed with performance specs en route to the demanding requirements of fault tolerant photonic quantum computing. The results presented in this work lay the foundation of a new generation of photonic quantum systems ranging from deterministic photon-photon nonlinear devices to spin-photon interfaces and cluster-state generation, now made compatible with low-loss optical fibers and silicon photonics. The potential is significant: low-loss fibers ( 0.32 dB/km) enable storing more than a thousand O-band photons with <2 \\% loss (for example, a 300-m-long fiber offers around 1.5 delay time, which roughly corresponds to 1500 photons at 1 GHz repetition rate), significantly extending the operation time for feed-forward operations or loop-based boson sampling architectures [CITATION:aghaee2025scaling]. Furthermore, employing heterogeneous integration techniques, such as micro-transfer printing or wafer bonding [CITATION:zhang2019iii,davanco2017heterogeneous,salamon2025electrical], QDs can be directly integrated into silicon-on-insulator photonic integrated circuits, offering a mature, CMOS-compatible, and industry-ready technology that benefits from the advantage of well-established commercial foundries. Another important direction is that O-band operation also enables direct deployment in passive optical network and data centers [CITATION:bernal202412] without resorting to bulky and expensive frequency conversion setups, offering near-zero dispersion in short- and intermediate-range urban quantum networks where the O-band enjoys little signal contamination from adjacent datacom fibers. Finally, the availability of emitters at the telecom wavelengths opens a whole new paradigm of opportunities for the development of GaAs-based quantum photonic integrated circuits, with losses approaching 1 dB/cm [CITATION:ottaviano2016,chang2020], compatibility with superconducting single-photon detectors [CITATION:sprengers2011waveguide], and a native linear electro-optic coefficient, together enabling light generation, high-speed modulation, and detection in a single circuit platform [CITATION:uppu2021Quantum‑dot‑based].",
+        "citation_keys": [
+          "aghaee2025scaling",
+          "zhang2019iii",
+          "davanco2017heterogeneous",
+          "salamon2025electrical",
+          "bernal202412",
+          "ottaviano2016",
+          "chang2020",
+          "sprengers2011waveguide",
+          "uppu2021Quantum‑dot‑based"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 293,
+        "section_origin": "latex_command",
+        "section_id": "05"
+      },
+      {
+        "level": "section",
+        "starred": true,
+        "heading_latex": "Online Methods",
+        "heading_text": "Online Methods",
+        "label": null,
+        "content_latex": "",
+        "content_text": "",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 0,
+        "section_origin": "latex_command",
+        "section_id": "06"
+      },
+      {
+        "level": "subsection",
+        "starred": true,
+        "heading_latex": "Growth of the quantum dot samples",
+        "heading_text": "Growth of the quantum dot samples",
+        "label": null,
+        "content_latex": "The device heterostructure was grown by molecular beam epitaxy (MBE) on a (100) GaAs 3’’ wafer with the QDs embedded in a 224-nm-thick GaAs membrane with a doped $p$-$i$-$n$ junction on top of a 865-nm-thick Al$_{0.76}$Ga$_{0.24}$As sacrificial layer and a distributed Bragg reflector (DBR) composed of AlAs/GaAs targeting a center wavelength of \\SI{1.3}{\\micro\\meter}. \nThe detailed layer stack is provided in Supplementary Table~S1.\n\nThe indium arsenide (InAs) QDs were overgrown with a \\SI{7}{\\nano\\meter}  $\\mathrm{In}_{0.3}\\mathrm{Ga}_{0.7}\\mathrm{As}$ strain reduction layer (SRL). The SRL effectively shifts the QD emission wavelength to \\SI{1.3}{\\micro\\meter} \\cite{NISHI1999}. Low charge noise is achieved through charge stabilization in a heterostructure that is designed without artificial charge traps \\cite{LUDWIG2017} and a strong focus on material quality. GaAs quality is monitored via periodic mobility measurements in dedicated high-electron mobility transistor (HEMT) heterostructure samples. The AlAs quality is checked with photoluminescence measurements on GaAs/AlGaAs quantum well (QW) samples \\cite{NGUYEN2020}. Specifically, we observed that purified aluminium leads to smooth interfaces, which is particularly important for the DBR's effectiveness, and to minimize deep trap states in the AlGaAs barrier immediately above the QDs.",
+        "content_text": "The device heterostructure was grown by molecular beam epitaxy (MBE) on a (100) GaAs 3’’ wafer with the QDs embedded in a 224-nm-thick GaAs membrane with a doped p - i - n junction on top of a 865-nm-thick Al _ 0.76 Ga _ 0.24 As sacrificial layer and a distributed Bragg reflector (DBR) composed of AlAs/GaAs targeting a center wavelength of 1.3 . The detailed layer stack is provided in Supplementary Table S1. The indium arsenide (InAs) QDs were overgrown with a 7 In_ 0.3 Ga_ 0.7 As strain reduction layer (SRL). The SRL effectively shifts the QD emission wavelength to 1.3 [CITATION:NISHI1999]. Low charge noise is achieved through charge stabilization in a heterostructure that is designed without artificial charge traps [CITATION:LUDWIG2017] and a strong focus on material quality. GaAs quality is monitored via periodic mobility measurements in dedicated high-electron mobility transistor (HEMT) heterostructure samples. The AlAs quality is checked with photoluminescence measurements on GaAs/AlGaAs quantum well (QW) samples [CITATION:NGUYEN2020]. Specifically, we observed that purified aluminium leads to smooth interfaces, which is particularly important for the DBR's effectiveness, and to minimize deep trap states in the AlGaAs barrier immediately above the QDs.",
+        "citation_keys": [
+          "NISHI1999",
+          "LUDWIG2017",
+          "NGUYEN2020"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 193,
+        "section_origin": "latex_command",
+        "section_id": "07"
+      },
+      {
+        "level": "subsection",
+        "starred": true,
+        "heading_latex": "Growth quality control",
+        "heading_text": "Growth quality control",
+        "label": null,
+        "content_latex": "During the growth optimization, quality-control samples were grown and characterized to monitor material properties. The optical and structural properties of GaAs and AlGaAs layers were investigated by the growth of quantum wells (QWs) with varying thicknesses.\nPhotoluminescence (PL) brightness from each QW sample was measured and normalized to a stable high-performance reference sample \\cite{NGUYEN2020}.\nAn important finding during this study was the direct correlation between high QW emission brightness and low surface roughness (Fig.~S1). \nSmooth interfaces are known to improve the optical quality of QWs \\cite{CHIN1998} and avoid dislocations. We therefore optimized our growth conditions to minimize interface roughness during growth.\n\nWe performed scanning transmission electron microscopy (STEM) images of the sample used in this work, focusing on the AlAs/GaAs interface in the DBR region. Fig.~S2 clearly demonstrates sharp and well-defined interfaces consistent with a smooth surface with a root-mean-square (RMS) roughness of \\SI{224}{\\pico\\meter} as extracted by atomic force microscopy (AFM) measured with a Park System NX20 in non-contact mode, which confirms the high quality of the material growth.",
+        "content_text": "During the growth optimization, quality-control samples were grown and characterized to monitor material properties. The optical and structural properties of GaAs and AlGaAs layers were investigated by the growth of quantum wells (QWs) with varying thicknesses. Photoluminescence (PL) brightness from each QW sample was measured and normalized to a stable high-performance reference sample [CITATION:NGUYEN2020]. An important finding during this study was the direct correlation between high QW emission brightness and low surface roughness (Fig. S1). Smooth interfaces are known to improve the optical quality of QWs [CITATION:CHIN1998] and avoid dislocations. We therefore optimized our growth conditions to minimize interface roughness during growth. We performed scanning transmission electron microscopy (STEM) images of the sample used in this work, focusing on the AlAs/GaAs interface in the DBR region. Fig. S2 clearly demonstrates sharp and well-defined interfaces consistent with a smooth surface with a root-mean-square (RMS) roughness of 224 as extracted by atomic force microscopy (AFM) measured with a Park System NX20 in non-contact mode, which confirms the high quality of the material growth.",
+        "citation_keys": [
+          "NGUYEN2020",
+          "CHIN1998"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 171,
+        "section_origin": "latex_command",
+        "section_id": "08"
+      },
+      {
+        "level": "subsection",
+        "starred": true,
+        "heading_latex": "Optimization of the aluminum quality",
+        "heading_text": "Optimization of the aluminum quality",
+        "label": null,
+        "content_latex": "A critical aspect of the growth process, that affects the entire sample quality, is the quality of the aluminum cell during epitaxial growth, where the risk of cross-contamination leads to higher roughness and consequently lower QD/QW brightness. The standard approach is to overheat the cells over several hours, which however leads to cross-contamination with the gallium cell. Our MBE system utilizes ion getter pumps, which have a comparatively lower pumping speed than typical cryopumps and may not efficiently evacuate volatile contaminants evaporated during the Al cell overheat. To counteract the cross contamination, we operate a titanium sublimation pump during the overheat without Ga at a frequency of \\SI{0.5}{\\min^{-1}}, and Al overheat temperature was set to \\SI{135}{\\kelvin} above growth temperature. After 3 iterations, a relative brightness of \\SI{56}{\\percent} with an RMS surface roughness of \\SI{238}{\\pico\\meter} was achieved. Finally, the arsenic cell is purified by overheating it at \\SI{900}{\\degreeCelsius} for two full days, which enables reaching a relative intensity of \\SI{103}{\\percent} and a RMS of \\SI{188}{\\pico\\meter}, i.e., the brightness is even stronger than the reference sample. Once these conditions were met, the QD sample was grown according to the layer stack of Supplementary Table~S1.",
+        "content_text": "A critical aspect of the growth process, that affects the entire sample quality, is the quality of the aluminum cell during epitaxial growth, where the risk of cross-contamination leads to higher roughness and consequently lower QD/QW brightness. The standard approach is to overheat the cells over several hours, which however leads to cross-contamination with the gallium cell. Our MBE system utilizes ion getter pumps, which have a comparatively lower pumping speed than typical cryopumps and may not efficiently evacuate volatile contaminants evaporated during the Al cell overheat. To counteract the cross contamination, we operate a titanium sublimation pump during the overheat without Ga at a frequency of 0.5 ^ -1 , and Al overheat temperature was set to 135 above growth temperature. After 3 iterations, a relative brightness of 56 with an RMS surface roughness of 238 was achieved. Finally, the arsenic cell is purified by overheating it at 900 for two full days, which enables reaching a relative intensity of 103 and a RMS of 188 , i.e., the brightness is even stronger than the reference sample. Once these conditions were met, the QD sample was grown according to the layer stack of Supplementary Table S1.",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 197,
+        "section_origin": "latex_command",
+        "section_id": "09"
+      },
+      {
+        "level": "subsection",
+        "starred": true,
+        "heading_latex": "Device design and fabrication",
+        "heading_text": "Device design and fabrication",
+        "label": null,
+        "content_latex": "The membrane thickness is simply scaled from the standard 160~nm employed at 930~nm \\cite{uppu2020scalable} to 224~nm at 1300~nm by maintaining the ratio and the photonic components including the shallow-etched grating coupler (50~nm etch depth), photonic crystals (lattice spacing $a=338$~nm and $r=0.27a$) and tethers are designed using the refractive index of GaAs at cryogenic temperature ($n_\\text{GaAs,1300} = 3.35$).\nThe shallow-etched focusing grating couplers are optimized following the procedure outlined in ref. \\cite{zhou2018high} for a central wavelength of \\SI{1.3}{\\micro\\m}. Three-dimensional finite-difference time-domain simulations using the open-source software MEEP \\cite{oskooi2010meep} of the entire gratings were carried out to optimize the distance between the grating and the bottom Bragg mirror, resulting in an 865~nm sacrificial layer thickness.\n\nThe electrical contacts are fabricated by physical vapor deposition in an electron-beam evaporator. We employ a Cr/Au bi-layer stack for $p$-type contacts and we deposit Ni/Ge/Au and perform rapid thermal annealing for $n$-type contacts. \nShallow-etched focusing gratings and isolation trenches through the $p$-layer are patterned by electron-beam lithography and etched via reactive ion etching (RIE) in a BCl$_3$/Ar chemistry. In a separate step, waveguides and photonic crystals are deeply etched using inductively coupled plasma (ICP) reactive-ion etching (RIE) in a BCl$_3$/Cl$_2$/Ar chemistry, and the sacrificial AlGaAs layer is etched in hydrofluoric acid and finally dried using critical-point drying. A stitched microscope image of the entire chip is shown in Supplementary Fig.~S3. The chip is wire-bonded to a printed circuit board and mounted in the cryostat with coaxial electrical feedthroughs.",
+        "content_text": "The membrane thickness is simply scaled from the standard 160 nm employed at 930 nm [CITATION:uppu2020scalable] to 224 nm at 1300 nm by maintaining the ratio and the photonic components including the shallow-etched grating coupler (50 nm etch depth), photonic crystals (lattice spacing a=338 nm and r=0.27a ) and tethers are designed using the refractive index of GaAs at cryogenic temperature ( n_GaAs,1300 = 3.35 ). The shallow-etched focusing grating couplers are optimized following the procedure outlined in ref. [CITATION:zhou2018high] for a central wavelength of 1.3 . Three-dimensional finite-difference time-domain simulations using the open-source software MEEP [CITATION:oskooi2010meep] of the entire gratings were carried out to optimize the distance between the grating and the bottom Bragg mirror, resulting in an 865 nm sacrificial layer thickness. The electrical contacts are fabricated by physical vapor deposition in an electron-beam evaporator. We employ a Cr/Au bi-layer stack for p -type contacts and we deposit Ni/Ge/Au and perform rapid thermal annealing for n -type contacts. Shallow-etched focusing gratings and isolation trenches through the p -layer are patterned by electron-beam lithography and etched via reactive ion etching (RIE) in a BCl _3 /Ar chemistry. In a separate step, waveguides and photonic crystals are deeply etched using inductively coupled plasma (ICP) reactive-ion etching (RIE) in a BCl _3 /Cl _2 /Ar chemistry, and the sacrificial AlGaAs layer is etched in hydrofluoric acid and finally dried using critical-point drying. A stitched microscope image of the entire chip is shown in Supplementary Fig. S3. The chip is wire-bonded to a printed circuit board and mounted in the cryostat with coaxial electrical feedthroughs.",
+        "citation_keys": [
+          "uppu2020scalable",
+          "zhou2018high",
+          "oskooi2010meep"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 263,
+        "section_origin": "latex_command",
+        "section_id": "10"
+      },
+      {
+        "level": "subsection",
+        "starred": true,
+        "heading_latex": "Resonance fluorescence measurements",
+        "heading_text": "Resonance fluorescence measurements",
+        "label": null,
+        "content_latex": "The sample is characterized in a closed-cycle cryostat (AttoDRY 800) at 4.3~K. We employ resonance fluorescence (RF) with a tunable continuous wave O-band laser (Santec TSL-570) to drive and characterize the emitters. To separate the excitation beam from the collection beam we cross-polarize the excitation spot on the waveguide from the collection grating, achieving both spatial and polarization extinction.\nThe RF map in Fig.~\\ref{fig:2} is obtained by stepping the excitation laser wavelength from \\SI{1295}{nm} to \\SI{1300}{nm} in \\SI{10}{pm} steps. At each step the gate voltage is stepped from $-\\SI{450}{mV}$ to $-\\SI{290}{mV}$ in discrete \\SI{50}{\\micro\\V} steps with 20~ms settling time and 100~ms integration time, i.e., the data is recorded across 54 hours without changing the alignment.\n\nOur pulsed laser (PicusQ, Refined Lasers) is an integrated fiber optical parametric oscillator, which emits a signal (780--980~nm) and idler (1100--1550~nm) pulse from a $\\sim1046$~nm pump, using the idler to lock the target signal wavelength. This means that the laser wavelength drifts on the time-scale of tens of seconds. For resonant excitation, we set the signal around $\\lambda_s\\sim876.0$~nm, adjusting it to keep the idler stable. The idler pulses are already $\\sim\\SI{10}{ps}$ un-stretched, and we use only a minor filtering with a 40~GHz stretcher to avoid too long pulses, which would cause re-excitation. Using faster (spectrally broader) initial pulses or locking the idler directly would improve the pump laser stability.\nIn fact, the high count rate of our emitter allows direct aligning to the $g^{(2)}(0)$ leading to the result shown in the main text, however, the drift in the pulsed laser during alignment of the HOM setup caused the $g^{(2)}(0)$ to increase to $0.0773(3)$ when recorded by blocking one of the interferometer arms immediately after the HOM measurement presented in the main text.",
+        "content_text": "The sample is characterized in a closed-cycle cryostat (AttoDRY 800) at 4.3 K. We employ resonance fluorescence (RF) with a tunable continuous wave O-band laser (Santec TSL-570) to drive and characterize the emitters. To separate the excitation beam from the collection beam we cross-polarize the excitation spot on the waveguide from the collection grating, achieving both spatial and polarization extinction. The RF map in Fig. [REF:fig:2] is obtained by stepping the excitation laser wavelength from 1295 nm to 1300 nm in 10 pm steps. At each step the gate voltage is stepped from -450 mV to -290 mV in discrete 50 steps with 20 ms settling time and 100 ms integration time, i.e., the data is recorded across 54 hours without changing the alignment. Our pulsed laser (PicusQ, Refined Lasers) is an integrated fiber optical parametric oscillator, which emits a signal (780--980 nm) and idler (1100--1550 nm) pulse from a 1046 nm pump, using the idler to lock the target signal wavelength. This means that the laser wavelength drifts on the time-scale of tens of seconds. For resonant excitation, we set the signal around _s 876.0 nm, adjusting it to keep the idler stable. The idler pulses are already 10 ps un-stretched, and we use only a minor filtering with a 40 GHz stretcher to avoid too long pulses, which would cause re-excitation. Using faster (spectrally broader) initial pulses or locking the idler directly would improve the pump laser stability. In fact, the high count rate of our emitter allows direct aligning to the g^ (2) (0) leading to the result shown in the main text, however, the drift in the pulsed laser during alignment of the HOM setup caused the g^ (2) (0) to increase to 0.0773(3) when recorded by blocking one of the interferometer arms immediately after the HOM measurement presented in the main text.",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [
+          "fig:2"
+        ],
+        "table_refs": [],
+        "word_count_text": 307,
+        "section_origin": "latex_command",
+        "section_id": "11"
+      },
+      {
+        "level": "section",
+        "starred": true,
+        "heading_latex": "Acknowledgments",
+        "heading_text": "Acknowledgments",
+        "label": null,
+        "content_latex": "We acknowledge Rodrigo A.\\ Thomas for valuable discussions on the experimental methods.\nWe thank Alexander Vogel of the Nano Imaging Lab of the Swiss Nanoscience Institute, University of Basel for expert assistance in performing the TEM measurements.\n\n\\textbf{Funding:}\nM.A.\\ was funded by European Union’s Digital Europe programme (EuroQCI) under Grant agreement No.\\ 101091659.\nS.K., N.S., A.L.\\ acknowledge BMFTR funded projects QTRAIN No.\\ 13N17328, EQSOTIC No.\\ 16KIS2061, and QR.N No.\\ 16KIS2200, and the DFG funded project EXC ML4Q LU 2004/1.\nZ.L.\\ and P.L.\\ acknowledge financial support from the Nordisk Foundation (Challenge project “Solid-Q”).\nY.M., P.L.\\ and L.M.\\ acknowledge financial support from the Danish National Research Foundation (Center of Excellence “Hy-Q,” grant No.\\ DNRF139).\nL.L.N., B.F.S., R.J.W.\\ was funded by the Swiss National Science Foundation via Projects 20QU-1\\_215955 and 200021L\\-236481.\nL.M.\\ was funded by European Research Council (ERC) under the European Union’s Horizon 2020 research and innovation program (No.\\ 949043, NANOMEQ).\n\n\n\\textbf{Author contributions:}\nM.A., S.K., Y.M and L.M. designed and built the experimental setup and devices.\nZ.L. and M.A. fabricated the sample. \nM.A., J.L. and L.S. performed the optical spectroscopy measurements. \nM.A. and L.M. carried out the data analysis. \nL.L.N. and B.F.S. carried out the transmission electron microscopy analysis.\nS.K., N.S. and A.L. developed the growth protocol and performed the growth of quantum dot samples.\nP.L., A.L., R.J.W. and L.M. conceptualized the idea of the O-band sample growth, the experiment, and data analysis and provided financial support for the project.  \nM.A. and L.M. wrote the manuscript with contribution from all authors.\n\n\\textbf{Competing interests:}\nP.~L. is founder and chief quantum officer of Sparrow Quantum. The other authors declare no competing interests.\n\n\\textbf{Data and materials availability:}\nThe data presented in this manuscript as well as codes used to analyze it and produce the figures are available online upon publication. The sample used is piece A3W cleaved from wafer B15835.",
+        "content_text": "We acknowledge Rodrigo A.\\ Thomas for valuable discussions on the experimental methods. We thank Alexander Vogel of the Nano Imaging Lab of the Swiss Nanoscience Institute, University of Basel for expert assistance in performing the TEM measurements. Funding: M.A.\\ was funded by European Union’s Digital Europe programme (EuroQCI) under Grant agreement No.\\ 101091659. S.K., N.S., A.L.\\ acknowledge BMFTR funded projects QTRAIN No.\\ 13N17328, EQSOTIC No.\\ 16KIS2061, and QR.N No.\\ 16KIS2200, and the DFG funded project EXC ML4Q LU 2004/1. Z.L.\\ and P.L.\\ acknowledge financial support from the Nordisk Foundation (Challenge project “Solid-Q”). Y.M., P.L.\\ and L.M.\\ acknowledge financial support from the Danish National Research Foundation (Center of Excellence “Hy-Q,” grant No.\\ DNRF139). L.L.N., B.F.S., R.J.W.\\ was funded by the Swiss National Science Foundation via Projects 20QU-1\\_215955 and 200021L\\-236481. L.M.\\ was funded by European Research Council (ERC) under the European Union’s Horizon 2020 research and innovation program (No.\\ 949043, NANOMEQ). Author contributions: M.A., S.K., Y.M and L.M. designed and built the experimental setup and devices. Z.L. and M.A. fabricated the sample. M.A., J.L. and L.S. performed the optical spectroscopy measurements. M.A. and L.M. carried out the data analysis. L.L.N. and B.F.S. carried out the transmission electron microscopy analysis. S.K., N.S. and A.L. developed the growth protocol and performed the growth of quantum dot samples. P.L., A.L., R.J.W. and L.M. conceptualized the idea of the O-band sample growth, the experiment, and data analysis and provided financial support for the project. M.A. and L.M. wrote the manuscript with contribution from all authors. Competing interests: P. L. is founder and chief quantum officer of Sparrow Quantum. The other authors declare no competing interests. Data and materials availability: The data presented in this manuscript as well as codes used to analyze it and produce the figures are available online upon publication. The sample used is piece A3W cleaved from wafer B15835.",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 306,
+        "section_origin": "latex_command",
+        "section_id": "12"
+      }
+    ],
+    "figures": [
+      {
+        "index": 1,
+        "label": "fig:1",
+        "caption_latex": "\\textbf{Telecom quantum dots in a gated photonic crystal waveguide.}\n        \\textbf{a}, Scanning electron micrograph of a photonic nanostructure with lattice constant, $a=\\SI{338}{nm}$, hosting gated telecom quantum dots. Inset: Scanning transmission electron microscope  cross-section of the GaAs membrane in the QD area, showing defect-free epitaxial growth.  \n        \\textbf{b}, Resonance fluorescence (RF) map under continuous wave excitation. The white circle at ($-\\SI{355}{mV}$, 1297.726~nm, 231.013~THz) indicates the main resonance considered.",
+        "caption_text": "Telecom quantum dots in a gated photonic crystal waveguide. a, Scanning electron micrograph of a photonic nanostructure with lattice constant, a=338 nm , hosting gated telecom quantum dots. Inset: Scanning transmission electron microscope cross-section of the GaAs membrane in the QD area, showing defect-free epitaxial growth. b, Resonance fluorescence (RF) map under continuous wave excitation. The white circle at ( -355 mV , 1297.726 nm, 231.013 THz) indicates the main resonance considered.",
+        "content_sha256": "1050c0a49940aa786ca2e23020b51adc230eec99b900db47cbcfdbe05764a841"
+      },
+      {
+        "index": 2,
+        "label": "fig:2",
+        "caption_latex": "\\textbf{Coherent single-photon emission from telecom quantum dots.}\n        \\textbf{a}, Resonance fluorescence of a quantum dot (neutral exciton) featuring a transform-limited linewidth. The fit is a Lorentzian with full-width half-maximum of $\\Gamma_{RF}$ = $1.15(5)$~GHz. \\textbf{b}, Time-resolved fluorescence of the emission line in A, with lifetime $\\tau = 150(2)$~ps, corresponding to a Fourier-transformed-limited linewidth of $\\gamma_1=1.08(1)$~GHz. A slow background, which contributes to $\\sim1$\\% of the total count rate, with a decay time of $3.1(1)$~ns is observed, likely stemming from background emission of neighboring QDs. \n        \\textbf{c}, Statistical distribution of the mean linewidth of the 19 quantum dots in Fig.~1\\textbf{b} with overall average linewidth 0.8~GHz. Insets: Additional RF scans with $\\lambda=1297.640$~nm, $V_g=-369$~mV, and $0.26(1)$~GHz linewidth (top) and $\\lambda=1297.665$~nm, $V_g=-350$~mV, and $0.53(4)$~GHz linewidth (bottom).\n        \\textbf{d}, Detected counts as a function of laser pulse power, resulting in a peak rate of 3.9~MHz into the detector at $\\pi$-pulse. Inset: Rabi oscillations obtained with a narrow (1.5~GHz) etalon filter demonstrating coherent nature of the quantum emitter.",
+        "caption_text": "Coherent single-photon emission from telecom quantum dots. a, Resonance fluorescence of a quantum dot (neutral exciton) featuring a transform-limited linewidth. The fit is a Lorentzian with full-width half-maximum of _ RF = 1.15(5) GHz. b, Time-resolved fluorescence of the emission line in A, with lifetime = 150(2) ps, corresponding to a Fourier-transformed-limited linewidth of _1=1.08(1) GHz. A slow background, which contributes to 1 \\% of the total count rate, with a decay time of 3.1(1) ns is observed, likely stemming from background emission of neighboring QDs. c, Statistical distribution of the mean linewidth of the 19 quantum dots in Fig. 1b with overall average linewidth 0.8 GHz. Insets: Additional RF scans with =1297.640 nm, V_g=-369 mV, and 0.26(1) GHz linewidth (top) and =1297.665 nm, V_g=-350 mV, and 0.53(4) GHz linewidth (bottom). d, Detected counts as a function of laser pulse power, resulting in a peak rate of 3.9 MHz into the detector at -pulse. Inset: Rabi oscillations obtained with a narrow (1.5 GHz) etalon filter demonstrating coherent nature of the quantum emitter.",
+        "content_sha256": "447340f5d905ae613c55f3ffbeab1d7d7c8e76ea00f815f892a272592ee78d42"
+      },
+      {
+        "index": 3,
+        "label": "fig:3",
+        "caption_latex": "\\textbf{State-of-the-art of telecom quantum emitters.}\n        Values of photon collection efficiency and linewidth broadening. The data is reported from a survey of the literature, where different excitation schemes are used as well as different nanostructures. The label indicates the material platform. References: \\textcolor[rgb]{0.996,0.496,0.055}{$\\diamond$} \\cite{zahidy2024quantum}, \\textcolor[rgb]{0.172,0.625,0.172}{$\\lhd$} \\cite{nawrath2019coherence}, \\textcolor[rgb]{0.836,0.152,0.156}{$\\rhd$} \\cite{hauser2025deterministic}, \\textcolor[rgb]{0.578,0.402,0.738}{$\\blacksquare$} \\cite{joos2024coherently}, \\textcolor[rgb]{0.547,0.336,0.293}{$\\nabla$} \\cite{nawrath2023bright}, \\textcolor[rgb]{0.887,0.465,0.758}{$\\oplus$} \\cite{holewa2024high}, \\textcolor[rgb]{0.496,0.496,0.496}{$\\otimes$} \\cite{srocka2020deterministically}, \\textcolor[rgb]{0.734,0.738,0.133}{$\\ast$} \\cite{komza2024indistinguishable}, \\textcolor[rgb]{0.090,0.742,0.809}{$\\vee$} \\cite{ourari2023indistinguishable}. Details are given in Supplementary Table~S2.",
+        "caption_text": "State-of-the-art of telecom quantum emitters. Values of photon collection efficiency and linewidth broadening. The data is reported from a survey of the literature, where different excitation schemes are used as well as different nanostructures. The label indicates the material platform. References: 0.996,0.496,0.055 [CITATION:zahidy2024quantum], 0.172,0.625,0.172 [CITATION:nawrath2019coherence], 0.836,0.152,0.156 [CITATION:hauser2025deterministic], 0.578,0.402,0.738 [CITATION:joos2024coherently], 0.547,0.336,0.293 [CITATION:nawrath2023bright], 0.887,0.465,0.758 [CITATION:holewa2024high], 0.496,0.496,0.496 [CITATION:srocka2020deterministically], 0.734,0.738,0.133 [CITATION:komza2024indistinguishable], 0.090,0.742,0.809 [CITATION:ourari2023indistinguishable]. Details are given in Supplementary Table S2.",
+        "content_sha256": "bc8f024a5d4d528af3b8c3c488b8a9a8054c343a257490a8ed13a16fb3ed4141"
+      },
+      {
+        "index": 4,
+        "label": "fig:4",
+        "caption_latex": "\\textbf{Single-photon source operation.}\n        \\textbf{a}, Raw auto-correlation measurement $g^{(2)}(\\tau)$ confirming single-photon emission. Inset: Zoom around the central peak in the range $\\pm5\\tau$, i.e., including $99.3$ \\% of the collected photons. The area of the peak is normalized to that of the infinitely far-away side peaks, yielding a $g^{(2)}(0)=0.0610(2)$.\n        \\textbf{b}, Relative areas of side-peaks at long time-scales, showing the low-levels of blinking from a high-quality quantum emitter.\n        \\textbf{c}, Measurement of coincidence counts in a Hong-Ou-Mandel setup for parallel (indistinguishable) and perpendicular (fully distinguishable) configurations.\n        \\textbf{d}, Zoom around the central normalized peak. The raw visibility $V_\\text{raw} = (83.8 \\pm 0.1)$~\\% is calculated over a $\\pm750$ ps window, corresponding to $\\sim5\\tau$, i.e., including $99.3$ \\% of the collected photons.",
+        "caption_text": "Single-photon source operation. a, Raw auto-correlation measurement g^ (2) ( ) confirming single-photon emission. Inset: Zoom around the central peak in the range 5 , i.e., including 99.3 \\% of the collected photons. The area of the peak is normalized to that of the infinitely far-away side peaks, yielding a g^ (2) (0)=0.0610(2) . b, Relative areas of side-peaks at long time-scales, showing the low-levels of blinking from a high-quality quantum emitter. c, Measurement of coincidence counts in a Hong-Ou-Mandel setup for parallel (indistinguishable) and perpendicular (fully distinguishable) configurations. d, Zoom around the central normalized peak. The raw visibility V_raw = (83.8 0.1) \\% is calculated over a 750 ps window, corresponding to 5 , i.e., including 99.3 \\% of the collected photons.",
+        "content_sha256": "535c32e7cf834d0665088f71dc7370f3204db510504c8f506f7ef8e8b7bb881c"
+      }
+    ],
+    "tables": [],
+    "citation_keys_all": [
+      "wang2025scalable",
+      "yin2017satellite",
+      "wang2020integrated",
+      "lu2021quantum",
+      "uppu2021Quantum‑dot‑based",
+      "azuma2015all",
+      "borregaard2020one",
+      "kolodynski2020device",
+      "psiquantum2025manufacturable",
+      "chan2025practical",
+      "de2021materials",
+      "lodahl2015Interfacing",
+      "uppu2020scalable",
+      "tomm2021bright",
+      "ding2025high",
+      "alloing2005growth",
+      "holewa2025solid",
+      "nawrath2023bright",
+      "joos2024coherently",
+      "srocka2020deterministically",
+      "komza2024indistinguishable",
+      "simmons2024scalable",
+      "ourari2023indistinguishable",
+      "zhao2021site",
+      "borregaard2019quantum",
+      "kuhlmann2015transform",
+      "manga2007single",
+      "warburton2013single",
+      "kuhlmann2013charge",
+      "arcari2014near",
+      "zhou2018high",
+      "wang2021electroabsorption",
+      "papon2023independent",
+      "tiranov2023collective",
+      "zahidy2024quantum",
+      "nawrath2019coherence",
+      "hauser2025deterministic",
+      "holewa2024high",
+      "aghaee2025scaling",
+      "da_lio2022pure",
+      "kurzmann2016auger",
+      "sund2023high",
+      "gonzalez2025two",
+      "zhang2019iii",
+      "davanco2017heterogeneous",
+      "salamon2025electrical",
+      "bernal202412",
+      "ottaviano2016",
+      "chang2020",
+      "sprengers2011waveguide",
+      "NISHI1999",
+      "LUDWIG2017",
+      "NGUYEN2020",
+      "CHIN1998",
+      "oskooi2010meep"
+    ],
+    "equation_environment_count_total": 0
+  },
+  "stats": {
+    "section_count": 12,
+    "figure_count": 4,
+    "table_count": 0,
+    "word_count_abstract": 130,
+    "word_count_body_text": 4480
+  },
+  "warnings": []
+}

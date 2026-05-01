@@ -1,0 +1,261 @@
+{
+  "corpus_name": "nature_family_optics_section_corpus",
+  "schema_version": "1.0",
+  "generated_at_utc": "2026-05-01T08:55:17+00:00",
+  "document_count": 22,
+  "documents_by_kind": {
+    "empirical_paper": 20,
+    "formatting_guide": 1,
+    "latex_template": 1
+  },
+  "source_precedence": [
+    "formatting_guide",
+    "latex_template",
+    "empirical_examples"
+  ],
+  "inputs": {
+    "recipe_path": null,
+    "empirical_manifest": "artifacts/targets/nature_family_optics/discovery/download_manifest.json",
+    "static_sources": [
+      {
+        "document_id": "guide_nature_formatting",
+        "kind": "formatting_guide",
+        "priority_class": "formatting_guide",
+        "parser": "markdown_guide",
+        "path": "data/targets/nature_family_optics/normative/sn-article-template/Formatting guide.md",
+        "title": "Nature Formatting Guide"
+      },
+      {
+        "document_id": "template_sn_article",
+        "kind": "latex_template",
+        "priority_class": "latex_template",
+        "parser": "latex_template",
+        "path": "data/targets/nature_family_optics/normative/sn-article-template/sn-article.tex",
+        "title": "Springer Nature LaTeX Template"
+      }
+    ],
+    "output_dir": "artifacts/targets/nature_family_optics/section_corpus"
+  },
+  "documents": [
+    {
+      "document_id": "01_2602.17540",
+      "kind": "empirical_paper",
+      "priority_class": "empirical_examples",
+      "title": "Parity-doublet coherence times in optically trapped polyatomic molecules",
+      "journal": "Nature",
+      "section_count": 8,
+      "warning_count": 0,
+      "output_path": "artifacts/targets/nature_family_optics/section_corpus/documents/01_2602.17540.json"
+    },
+    {
+      "document_id": "02_2511.03899",
+      "kind": "empirical_paper",
+      "priority_class": "empirical_examples",
+      "title": "Coherent control of magnon–polaritons using an exceptional point",
+      "journal": "Nature Physics",
+      "section_count": 5,
+      "warning_count": 0,
+      "output_path": "artifacts/targets/nature_family_optics/section_corpus/documents/02_2511.03899.json"
+    },
+    {
+      "document_id": "03_2510.09251",
+      "kind": "empirical_paper",
+      "priority_class": "empirical_examples",
+      "title": "A quantum-coherent photon–emitter interface in the original telecom band",
+      "journal": "Nature Nanotechnology",
+      "section_count": 12,
+      "warning_count": 0,
+      "output_path": "artifacts/targets/nature_family_optics/section_corpus/documents/03_2510.09251.json"
+    },
+    {
+      "document_id": "04_2509.09581",
+      "kind": "empirical_paper",
+      "priority_class": "empirical_examples",
+      "title": "Programmable 200 GOPS Hopfield-inspired photonic Ising machine",
+      "journal": "Nature",
+      "section_count": 18,
+      "warning_count": 0,
+      "output_path": "artifacts/targets/nature_family_optics/section_corpus/documents/04_2509.09581.json"
+    },
+    {
+      "document_id": "05_2509.09464",
+      "kind": "empirical_paper",
+      "priority_class": "empirical_examples",
+      "title": "Entanglement-assisted non-local optical interferometry in a quantum network",
+      "journal": "Nature",
+      "section_count": 32,
+      "warning_count": 0,
+      "output_path": "artifacts/targets/nature_family_optics/section_corpus/documents/05_2509.09464.json"
+    },
+    {
+      "document_id": "06_2508.21479",
+      "kind": "empirical_paper",
+      "priority_class": "empirical_examples",
+      "title": "Realization of an untrusted intermediate relay architecture using a quantum dot single-photon source",
+      "journal": "Nature Physics",
+      "section_count": 26,
+      "warning_count": 0,
+      "output_path": "artifacts/targets/nature_family_optics/section_corpus/documents/06_2508.21479.json"
+    },
+    {
+      "document_id": "07_2507.02673",
+      "kind": "empirical_paper",
+      "priority_class": "empirical_examples",
+      "title": "Attosecond physics in optical near fields",
+      "journal": "Nature Physics",
+      "section_count": 16,
+      "warning_count": 0,
+      "output_path": "artifacts/targets/nature_family_optics/section_corpus/documents/07_2507.02673.json"
+    },
+    {
+      "document_id": "08_2506.05823",
+      "kind": "empirical_paper",
+      "priority_class": "empirical_examples",
+      "title": "Interferometric measurement of nuclear resonant phase shift with a nanoscale Young double waveguide",
+      "journal": "Nature Photonics",
+      "section_count": 16,
+      "warning_count": 0,
+      "output_path": "artifacts/targets/nature_family_optics/section_corpus/documents/08_2506.05823.json"
+    },
+    {
+      "document_id": "09_2506.04771",
+      "kind": "empirical_paper",
+      "priority_class": "empirical_examples",
+      "title": "Integrated photonics for continuous-variable quantum optics",
+      "journal": "Nature Photonics",
+      "section_count": 12,
+      "warning_count": 0,
+      "output_path": "artifacts/targets/nature_family_optics/section_corpus/documents/09_2506.04771.json"
+    },
+    {
+      "document_id": "10_2505.22330",
+      "kind": "empirical_paper",
+      "priority_class": "empirical_examples",
+      "title": "Model-free estimation of the Cramér–Rao bound for deep learning microscopy in complex media",
+      "journal": "Nature Photonics",
+      "section_count": 31,
+      "warning_count": 0,
+      "output_path": "artifacts/targets/nature_family_optics/section_corpus/documents/10_2505.22330.json"
+    },
+    {
+      "document_id": "11_2505.04154",
+      "kind": "empirical_paper",
+      "priority_class": "empirical_examples",
+      "title": "Orders-of-magnitude improvement in precision spectroscopy of an inner-shell orbital clock transition in neutral ytterbium",
+      "journal": "Nature Photonics",
+      "section_count": 38,
+      "warning_count": 0,
+      "output_path": "artifacts/targets/nature_family_optics/section_corpus/documents/11_2505.04154.json"
+    },
+    {
+      "document_id": "12_2504.18661",
+      "kind": "empirical_paper",
+      "priority_class": "empirical_examples",
+      "title": "Light-based electron aberration corrector",
+      "journal": "Nature Photonics",
+      "section_count": 16,
+      "warning_count": 0,
+      "output_path": "artifacts/targets/nature_family_optics/section_corpus/documents/12_2504.18661.json"
+    },
+    {
+      "document_id": "13_2503.19861",
+      "kind": "empirical_paper",
+      "priority_class": "empirical_examples",
+      "title": "Programmable on-chip nonlinear photonics",
+      "journal": "Nature",
+      "section_count": 53,
+      "warning_count": 0,
+      "output_path": "artifacts/targets/nature_family_optics/section_corpus/documents/13_2503.19861.json"
+    },
+    {
+      "document_id": "14_2503.17986",
+      "kind": "empirical_paper",
+      "priority_class": "empirical_examples",
+      "title": "Subvolt high-speed free-space modulator with electro-optic metasurface",
+      "journal": "Nature Nanotechnology",
+      "section_count": 16,
+      "warning_count": 0,
+      "output_path": "artifacts/targets/nature_family_optics/section_corpus/documents/14_2503.17986.json"
+    },
+    {
+      "document_id": "15_2412.18253",
+      "kind": "empirical_paper",
+      "priority_class": "empirical_examples",
+      "title": "Observation of localization of light in linear photonic quasicrystals with diverse rotational symmetries",
+      "journal": "Nature Photonics",
+      "section_count": 7,
+      "warning_count": 0,
+      "output_path": "artifacts/targets/nature_family_optics/section_corpus/documents/15_2412.18253.json"
+    },
+    {
+      "document_id": "16_2412.17986",
+      "kind": "empirical_paper",
+      "priority_class": "empirical_examples",
+      "title": "Ultrafast coherent dynamics of microring modulators",
+      "journal": "Nature Photonics",
+      "section_count": 15,
+      "warning_count": 0,
+      "output_path": "artifacts/targets/nature_family_optics/section_corpus/documents/16_2412.17986.json"
+    },
+    {
+      "document_id": "17_2412.12412",
+      "kind": "empirical_paper",
+      "priority_class": "empirical_examples",
+      "title": "Completely characterizing multimode second-order nonlinear optical quantum processes",
+      "journal": "Nature Photonics",
+      "section_count": 2,
+      "warning_count": 0,
+      "output_path": "artifacts/targets/nature_family_optics/section_corpus/documents/17_2412.12412.json"
+    },
+    {
+      "document_id": "18_2412.09931",
+      "kind": "empirical_paper",
+      "priority_class": "empirical_examples",
+      "title": "Reviving holographic photonic integration",
+      "journal": "Nature Photonics",
+      "section_count": 2,
+      "warning_count": 1,
+      "output_path": "artifacts/targets/nature_family_optics/section_corpus/documents/18_2412.09931.json"
+    },
+    {
+      "document_id": "19_2411.11210",
+      "kind": "empirical_paper",
+      "priority_class": "empirical_examples",
+      "title": "Continuously tunable coherent pulse generation in a semiconductor laser",
+      "journal": "Nature",
+      "section_count": 10,
+      "warning_count": 0,
+      "output_path": "artifacts/targets/nature_family_optics/section_corpus/documents/19_2411.11210.json"
+    },
+    {
+      "document_id": "20_2411.08415",
+      "kind": "empirical_paper",
+      "priority_class": "empirical_examples",
+      "title": "Advances in quantum imaging",
+      "journal": "Nature Photonics",
+      "section_count": 30,
+      "warning_count": 0,
+      "output_path": "artifacts/targets/nature_family_optics/section_corpus/documents/20_2411.08415.json"
+    },
+    {
+      "document_id": "guide_nature_formatting",
+      "kind": "formatting_guide",
+      "priority_class": "formatting_guide",
+      "title": "Nature Formatting Guide",
+      "journal": null,
+      "section_count": 28,
+      "warning_count": 0,
+      "output_path": "artifacts/targets/nature_family_optics/section_corpus/documents/guide_nature_formatting.json"
+    },
+    {
+      "document_id": "template_sn_article",
+      "kind": "latex_template",
+      "priority_class": "latex_template",
+      "title": "Springer Nature LaTeX Template",
+      "journal": null,
+      "section_count": 17,
+      "warning_count": 0,
+      "output_path": "artifacts/targets/nature_family_optics/section_corpus/documents/template_sn_article.json"
+    }
+  ]
+}

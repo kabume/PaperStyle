@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "contract_name": "manuscript_pack",
+  "pack_name": "nature_family_optics_sample",
+  "source_document_id": "01_2602.17540",
+  "source_document_path": "artifacts/targets/nature_family_optics/section_corpus/documents/01_2602.17540.json",
+  "source_bibliography_path": "data/targets/nature_family_optics/raw_sources/01_2602.17540/source/CaOHReferences.bib",
+  "style_profile_path": "configs/style_profiles/nature_family_optics.json",
+  "style_profile_name": "nature_family_optics",
+  "target_spec_id": "nature_family_optics",
+  "files": {
+    "outline": "outline.md",
+    "claims": "claims.json",
+    "target_profile": "target_profile.json",
+    "bibliography": "refs/library.bib",
+    "figures": [
+      "figures/figure_01.json",
+      "figures/figure_02.json",
+      "figures/figure_03.json",
+      "figures/figure_04.json",
+      "figures/figure_05.json",
+      "figures/figure_06.json"
+    ]
+  },
+  "stats": {
+    "section_count": 8,
+    "figure_count": 6,
+    "claim_count": 2,
+    "bibliography_entry_count": 78
+  },
+  "notes": [
+    "This pack is a concrete example of the reusable end-to-end writing input contract.",
+    "Future targets can rebuild the same structure from different source documents without changing downstream Skill expectations."
+  ]
+}

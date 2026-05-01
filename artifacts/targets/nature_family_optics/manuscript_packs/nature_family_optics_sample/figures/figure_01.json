@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "figure_id": "figure_01",
+  "index": 1,
+  "label": "fig:1",
+  "caption_text": "a. A visual depiction of the vibrational bending mode of the molecule. The projection of the vibrational angular momentum onto the internuclear axis is given by . b. N=1 and N=2 rotational state structure in the X(010) vibronic state of CaOH, containing parity doublet states. The degeneracy between parity doublet states is split by Coriolis interactions which separate in-plane and out-of-plane vibrations, where \\pm = 1 2 (\\ell (-1)^ N- -\\ell ) . The qubit states examined in this work are fully stretched states labeled 1+ and 1- in N=1 and 2+ and 2- in N=2 .",
+  "caption_word_count": 97,
+  "source_sha256": "bf48c73f8d134ba4cd75144630cea92baf3d330626dc5e76a1c7bed317e43bef",
+  "source_document_id": "01_2602.17540",
+  "source_journal": "Nature",
+  "guardrails": [
+    "Treat the caption as the minimum usable metadata for downstream writing and validation.",
+    "Do not widen the caption scope beyond the content already present in the source figure legend."
+  ]
+}

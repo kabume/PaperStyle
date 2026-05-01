@@ -1,0 +1,227 @@
+{
+  "generated_from": "artifacts/targets/nature_family_optics/discovery/milestone1_results.json",
+  "downloaded_at_utc": "2026-05-01T08:55:16+00:00",
+  "paper_count": 20,
+  "papers": [
+    {
+      "rank": 1,
+      "arxiv_id": "2602.17540",
+      "title": "Parity-doublet coherence times in optically trapped polyatomic molecules",
+      "paper_dir": "data/targets/nature_family_optics/raw_sources/01_2602.17540",
+      "archive_path": "data/targets/nature_family_optics/raw_sources/01_2602.17540/source_archive.tar.gz",
+      "archive_kind": "tar.gz",
+      "extracted_dir": "data/targets/nature_family_optics/raw_sources/01_2602.17540/source",
+      "extracted_file_count": 9,
+      "sha256": "0bb6bc4568479d9c01c88c307fc89d8dab2470586f179e76119b2d8c245f994f"
+    },
+    {
+      "rank": 2,
+      "arxiv_id": "2511.03899",
+      "title": "Coherent control of magnon–polaritons using an exceptional point",
+      "paper_dir": "data/targets/nature_family_optics/raw_sources/02_2511.03899",
+      "archive_path": "data/targets/nature_family_optics/raw_sources/02_2511.03899/source_archive.tar.gz",
+      "archive_kind": "tar.gz",
+      "extracted_dir": "data/targets/nature_family_optics/raw_sources/02_2511.03899/source",
+      "extracted_file_count": 7,
+      "sha256": "2194db2baa93bd74fe3bb5d1dc7c8d1b82ae09a85a37be26e63d61c3e952a1c9"
+    },
+    {
+      "rank": 3,
+      "arxiv_id": "2510.09251",
+      "title": "A quantum-coherent photon–emitter interface in the original telecom band",
+      "paper_dir": "data/targets/nature_family_optics/raw_sources/03_2510.09251",
+      "archive_path": "data/targets/nature_family_optics/raw_sources/03_2510.09251/source_archive.tar.gz",
+      "archive_kind": "tar.gz",
+      "extracted_dir": "data/targets/nature_family_optics/raw_sources/03_2510.09251/source",
+      "extracted_file_count": 17,
+      "sha256": "2e6a324a6d52ddce5432e04d5e329ce4b6cb4e9b91ad2cca53ce0c4b5a1acb0d"
+    },
+    {
+      "rank": 4,
+      "arxiv_id": "2509.09581",
+      "title": "Programmable 200 GOPS Hopfield-inspired photonic Ising machine",
+      "paper_dir": "data/targets/nature_family_optics/raw_sources/04_2509.09581",
+      "archive_path": "data/targets/nature_family_optics/raw_sources/04_2509.09581/source_archive.tar.gz",
+      "archive_kind": "tar.gz",
+      "extracted_dir": "data/targets/nature_family_optics/raw_sources/04_2509.09581/source",
+      "extracted_file_count": 19,
+      "sha256": "31ae6d9edf0ab7f0e570df632bb13e83f40ca98c2d2aa3f41f2c186eff5b3215"
+    },
+    {
+      "rank": 5,
+      "arxiv_id": "2509.09464",
+      "title": "Entanglement-assisted non-local optical interferometry in a quantum network",
+      "paper_dir": "data/targets/nature_family_optics/raw_sources/05_2509.09464",
+      "archive_path": "data/targets/nature_family_optics/raw_sources/05_2509.09464/source_archive.tar.gz",
+      "archive_kind": "tar.gz",
+      "extracted_dir": "data/targets/nature_family_optics/raw_sources/05_2509.09464/source",
+      "extracted_file_count": 27,
+      "sha256": "839d2de0c24b56321a5dbb87c4e3ba3738db7d8d84bd08724ebec87be75c5c3d"
+    },
+    {
+      "rank": 6,
+      "arxiv_id": "2508.21479",
+      "title": "Realization of an untrusted intermediate relay architecture using a quantum dot single-photon source",
+      "paper_dir": "data/targets/nature_family_optics/raw_sources/06_2508.21479",
+      "archive_path": "data/targets/nature_family_optics/raw_sources/06_2508.21479/source_archive.tar.gz",
+      "archive_kind": "tar.gz",
+      "extracted_dir": "data/targets/nature_family_optics/raw_sources/06_2508.21479/source",
+      "extracted_file_count": 19,
+      "sha256": "6525f61e2a0b48c1d0728272a5a9d5bd33103f64380442f5aebfc2bf67d84087"
+    },
+    {
+      "rank": 7,
+      "arxiv_id": "2507.02673",
+      "title": "Attosecond physics in optical near fields",
+      "paper_dir": "data/targets/nature_family_optics/raw_sources/07_2507.02673",
+      "archive_path": "data/targets/nature_family_optics/raw_sources/07_2507.02673/source_archive.tar.gz",
+      "archive_kind": "tar.gz",
+      "extracted_dir": "data/targets/nature_family_optics/raw_sources/07_2507.02673/source",
+      "extracted_file_count": 23,
+      "sha256": "9cb6673d524c7d83556a237acd5c33a8b9266ca5a7f560275b33e7c899a5ecd4"
+    },
+    {
+      "rank": 8,
+      "arxiv_id": "2506.05823",
+      "title": "Interferometric measurement of nuclear resonant phase shift with a nanoscale Young double waveguide",
+      "paper_dir": "data/targets/nature_family_optics/raw_sources/08_2506.05823",
+      "archive_path": "data/targets/nature_family_optics/raw_sources/08_2506.05823/source_archive.tar.gz",
+      "archive_kind": "tar.gz",
+      "extracted_dir": "data/targets/nature_family_optics/raw_sources/08_2506.05823/source",
+      "extracted_file_count": 8,
+      "sha256": "ba83acf910cdeac1af862e5807edf8f3574a9d8241bafd4d902e0d4b713545a5"
+    },
+    {
+      "rank": 9,
+      "arxiv_id": "2506.04771",
+      "title": "Integrated photonics for continuous-variable quantum optics",
+      "paper_dir": "data/targets/nature_family_optics/raw_sources/09_2506.04771",
+      "archive_path": "data/targets/nature_family_optics/raw_sources/09_2506.04771/source_archive.tar.gz",
+      "archive_kind": "tar.gz",
+      "extracted_dir": "data/targets/nature_family_optics/raw_sources/09_2506.04771/source",
+      "extracted_file_count": 14,
+      "sha256": "6527a937439c11d6481bb7efa63fe5b77071853a569a76a9769e966a529d9476"
+    },
+    {
+      "rank": 10,
+      "arxiv_id": "2505.22330",
+      "title": "Model-free estimation of the Cramér–Rao bound for deep learning microscopy in complex media",
+      "paper_dir": "data/targets/nature_family_optics/raw_sources/10_2505.22330",
+      "archive_path": "data/targets/nature_family_optics/raw_sources/10_2505.22330/source_archive.tar.gz",
+      "archive_kind": "tar.gz",
+      "extracted_dir": "data/targets/nature_family_optics/raw_sources/10_2505.22330/source",
+      "extracted_file_count": 19,
+      "sha256": "52a6ffe19763d398974933981848233ec4f48e885b2121457ced23c339e77b88"
+    },
+    {
+      "rank": 11,
+      "arxiv_id": "2505.04154",
+      "title": "Orders-of-magnitude improvement in precision spectroscopy of an inner-shell orbital clock transition in neutral ytterbium",
+      "paper_dir": "data/targets/nature_family_optics/raw_sources/11_2505.04154",
+      "archive_path": "data/targets/nature_family_optics/raw_sources/11_2505.04154/source_archive.tar.gz",
+      "archive_kind": "tar.gz",
+      "extracted_dir": "data/targets/nature_family_optics/raw_sources/11_2505.04154/source",
+      "extracted_file_count": 20,
+      "sha256": "18930f9928b4a74e3cc7cbf09c57a9429a34e876d658b62f302b2e955f7c339a"
+    },
+    {
+      "rank": 12,
+      "arxiv_id": "2504.18661",
+      "title": "Light-based electron aberration corrector",
+      "paper_dir": "data/targets/nature_family_optics/raw_sources/12_2504.18661",
+      "archive_path": "data/targets/nature_family_optics/raw_sources/12_2504.18661/source_archive.tar.gz",
+      "archive_kind": "tar.gz",
+      "extracted_dir": "data/targets/nature_family_optics/raw_sources/12_2504.18661/source",
+      "extracted_file_count": 13,
+      "sha256": "7ecd2ed090e807b0e0fd7e2494319002fa181d564ad33ff9e4e6e0f5dc7904d8"
+    },
+    {
+      "rank": 13,
+      "arxiv_id": "2503.19861",
+      "title": "Programmable on-chip nonlinear photonics",
+      "paper_dir": "data/targets/nature_family_optics/raw_sources/13_2503.19861",
+      "archive_path": "data/targets/nature_family_optics/raw_sources/13_2503.19861/source_archive.tar.gz",
+      "archive_kind": "tar.gz",
+      "extracted_dir": "data/targets/nature_family_optics/raw_sources/13_2503.19861/source",
+      "extracted_file_count": 45,
+      "sha256": "3b6900fdc972cdf6f6eb4e52c3f3f7a4a713556a08b7059f6d0d9ad3bad3b193"
+    },
+    {
+      "rank": 14,
+      "arxiv_id": "2503.17986",
+      "title": "Subvolt high-speed free-space modulator with electro-optic metasurface",
+      "paper_dir": "data/targets/nature_family_optics/raw_sources/14_2503.17986",
+      "archive_path": "data/targets/nature_family_optics/raw_sources/14_2503.17986/source_archive.tar.gz",
+      "archive_kind": "tar.gz",
+      "extracted_dir": "data/targets/nature_family_optics/raw_sources/14_2503.17986/source",
+      "extracted_file_count": 12,
+      "sha256": "3c2199670bbf40e8c80a8054398c0f6d4e909fbf59a33a42d01f9bce45e4f16e"
+    },
+    {
+      "rank": 15,
+      "arxiv_id": "2412.18253",
+      "title": "Observation of localization of light in linear photonic quasicrystals with diverse rotational symmetries",
+      "paper_dir": "data/targets/nature_family_optics/raw_sources/15_2412.18253",
+      "archive_path": "data/targets/nature_family_optics/raw_sources/15_2412.18253/source_archive.tar.gz",
+      "archive_kind": "tar.gz",
+      "extracted_dir": "data/targets/nature_family_optics/raw_sources/15_2412.18253/source",
+      "extracted_file_count": 16,
+      "sha256": "20aa03b461941df90360dc988952430cc0632d31cc3c16cc2d3c4fba4b3d4287"
+    },
+    {
+      "rank": 16,
+      "arxiv_id": "2412.17986",
+      "title": "Ultrafast coherent dynamics of microring modulators",
+      "paper_dir": "data/targets/nature_family_optics/raw_sources/16_2412.17986",
+      "archive_path": "data/targets/nature_family_optics/raw_sources/16_2412.17986/source_archive.tar.gz",
+      "archive_kind": "tar.gz",
+      "extracted_dir": "data/targets/nature_family_optics/raw_sources/16_2412.17986/source",
+      "extracted_file_count": 29,
+      "sha256": "5059d3211e6b22c5daee3774926bbdad17629f19b7438f873a832d3173a1dbf8"
+    },
+    {
+      "rank": 17,
+      "arxiv_id": "2412.12412",
+      "title": "Completely characterizing multimode second-order nonlinear optical quantum processes",
+      "paper_dir": "data/targets/nature_family_optics/raw_sources/17_2412.12412",
+      "archive_path": "data/targets/nature_family_optics/raw_sources/17_2412.12412/source_archive.tar.gz",
+      "archive_kind": "tar.gz",
+      "extracted_dir": "data/targets/nature_family_optics/raw_sources/17_2412.12412/source",
+      "extracted_file_count": 6,
+      "sha256": "2fad6cc16fe7652c646ac4e3a38eaf099ac6ecf0b859badb6e07c7acbd0ceba8"
+    },
+    {
+      "rank": 18,
+      "arxiv_id": "2412.09931",
+      "title": "Reviving holographic photonic integration",
+      "paper_dir": "data/targets/nature_family_optics/raw_sources/18_2412.09931",
+      "archive_path": "data/targets/nature_family_optics/raw_sources/18_2412.09931/source_archive.tar.gz",
+      "archive_kind": "tar.gz",
+      "extracted_dir": "data/targets/nature_family_optics/raw_sources/18_2412.09931/source",
+      "extracted_file_count": 3,
+      "sha256": "275021ac4be5fac91a542188178855dcd6c7e8a179508d865abb8febea8ed8ca"
+    },
+    {
+      "rank": 19,
+      "arxiv_id": "2411.11210",
+      "title": "Continuously tunable coherent pulse generation in a semiconductor laser",
+      "paper_dir": "data/targets/nature_family_optics/raw_sources/19_2411.11210",
+      "archive_path": "data/targets/nature_family_optics/raw_sources/19_2411.11210/source_archive.tar.gz",
+      "archive_kind": "tar.gz",
+      "extracted_dir": "data/targets/nature_family_optics/raw_sources/19_2411.11210/source",
+      "extracted_file_count": 8,
+      "sha256": "8907cdd9f3adbd9f8e2b2ff832d0580ab314b0bd7c6e0f50bb6f60af2d3c6fae"
+    },
+    {
+      "rank": 20,
+      "arxiv_id": "2411.08415",
+      "title": "Advances in quantum imaging",
+      "paper_dir": "data/targets/nature_family_optics/raw_sources/20_2411.08415",
+      "archive_path": "data/targets/nature_family_optics/raw_sources/20_2411.08415/source_archive.tar.gz",
+      "archive_kind": "tar.gz",
+      "extracted_dir": "data/targets/nature_family_optics/raw_sources/20_2411.08415/source",
+      "extracted_file_count": 12,
+      "sha256": "3377929c1d7f084ccb24bca15851558e2cab69b7653983607c2b6630593a4059"
+    }
+  ]
+}

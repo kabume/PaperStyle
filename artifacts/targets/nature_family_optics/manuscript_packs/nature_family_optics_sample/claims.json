@@ -1,0 +1,226 @@
+{
+  "schema_version": "1.0",
+  "source_document_id": "01_2602.17540",
+  "profile_name": "nature_family_optics",
+  "claim_generation_policy": "deterministic_first_pass",
+  "claims": [
+    {
+      "claim_id": "claim_01",
+      "role": "abstract_main_claim",
+      "text": "The parity-doublet coherence times achieved in this work are a defining milestone for the use of polyatomic molecules in quantum science.",
+      "source": {
+        "kind": "abstract",
+        "sentence_index": 6
+      },
+      "supporting_sections": [
+        "Unheaded main text",
+        "Experimental details",
+        "State preparation"
+      ],
+      "guardrails": [
+        "Keep the claim within the evidence already present in the source document.",
+        "Use it as a summary anchor, not as a blanket rewrite of the whole paper."
+      ]
+    },
+    {
+      "claim_id": "claim_02",
+      "role": "closing_claim",
+      "text": "In conclusion, we demonstrate long parity-doublet coherence times in optically trapped CaOH molecules.",
+      "source": {
+        "kind": "section",
+        "section": {
+          "section_id": "01",
+          "heading": "Unheaded main text"
+        }
+      },
+      "supporting_sections": [
+        "Unheaded main text"
+      ],
+      "guardrails": [
+        "Treat the closing claim as a synthesis cue for drafting and not as a verbatim citation target.",
+        "Do not expand the claim beyond the evidence in the source section."
+      ]
+    }
+  ],
+  "section_anchors": [
+    {
+      "section_id": "01",
+      "heading": "Unheaded main text",
+      "lead_sentence": "Ultracold molecules are powerful tools for quantum science due to their structural complexity.",
+      "word_count": 3290,
+      "citation_keys": [
+        "wall2015quantum",
+        "micheli2006toolbox",
+        "Gorshkov2011",
+        "demille2002quantum",
+        "tesch2002quantum",
+        "wei2011entanglement",
+        "Yu2019",
+        "kozyryev2017PolyEDM",
+        "Norrgard2019",
+        "Hutzler2020",
+        "kozyryev2021enhanced",
+        "demille2024quantum",
+        "Barry2014",
+        "anderegg2017CaFMOT",
+        "truppe2017CaF",
+        "Collopy2018",
+        "zeng2024three",
+        "ni2008high",
+        "koppinger2014production",
+        "Takekoshi2014",
+        "Park2015",
+        "Guo2016",
+        "Rvachov2017Long",
+        "voges2020ultracold",
+        "Cairncross2021Assembly",
+        "Anderegg2019Optical",
+        "Zhang2022optical",
+        "ruttley2023formation",
+        "holland2023bichromatic",
+        "park2017secondscale",
+        "Burchesky2021Rotational",
+        "holland2023demand",
+        "bao2023dipolar",
+        "picard2025entanglement",
+        "ruttley2025long",
+        "Sawant2019",
+        "albert2019robust",
+        "gregory2021robust",
+        "park2023extended",
+        "Gregory2024",
+        "neyenhuis2012anisotropic",
+        "seesselberg2018extending",
+        "Blackmore2018",
+        "Bause2020tuneout",
+        "guan2021magic",
+        "Wall2013",
+        "Wall2015",
+        "takahashi2023engineering",
+        "takahashi2025engineered",
+        "kozyryev2016Sisyphus",
+        "augenbraun2023review",
+        "Zeppenfeld2012Sisyphus",
+        "prehn2016",
+        "liu2017magnetic",
+        "vilas2022magneto",
+        "hallas2022optical",
+        "Lasner2024MOT",
+        "sawaoka2025optical",
+        "VilasOpticalTweezer2024",
+        "anderegg2023quantum",
+        "low2025coherence",
+        "Hallas2024",
+        "Supplemental",
+        "vilas2023blackbody",
+        "zhang2025high",
+        "gregory2017ac",
+        "zhang2023relativistic",
+        "Arrowsmith-Kron2024opportunities",
+        "kozyryev2016MOR",
+        "Augenbraun2020ATM",
+        "Seanthesis",
+        "frenett2024vibrational"
+      ],
+      "figure_refs": [
+        "fig:1",
+        "fig:2",
+        "fig:3",
+        "fig:4"
+      ],
+      "table_refs": []
+    },
+    {
+      "section_id": "02",
+      "heading": "Experimental details",
+      "lead_sentence": "The experimental apparatus has been described in previous publications [CITATION:vilas2022magneto].",
+      "word_count": 172,
+      "citation_keys": [
+        "vilas2022magneto",
+        "hallas2022optical",
+        "Hallas2024",
+        "vilas2025collisions",
+        "anderegg2023quantum"
+      ],
+      "figure_refs": [
+        "fig:S.1"
+      ],
+      "table_refs": []
+    },
+    {
+      "section_id": "03",
+      "heading": "State preparation",
+      "lead_sentence": "Once in a single hyperfine state, molecules are driven to the 1+ state with an RF pulse.",
+      "word_count": 244,
+      "citation_keys": [],
+      "figure_refs": [],
+      "table_refs": []
+    },
+    {
+      "section_id": "04",
+      "heading": "Vacuum cancel",
+      "lead_sentence": "Preceding the Ramsey sequence, we apply a variable hold duration, which we refer to as a ``vacuum cancel''.",
+      "word_count": 214,
+      "citation_keys": [
+        "hallas2022optical",
+        "vilas2023blackbody"
+      ],
+      "figure_refs": [
+        "fig:S.1"
+      ],
+      "table_refs": []
+    },
+    {
+      "section_id": "05",
+      "heading": "Readout",
+      "lead_sentence": "Following the Ramsey sequence, we ramp the magnetic field back to 3 G and the trap depth up to U 640 \\textmu K .",
+      "word_count": 190,
+      "citation_keys": [
+        "hallas2022optical"
+      ],
+      "figure_refs": [],
+      "table_refs": []
+    },
+    {
+      "section_id": "06",
+      "heading": "Electric field cancellation",
+      "lead_sentence": "At low electric fields, parity-doublet states begin to mix, which leads to a quadratic Stark shift.",
+      "word_count": 552,
+      "citation_keys": [],
+      "figure_refs": [
+        "fig:S.2"
+      ],
+      "table_refs": []
+    },
+    {
+      "section_id": "07",
+      "heading": "Rotational Stark sensitivity",
+      "lead_sentence": "The electric field response of the stretched parity-doublet states explored in this work can be simplified as a two-level system coupled by a field E and with an energy splitting .",
+      "word_count": 245,
+      "citation_keys": [
+        "Hirota1985",
+        "coxon1994laser",
+        "li1995high"
+      ],
+      "figure_refs": [],
+      "table_refs": []
+    },
+    {
+      "section_id": "08",
+      "heading": "Trap shift sensitivity",
+      "lead_sentence": "Here we derive the scaling of decoherence with trap intensity, which is fit to the data in Figure 4 of the main text.",
+      "word_count": 398,
+      "citation_keys": [
+        "Burchesky2021Rotational",
+        "Kuhr2005analysis",
+        "Tuchendler2008energy"
+      ],
+      "figure_refs": [],
+      "table_refs": []
+    }
+  ],
+  "notes": [
+    "Claims are lightweight drafting anchors, not an automatic scientific truth extractor.",
+    "Future targets can swap the source document, the profile, or the claim selection heuristic without changing the pack contract."
+  ]
+}

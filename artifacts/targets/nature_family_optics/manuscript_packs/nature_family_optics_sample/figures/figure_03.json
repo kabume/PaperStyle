@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "figure_id": "figure_03",
+  "index": 3,
+  "label": "fig:3",
+  "caption_text": "Decoherence rate dependence on electric field. We measure the Ramsey coherence time of parity-doublets in the N=1 and N=2 rotational states in several electric field environments. The decoherence rates shown are corrected for by the decoherence rate at zero applied field, which is limited by trap shifts. Due to the quadratic Stark shift, the decoherence dependence is fit to a line, as it reflects variation in the Stark shift. The ratio of the fitted slopes for N=1 and N=2 is 7(1), which is in agreement with our predicted value of 6.75 arising from the frequency splitting and dipole moment of the states. See the Supplemental Material for more details [CITATION:Supplemental]. Error bars represent 68\\% confidence intervals.",
+  "caption_word_count": 116,
+  "source_sha256": "16b8a15b45a43924877bb40f85c4fc686ad3a8a3211981c2ad49e1c84041a735",
+  "source_document_id": "01_2602.17540",
+  "source_journal": "Nature",
+  "guardrails": [
+    "Treat the caption as the minimum usable metadata for downstream writing and validation.",
+    "Do not widen the caption scope beyond the content already present in the source figure legend."
+  ]
+}

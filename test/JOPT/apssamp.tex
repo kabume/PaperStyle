@@ -1,0 +1,368 @@
+% ****** Start of file apssamp.tex ******
+%
+%   This file is part of the APS files in the REVTeX 4.2 distribution.
+%   Version 4.2a of REVTeX, December 2014
+%
+%   Copyright (c) 2014 The American Physical Society.
+%
+%   See the REVTeX 4 README file for restrictions and more information.
+%
+% TeX'ing this file requires that you have AMS-LaTeX 2.0 installed
+% as well as the rest of the prerequisites for REVTeX 4.2
+%
+% See the REVTeX 4 README file
+% It also requires running BibTeX. The commands are as follows:
+%
+%  1)  latex apssamp.tex
+%  2)  bibtex apssamp
+%  3)  latex apssamp.tex
+%  4)  latex apssamp.tex
+%
+\documentclass[%
+ reprint,
+%superscriptaddress,
+%groupedaddress,
+%unsortedaddress,
+%runinaddress,
+%frontmatterverbose, 
+%preprint,
+%preprintnumbers,
+%nofootinbib,
+%nobibnotes,
+%bibnotes,
+ amsmath,amssymb,
+ aps,
+%pra,
+%prb,
+%rmp,
+%prstab,
+%prstper,
+%floatfix,
+]{revtex4-2}
+
+%\usepackage{cuted}
+\usepackage{amsmath}
+
+\usepackage{graphicx}% Include figure files
+\usepackage{dcolumn}% Align table columns on decimal point
+\usepackage{bm}% bold math
+
+%\usepackage{hyperref}% add hypertext capabilities
+%\usepackage[mathlines]{lineno}% Enable numbering of text and display math
+%\linenumbers\relax % Commence numbering lines
+
+%\usepackage[showframe,%Uncomment any one of the following lines to test 
+%%scale=0.7, marginratio={1:1, 2:3}, ignoreall,% default settings
+%%text={7in,10in},centering,
+%%margin=1.5in,
+%%total={6.5in,8.75in}, top=1.2in, left=0.9in, includefoot,
+%%height=10in,a5paper,hmargin={3cm,0.8in},
+%]{geometry}
+
+\begin{document}
+%不同于紧束缚模型的概念，从散射奇异点的角度描述了拓扑相变
+\preprint{APS/123-QED}
+
+\title{Scattering Singularity in 
+Topological Dielectric Photonic Crystals}% Force line breaks with \\
+%\thanks{A footnote to the article title}%
+
+\author{Langlang Xiong$^{1,4}$}
+
+\author{Xunya Jiang$^{1,2,3}$}%
+\email{jiangxunya@fudan.edu.cn}
+
+\author{Guangwei Hu$^4$}
+ \email{guangwei.hu@ntu.edu.sg}
+
+ \affiliation{$^1$
+Institute of Future Lighting, Academy for Engineering and Technology, Fudan University, Shanghai 200433, China}%Lines break automatically or can be forced with \\
+
+ \affiliation{$^2$Department of Illuminating Engineering and Light Sources, School of Information Science and Engineering, Fudan University,
+Shanghai 200433, China}%Lines break automatically or can be forced with \\
+
+\affiliation{$^3$Engineering Research Center of Advanced Lighting Technology, Fudan University, Ministry of Education, Shanghai 200433, China}
+
+\affiliation{
+ $^4$School of Electrical and Electronic Engineering, 50 Nanyang Avenue, Nanyang Technological University, Singapore, 639798, Singapore
+}%
+
+\date{\today}% It is always \today, today,
+             %  but any date may be explicitly specified
+
+\begin{abstract}
+
+Topological photonic crystals are often interpreted through tight-binding analogies, but the wave-physics origin of those invariants is less direct. Here we show that the Zak phase of one- and two-dimensional dielectric photonic crystals can be identified from a scattering singularity, defined by zero reflection from a half-infinite crystal. In one dimension, transfer-matrix analysis links a unit-cell zero-reflection resonance to a quantized Zak phase and to gap closing and reopening at a topological transition. In two dimensions, an expanded plane-wave method solves the half-infinite scattering problem and reveals zero-reflection lines that move with directional polarization. Using square-lattice dielectric crystals, we identify both omnidirectional and direction-dependent non-trivial phases. This formulation connects bulk topology to measurable reflection features and provides a practical way to diagnose topological photonic structures from scattering alone.
+\end{abstract}
+
+
+\maketitle
+
+%\tableofcontents
+
+\section{Introduction}
+
+Topological phases in quantum and classical systems can support boundary states that remain robust against disorder and defects \cite{qi2011topological,hasan2010colloquium,bansil2016colloquium,chiu2016classification,ozawa2019topological,rider2019perspective,lu2014topological,khanikaev2017two,wu2017applications,hu2020topological,xiong2021resonance}. In photonics, this idea has motivated work on edge and corner states, together with bulk invariants such as the Zak phase and Chern number \cite{kim2020recent,xie2021higher,liu2021bulk,xie2018second,xie2019visualization,xiong2022topological,benalcazar2017quantized,he2020quadrupole,benalcazar2017electric,zak1989berry,liu2017novel,zhao2020first,xi2020topological,wang2008reflection}. Canonical lattices such as the one-dimensional and two-dimensional Su-Schrieffer-Heeger models are especially useful because their topology can be tuned by changing intra-cell and inter-cell couplings \cite{asboth2016short,xie2018second,liu2017novel}.
+
+That picture, however, does not fully capture photonic crystals governed by Maxwell's equations. These systems generally involve long-range coupling and continuum-wave effects, so their topology is not always transparent in a short-range tight-binding description \cite{li2019singularity,joannopoulos2011photonic}. An unresolved question is whether the non-trivial character of a band can be identified directly from wave scattering, rather than inferred from a model analogy.
+
+\begin{figure*}[htbp]
+	\centering
+		\includegraphics[width=0.8\textwidth]{fig1}
+	\caption{
+ Scattering singularity and band inversion in a one-dimensional photonic crystal. (a), (d) and (g), band structure, reflection spectrum and Wilson-loop increment $A_n$ when the singularity lies in band 2, for $d_a=0.6a$, $d_b=0.4a$, $\varepsilon_a=1$ and $\varepsilon_b=4$. Blue and green shading mark perfect-magnetic-conductor and perfect-electric-conductor gaps. (b) and (e), band structure and reflection spectrum at the band-degeneracy point for $d_a=0.75a$, $d_b=0.25a$, $\varepsilon_a=1$ and $\varepsilon_b=9$. (c), (f) and (i), same quantities after the singularity shifts to band 3, for $d_a=0.8a$, $d_b=0.2a$, $\varepsilon_a=1$ and $\varepsilon_b=9$. (h), reflection spectrum of a heterostructure formed from three layers of the model in (a) and five layers of the model in (c); yellow shading marks the edge state.}
+ \label{fig1}
+\end{figure*}
+
+Here we show that band topology can be read from a scattering singularity, defined as a zero-reflection point or line in momentum space. We first use the transfer matrix method to connect this singularity to the Zak phase in one-dimensional photonic crystals \cite{xiao2014surface}. We then extend the analysis to half-infinite two-dimensional photonic crystals with an expanded plane-wave method \cite{hsue2005extended,hsue2004applying}. Using two square-lattice models, we track gap closing and reopening, identify omnidirectional and direction-dependent non-trivial phases, and relate them to measurable reflection signatures \cite{xiong2022topological,xie2018second}.
+
+
+
+
+\section{Scattering Singularity in 1D-PhC}
+
+
+%In this section, we will systematically define the concept of scattering singularity and elucidate its impact on band topology in 1D-PhC, while the most mathematical derivations are given by the appendix of this work\cite{xiao2014surface}, and in this section, we will also provide the physical insight. Subsequently, we will address the challenges associated with investigating singularity in 2D-PhC.
+In this section, we will systematically define the concept of scattering singularity and elucidate its impact on band topology in 1D-PhC. While the most mathematical derivations are provided in the appendix of this work\cite{xiao2014surface}, this section aims to focus on physical insights. 
+%Subsequently, we will address the challenges associated with investigating singularity in 2D-PhC.
+
+Under the Transfer Matrix Method (TMM) gauge in a mirror-symmetric 1D-PhC with two types of materials, it can be proven that if an isolated band (excluding the 1st band) encompasses one resonance frequency point of the unit-cell, then the Zak phase of this band must be $\pi$ \cite{xiao2014surface}, designating such a zero-reflective resonance frequency point as a singularity from the scattering view. We should note that zero-reflection only means the coherent sum of all orders of scattering is zero, not all orders of scattering are zero. For more complex cases, i.e., 1D-PhC with more than two types of materials, there may be more than one singularity in an isolated band, then the topological phase of this band is determined by the sum phases of all singularities \cite{liu2023evolution, li2019singularity, li2019two}, meaning the topological phase that determined by singularities is a global property.
+Consider, for example, the simplest model of a 1D-PhC with lattice constant $a$, as illustrated in Fig. \ref{fig1}. In this model, the unit-cell comprises two types of layers: layer A with relative permittivity $\varepsilon_a$, permeability $\mu_a$, and thickness $d_a$, and layer B with relative permittivity $\varepsilon_b$, permeability $\mu_b$, and thickness $d_b$. Such a unit-cell is also known as a Fabry–Pérot (FP) cavity, with a resonance condition defined as $\sin(k_b d_b) = 0$. Consequently, the resonance frequency is given by $f = m \cdot c / (2n_bd_b)$, where $m = 1, 2, 3...$, $k_b = n_b\omega/c$ is the wave vector, $\omega = 2\pi f$ is the angular frequency, and $n_b = \sqrt{\varepsilon_b \mu_b}$ represents the refractive index of layer B. 
+Consequently, the position of the singularity can be specifically determined by altering the material or geometry of the cavity.
+
+%In a finite 1D-PhC comprising $N$ cells, the number of resonance peaks within a band is determined by the inclusion of the resonance frequency of a single unit-cell. Specifically, if a band encompasses the resonance frequency, $N$ resonance peaks will be observed. Conversely, if it does not, the number of resonance peaks reduces to $N-1$ (refer to Appendix A for a detailed explanation). When this concept is extrapolated to an infinite 1D-PhC, the presence of resonance peaks is still contingent on whether a band includes the resonance frequency of a single unit-cell. If it does, a single resonance peak will manifest. However, in the absence of the resonance frequency within a band, no resonance peaks will be detected.
+
+%For a finite 1D-PhC with $N$ cells, a band encompassing the unit-cell’s resonance frequency results in $N$ peaks, otherwise, it results in $N-1$ peaks \cite{kalozoumis2018finite} (see Appendix A for details).  When extended to an infinite 1D-PhC, we will show if a band includes the resonance frequency of a single unit-cell, there will be one resonance peak; if it does not, there will be no resonance peaks.}
+
+For a finite 1D-PhC comprising $N$ cells, a band that includes the resonance frequency of the unit-cell yields $N$ peaks. Conversely, it results in $N-1$ peaks if the resonance frequency is not encompassed \cite{kalozoumis2018finite} (refer to Appendix A for further details). When this is extrapolated to an infinite 1D-PhC, it will be demonstrated that a band containing the resonance frequency of a single unit-cell will produce one resonance peak; if it does not, no resonance peaks will be observed.
+
+%In an infinite 1D-PhC, a band including the unit-cell’s resonance frequency yields one peak, otherwise, no peaks are observed.
+
+%For a finite 1D-PhC with $N$ cells, if a band include the resonance frequency of a single unit-cell, there will be $N$ resonance peaks; if it does not, there will be $N-1$ resonance peaks \cite{kalozoumis2018finite} (see Appendix A for details). When extended to an infinite 1D-PhC, we will show if a band include the resonance frequency of a single unit-cell, there will be one resonance peaks; if it does not, there will be no resonance peaks.}
+
+\begin{figure}[htbp]
+	\centering
+		\includegraphics[width=0.45\textwidth]{fig5}
+	\caption{
+ Bloch-field change across a one-dimensional scattering singularity. Normalized periodic magnetic field immediately before ($k_0^{II,-}$) and after ($k_0^{II,+}$) the singularity. $u_R$ and $u_I$ denote the real and imaginary parts within one unit cell.
+ }
+ \label{fig5}
+\end{figure}
+
+
+To visually observe how the singularity alters the band topology, we consider three parameter sets where the singularity moves from the lower band to the degenerate point and eventually to the upper band. In Case I (Fig. \ref{fig1}(a) and (d)), the singularity resides in the lower 2nd band with parameters $d_a=0.6a, d_b=0.4a, \varepsilon_a=1, \varepsilon_b=4$. In Case II (Fig. \ref{fig1}(b) and (e)), the singularity is at the degenerate Dirac point between the 2nd and 3rd bands with parameters $d_a=0.75a, d_b=0.25a, \varepsilon_a=1, \varepsilon_b=9$. Finally, in Case III (Fig. \ref{fig1}(c) and (f)), the singularity is at the 3rd band with parameters $d_a=0.8a, d_b=0.2a, \varepsilon_a=1, \varepsilon_b=9$. Clearly, as the singularity moves, the second gap undergoes closure and reopening, a hallmark of topological phase transition. Notably, when the singularity is at the second band, the Zak phase of the second band is $\pi$, while that of the third band is $0$. Conversely, when the singularity is at the third band, the results are reversed. The nature of the second gap also changes, transitioning from a non-trivial perfect magnetic conductor (PMC)-like gap to a trivial perfect electrical conductor (PEC)-like gap. In other words, the effective medium at the gap transitions from mu-negative (MNG) to epsilon-negative (ENG) materials\cite{zhang2013study,shi2016topological}. Consequently, combining the two photonic crystals reveals the presence of an edge state in the second gap, as illustrated in Fig. \ref{fig1}(h). This prompts the question: how the scattering singularity and band topology are connected? To answer this, we must revert to the definition of Zak phase for an isolated band:
+
+\begin{equation}
+    \phi_n^{Zak} = \int_{\rm{FBZ}} \mathrm{d} k\ i \left\langle u_{n, k} \mid \partial_k u_{n, k}\right\rangle,
+\end{equation}
+where $\mid u_{n, k_j}\rangle$ is the normalized periodic part for $n$-th band at $k_j$ (Bloch wave-vector) of the field in a cell, and FBZ means the first Brillouin zone. Zak phase can be numerically calculated using the Wilson loop \cite{normalized}:
+
+\begin{equation}
+\begin{aligned}
+    \phi_n^{Zak} &= \sum_{j \in {\rm{FBZ}}}  A_n \\ &= \sum_{j \in {\rm{FBZ}}} -\textbf{Im} \{\ln \left[\left\langle u_{n, k_j} \mid u_{n, k_{j+1}}\right\rangle\right]\}.
+    \end{aligned}
+\end{equation}
+It's noteworthy that the product $A_n$ does not depend on the phase of $\mid u_{n, k_j}\rangle$s. In Fig. \ref{fig1}(g) and (i), we display each $A_n$ for the 2nd band and 3rd band in FBZ for case I and case III, respectively. Notably, at the point $(f_0^{I},k_0^{I})$ of case I, there is a sudden change of $A_n$, and similarly, at the point $(f_0^{II},k_0^{II})$ of case III, a sudden change is observed in the $A_n$. This phenomenon can be elucidated by the fact that $\mid u_{n, k_0^{-}}\rangle = -\mid u_{n, k_0^{+}}\rangle$ as shown in Fig. \ref{fig5}, providing an explanation for the observed phase change at the singularity \cite{xiao2014surface}. Furthermore, within the context of TMM gauge, it is essential to emphasize that the group velocity at the singularity must be positive, ensuring the existence of only one singularity at a fixed frequency.
+
+
+\section{Scattering Singularity in 2D-PhC}
+
+Unlike the perfect gauge of TMM in 1D-PhC, when transitioning to 2D systems, certain challenges arise in researching the singularity. Firstly, the challenge of finding points that fulfill $\mid u_{n, k_{0}^+}\rangle = -\mid u_{n, k_{0}^-}\rangle$ since a random phase will be introduced when calculating the eigen-function of 2D-PhC. Fortunately, this can be addressed in the calculation of the Zak phase, thanks to the gauge independence of the Wilson loop, leading to the cancellation of the random phase. What's more, locating the singularity from a scattering perspective proves challenging, as computing the scattering of an $half$-$infinite$ 2D-PhC is a complex task. In the following section, we will introduce the EPWE to overcome computational challenges associated with the scattering of a half-infinite 2D-PhC and elucidate the connection between scattering singularities and the directional Zak phase in 2D-PhC.
+
+
+\subsection{Expanded plane-wave method}
+
+\begin{figure*}[htbp]
+	\centering
+		\includegraphics[width=0.9\textwidth]{fig2}
+	\caption{
+ Expanded plane-wave framework and model geometries. (a) Scattering geometry and expanded plane-wave method. (b) Bulk band structure and first Brillouin zone of the two-rod model; the two unit cells on the right are translationally equivalent to the unit cell on the left. (c) Bulk band structure of the four-rod model; the four unit cells on the right give the same bands as the unit cell on the left.
+ }
+\label{fig2}
+\end{figure*}
+
+
+Considering a non-magnetic medium and taking Transverse-Magnetic (TM) polarization ($E^z$) as an example, the governing equation for the master function of Maxwell's equations is expressed as:
+
+\begin{equation}
+    \frac{1}{\varepsilon(\mathbf{r})} \nabla \times \nabla \times E^z(\mathbf{r}, \omega)=k_0^2 E^z(\mathbf{r}, \omega),
+    \label{masfun}
+\end{equation}
+where $k_0 = \omega/c$. We expand $E^z$ and $\varepsilon(\mathbf{r})$ in Fourier space as $E^z(\mathbf{r})=\sum_{\mathbf{G}} e^{i(\mathbf{k}+\mathbf{G}) \cdot \mathbf{r}} E^z_{\mathbf{k}, \mathbf{G}}$ and $\varepsilon(\mathbf{r})= \sum_{\mathbf{G}} e^{i\mathbf{G} \cdot \mathbf{r}} \varepsilon_{\mathbf{G}}$, where $\mathbf{G}$ is the reciprocal lattice vector. The Equ. (\ref{masfun}) is then rewritten in Fourier space as:
+\begin{equation}
+    \sum_{\mathbf{G}^{\prime}} \varepsilon_{\mathbf{G}-\mathbf{G}^{\prime}}^{-1}(\mathbf{k}+\mathbf{G}) \cdot\left(\mathbf{k}+\mathbf{G}^{\prime}\right) E^z_{\mathbf{k}, \mathbf{G}^{\prime}} = k_0^2 \sum_{\mathbf{G}^{\prime}} E^z_{\mathbf{k}, \mathbf{G}^{\prime}},
+    \label{PWE}
+\end{equation}
+Equ. (\ref{PWE}) represents an eigen-function, allowing the determination of the band structure and eigen-field of a 2D-PhC. 
+However, it remains insufficient for solving the scattering problem due to challenges in defining an ``interface" and an input source. To address this, we rewrite Equ. (\ref{PWE}) as:
+
+\begin{widetext}
+    \begin{equation}
+        \left[\begin{array}{cc}
+        0 & \hat{\mathbf{I}} \\
+        \boldsymbol{\varepsilon}_{\mathbf{G}-\mathbf{G}^{\prime \prime}}
+        \left[
+        k_0^2 -\boldsymbol{\varepsilon}_{\mathbf{G}^{\prime \prime}-\mathbf{G}^{\prime}}^{-1}\left(\mathbf{G}^{\prime \prime}+k_y \hat{\mathbf{y}}\right) \cdot\left(\mathbf{G}^{\prime}+k_y \hat{\mathbf{y}}\right)
+        \right] 
+        &  -\boldsymbol{\varepsilon}_{\mathbf{G}-\mathbf{G}^{\prime \prime}} \left[ \boldsymbol{\varepsilon}^{-1}_{\mathbf{G}^{\prime \prime}-\mathbf{G}^{\prime}}
+        
+        \left(G_x^{\prime \prime}+G_x^{\prime} \right) 
+        \right] 
+        \end{array}\right] 
+        \left[\begin{array}{c} E_{\mathbf{G}^{\prime}} \\
+        k_x E_{\mathbf{G}^{\prime}} \end{array}\right]
+        =k_x\left[\begin{array}{l} E_{\mathbf{G}^{\prime}} \\ k_x E_{\mathbf{G}^{\prime}}
+        \end{array}\right],
+        \label{EPWE}
+    \end{equation}
+\end{widetext}
+where $\mathbf{k}=k_x \hat{\mathbf{x}} + k_y \hat{\mathbf{y}}$. In this equation, $k_y$ and $k_0$ are fixed, and the determined parameter is $k_x$. This equation is suitable when the interface lies along the y-direction (see Fig. \ref{fig2}(a)). A similar equation can be derived for scenarios where the interface is along the x-direction, in which case $k_x$ and $k_0$ are fixed, and the determined parameter is $k_y$. This equation is suitable for addressing inclined incidences from a homogeneous medium (region I) to a half-infinite 2D-PhC (region II), as illustrated in Fig. \ref{fig2}(a). By applying boundary condition, the relationship between the $E^z$ fields in region I and region II can be established as follows:
+\begin{widetext}
+\begin{equation}
+\left[\begin{array}{cc}
+-\left\langle x_0 y \mid E_m^{z,\mathrm{I}}\right\rangle & \left\langle x_0 y \mid E_m^{z,\mathrm{II}}\right\rangle \\
+-\left\langle x_0 y\left|\partial_x\right| E_m^{z,\mathrm{I}}\right\rangle & \left\langle x_0 y\left|\partial_x\right| E_m^{z,\mathrm{II}}\right\rangle
+\end{array}\right]\left[\begin{array}{c}
+\left\langle E_m^{z,\mathrm{I}}|\hat{\mathbf{r}}| E_0^{z,\mathrm{I}}\right\rangle \\
+\left\langle E_m^{z,\mathrm{II}}|\hat{\mathbf{t}}| E_0^{z,\mathrm{I}}\right\rangle
+\end{array}\right] 
+=\left[\begin{array}{c}
+\left\langle x_0 y \mid E_0^{\mathrm{I}}\right\rangle \\
+\left\langle x_0 y\left|\partial_x\right| E_0^{\mathrm{I}}\right\rangle
+\end{array}\right],
+\label{RT}
+\end{equation}
+\end{widetext}
+where $\hat{\mathbf{r}}$ and $\hat{\mathbf{t}}$ are the reflection and transmission operators. $E_m^{I(II)}$ represents the m-th reflected (transmitted) mode in the region I (II), and $E_0^{I}$ is the incident field.
+
+In this equation, $E_m^{II}$ can be solved by Equ. (\ref{EPWE}). Regarding the eigenvectors in region I with homogeneous media, they are represented by plane waves and solely depend on $G_y$. Specifically, assuming the input wave-vector is $\mathbf{k}_i=[k_x^{I,i},k_y]$, according to Bloch theory, the reflection wave-vector is $\mathbf{k}_r=[-\sqrt{k_0^2-(k_y+G_y)^2}, k_y+G_y]$, and the transmission wave-vector is $\mathbf{k}_{t}=(k_x^{II,t}+G_x,k_y+G_y)$, where $k_x^{II,t}$ also can be solved by using Equ. (\ref{EPWE}). Therefore, if we have knowledge of the structure function $\varepsilon(\mathbf{r})$, the incident wave-vector $\mathbf{k}_i$ and the frequency of incident plane-wave $\omega$, we can solve the interface problem between a half-infinite homogeneous media and a half-infinite 2D-PhC by utilizing Equ. (\ref{EPWE}) and Equ. (\ref{RT}). 
+We should note that, the reflective spectrum, calculated using EPWE, is projected in a specific direction. For instance, when the interface is perpendicular to the x-direction, as shown in Fig. \ref{fig2}(a), we exclusively consider specific modes in which the parallel wave vector component $k_y$ matches that of the incident light wave. This requirement stems from the conservation of $k_y$ on both sides of the interface. As a result, the reflective spectrum can be denoted as $R_x(k_y)$ or $R_y(k_x)$, signifying the reflectivity from the interface is perpendicular to the x-direction or y-direction, respectively.
+
+
+\begin{figure*}[htbp]
+	\centering
+		\includegraphics[width=0.8\textwidth]{fig3}
+	\caption{
+ Scattering singularity across a two-dimensional topological phase transition. (a), (d) and (g), three-dimensional and projected band structures for $d_x=d_y=0.12a$, $0.25a$ and $0.38a$, respectively, with $r=0.12a$ and $\varepsilon=12$. (b), (e) and (h), corresponding reflection spectra. (c) and (i), directional polarization of the two lowest bands before and after the transition. (f), band structure and $|E|^2$ profile of a heterostructure made from ten layers of the model in (a) and ten layers of the model in (g); the blue line marks the edge-state band.
+ }\label{fig3}
+\end{figure*}
+
+
+\subsection{Results}
+
+We use two model systems to show how scattering singularities encode topology in two-dimensional photonic crystals. The two-rod model in Fig. \ref{fig2}(b), which lacks $C_4$ and $M_{x(y)}$ symmetries, isolates the phase transition between the two lowest non-degenerate bands. The four-rod model in Fig. \ref{fig2}(c) is then used to examine how the topology of the first band depends on direction. In both cases, the rods have radius $r=0.12a$, permittivity $\varepsilon=12$ and an air background, and we consider TM polarization. The alternative unit cells shown on the right of Fig. \ref{fig2}(b,c) share the same bulk band structures because they differ only by the choice of cell origin.
+
+To compare scattering with topology, we calculate the directional Zak phase in 2D-PhCs \cite{xie2018second, liu2017novel}. As in one dimension, it is obtained from the Berry connection, but now along both reciprocal-space directions:
+
+\begin{equation}
+    \phi_{l,n}^{Zak} = \int_{\rm{FBZ}} \mathrm{d} k_x \mathrm{d} k_y \ i\left\langle u_{n, k} \mid \partial_{k_l} u_{n, k}\right\rangle, l=x,y.
+\end{equation}
+The same quantity can be evaluated with a Wilson loop. For a fixed $k_y$, the Zak phase along $x$ is
+
+\begin{equation}
+    \phi_{x,n}^{Zak}(k_y) = \sum_{j \in {\rm{FBZ}}} -\textbf{Im}  \ln \left[\left\langle u_{n, k_{x,j}} \mid u_{n, k_{x,j+1}}\right\rangle\right].
+\end{equation}
+Directional polarization is then written as $\mathbf{P_n}=[P_{x,n},P_{y,n}]=[\phi_{x,n}^{Zak}, \phi_{y,n}^{Zak}]/(2\pi)$. This allows us to compare $P_x(k_y)$ and $P_y(k_x)$ directly with the projected reflection spectra $R_x(k_y)$ and $R_y(k_x)$.
+%Hence, we can match the directional polarization $P_x(k_y)$ or $P_y(k_x)$ to $R_x(k_y)$ or $R_y(k_x)$, respectively. 
+%Furthermore, the reflective spectrum, calculated using EPWE, is also projected in a specific direction. For example, when the interface perpendicular to the x-direction as shown in Fig. \ref{fig2}(a), we exclusively require specific modes in which the parallel wave vector component $k_y$ matches that of the incident light wave, and this requirement stems from the conservation of $k_y$ on both sides of the interface. 
+%and a fixed input $k_y$ is chosen, all $k_x$ values in PhC are involved in the EPWE calculation. 
+%As a result, the reflective can be denoted as $R_x(k_y)$ or $R_y(k_x)$, indicating the reflection from the interface  the x-direction or y-direction, respectively.
+%we only need the special modes with the parallel wave vector component ky identical to that of incident light wave owing to the conservation of the ky in either sides of interface. 
+%Furthermore, the reflective spectrum, calculated using EPWE, is also projected in a specific direction. For instance, when the interface is perpendicular to the x-direction, as shown in Fig. \ref{fig2}(a), we exclusively consider specific modes in which the parallel wave vector component $k_y$ matches that of the incident light wave. This requirement stems from the conservation of $k_y$ on both sides of the interface. As a result, the reflective spectrum can be denoted as $R_x(k_y)$ or $R_y(k_x)$, signifying the reflection from the interface is perpendicular to the x-direction or y-direction, respectively.
+
+
+
+
+\subsubsection{Phase transition between two bands}
+
+The two-rod model shows a full topological transition between the two lowest bands. We break $C_4$ and $M_{x(y)}$ symmetries and vary the rod displacement from the cell centre while keeping $d_x=d_y$, so the band structure and topology remain identical along $x$ and $y$. As a result, the horizontal axis in Figs. \ref{fig3}(b, e, h, c, i) can be read as either $k_x$ or $k_y$, and the corresponding reflection spectra and polarizations apply to both directions.
+
+For $d_x=d_y=0.38a$ in Figs. \ref{fig3}(a-c), the first band is non-trivial, with $\mathbf{P_1}=(0.5,0.5)$, whereas the second band is trivial, with $\mathbf{P_2}=(0,0)$. The reflection spectrum shows the corresponding scattering singularity as a zero-reflection line in the first band, rather than an isolated point. This correspondence is direct: whenever $P_{1,x}(k_y)=0.5$ or $P_{1,y}(k_x)=0.5$, the projected spectrum $R_x(k_y,\omega)$ or $R_y(k_x,\omega)$ contains a zero-reflection line.
+
+Changing $d_x$ and $d_y$ drives a gap-close-reopen transition. At $d_x=d_y=0.25a$, the first gap closes, as shown in Figs. \ref{fig3}(d,e). Reducing the displacement further to $0.12a$ reopens the gap, and the topology of the two lowest bands reverses, as in Figs. \ref{fig3}(g-i). Consistently, the zero-reflection singularity disappears from the first band and appears in the second band. Although the projected second band overlaps near the band edge, this does not change the assignment of the singularity.
+
+The same phase change is confirmed by the heterostructure in Fig. \ref{fig3}(f), formed by combining the crystals in Fig. \ref{fig3}(a,g). The first gap contains a clear edge-state band, including a localized mode at $k_x=0$.
+
+Appendix A further shows that this singularity persists in the non-trivial band under weak random disorder.
+
+
+\begin{figure*}[htbp]
+	\centering
+		\includegraphics[width=0.8\textwidth]{fig4}
+	\caption{
+ Directional scattering singularities in a four-rod photonic crystal. (a) Reflection spectra and directional polarization of the first band for $d_x=d_y=0.12a$. (b) Same quantities for $d_x=d_y=0.38a$. (c) Band structure and $|E|^2$ profile of a heterostructure combining the models in (a) and (b). (d) Same quantities as in (a), but for $d_x=0.12a$ and $d_y=0.38a$. (e) Same quantities as in (a), but for $d_x=0.38a$ and $d_y=0.12a$. (f) Band structure and $|E|^2$ profile of a heterostructure combining the models in (d) and (e).
+}\label{fig4}
+\end{figure*}
+
+\subsubsection{Directional Zak-phase singularities}
+The four-rod model shows that the same scattering picture can be direction dependent. By varying $d_x$ and $d_y$, we track how the symmetry of the reflection spectrum changes together with the appearance of zero-reflection lines in the first band.
+
+When $d_x=d_y$, as in Figs. \ref{fig4}(a,b), the spectra $R_y(k_x)$ and $R_x(k_y)$ are symmetric about $k_x(k_y)=0$. In this case, the trivial first band does not show a zero-reflection line, whereas the non-trivial first band does. The corresponding heterostructure also supports edge states, consistent with the change in topology.
+
+When $d_x\ne d_y$, as in Figs. \ref{fig4}(d,e), this symmetry is lost. A zero-reflection line appears only along the non-trivial direction of the first band, where $P_x$ or $P_y$ is non-zero, and is absent along the trivial direction. The heterostructure built from these two crystals again supports edge states, in agreement with the directional topological assignment.
+
+These two examples show that unit cells with the same bulk band structure can nevertheless have different reflection spectra. In this sense, scattering reveals topological information that is not obvious from band dispersion alone.
+
+\section{Conclusions}
+
+In summary, we identify zero-reflection singularities as scattering signatures of band topology in dielectric photonic crystals. In one dimension, a unit-cell zero-reflection resonance fixes the Zak phase and accompanies gap closing and reopening. In two dimensions, the expanded plane-wave method resolves scattering from a half-infinite crystal and shows that zero-reflection lines track directional polarization and the change between trivial and non-trivial phases. The main outcome is a direct connection between bulk topology and measurable reflection spectra, including cases in which the band dispersion alone does not clearly expose the topology. Extending this approach to Chern, non-Abelian and non-Hermitian photonic phases will be a useful next step.
+%promising an extended trajectory of discoveries and applications in the burgeoning field of wave physics.
+
+
+\section*{Data availability}
+The numerical data underlying the figures are available from the corresponding authors upon reasonable request.
+
+\section*{Code availability}
+The code used to calculate the band structures and reflection spectra is available at \texttt{https://github.com/kabume/Peacock.jl}.
+
+\begin{acknowledgments}
+	This work is supported by National High Technology Research and Development Program of China (17-H863-04-ZT-001-035-01); National Key Research and Development Program of China (2016YFA0301103, 2018YFA0306201);  National Natural Science Foundation of China (12174073);  G.H. acknowledges the Nanyang Assistant Professorship Start-up Grant and Ministry of Education (Singapore) under AcRF TIER1 (RG61/23).
+\end{acknowledgments}
+
+\section*{Competing interests}
+The authors declare no competing interests.
+
+\appendix
+
+% 附录A
+\section{Robustness of Singularity}
+\begin{figure}[htbp]
+	\centering
+		\includegraphics[width=0.45\textwidth]{fig_app1.pdf}
+	\caption{
+ Robustness of the scattering singularity to disorder. (a) Finite two-dimensional photonic crystal with five unit cells and periodic boundary conditions at the top and bottom boundaries. The rod radius is $r=r_0 \gamma W$, where $\gamma \in [-1,1]$, $W$ is the disorder strength and $r_0=0.12a$. (b) Reflectivity of a single unit cell (red dashed line) and five unit cells (black solid line) for $W=0$; the red triangle marks the unit-cell resonance. (c) Reflectivity of five disordered unit cells for $W=0.05$. (d) Reflectivity of five disordered unit cells for $W=0.1$.}
+ \label{fig_app}
+\end{figure}
+
+
+%In addressing the robustness of the singularity, it is important to note that the two-dimensional scattering calculations presented in our manuscript are based on the plane wave expansion method, which is inherently suited for periodic boundary conditions and thus not applicable to disordered systems. To investigate the robustness of the singularity in the presence of disorder, we employed a numerical approach using a finite photonic crystal structure composed of five unit-cells. 
+
+In discussing the robustness of the singularity, it is crucial to acknowledge that the 2D scattering computations delineated in our work rely on the plane wave expansion method. This method is intrinsically appropriate for periodic boundary conditions and, therefore, is not applicable to disordered systems. To probe the robustness of the singularity amidst disorder, we adopted a numerical strategy utilizing a finite photonic crystal structure comprised of five unit-cells.
+
+%According to the \cite{kalozoumis2018finite}, for a finite PhC with \(N\) unit-cells, the transmittance of the finite PhC is:
+Drawing upon the findings of \cite{kalozoumis2018finite}, for a finite PhC comprising $N$ unit-cells, the transmittance of the finite PhC is given by:
+\begin{equation}
+T^{-1}=1+\frac{\sin ^2 N \phi}{\sin ^2 \phi}\left(\frac{1}{\left|t_1\right|^2}-1\right).
+\label{eqA1}
+\end{equation}
+From Equ. \ref{eqA1}, it is evident that within each band, there are $N-1$ peaks, which originate from Bragg reflections at frequencies that satisfy $N\phi = m\pi$, where $m=1,2,...,N-1$. Additionally, another resonance peak of the finite periodic system appears at frequencies where the unit-cell transmittance is $|t_1|^2=1$. In essence, if a resonant frequency of a single unit-cell (i.e., a singularity) exists within the band, the system will exhibit $N$ resonance peaks. Conversely, in the absence of such a singularity, there will be $N-1$ resonance peaks.
+
+For instance, consider the unit-cell depicted in Fig. \ref{fig3}(a), and a finite PhC with 5 cells ($N=5$) as shown in Fig. \ref{fig_app}(a). Initially, for the perfect PhC devoid of disorder, we observe that the non-trivial first band has 5 resonance peaks, and the trivial second band has 4 resonance peaks in Fig. \ref{fig_app}(b). Furthermore, upon plotting the reflectivity of a single unit-cell, we find that the additional resonance peak in the first band coincides with the resonance of a single unit-cell.
+
+%From Equ.\ref{eqA1} it appears that, within each band, there exist $N-1$ peaks, stemming from Bragg reflections at frequencies satisfying $N\phi = m\pi$ with $m=1,2,...,N-1$. In addition, additional resonance peak of the finite periodic system appear at frequencies where the unit-cell transmittance is $|t_1|^2=1$.
+%In other words, if there exists a resonant frequency of a single unit-cell (i.e., a singularity) within the band, the system will exhibit $N$ resonance peaks. Conversely, in the absence of such a singularity, there will be $N-1$ resonance peaks. Hence, we take the unit-cell in Fig. \ref{fig4}(a) for example, and a finite PhC with 5 cells is considered ($N=5$). Firstly, for the perfect PhC without disorder, we can find the non-trivial first band has 5 resonance peaks, and the trivial second band has 4 resonance peaks. Moreover, we plot the reflectivity of single unit-cell, and we can find the extra resonance peak in the first band meets to the resonance of single unit-cell.
+%In our numerical simulations, we observed that the singularity manifests as an additional resonance peak in the topologically non-trivial band.
+
+%Furthermore, we introduce a weak random disorder to the dielectric rods' radius $r_d=W D r$, where $W$ is the disorder strength, $D$ is a random number belong to $[-1,1]$. In Fig. \ref{fig_app}(c-d), we set $W=0.05$ and $W=0.1$, respectively, and we can find there are distinct five peaks in the first band, and four peaks in the second band for both two cases of random disorder. We note that the disorder strength $W=0.1$ is within the fabrication tolerances \cite{ma2016processing}.  This demonstrates that the topologically non-trivial nature of the band ensures the persistence of the singularity despite the introduction of weak disorder. Thus, the robustness of the singularity is a significant indicator of the topological integrity of the system.
+
+Additionally, we introduce a weak random disorder to the radius of the dielectric rods, denoted as $r=r_0 \gamma W$, where $W$ represents the disorder strength and $\gamma$ is a random number within the range $[-1,1]$. In Figs. \ref{fig_app}(c-d), we assign values of $W=0.05$ and $W=0.1$, respectively. It is observed that there are five distinct peaks in the first non-trivial band and four peaks in the second trivial band for both cases of random disorder. It is noteworthy that the disorder strength $W=0.1$ falls within the fabrication tolerances \cite{ma2016processing}. This observation underscores that the topologically non-trivial nature of the band ensures the persistence of the singularity, even in the presence of weak disorder. Consequently, the robustness of the singularity serves as a significant indicator of the topological integrity of the system.
+
+%Furthermore, even when introducing a weak random disorder to the dielectric rods' radius $r_d=Wr$ (with variations of $\pm 10\%$, which is within the fabrication tolerances as cited in Ma et al., 2016), the singularity remains robustly present. This demonstrates that the topologically non-trivial nature of the band ensures the persistence of the singularity despite the introduction of weak disorder. Thus, the robustness of the singularity is a significant indicator of the topological integrity of the system.
+
+%\nocite{*}
+
+\bibliography{apssamp}% Produces the bibliography via BibTeX.
+
+\end{document}
+%
+% ****** End of file apssamp.tex ******

@@ -1,0 +1,1192 @@
+{
+  "document_id": "11_2505.04154",
+  "kind": "empirical_paper",
+  "priority_class": "empirical_examples",
+  "source_files": {
+    "paper_dir": "data/targets/nature_family_optics/raw_sources/11_2505.04154",
+    "source_dir": "data/targets/nature_family_optics/raw_sources/11_2505.04154/source",
+    "main_tex": "data/targets/nature_family_optics/raw_sources/11_2505.04154/source/main.tex",
+    "resolved_includes": [],
+    "skipped_supplementary_includes": []
+  },
+  "paper_metadata": {
+    "rank": 11,
+    "title": "Orders-of-magnitude improvement in precision spectroscopy of an inner-shell orbital clock transition in neutral ytterbium",
+    "doi": "https://doi.org/10.1038/s41566-026-01857-8",
+    "journal": {
+      "name": "Nature Photonics",
+      "openalex_source_id": "https://openalex.org/S120392215",
+      "publication_date": "2026-03-20"
+    },
+    "openalex": {
+      "id": "https://openalex.org/W4416012429"
+    },
+    "topic_filter": {
+      "label": "journal-scope",
+      "reason": "journal-scope: Nature Photonics"
+    },
+    "arxiv": {
+      "id": "2505.04154",
+      "versioned_id": "2505.04154v2",
+      "title": "Orders-of-magnitude improvement in precision spectroscopy of an inner-shell orbital clock transition in neutral ytterbium",
+      "published": "2025-05-07T06:10:57Z",
+      "updated": "2026-03-21T03:22:47Z",
+      "doi": "10.1038/s41566-026-01857-8",
+      "categories": [
+        "physics.atom-ph",
+        "hep-ex",
+        "hep-ph",
+        "nucl-ex"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2505.04154",
+      "source_url": "https://arxiv.org/e-print/2505.04154",
+      "source_mime_type": "application/gzip",
+      "source_verified": true
+    },
+    "matching": {
+      "title_match_score": 1.0
+    }
+  },
+  "download_metadata": {
+    "downloaded_at_utc": "2026-05-01T08:32:06+00:00",
+    "archive_path": "data/targets/nature_family_optics/raw_sources/11_2505.04154/source_archive.tar.gz",
+    "archive_kind": "tar.gz",
+    "observed_content_type": "application/gzip",
+    "sha256": "18930f9928b4a74e3cc7cbf09c57a9429a34e876d658b62f302b2e955f7c339a",
+    "extracted_dir": "data/targets/nature_family_optics/raw_sources/11_2505.04154/source",
+    "extracted_file_count": 20,
+    "reused_existing": true
+  },
+  "main_file_detection": {
+    "selected_main_tex": "data/targets/nature_family_optics/raw_sources/11_2505.04154/source/main.tex",
+    "selected_score": 241.0,
+    "selected_score_breakdown": {
+      "title_present": 80.0,
+      "abstract_present": 50.0,
+      "section_count": 36.0,
+      "uses_input_bonus": 0.0,
+      "main_name_bonus": 15.0,
+      "supplement_penalty": 0.0,
+      "title_similarity": 60.0
+    },
+    "candidates": [
+      {
+        "path": "data/targets/nature_family_optics/raw_sources/11_2505.04154/source/main.tex",
+        "title": "Orders-of-magnitude improvement in precision spectroscopy\\\\of an inner-shell orbital clock transition in neutral ytterbium",
+        "has_abstract": true,
+        "uses_input": false,
+        "section_count": 37,
+        "score": 241.0
+      },
+      {
+        "path": "data/targets/nature_family_optics/raw_sources/11_2505.04154/source/supplement.tex",
+        "title": "Orders-of-magnitude improved precision spectroscopy\\\\of an inner-shell orbital clock transition in neutral ytterbium\\\\ - Supplementary Information",
+        "has_abstract": false,
+        "uses_input": false,
+        "section_count": 14,
+        "score": 122.66669999999999
+      }
+    ]
+  },
+  "latex_metadata": {
+    "documentclass": {
+      "class_name": "revtex4-2",
+      "options": [
+        "aps",
+        "reprint",
+        "showpacs",
+        "floatfix",
+        "amsmath",
+        "amssymb",
+        "superscriptaddress",
+        "longbibliography",
+        "footinbib"
+      ],
+      "raw_options": "aps,reprint,showpacs,floatfix,amsmath,amssymb,superscriptaddress,longbibliography,footinbib"
+    },
+    "packages": [
+      {
+        "packages": [
+          "graphicx"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "dcolumn"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "bm"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "hyperref"
+        ],
+        "options": [
+          "colorlinks=true",
+          "urlcolor=blue",
+          "citecolor=blue",
+          "linkcolor=blue"
+        ]
+      },
+      {
+        "packages": [
+          "braket"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "comment"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "mathtools"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "multirow"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "lineno"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "siunitx"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "orcidlink"
+        ],
+        "options": []
+      }
+    ],
+    "comment_directives": [
+      "documentclass %%%%%%%%%%",
+      "usepackage %%%%%%%%%%",
+      "newcommand %%%%%%%%%%",
+      "newcommand sunaga %%%%%%%%%%",
+      "begin document %%%%%%%%%%",
+      "Abstract %%%%%%%%%%",
+      "Introduction %%%%%%%%%%",
+      "Optical clocks and their application to new physics search experiments",
+      "431 nm clock transition in Yb (theory)",
+      "431 nm clock transition in Yb (experiment)",
+      "This work",
+      "Precision spectroscopy %%%%%%%%%%",
+      "%%%%%%%%%% Rabi oscillation %%%%%%%%%%",
+      "%%%%%%%%%% Lifetime %%%%%%%%%%",
+      "%%%%%%%%%% Feshbach resonance %%%%%%%%%%",
+      "Isotope shift measurement %%%%%%%%%%",
+      "Summary",
+      "%%%%%%%%%% King plot analysis %%%%%%%%%%",
+      "formulation of IS",
+      "Basic concept of King plot",
+      "Statistical test",
+      "NP bound: favoured region",
+      "NP bound: KP analysis with QFS-subtracted IS",
+      "NP bound: projection with 4D generalized KP",
+      "%%%%%%%%%%%% Discussion %%%%%%%%%%%%",
+      "Acknowledgements %%%%%%%%%%%%",
+      "bibtex %%%%%%%%%%",
+      "\\bibliography{paperpile,ishiyama_manual,sunaga_0314}",
+      "Methods %%%%%%%%%%%%",
+      "Experimental setups %%%%%",
+      "Optical lattice",
+      "431 (frequency stabilization)",
+      "Coherent control of optical clock transition %%%%%",
+      "Intrinsic lifetime of the e state %%%%%",
+      "Interorbital Feshbach resonance %%%%%",
+      "IS measurements %%%%%",
+      "Atomic calculations for electronic factors %%%%%",
+      "King plot analysis %%%%%",
+      "Dual King plot analysis %%%%%",
+      "Extended Data Figure %%%%%%%%%%",
+      "end document %%%%%%%%%%"
+    ],
+    "keywords_latex": null,
+    "keywords_text": "",
+    "uses_input_or_include": false
+  },
+  "content": {
+    "title_latex": "Orders-of-magnitude improvement in precision spectroscopy\\\\of an inner-shell orbital clock transition in neutral ytterbium",
+    "title_text": "Orders-of-magnitude improvement in precision spectroscopy of an inner-shell orbital clock transition in neutral ytterbium",
+    "abstract_latex": "An inner-shell orbital clock transition $\\clock$ in neutral ytterbium atoms has attracted much attention as a new optical frequency standard as well as a highly sensitive probe for several new physics phenomena, such as ultralight dark matter, violation of local Lorentz invariance, and a new Yukawa potential between electrons and neutrons.\nHere we demonstrate almost two-orders-of-magnitude improvement in precision spectroscopy over the previous reports on this transition, achieved by trapping atoms in a three-dimensional magic-wavelength optical lattice.\nIn particular, we successfully observe the coherent Rabi oscillation, the relaxation dynamics of the excited state and the interorbital Feshbach resonance.\nTo highlight the high precision of our spectroscopy, we carry out precise isotope shift measurements between five stable bosonic isotopes well below 10-Hz uncertainties, successfully setting bounds for a hypothetical boson mediating a force between electrons and neutrons.\nThese results open up the way for various new physics search experiments and a wide range of applications to quantum science with this clock transition.",
+    "abstract_text": "An inner-shell orbital clock transition in neutral ytterbium atoms has attracted much attention as a new optical frequency standard as well as a highly sensitive probe for several new physics phenomena, such as ultralight dark matter, violation of local Lorentz invariance, and a new Yukawa potential between electrons and neutrons. Here we demonstrate almost two-orders-of-magnitude improvement in precision spectroscopy over the previous reports on this transition, achieved by trapping atoms in a three-dimensional magic-wavelength optical lattice. In particular, we successfully observe the coherent Rabi oscillation, the relaxation dynamics of the excited state and the interorbital Feshbach resonance. To highlight the high precision of our spectroscopy, we carry out precise isotope shift measurements between five stable bosonic isotopes well below 10-Hz uncertainties, successfully setting bounds for a hypothetical boson mediating a force between electrons and neutrons. These results open up the way for various new physics search experiments and a wide range of applications to quantum science with this clock transition.",
+    "abstract_source": "abstract_environment",
+    "front_matter": {
+      "pre_section_latex": "Accuracy of optical clocks has been improved dramatically and is now reaching the $10^{-19}$ level~\\cite{Aeppli2024-vr}, enabling the redefinition of the second~\\cite{Dimarcq2024-uh} and various applications such as geodesy~\\cite{Takano2016-vw, Lisdat2016-pi} and new physics searches~\\cite{Safronova2018-xl}.\nFurthermore, optical clock transitions are applied to quantum computation as optical clock qubits with non-destructive capability~\\cite{Lis2023-go} and as intermediate states for Rydberg-state excitation in high-fidelity two-qubit gates~\\cite{Madjarov2020-pu}, as well as the quantum simulation for a two-orbital physics such as a Kondo problem and as a high-resolution probe of quantum many-body systems~\\cite{Schafer2020-bs}.\n\n\nIn 2018, a magnetic-quadrupole (M2) clock transition $\\clock$ in neutral ytterbium (Yb) atoms at 431 nm (Fig.~\\ref{fig: setup}a) was proposed in Refs.~\\cite{Dzuba2018-kc, Safronova2018-ry}, which predicted the radiative lifetime of the excited state of 200 and 60~s, much longer than those of other metastable states.\nAdditionally, this clock transition exhibits high sensitivities to various new physics phenomena beyond the Standard Model (SM).\nSpecifically, it is sensitive to Lorentz violation in the electron-photon sector due to the large anisotropy of its electronic wave function~\\cite{Shaniv2018-gc}, and to variations in the fine-structure constant (potentially induced by ultralight dark matter)~\\cite{Dzuba2018-kc, Safronova2018-ry, Tang2023-ju}.\nFurthermore, precise isotope shift (IS) measurement of this transition, combined with other clock transitions in Yb atoms~\\cite{Ono2022-oy, Figueroa2022-cm} and Yb$^+$ ions~\\cite{Counts2020-ca, Hur2022-ua, Door2025-jv}, allows us to study a nonlinearity of the King plot in the search for a hypothetical particle mediating a force between electrons and neutrons~\\cite{Berengut2018-su, Mikami2017-oh, Tanaka2020-pb, Berengut2020-mx, Berengut2025-yy}.\n\n\nThe first experimental observation of this transition was reported in Ref.~\\cite{Ishiyama2023-tv}, in which the magic wavelengths~\\cite{Katori2003-hb} were determined to be around 797 nm and 834 nm towards precision spectroscopy.\nAlthough this was followed by other studies on the $\\clock$ ~\\cite{Kawasaki2023-bx, Kawasaki2024-co, Wang2025-oi} and $^3P_0 \\leftrightarrow \\e$ transitions~\\cite{Qiao2024-jf}, the narrowest linewidth of atomic spectra so far is the kilohertz-level~\\cite{Wang2025-oi, Qiao2024-jf}, much broader than those used in modern optical clocks~\\cite{Takano2016-vw}.\n\n\\begin{figure*}[!t]\n\\centering\n\\includegraphics[width = 0.9\\linewidth]{Fig/Fig1.pdf}\n\\caption{\\label{fig: setup}Experimental setup and precision spectroscopy. \\textbf{a}, Energy diagram of neutral Yb atoms relevant to our experiments. \\textbf{b}, Laser configuration for precision spectroscopy and IS measurements. Different directions of the magnetic field and polarizations of three optical lattice lasers are adopted for other measurements (Methods). \\textbf{c}, Schematic diagram of our excitation laser system. Dashed arrows depict the locks of the stability transfer. The fibre-noise-cancellation (FNC) system~\\cite{Ma1994-bh} is installed for all the optical fibres longer than three meters. All the radio-frequency sources used for the frequency stabilization are referenced to the global positioning system (GPS)-disciplined reference oscillator shown in the grey shaded region. Note that IFDL-1 is mainly used throughout this work, whereas IFDL-2 is used in IS measurements. TA, tapered amplifier. \\textbf{d}, A typical spectrum of the $\\ket{g} = \\, ^1S_0 \\leftrightarrow \\ket{e} = \\, 4f^{13}5d6s^2 \\: (J=2, m_J = 0)$ transition in $^{174}$Yb. The blue solid line is a fitting curve by a Lorentzian function. The full-width at half-maximum and the maximum excitation fraction are 77(11) Hz and 0.34(3), respectively, where the values in parentheses are the $1\\sigma$ fitting uncertainties. Note that $1\\sigma$ uncertainties of excitation fractions from the absorption imaging are smaller than the symbol size.}\n\\end{figure*}\n\n\nIn this work, we demonstrate orders-of-magnitude improvement in precision spectroscopy of the magnetic insensitive $\\ket{g} = \\, ^1S_0 \\: \\leftrightarrow \\: \\ket{e} = 4f^{13}5d6s^2 \\: (J=2, m_J=0)$ transition, where $m_J$ is the magnetic quantum number of the total angular momentum $J$.\nWe successfully observe an atomic spectrum with a linewidth of several tens of hertz, an improvement of about two orders of magnitude over the previous studies~\\cite{Ishiyama2023-tv, Kawasaki2023-bx, Kawasaki2024-co, Wang2025-oi, Qiao2024-jf}.\nIn addition, we reveal important basic properties of this transition: the transition moment by observing the coherent Rabi oscillation, the intrinsic lifetime of the excited state and the interorbital Feshbach resonance.\nTo highlight the high precision of our spectroscopy, we measure ISs between five stable bosonic isotopes with total uncertainties well below 10~Hz.\nCombining these data with ISs of other transitions~\\cite{Counts2020-ca, Hur2022-ua, Door2025-jv, Ono2022-oy, Figueroa2022-cm}, we find a huge nonlinearity of $85 \\sigma$ for a three-dimensional (3D) generalized King plot~\\cite{Mikami2017-oh}, enabling constraints to the coupling constants of the new particle under reasonable assumptions, as well as implications for the Yb nucleus by the dual King plot approach~\\cite{Yamamoto2023-zq}.\nOur work opens up various new physics search experiments and wide applications to quantum science with the new clock transition.",
+      "pre_section_text": "Accuracy of optical clocks has been improved dramatically and is now reaching the 10^ -19 level [CITATION:Aeppli2024-vr], enabling the redefinition of the second [CITATION:Dimarcq2024-uh] and various applications such as geodesy [CITATION:Takano2016-vw, Lisdat2016-pi] and new physics searches [CITATION:Safronova2018-xl]. Furthermore, optical clock transitions are applied to quantum computation as optical clock qubits with non-destructive capability [CITATION:Lis2023-go] and as intermediate states for Rydberg-state excitation in high-fidelity two-qubit gates [CITATION:Madjarov2020-pu], as well as the quantum simulation for a two-orbital physics such as a Kondo problem and as a high-resolution probe of quantum many-body systems [CITATION:Schafer2020-bs]. In 2018, a magnetic-quadrupole (M2) clock transition in neutral ytterbium (Yb) atoms at 431 nm (Fig. [REF:fig: setup]a) was proposed in Refs. [CITATION:Dzuba2018-kc, Safronova2018-ry], which predicted the radiative lifetime of the excited state of 200 and 60 s, much longer than those of other metastable states. Additionally, this clock transition exhibits high sensitivities to various new physics phenomena beyond the Standard Model (SM). Specifically, it is sensitive to Lorentz violation in the electron-photon sector due to the large anisotropy of its electronic wave function [CITATION:Shaniv2018-gc], and to variations in the fine-structure constant (potentially induced by ultralight dark matter) [CITATION:Dzuba2018-kc, Safronova2018-ry, Tang2023-ju]. Furthermore, precise isotope shift (IS) measurement of this transition, combined with other clock transitions in Yb atoms [CITATION:Ono2022-oy, Figueroa2022-cm] and Yb ^+ ions [CITATION:Counts2020-ca, Hur2022-ua, Door2025-jv], allows us to study a nonlinearity of the King plot in the search for a hypothetical particle mediating a force between electrons and neutrons [CITATION:Berengut2018-su, Mikami2017-oh, Tanaka2020-pb, Berengut2020-mx, Berengut2025-yy]. The first experimental observation of this transition was reported in Ref. [CITATION:Ishiyama2023-tv], in which the magic wavelengths [CITATION:Katori2003-hb] were determined to be around 797 nm and 834 nm towards precision spectroscopy. Although this was followed by other studies on the [CITATION:Kawasaki2023-bx, Kawasaki2024-co, Wang2025-oi] and ^3P_0 transitions [CITATION:Qiao2024-jf], the narrowest linewidth of atomic spectra so far is the kilohertz-level [CITATION:Wang2025-oi, Qiao2024-jf], much broader than those used in modern optical clocks [CITATION:Takano2016-vw]. [!t] Fig/Fig1.pdf fig: setupExperimental setup and precision spectroscopy. a, Energy diagram of neutral Yb atoms relevant to our experiments. b, Laser configuration for precision spectroscopy and IS measurements. Different directions of the magnetic field and polarizations of three optical lattice lasers are adopted for other measurements (Methods). c, Schematic diagram of our excitation laser system. Dashed arrows depict the locks of the stability transfer. The fibre-noise-cancellation (FNC) system [CITATION:Ma1994-bh] is installed for all the optical fibres longer than three meters. All the radio-frequency sources used for the frequency stabilization are referenced to the global positioning system (GPS)-disciplined reference oscillator shown in the grey shaded region. Note that IFDL-1 is mainly used throughout this work, whereas IFDL-2 is used in IS measurements. TA, tapered amplifier. d, A typical spectrum of the g = \\, ^1S_0 e = \\, 4f^ 13 5d6s^2 \\: (J=2, m_J = 0) transition in ^ 174 Yb. The blue solid line is a fitting curve by a Lorentzian function. The full-width at half-maximum and the maximum excitation fraction are 77(11) Hz and 0.34(3), respectively, where the values in parentheses are the 1 fitting uncertainties. Note that 1 uncertainties of excitation fractions from the absorption imaging are smaller than the symbol size. In this work, we demonstrate orders-of-magnitude improvement in precision spectroscopy of the magnetic insensitive g = \\, ^1S_0 \\: \\: e = 4f^ 13 5d6s^2 \\: (J=2, m_J=0) transition, where m_J is the magnetic quantum number of the total angular momentum J . We successfully observe an atomic spectrum with a linewidth of several tens of hertz, an improvement of about two orders of magnitude over the previous studies [CITATION:Ishiyama2023-tv, Kawasaki2023-bx, Kawasaki2024-co, Wang2025-oi, Qiao2024-jf]. In addition, we reveal important basic properties of this transition: the transition moment by observing the coherent Rabi oscillation, the intrinsic lifetime of the excited state and the interorbital Feshbach resonance. To highlight the high precision of our spectroscopy, we measure ISs between five stable bosonic isotopes with total uncertainties well below 10 Hz. Combining these data with ISs of other transitions [CITATION:Counts2020-ca, Hur2022-ua, Door2025-jv, Ono2022-oy, Figueroa2022-cm], we find a huge nonlinearity of 85 for a three-dimensional (3D) generalized King plot [CITATION:Mikami2017-oh], enabling constraints to the coupling constants of the new particle under reasonable assumptions, as well as implications for the Yb nucleus by the dual King plot approach [CITATION:Yamamoto2023-zq]. Our work opens up various new physics search experiments and wide applications to quantum science with the new clock transition.",
+      "pre_section_word_count": 725,
+      "lead_paragraph_latex": "Accuracy of optical clocks has been improved dramatically and is now reaching the $10^{-19}$ level~\\cite{Aeppli2024-vr}, enabling the redefinition of the second~\\cite{Dimarcq2024-uh} and various applications such as geodesy~\\cite{Takano2016-vw, Lisdat2016-pi} and new physics searches~\\cite{Safronova2018-xl}.\nFurthermore, optical clock transitions are applied to quantum computation as optical clock qubits with non-destructive capability~\\cite{Lis2023-go} and as intermediate states for Rydberg-state excitation in high-fidelity two-qubit gates~\\cite{Madjarov2020-pu}, as well as the quantum simulation for a two-orbital physics such as a Kondo problem and as a high-resolution probe of quantum many-body systems~\\cite{Schafer2020-bs}.",
+      "lead_paragraph_text": "Accuracy of optical clocks has been improved dramatically and is now reaching the 10^ -19 level [CITATION:Aeppli2024-vr], enabling the redefinition of the second [CITATION:Dimarcq2024-uh] and various applications such as geodesy [CITATION:Takano2016-vw, Lisdat2016-pi] and new physics searches [CITATION:Safronova2018-xl]. Furthermore, optical clock transitions are applied to quantum computation as optical clock qubits with non-destructive capability [CITATION:Lis2023-go] and as intermediate states for Rydberg-state excitation in high-fidelity two-qubit gates [CITATION:Madjarov2020-pu], as well as the quantum simulation for a two-orbital physics such as a Kondo problem and as a high-resolution probe of quantum many-body systems [CITATION:Schafer2020-bs].",
+      "lead_paragraph_word_count": 91,
+      "lead_paragraph_is_bold": false
+    },
+    "sections": [
+      {
+        "level": "implicit_section",
+        "starred": false,
+        "heading_latex": "Unheaded main text",
+        "heading_text": "Unheaded main text",
+        "label": null,
+        "content_latex": "Accuracy of optical clocks has been improved dramatically and is now reaching the $10^{-19}$ level~\\cite{Aeppli2024-vr}, enabling the redefinition of the second~\\cite{Dimarcq2024-uh} and various applications such as geodesy~\\cite{Takano2016-vw, Lisdat2016-pi} and new physics searches~\\cite{Safronova2018-xl}.\nFurthermore, optical clock transitions are applied to quantum computation as optical clock qubits with non-destructive capability~\\cite{Lis2023-go} and as intermediate states for Rydberg-state excitation in high-fidelity two-qubit gates~\\cite{Madjarov2020-pu}, as well as the quantum simulation for a two-orbital physics such as a Kondo problem and as a high-resolution probe of quantum many-body systems~\\cite{Schafer2020-bs}.\n\n\nIn 2018, a magnetic-quadrupole (M2) clock transition $\\clock$ in neutral ytterbium (Yb) atoms at 431 nm (Fig.~\\ref{fig: setup}a) was proposed in Refs.~\\cite{Dzuba2018-kc, Safronova2018-ry}, which predicted the radiative lifetime of the excited state of 200 and 60~s, much longer than those of other metastable states.\nAdditionally, this clock transition exhibits high sensitivities to various new physics phenomena beyond the Standard Model (SM).\nSpecifically, it is sensitive to Lorentz violation in the electron-photon sector due to the large anisotropy of its electronic wave function~\\cite{Shaniv2018-gc}, and to variations in the fine-structure constant (potentially induced by ultralight dark matter)~\\cite{Dzuba2018-kc, Safronova2018-ry, Tang2023-ju}.\nFurthermore, precise isotope shift (IS) measurement of this transition, combined with other clock transitions in Yb atoms~\\cite{Ono2022-oy, Figueroa2022-cm} and Yb$^+$ ions~\\cite{Counts2020-ca, Hur2022-ua, Door2025-jv}, allows us to study a nonlinearity of the King plot in the search for a hypothetical particle mediating a force between electrons and neutrons~\\cite{Berengut2018-su, Mikami2017-oh, Tanaka2020-pb, Berengut2020-mx, Berengut2025-yy}.\n\n\nThe first experimental observation of this transition was reported in Ref.~\\cite{Ishiyama2023-tv}, in which the magic wavelengths~\\cite{Katori2003-hb} were determined to be around 797 nm and 834 nm towards precision spectroscopy.\nAlthough this was followed by other studies on the $\\clock$ ~\\cite{Kawasaki2023-bx, Kawasaki2024-co, Wang2025-oi} and $^3P_0 \\leftrightarrow \\e$ transitions~\\cite{Qiao2024-jf}, the narrowest linewidth of atomic spectra so far is the kilohertz-level~\\cite{Wang2025-oi, Qiao2024-jf}, much broader than those used in modern optical clocks~\\cite{Takano2016-vw}.\n\n\\begin{figure*}[!t]\n\\centering\n\\includegraphics[width = 0.9\\linewidth]{Fig/Fig1.pdf}\n\\caption{\\label{fig: setup}Experimental setup and precision spectroscopy. \\textbf{a}, Energy diagram of neutral Yb atoms relevant to our experiments. \\textbf{b}, Laser configuration for precision spectroscopy and IS measurements. Different directions of the magnetic field and polarizations of three optical lattice lasers are adopted for other measurements (Methods). \\textbf{c}, Schematic diagram of our excitation laser system. Dashed arrows depict the locks of the stability transfer. The fibre-noise-cancellation (FNC) system~\\cite{Ma1994-bh} is installed for all the optical fibres longer than three meters. All the radio-frequency sources used for the frequency stabilization are referenced to the global positioning system (GPS)-disciplined reference oscillator shown in the grey shaded region. Note that IFDL-1 is mainly used throughout this work, whereas IFDL-2 is used in IS measurements. TA, tapered amplifier. \\textbf{d}, A typical spectrum of the $\\ket{g} = \\, ^1S_0 \\leftrightarrow \\ket{e} = \\, 4f^{13}5d6s^2 \\: (J=2, m_J = 0)$ transition in $^{174}$Yb. The blue solid line is a fitting curve by a Lorentzian function. The full-width at half-maximum and the maximum excitation fraction are 77(11) Hz and 0.34(3), respectively, where the values in parentheses are the $1\\sigma$ fitting uncertainties. Note that $1\\sigma$ uncertainties of excitation fractions from the absorption imaging are smaller than the symbol size.}\n\\end{figure*}\n\n\nIn this work, we demonstrate orders-of-magnitude improvement in precision spectroscopy of the magnetic insensitive $\\ket{g} = \\, ^1S_0 \\: \\leftrightarrow \\: \\ket{e} = 4f^{13}5d6s^2 \\: (J=2, m_J=0)$ transition, where $m_J$ is the magnetic quantum number of the total angular momentum $J$.\nWe successfully observe an atomic spectrum with a linewidth of several tens of hertz, an improvement of about two orders of magnitude over the previous studies~\\cite{Ishiyama2023-tv, Kawasaki2023-bx, Kawasaki2024-co, Wang2025-oi, Qiao2024-jf}.\nIn addition, we reveal important basic properties of this transition: the transition moment by observing the coherent Rabi oscillation, the intrinsic lifetime of the excited state and the interorbital Feshbach resonance.\nTo highlight the high precision of our spectroscopy, we measure ISs between five stable bosonic isotopes with total uncertainties well below 10~Hz.\nCombining these data with ISs of other transitions~\\cite{Counts2020-ca, Hur2022-ua, Door2025-jv, Ono2022-oy, Figueroa2022-cm}, we find a huge nonlinearity of $85 \\sigma$ for a three-dimensional (3D) generalized King plot~\\cite{Mikami2017-oh}, enabling constraints to the coupling constants of the new particle under reasonable assumptions, as well as implications for the Yb nucleus by the dual King plot approach~\\cite{Yamamoto2023-zq}.\nOur work opens up various new physics search experiments and wide applications to quantum science with the new clock transition.",
+        "content_text": "Accuracy of optical clocks has been improved dramatically and is now reaching the 10^ -19 level [CITATION:Aeppli2024-vr], enabling the redefinition of the second [CITATION:Dimarcq2024-uh] and various applications such as geodesy [CITATION:Takano2016-vw, Lisdat2016-pi] and new physics searches [CITATION:Safronova2018-xl]. Furthermore, optical clock transitions are applied to quantum computation as optical clock qubits with non-destructive capability [CITATION:Lis2023-go] and as intermediate states for Rydberg-state excitation in high-fidelity two-qubit gates [CITATION:Madjarov2020-pu], as well as the quantum simulation for a two-orbital physics such as a Kondo problem and as a high-resolution probe of quantum many-body systems [CITATION:Schafer2020-bs]. In 2018, a magnetic-quadrupole (M2) clock transition in neutral ytterbium (Yb) atoms at 431 nm (Fig. [REF:fig: setup]a) was proposed in Refs. [CITATION:Dzuba2018-kc, Safronova2018-ry], which predicted the radiative lifetime of the excited state of 200 and 60 s, much longer than those of other metastable states. Additionally, this clock transition exhibits high sensitivities to various new physics phenomena beyond the Standard Model (SM). Specifically, it is sensitive to Lorentz violation in the electron-photon sector due to the large anisotropy of its electronic wave function [CITATION:Shaniv2018-gc], and to variations in the fine-structure constant (potentially induced by ultralight dark matter) [CITATION:Dzuba2018-kc, Safronova2018-ry, Tang2023-ju]. Furthermore, precise isotope shift (IS) measurement of this transition, combined with other clock transitions in Yb atoms [CITATION:Ono2022-oy, Figueroa2022-cm] and Yb ^+ ions [CITATION:Counts2020-ca, Hur2022-ua, Door2025-jv], allows us to study a nonlinearity of the King plot in the search for a hypothetical particle mediating a force between electrons and neutrons [CITATION:Berengut2018-su, Mikami2017-oh, Tanaka2020-pb, Berengut2020-mx, Berengut2025-yy]. The first experimental observation of this transition was reported in Ref. [CITATION:Ishiyama2023-tv], in which the magic wavelengths [CITATION:Katori2003-hb] were determined to be around 797 nm and 834 nm towards precision spectroscopy. Although this was followed by other studies on the [CITATION:Kawasaki2023-bx, Kawasaki2024-co, Wang2025-oi] and ^3P_0 transitions [CITATION:Qiao2024-jf], the narrowest linewidth of atomic spectra so far is the kilohertz-level [CITATION:Wang2025-oi, Qiao2024-jf], much broader than those used in modern optical clocks [CITATION:Takano2016-vw]. [!t] Fig/Fig1.pdf fig: setupExperimental setup and precision spectroscopy. a, Energy diagram of neutral Yb atoms relevant to our experiments. b, Laser configuration for precision spectroscopy and IS measurements. Different directions of the magnetic field and polarizations of three optical lattice lasers are adopted for other measurements (Methods). c, Schematic diagram of our excitation laser system. Dashed arrows depict the locks of the stability transfer. The fibre-noise-cancellation (FNC) system [CITATION:Ma1994-bh] is installed for all the optical fibres longer than three meters. All the radio-frequency sources used for the frequency stabilization are referenced to the global positioning system (GPS)-disciplined reference oscillator shown in the grey shaded region. Note that IFDL-1 is mainly used throughout this work, whereas IFDL-2 is used in IS measurements. TA, tapered amplifier. d, A typical spectrum of the g = \\, ^1S_0 e = \\, 4f^ 13 5d6s^2 \\: (J=2, m_J = 0) transition in ^ 174 Yb. The blue solid line is a fitting curve by a Lorentzian function. The full-width at half-maximum and the maximum excitation fraction are 77(11) Hz and 0.34(3), respectively, where the values in parentheses are the 1 fitting uncertainties. Note that 1 uncertainties of excitation fractions from the absorption imaging are smaller than the symbol size. In this work, we demonstrate orders-of-magnitude improvement in precision spectroscopy of the magnetic insensitive g = \\, ^1S_0 \\: \\: e = 4f^ 13 5d6s^2 \\: (J=2, m_J=0) transition, where m_J is the magnetic quantum number of the total angular momentum J . We successfully observe an atomic spectrum with a linewidth of several tens of hertz, an improvement of about two orders of magnitude over the previous studies [CITATION:Ishiyama2023-tv, Kawasaki2023-bx, Kawasaki2024-co, Wang2025-oi, Qiao2024-jf]. In addition, we reveal important basic properties of this transition: the transition moment by observing the coherent Rabi oscillation, the intrinsic lifetime of the excited state and the interorbital Feshbach resonance. To highlight the high precision of our spectroscopy, we measure ISs between five stable bosonic isotopes with total uncertainties well below 10 Hz. Combining these data with ISs of other transitions [CITATION:Counts2020-ca, Hur2022-ua, Door2025-jv, Ono2022-oy, Figueroa2022-cm], we find a huge nonlinearity of 85 for a three-dimensional (3D) generalized King plot [CITATION:Mikami2017-oh], enabling constraints to the coupling constants of the new particle under reasonable assumptions, as well as implications for the Yb nucleus by the dual King plot approach [CITATION:Yamamoto2023-zq]. Our work opens up various new physics search experiments and wide applications to quantum science with the new clock transition.",
+        "citation_keys": [
+          "Aeppli2024-vr",
+          "Dimarcq2024-uh",
+          "Takano2016-vw",
+          "Lisdat2016-pi",
+          "Safronova2018-xl",
+          "Lis2023-go",
+          "Madjarov2020-pu",
+          "Schafer2020-bs",
+          "Dzuba2018-kc",
+          "Safronova2018-ry",
+          "Shaniv2018-gc",
+          "Tang2023-ju",
+          "Ono2022-oy",
+          "Figueroa2022-cm",
+          "Counts2020-ca",
+          "Hur2022-ua",
+          "Door2025-jv",
+          "Berengut2018-su",
+          "Mikami2017-oh",
+          "Tanaka2020-pb",
+          "Berengut2020-mx",
+          "Berengut2025-yy",
+          "Ishiyama2023-tv",
+          "Katori2003-hb",
+          "Kawasaki2023-bx",
+          "Kawasaki2024-co",
+          "Wang2025-oi",
+          "Qiao2024-jf",
+          "Ma1994-bh",
+          "Yamamoto2023-zq"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [
+          "fig: setup"
+        ],
+        "table_refs": [],
+        "word_count_text": 725,
+        "section_origin": "implicit_pre_section",
+        "section_id": "01"
+      },
+      {
+        "level": "section",
+        "starred": true,
+        "heading_latex": "\\label{spectroscopy}Precision spectroscopy",
+        "heading_text": "spectroscopyPrecision spectroscopy",
+        "label": "fig: basic",
+        "content_latex": "\\begin{figure*}[ht]\n\\centering\n\\includegraphics[width = 0.9\\linewidth]{Fig/basic_property.pdf}\n\\caption{\\label{fig: basic} Basic properties of the new clock transition. \\textbf{a}, Rabi oscillation. The blue points and error bars represent the average and standard deviation of three measurements, respectively. The orange solid line is a fitting curve by a sinusoidal function with an exponential damping. The Rabi frequency and the $1/e$ decay time are $2 \\pi \\times 335.8(7)$ Hz and $11.3(6)$ ms, respectively. When adding an offset to the fitting function, shown as the green solid line, the $1/e$ decay time is $20.1(1.9)$ ms with the Rabi frequency of $335.9(5)$~Hz. \\textbf{b-d}, Lifetime measurement of the $\\ket{e}$ state. \\textbf{b}, Schematic of the loss mechanism of the $\\ket{e}$ state. \\textbf{c}, Relaxation dynamics of $\\ket{g}$ (blue) and $\\ket{e}$ (orange) atoms at the lattice depth of $45E_r$ per axis. The points and error bars represent the average and standard deviation of four measurements, respectively. The solid lines are the fitting curves by Eq.~(\\ref{eq:lifetime_rate}).  \\textbf{d}, Lattice depth dependence of the decay rate $\\Gamma_\\mathrm{tot}$. The data points and error bars represent the mean values and $1\\sigma $ statistical uncertainties, respectively, derived from the fit. The solid line is a linear fit. \\textbf{e-f}, Interorbital Feshbach resonance. \\textbf{e}, Occupancy-resolved spectroscopy of $^{174}$Yb at the magnetic field of $0.276$~mT. A blue point and error bar are the average and standard deviation of four scans, respectively. The blue solid line is a fitting curve by a combination of a Rabi excitation spectrum for $n=1$ and a Lorentzian spectrum for $n=2$. \\textbf{f}, Magnetic field dependence of $a_{ge}$. The blue solid line is a fitting curve by Eq.~(\\ref{eq: Feshbach}), yielding $B_0 = 0.442(4)$~mT, $\\Delta B = 0.068(4)$~mT and $a_{ge}^{\\mathrm{BG}} = 10.6(5)$~nm. Numbers in parentheses are the $1\\sigma$ total uncertainties, including fitting and systematic uncertainties, such as the lattice depth and magnetic field calibration.}\n\\end{figure*}\n\nFigure~\\ref{fig: setup}b shows the laser configuration for atom cooling, trapping and probing.\nUltracold Yb atoms with an atomic temperature of 300 nK are prepared in a 3D isotropic optical lattice at the depth of $30 E_r$ per axis.\nThe frequency of the optical lattice is set to $376.054$~THz, which is the magic condition for $^{174}$Yb when the laser polarization is perpendicular to the quantization axis (Supplementary Information, section \\RomanNumeralCaps{1}).\nHere $E_r = h \\times 1.8$~kHz is the recoil energy of $^{174}$Yb at 797.2 nm, and $h$ is the Planck constant.\nThen, we shine a photo-association laser red-detuned from the $^1S_0$ $\\leftrightarrow$ $^3P_1$ resonance to remove multiply occupied sites.\n\nSubsequently, a 431-nm excitation laser with a peak intensity of 1.8 W cm$^{-2}$ is irradiated for $200$~ms along the $y$ axis lattice.\nFigure~\\ref{fig: setup}c illustrates our excitation laser system.\nAn interference-filter-stabilized external-cavity diode laser (IFDL) at a fundamental wavelength of 862 nm is stabilized to an optical cavity made of ultralow-expansion (ULE) glass via an optical frequency comb using the stability transfer method~\\cite{Yamaguchi2012-zf}.\nAn acousto-optic modulator (AOM-1) is used to fine-tune 431-nm laser frequencies to perform the spectroscopy.\nA magnetic field of $14.6$~mT is applied along the $z$ axis to set the quantization axis and induce the magnetic-field-induced electric-dipole (E1) transition~\\cite{Taichenachev2006-cu, Ishiyama2023-tv}.\nThe number of $\\ket{g}$ atoms is measured by the absorption imaging with the $\\g \\leftrightarrow \\: ^1P_1$ transition, whereas that of $\\ket{e}$ atoms is determined in combination with repumping using the $\\e \\leftrightarrow 4f^{13}5d6s6p \\: (J=2)$ transition.\n\nFigure~\\ref{fig: setup}d shows a typical atomic spectrum of the $\\gtoe$ transition in $^{174}$Yb.\nThe full-width at half-maximum is typically about 80~Hz, two-orders-of-magnitude narrower than previous studies~\\cite{Ishiyama2023-tv, Kawasaki2023-bx, Kawasaki2024-co, Wang2025-oi, Qiao2024-jf}.\nThe linewidth may be limited by the instability of the ULE cavity and the inhomogeneity of the probe light shift, an a.c. Stark shift induced by the excitation laser itself.\nThe demonstration of precision spectroscopy allows us to investigate fundamental properties of this new clock transition.",
+        "content_text": "[ht] Fig/basic_property.pdf fig: basic Basic properties of the new clock transition. a, Rabi oscillation. The blue points and error bars represent the average and standard deviation of three measurements, respectively. The orange solid line is a fitting curve by a sinusoidal function with an exponential damping. The Rabi frequency and the 1/e decay time are 2 335.8(7) Hz and 11.3(6) ms, respectively. When adding an offset to the fitting function, shown as the green solid line, the 1/e decay time is 20.1(1.9) ms with the Rabi frequency of 335.9(5) Hz. b-d, Lifetime measurement of the e state. b, Schematic of the loss mechanism of the e state. c, Relaxation dynamics of g (blue) and e (orange) atoms at the lattice depth of 45E_r per axis. The points and error bars represent the average and standard deviation of four measurements, respectively. The solid lines are the fitting curves by Eq. ([REF:eq:lifetime_rate]). d, Lattice depth dependence of the decay rate _tot . The data points and error bars represent the mean values and 1 statistical uncertainties, respectively, derived from the fit. The solid line is a linear fit. e-f, Interorbital Feshbach resonance. e, Occupancy-resolved spectroscopy of ^ 174 Yb at the magnetic field of 0.276 mT. A blue point and error bar are the average and standard deviation of four scans, respectively. The blue solid line is a fitting curve by a combination of a Rabi excitation spectrum for n=1 and a Lorentzian spectrum for n=2 . f, Magnetic field dependence of a_ ge . The blue solid line is a fitting curve by Eq. ([REF:eq: Feshbach]), yielding B_0 = 0.442(4) mT, B = 0.068(4) mT and a_ ge ^ BG = 10.6(5) nm. Numbers in parentheses are the 1 total uncertainties, including fitting and systematic uncertainties, such as the lattice depth and magnetic field calibration. Figure [REF:fig: setup]b shows the laser configuration for atom cooling, trapping and probing. Ultracold Yb atoms with an atomic temperature of 300 nK are prepared in a 3D isotropic optical lattice at the depth of 30 E_r per axis. The frequency of the optical lattice is set to 376.054 THz, which is the magic condition for ^ 174 Yb when the laser polarization is perpendicular to the quantization axis (Supplementary Information, section 1). Here E_r = h 1.8 kHz is the recoil energy of ^ 174 Yb at 797.2 nm, and h is the Planck constant. Then, we shine a photo-association laser red-detuned from the ^1S_0 ^3P_1 resonance to remove multiply occupied sites. Subsequently, a 431-nm excitation laser with a peak intensity of 1.8 W cm ^ -2 is irradiated for 200 ms along the y axis lattice. Figure [REF:fig: setup]c illustrates our excitation laser system. An interference-filter-stabilized external-cavity diode laser (IFDL) at a fundamental wavelength of 862 nm is stabilized to an optical cavity made of ultralow-expansion (ULE) glass via an optical frequency comb using the stability transfer method [CITATION:Yamaguchi2012-zf]. An acousto-optic modulator (AOM-1) is used to fine-tune 431-nm laser frequencies to perform the spectroscopy. A magnetic field of 14.6 mT is applied along the z axis to set the quantization axis and induce the magnetic-field-induced electric-dipole (E1) transition [CITATION:Taichenachev2006-cu, Ishiyama2023-tv]. The number of g atoms is measured by the absorption imaging with the \\: ^1P_1 transition, whereas that of e atoms is determined in combination with repumping using the 4f^ 13 5d6s6p \\: (J=2) transition. Figure [REF:fig: setup]d shows a typical atomic spectrum of the transition in ^ 174 Yb. The full-width at half-maximum is typically about 80 Hz, two-orders-of-magnitude narrower than previous studies [CITATION:Ishiyama2023-tv, Kawasaki2023-bx, Kawasaki2024-co, Wang2025-oi, Qiao2024-jf]. The linewidth may be limited by the instability of the ULE cavity and the inhomogeneity of the probe light shift, an a.c. Stark shift induced by the excitation laser itself. The demonstration of precision spectroscopy allows us to investigate fundamental properties of this new clock transition.",
+        "citation_keys": [
+          "Yamaguchi2012-zf",
+          "Taichenachev2006-cu",
+          "Ishiyama2023-tv",
+          "Kawasaki2023-bx",
+          "Kawasaki2024-co",
+          "Wang2025-oi",
+          "Qiao2024-jf"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [
+          "fig: setup"
+        ],
+        "table_refs": [],
+        "word_count_text": 641,
+        "section_origin": "latex_command",
+        "section_id": "02"
+      },
+      {
+        "level": "section",
+        "starred": true,
+        "heading_latex": "\\label{Rabi}Coherent control of optical clock transition",
+        "heading_text": "RabiCoherent control of optical clock transition",
+        "label": null,
+        "content_latex": "First, we present the coherent excitation of the clock transition, essential for the application to quantum computation~\\cite{Lis2023-go, Madjarov2020-pu} and quantum simulation\\cite{Schafer2020-bs}.\nIt is also important to experimentally determine the transition rate to test the atomic theoretical calculation~\\cite{Dzuba2018-kc}.\n\nFigure~\\ref{fig: basic}a shows the observed Rabi oscillation of $^{174}$Yb with the M2 transition mechanism.\nThe observed decay time of $11.3(6)$ ms or $20.1(1.9)$ ms, which depends on a fitting function, is consistent with the typical linewidth of atomic spectra.\nThe M2 transition moment is determined as $\\bra{J_e} | Q^{\\mathrm{mg}}_{2} | \\ket{J_g} = 1.69(9) \\times 10^{-33} \\ \\mathrm{A} \\, \\mathrm{m}^3$, almost in agreement with the theoretical value of $1.3 \\times 10^{-33} \\ \\mathrm{A} \\, \\mathrm{m}^3$~\\cite{Dzuba2018-kc} (Methods).\nWe also determine the relative strength of the magnetic-field-induced E1 transition~\\cite{Lange2021-wz, Klusener2024-yh} as $2\\pi \\times 59.8(1.8)$~Hz by observing the coherent Rabi oscillation (Supplementary Information, section \\RomanNumeralCaps{2}).",
+        "content_text": "First, we present the coherent excitation of the clock transition, essential for the application to quantum computation [CITATION:Lis2023-go, Madjarov2020-pu] and quantum simulation[CITATION:Schafer2020-bs]. It is also important to experimentally determine the transition rate to test the atomic theoretical calculation [CITATION:Dzuba2018-kc]. Figure [REF:fig: basic]a shows the observed Rabi oscillation of ^ 174 Yb with the M2 transition mechanism. The observed decay time of 11.3(6) ms or 20.1(1.9) ms, which depends on a fitting function, is consistent with the typical linewidth of atomic spectra. The M2 transition moment is determined as J_e | Q^ mg _ 2 | J_g = 1.69(9) 10^ -33 \\ A \\, m^3 , almost in agreement with the theoretical value of 1.3 10^ -33 \\ A \\, m^3 [CITATION:Dzuba2018-kc] (Methods). We also determine the relative strength of the magnetic-field-induced E1 transition [CITATION:Lange2021-wz, Klusener2024-yh] as 2 59.8(1.8) Hz by observing the coherent Rabi oscillation (Supplementary Information, section 2).",
+        "citation_keys": [
+          "Lis2023-go",
+          "Madjarov2020-pu",
+          "Schafer2020-bs",
+          "Dzuba2018-kc",
+          "Lange2021-wz",
+          "Klusener2024-yh"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [
+          "fig: basic"
+        ],
+        "table_refs": [],
+        "word_count_text": 149,
+        "section_origin": "latex_command",
+        "section_id": "03"
+      },
+      {
+        "level": "section",
+        "starred": true,
+        "heading_latex": "\\label{lifetime}Intrinsic lifetime of the \\texorpdfstring{$\\e$}{e} state",
+        "heading_text": "lifetimeIntrinsic lifetime of the \\e e state",
+        "label": null,
+        "content_latex": "The lifetime of the excited state of a clock transition is crucial since it is directly related to the clock's quality factor.\nThe theoretical calculations estimated the lifetime of the $\\e$ state to be 200~s~\\cite{Dzuba2018-kc}, 60~s~\\cite{Safronova2018-ry} and 190~s~\\cite{Tang2023-ju}, with the dominant decay channel of the magnetic-dipole transition to the short-lived $^3P_1$ state.\nIn Ref.~\\cite{Ishiyama2023-tv}, the trap lifetime of the excited state was reported as $1.9(1)$~s, much shorter than these predictions, possibly due to photon scattering by a $797$-nm lattice laser near-resonant to the $4f^{13}5d6s^2 \\: (J=2) \\leftrightarrow 4f^{13}6s^26p_{3/2} \\: (J=3)$ transition at 792 nm.\nHere we present measurements and analysis to obtain more accurate information on the intrinsic lifetime of the excited state.\n\nThe time dependence of the atom number in the $\\ket{g}$ and $\\ket{e}$ states is formulated as (Fig.~\\ref{fig: basic}b)\n\\begin{equation}\n\\label{eq:lifetime_rate}\n\\begin{cases}\n    \\dot{N}_g = \\Gamma_{e \\rightarrow g} N_e -\\Gamma_g N_g \\\\\n    \\dot{N}_e = -\\Gamma_{\\mathrm{tot}} N_e - \\Gamma_{ee} N_e^2.\n\\end{cases}\n\\end{equation}\nHere $N_{g(e)}$ is the number of $\\ket{g(e)}$ atoms.\n$\\Gamma_\\mathrm{tot} \\equiv \\Gamma_{e \\rightarrow g} + \\Gamma_{e \\rightarrow m} + \\Gamma_e$ represents the total decay rate from $\\ket{e}$, where $\\Gamma_{e \\rightarrow g}$ is the decay rate to $\\ket{g}$ and $\\Gamma_{e \\rightarrow m}$ is that to other metastable states $\\ket{m}$ such as $^3P_0$ and $^3P_2$.\nThese decays could be caused by several mechanisms, such as the decay from an intermediate state $\\ket{i}$ to which $\\ket{e}$ atoms are excited by the photon scattering by lattice lasers and/or blackbody radiation (BBR)~\\cite{Yasuda2004-hy, Walhout1995-pl}, as well as the intrinsic decay channel of the $\\ket{e}$ state.\nAdditionally, several loss mechanisms from the optical lattice are considered; $\\Gamma_{g(e)}$ denotes the loss rate for $\\ket{g(e)}$ atoms presumably due to background-gas collisions and $\\Gamma_{ee}$ represents a two-body loss rate due to an inelastic collision between two $\\ket{e}$ atoms.\n\nFigure~\\ref{fig: basic}c shows the hold-time dependence of $N_g$ and $N_e$ in the 3D optical lattice at a depth of $45E_r$ per axis.\nBy fitting the data with Eq.~(\\ref{eq:lifetime_rate}), we obtain $\\Gamma_{e \\rightarrow g}=0.050(2)$~Hz, $\\Gamma_\\mathrm{tot}=0.169(10)$~Hz and $\\Gamma_{ee}=2.9(1.2)\\times10^{-6}$~Hz.\nFigure~\\ref{fig: basic}d depicts the lattice depth dependence of $\\Gamma_\\mathrm{tot}$, indicating that the photon scattering by the optical lattice strongly contributes to the decay.\nBy a linear fit, the decay rate of the $\\ket{e}$ state without the photon scattering effect is determined as $\\Gamma_\\mathrm{tot} = 0.02(4)$~Hz, corresponding to a lifetime of $\\tau = 1/\\Gamma_\\mathrm{tot} = 66$~s with a lower bound of $20$~s (Methods).\nThe obtained lifetime is somewhat shorter than the theoretical values~\\cite{Dzuba2018-kc, Tang2023-ju}, possibly due to the trap loss of the excited state denoted as $\\Gamma_e$, and/or BBR-induced quenching~\\cite{Walhout1995-pl, Yasuda2004-hy}, in which $\\ket{e}$ is excited to upper states $\\ket{i}$ by absorbing BBR photons and decays to others.\nOur calculation shows the BBR quenching rate of the $\\ket{e}$ state is about 0.060~Hz, suggesting that the measured decay rate is limited by the BBR quenching and the intrinsic lifetime should be even longer (Methods and Extended Data Fig.~\\ref{fig:lifetime_BBR}).",
+        "content_text": "The lifetime of the excited state of a clock transition is crucial since it is directly related to the clock's quality factor. The theoretical calculations estimated the lifetime of the state to be 200 s [CITATION:Dzuba2018-kc], 60 s [CITATION:Safronova2018-ry] and 190 s [CITATION:Tang2023-ju], with the dominant decay channel of the magnetic-dipole transition to the short-lived ^3P_1 state. In Ref. [CITATION:Ishiyama2023-tv], the trap lifetime of the excited state was reported as 1.9(1) s, much shorter than these predictions, possibly due to photon scattering by a 797 -nm lattice laser near-resonant to the 4f^ 13 5d6s^2 \\: (J=2) 4f^ 13 6s^26p_ 3/2 \\: (J=3) transition at 792 nm. Here we present measurements and analysis to obtain more accurate information on the intrinsic lifetime of the excited state. The time dependence of the atom number in the g and e states is formulated as (Fig. [REF:fig: basic]b) eq:lifetime_rate N_g = _ e g N_e - _g N_g N_e = - _ tot N_e - _ ee N_e^2. Here N_ g(e) is the number of g(e) atoms. _tot _ e g + _ e m + _e represents the total decay rate from e , where _ e g is the decay rate to g and _ e m is that to other metastable states m such as ^3P_0 and ^3P_2 . These decays could be caused by several mechanisms, such as the decay from an intermediate state i to which e atoms are excited by the photon scattering by lattice lasers and/or blackbody radiation (BBR) [CITATION:Yasuda2004-hy, Walhout1995-pl], as well as the intrinsic decay channel of the e state. Additionally, several loss mechanisms from the optical lattice are considered; _ g(e) denotes the loss rate for g(e) atoms presumably due to background-gas collisions and _ ee represents a two-body loss rate due to an inelastic collision between two e atoms. Figure [REF:fig: basic]c shows the hold-time dependence of N_g and N_e in the 3D optical lattice at a depth of 45E_r per axis. By fitting the data with Eq. ([REF:eq:lifetime_rate]), we obtain _ e g =0.050(2) Hz, _tot=0.169(10) Hz and _ ee =2.9(1.2) 10^ -6 Hz. Figure [REF:fig: basic]d depicts the lattice depth dependence of _tot , indicating that the photon scattering by the optical lattice strongly contributes to the decay. By a linear fit, the decay rate of the e state without the photon scattering effect is determined as _tot = 0.02(4) Hz, corresponding to a lifetime of = 1/ _tot = 66 s with a lower bound of 20 s (Methods). The obtained lifetime is somewhat shorter than the theoretical values [CITATION:Dzuba2018-kc, Tang2023-ju], possibly due to the trap loss of the excited state denoted as _e , and/or BBR-induced quenching [CITATION:Walhout1995-pl, Yasuda2004-hy], in which e is excited to upper states i by absorbing BBR photons and decays to others. Our calculation shows the BBR quenching rate of the e state is about 0.060 Hz, suggesting that the measured decay rate is limited by the BBR quenching and the intrinsic lifetime should be even longer (Methods and Extended Data Fig. [REF:fig:lifetime_BBR]).",
+        "citation_keys": [
+          "Dzuba2018-kc",
+          "Safronova2018-ry",
+          "Tang2023-ju",
+          "Ishiyama2023-tv",
+          "Yasuda2004-hy",
+          "Walhout1995-pl"
+        ],
+        "equation_environment_count": 1,
+        "figure_refs": [
+          "fig: basic",
+          "fig:lifetime_BBR"
+        ],
+        "table_refs": [],
+        "word_count_text": 508,
+        "section_origin": "latex_command",
+        "section_id": "04"
+      },
+      {
+        "level": "section",
+        "starred": true,
+        "heading_latex": "\\label{Feshbach}Interorbital Feshbach resonance",
+        "heading_text": "FeshbachInterorbital Feshbach resonance",
+        "label": null,
+        "content_latex": "The Feshbach resonance is a key tool in quantum simulation with ultracold atomic systems, by which an interatomic interaction can be controlled~\\cite{Chin2010-zv}.\nHere we report the observation of a magnetic Feshbach resonance between $\\ket{g}$ and $\\ket{e}$ atoms in $^{174}$Yb, possibly induced by the anisotropic interaction~\\cite{Kato2013-jz}.\n\nIn occupancy-resolved spectroscopy in a deep 3D optical lattice, an interorbital interaction characterized by the $s$-wave scattering length $a_{ge}$ appears as a frequency shift between the $n=1$ and $n=2$ sites~\\cite{Kato2013-jz}, where $n$ denotes the occupation number in a lattice site.\nFigure~\\ref{fig: basic}e depicts an occupancy-resolved spectrum under a magnetic field of $0.276$~mT.\nThe left signal corresponds to $n=1$ sites and the right, to $n=2$, confirmed by applying the photo-association laser that induces loss only for $n=2$ sites.\nFigure~\\ref{fig: basic}f shows the magnetic field dependence of $a_{ge}$.\nBy fitting the data with a function of~\\cite{Chin2010-zv} \n\\begin{equation}\\label{eq: Feshbach}\n    a_{ge}(B) = a_{ge}^{\\mathrm{BG}} \\left(1 - \\frac{\\Delta B}{B - B_0} \\right),\n\\end{equation}\nwe successfully identify the Feshbach resonance at $B_0 = 0.442(4)$~mT (Methods).",
+        "content_text": "The Feshbach resonance is a key tool in quantum simulation with ultracold atomic systems, by which an interatomic interaction can be controlled [CITATION:Chin2010-zv]. Here we report the observation of a magnetic Feshbach resonance between g and e atoms in ^ 174 Yb, possibly induced by the anisotropic interaction [CITATION:Kato2013-jz]. In occupancy-resolved spectroscopy in a deep 3D optical lattice, an interorbital interaction characterized by the s -wave scattering length a_ ge appears as a frequency shift between the n=1 and n=2 sites [CITATION:Kato2013-jz], where n denotes the occupation number in a lattice site. Figure [REF:fig: basic]e depicts an occupancy-resolved spectrum under a magnetic field of 0.276 mT. The left signal corresponds to n=1 sites and the right, to n=2 , confirmed by applying the photo-association laser that induces loss only for n=2 sites. Figure [REF:fig: basic]f shows the magnetic field dependence of a_ ge . By fitting the data with a function of [CITATION:Chin2010-zv] eq: Feshbach a_ ge (B) = a_ ge ^ BG (1 - \\Delta B B - B_0 ), we successfully identify the Feshbach resonance at B_0 = 0.442(4) mT (Methods).",
+        "citation_keys": [
+          "Chin2010-zv",
+          "Kato2013-jz"
+        ],
+        "equation_environment_count": 1,
+        "figure_refs": [
+          "fig: basic"
+        ],
+        "table_refs": [],
+        "word_count_text": 183,
+        "section_origin": "latex_command",
+        "section_id": "05"
+      },
+      {
+        "level": "section",
+        "starred": true,
+        "heading_latex": "\\label{IS}Isotope shift measurement",
+        "heading_text": "ISIsotope shift measurement",
+        "label": null,
+        "content_latex": "\\begin{figure*}[!t]\n\\centering\n\\includegraphics[width = 0.95\\linewidth]{Fig/Fig3.pdf}\n\\caption{IS measurements. \\textbf{a}, Overlapping Allan deviation $\\sigma_{\\delta \\nu} (\\tau)$ representing stability of $\\dn{431}{176, 174}$ measurements. The error bars indicate $1\\sigma$ standard errors. The blue solid line is a fitting line assuming a white frequency noise, yielding $\\sigma_{\\delta \\nu}(\\tau) = 249(8)~\\mbox{Hz} / \\sqrt{\\tau}$. \\textbf{b}, Time traces of $\\dn{431}{176, 174}$. A data point and error bar show the mean value and the overlapping Allan deviation of each segment, respectively. Blue (orange) shaded regions represent the $1\\sigma$ statistical (systematic) uncertainties. Note that the stability shown in \\textbf{a} corresponds to the latter half of \\textbf{b}. \\textbf{c}, Systematic corrections and uncertainties for $\\dn{431}{A'A}$ in Hz. AOM chirp and BBR shift are not shown here since they are negligibly small. \\textbf{d}, Summary of measured ISs. Statistical, systematic and total $1\\sigma$ uncertainties are shown in the parentheses.}\n\\label{fig: IS}\n\\end{figure*}\n\nTo highlight the high precision of our spectroscopy, we measure ISs between five stable bosonic isotopes, which directly leads to the test of a hypothetical Yukawa potential between electrons and neutrons.\nHereafter, an IS is denoted as $\\dn{i}{A'A} = \\nu_i^{A'} - \\nu_i^{A}$, where $A = 168, 170, 172, 174, 176$ is a label of an isotope $^A$Yb, $i$ denotes a transition with a wavelength in units of nanometres ($i=431$ for this transition) and $\\nu_i^{A}$ is a transition frequency.\n\nTo achieve good stability and accuracy, we adopt an interleaved clock operation between two isotopes~\\cite{Ono2022-oy}, where we can mitigate most of the systematic effects common to isotopes, such as the resonance frequency drift of the ULE cavity and intensity fluctuation of optical lattice lasers.\nFigure~\\ref{fig: IS}a shows the overlapping Allan deviation $\\sigma_{\\delta \\nu}(\\tau)$ of $\\dn{431}{176, 174}$ with respect to the averaging time $\\tau$.\nThe blue solid line is a fitting curve assuming a white frequency noise, indicating that serious long-term perturbation is not observed in the measurement.\nFor each isotope pair, we perform two measurements on different days, each divided into about ten segments.\nFigure~\\ref{fig: IS}b displays the time traces of $\\dn{431}{176, 174}$, illustrating that the two measurements performed on two distinct days are consistent within the systematic uncertainty.\nFigure~\\ref{fig: IS}c shows all systematic corrections and uncertainties of our IS measurements.\nFor lattice light shifts that give the largest systematic corrections, we confirm their validity by measuring the ISs of the $4f^{13}5d6s^2 \\: (J=2) \\leftrightarrow 4f^{13}6s^26p_{3/2} \\: (J=3)$ transition at 792 nm, for which the lattice laser is near-resonant (Supplementary Information, section \\RomanNumeralCaps{3}).\n\n\nFigure~\\ref{fig: IS}d summarizes the measured ISs with the $1\\sigma$ statistical, systematic and total uncertainties.\nAs a result, we successfully achieve the total uncertainties of less than $8.0$~Hz, which is an improvement of four orders of magnitude~\\cite{Kawasaki2024-co} and comparable with the most precisely measured ISs of other transitions in Yb~\\cite{Ono2022-oy, Door2025-jv} (Methods and Extended Data Figs.~\\ref{fig: IS_time_trace}-\\ref{fig: IS_PLS} provide details of the measurement and analysis).",
+        "content_text": "[!t] Fig/Fig3.pdf IS measurements. a, Overlapping Allan deviation _ ( ) representing stability of 431 176, 174 measurements. The error bars indicate 1 standard errors. The blue solid line is a fitting line assuming a white frequency noise, yielding _ ( ) = 249(8) Hz / \\tau . b, Time traces of 431 176, 174 . A data point and error bar show the mean value and the overlapping Allan deviation of each segment, respectively. Blue (orange) shaded regions represent the 1 statistical (systematic) uncertainties. Note that the stability shown in a corresponds to the latter half of b. c, Systematic corrections and uncertainties for 431 A'A in Hz. AOM chirp and BBR shift are not shown here since they are negligibly small. d, Summary of measured ISs. Statistical, systematic and total 1 uncertainties are shown in the parentheses. fig: IS To highlight the high precision of our spectroscopy, we measure ISs between five stable bosonic isotopes, which directly leads to the test of a hypothetical Yukawa potential between electrons and neutrons. Hereafter, an IS is denoted as i A'A = _i^ A' - _i^ A , where A = 168, 170, 172, 174, 176 is a label of an isotope ^A Yb, i denotes a transition with a wavelength in units of nanometres ( i=431 for this transition) and _i^ A is a transition frequency. To achieve good stability and accuracy, we adopt an interleaved clock operation between two isotopes [CITATION:Ono2022-oy], where we can mitigate most of the systematic effects common to isotopes, such as the resonance frequency drift of the ULE cavity and intensity fluctuation of optical lattice lasers. Figure [REF:fig: IS]a shows the overlapping Allan deviation _ ( ) of 431 176, 174 with respect to the averaging time . The blue solid line is a fitting curve assuming a white frequency noise, indicating that serious long-term perturbation is not observed in the measurement. For each isotope pair, we perform two measurements on different days, each divided into about ten segments. Figure [REF:fig: IS]b displays the time traces of 431 176, 174 , illustrating that the two measurements performed on two distinct days are consistent within the systematic uncertainty. Figure [REF:fig: IS]c shows all systematic corrections and uncertainties of our IS measurements. For lattice light shifts that give the largest systematic corrections, we confirm their validity by measuring the ISs of the 4f^ 13 5d6s^2 \\: (J=2) 4f^ 13 6s^26p_ 3/2 \\: (J=3) transition at 792 nm, for which the lattice laser is near-resonant (Supplementary Information, section 3). Figure [REF:fig: IS]d summarizes the measured ISs with the 1 statistical, systematic and total uncertainties. As a result, we successfully achieve the total uncertainties of less than 8.0 Hz, which is an improvement of four orders of magnitude [CITATION:Kawasaki2024-co] and comparable with the most precisely measured ISs of other transitions in Yb [CITATION:Ono2022-oy, Door2025-jv] (Methods and Extended Data Figs. [REF:fig: IS_time_trace]-[REF:fig: IS_PLS] provide details of the measurement and analysis).",
+        "citation_keys": [
+          "Ono2022-oy",
+          "Kawasaki2024-co",
+          "Door2025-jv"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [
+          "fig: IS",
+          "fig: IS_time_trace",
+          "fig: IS_PLS"
+        ],
+        "table_refs": [],
+        "word_count_text": 490,
+        "section_origin": "latex_command",
+        "section_id": "06"
+      },
+      {
+        "level": "section",
+        "starred": true,
+        "heading_latex": "\\label{KP}King plot analysis of isotope-shift data",
+        "heading_text": "KPKing plot analysis of isotope-shift data",
+        "label": null,
+        "content_latex": "The obtained precision IS data are utilized for King plot analysis to set constraints for new physics as well as nuclear physics.\nIn general, an IS is written as~\\cite{Berengut2025-yy}\n\\begin{equation}\\label{eq: IS}\n\\begin{split}\n    \\dn{i}{A'A}\n    = \\ &K_i \\w{A'A} + F_i \\dr{A'A} + H_i \\delta \\eta^{A'A} \\\\\n      &+ \\alpha_{\\mathrm{NP}} X_i (A'-A).\n\\end{split}\n\\end{equation}\nThe first two terms stem from the SM, namely, the leading-order mass and field shifts, respectively.\nThe third is a higher-order SM term, and in the case of Yb, it corresponds to a higher-order field shift such as the next-leading-order Seltzer moment $G^{(4)}_i \\drr{A'A}$ and/or the quadratic field shift (QFS) $G^{(2)}_i \\ddr{A'A}$.\nEach term is factorized to the transition-dependent electronic factor and the isotope-dependent nuclear factor.\n$\\w{A'A} = m_{172}/m_{A'} - m_{172}/m_A$ is obtained by the nuclear mass ratios measured at the level of $10^{-12}$~\\cite{Door2025-jv}, where $m_{A}$ is the nuclear mass of isotope $A$.\n$\\delta \\langle r^n \\rangle ^{A'A} = \\langle r^n \\rangle ^{A'} - \\langle r^n \\rangle ^A$ is the difference of the $n$th nuclear charge moment, and $\\ddr{A'A}$ is defined as $(\\dr{A'A_0})^2 - (\\dr{AA_0})^2$ with the reference isotope $A_0$.\nThe final term is the particle shift (PS) induced by a new Yukawa potential between electrons and neutrons:\n\\begin{equation}\\label{eq:Yukawa}\n    V(r) = \\left( -1 \\right)^{1+s_\\phi} y_e y_n \\frac{e^{-m_{\\phi}cr/\\hbar}}{4\\pi r}.\n\\end{equation}\nHere $s_\\phi$ and $m_{\\phi}$ are the spin and mass of the new particle, respectively.\n$y_{e(n)}$ represents the coupling constant between the new particle and an electron (neutron), whereas $\\alpha_{\\mathrm{NP}}$ is defined as $(-1)^{1+s_\\phi} y_e y_n / (4 \\pi \\hbar c)$.\nThe electronic factors $X_i$ are given in Extended Data Fig.~\\ref{fig: X} (Supplementary Information, section \\RomanNumeralCaps{4}).\nIn particular, the $431$-nm transition possesses a larger absolute value of $X_i$ than those of the other transitions except for the 467-nm transition (see the lighter mass region $m_\\phi \\lesssim 1$~keV in Extended Data Fig.~\\ref{fig: X}).\nNote that the $m_\\phi$ dependence of the 431-nm transition is similar to that of the 467-nm transition since the $4f$ electron is excited in both transitions.",
+        "content_text": "The obtained precision IS data are utilized for King plot analysis to set constraints for new physics as well as nuclear physics. In general, an IS is written as [CITATION:Berengut2025-yy] eq: IS i A'A = \\ &K_i A'A + F_i A'A + H_i ^ A'A &+ _ NP X_i (A'-A). The first two terms stem from the SM, namely, the leading-order mass and field shifts, respectively. The third is a higher-order SM term, and in the case of Yb, it corresponds to a higher-order field shift such as the next-leading-order Seltzer moment G^ (4) _i A'A and/or the quadratic field shift (QFS) G^ (2) _i A'A . Each term is factorized to the transition-dependent electronic factor and the isotope-dependent nuclear factor. A'A = m_ 172 /m_ A' - m_ 172 /m_A is obtained by the nuclear mass ratios measured at the level of 10^ -12 [CITATION:Door2025-jv], where m_ A is the nuclear mass of isotope A . r^n ^ A'A = r^n ^ A' - r^n ^A is the difference of the n th nuclear charge moment, and A'A is defined as (A'A_0)^2 - (AA_0)^2 with the reference isotope A_0 . The final term is the particle shift (PS) induced by a new Yukawa potential between electrons and neutrons: eq:Yukawa V(r) = ( -1 )^ 1+s_ y_e y_n e^ -m_ cr/ 4 r . Here s_ and m_ are the spin and mass of the new particle, respectively. y_ e(n) represents the coupling constant between the new particle and an electron (neutron), whereas _ NP is defined as (-1)^ 1+s_ y_e y_n / (4 c) . The electronic factors X_i are given in Extended Data Fig. [REF:fig: X] (Supplementary Information, section 4). In particular, the 431 -nm transition possesses a larger absolute value of X_i than those of the other transitions except for the 467-nm transition (see the lighter mass region m_ 1 keV in Extended Data Fig. [REF:fig: X]). Note that the m_ dependence of the 431-nm transition is similar to that of the 467-nm transition since the 4f electron is excited in both transitions.",
+        "citation_keys": [
+          "Berengut2025-yy",
+          "Door2025-jv"
+        ],
+        "equation_environment_count": 2,
+        "figure_refs": [
+          "fig: X"
+        ],
+        "table_refs": [],
+        "word_count_text": 346,
+        "section_origin": "latex_command",
+        "section_id": "07"
+      },
+      {
+        "level": "subsection",
+        "starred": true,
+        "heading_latex": "\\label{sec: original KP}King plot and constraints on new physics",
+        "heading_text": "sec: original KPKing plot and constraints on new physics",
+        "label": null,
+        "content_latex": "\\begin{figure*}[!tb]\n\\centering\n\\includegraphics[width = 0.9\\linewidth]{Fig/KP.pdf}\n\\caption{King plot analysis. \n\\textbf{a}, 3D generalized King plot. Three axes represent modified ISs of $578$-nm~\\cite{Ono2022-oy}, $411$-nm~\\cite{Door2025-jv} and $431$-nm (this work) transitions with the nuclear mass ratio measurement~\\cite{Door2025-jv}. The orange plane is a fit to four data points, corresponding to the 3D generalized King relation. \n\\textbf{b}, Residuals from the best-fit plane along the axis of the $431$-nm transition. The error bars represent $1\\sigma$ statistical uncertainties of modified ISs of the $431$-nm transition, which are multiplied by 40 for visualization.\n\\textbf{c}, Product of couplings $|y_e y_n|$ of a new boson as a function of the mass $m_\\phi$. \nThe blue line and shaded area are the central value and the 95\\% confidence interval, respectively, under the assumption that the PS is the origin of the nonlinearity. \nThe green solid line and shaded area represent the favoured region with QFS-subtracted ISs.\nThe green dashed line is the upper bound with QFS-subtracted ISs when selecting $G^{(2)}_i$ ratio values to minimize the nonlinearity.\nThe red dotted line represents the prospected upper bound with an unstable isotope of $^{166}$Yb.\nAll shaded bands and upper bounds are evaluated at the 95\\% confidence level.\nFor comparison, the constraint on $y_e$ from a $(g-2)_e$ measurement~\\cite{Fan2023-cz}, times the constraint on $y_n$ from neutron scattering measurements~\\cite{Leeb1992-vi, Pokotilovski2006-ct, Nesvizhevsky2008-mf} is shown as an orange solid line, and the orange shaded region is the corresponding excluded area.\nThe pink solid line shows the favoured region from Yb King plot with the 578, 411, 467 transitions~\\cite{Door2025-jv}.\nThe upper bound from the King plot analysis of calcium ions~\\cite{wilzewski2024nonlinearcalciumkingplot} is displayed as a grey solid line.}\n\\label{fig: KP}\n\\end{figure*}\n\n\nConsidering only the two leading-order terms in Eq.~(\\ref{eq: IS}), we obtain a two-dimensional linear relation between two transitions $i$ and $j$ called the two-dimensional King linearity~\\cite{King1963-sb}:\n\\begin{equation}\\label{eq: original 2D KP}\n     \\mdn{j}{A'A} = K_{ij} + F_{ij} \\mdn{i}{A'A},\n\\end{equation}\nwhere $F_{ij} = F_j / F_i$ and $K_{ij} = K_j - F_{ij} K_i$ are coefficients dependent only on transitions, and $\\mdn{i}{A'A} = \\dn{i}{A'A} / \\w{A'A}$ is the modified IS.\nThis relationship can be generalized to higher dimensions by incorporating additional transitions~\\cite{Mikami2017-oh}.\n\n\nBy combining the measured ISs with those of the $^1S_0 \\leftrightarrow \\, ^3P_0$ transition ($i=578$) in Yb~\\cite{Ono2022-oy} as well as the $^2S_{1/2} \\leftrightarrow \\, ^2D_{5/2}$ transition ($i=411$) in Yb$^+$~\\cite{Door2025-jv}, we can construct the 3D generalized King plot (Fig.~\\ref{fig: KP}a).\nAlthough the data look almost aligned in a plane, Fig.~\\ref{fig: KP}b shows that the 3D generalized King linearity is clearly violated, corresponding to $\\chi^2 = 7.2 \\times 10^3$ and $85\\sigma$ significance (Supplementary Information, section \\RomanNumeralCaps{5}).\nThis means that the data cannot be explained by a single higher-order effect such as the QFS, the next-leading-order Seltzer moment, or the PS, but at least two distinct higher-order terms are involved in the data. \nTo extract the information on the new particle, therefore, we need to assume the origin of the observed nonlinearity.\n\n\nBy naively assuming that the PS is the origin of this nonlinearity, we obtain the favoured region for the product of the coupling constants $|y_e y_n|$, as shown by the blue solid line and shaded area in Fig.~\\ref{fig: KP}c  (Methods).\nThe obtained region conflicts with the best terrestrial bound~\\cite{Fan2023-cz, Leeb1992-vi, Pokotilovski2006-ct, Nesvizhevsky2008-mf} (shown as the orange solid line and shaded area), suggesting that the observed nonlinearity originates not only from the PS but also from the higher-order SM terms.\nUsing the $^2S_{1/2} \\leftrightarrow \\, ^2F_{7/2}$ transition ($i=467$) in Yb$^+$~\\cite{Door2025-jv} instead of the 411-nm transition provides another 3D King plot. \nSimultaneous analysis of these two independent linear relations results in a tighter constraint on PS (Supplementary Information, section \\RomanNumeralCaps{5}).\n\n\nTo obtain information on the new particle in the presence of two higher-order SM terms, the generalized King plot approach requires IS data for at least four distinct transitions with five isotope pairs.\nAlthough the precision IS data are available for four optical transitions, the number of isotope pairs is limited to four, rendering us to consider a subtracted IS approach based on a theory input.\nHere we assume that QFS is one of the two higher-order terms contributing to the observed nonlinearity.\nThe QFS can be subtracted from the measured ISs by using the reference transition $i_0$ and theoretically calculated ratios of $G_i^{(2)}$ (Methods and Extended Data Table~\\ref{tab: electronic factor}):\n\\begin{equation} \\label{eq: QFS-subtracted IS}\n    \\sdn{i}{A'A} = \\dn{i}{A'A} - \\frac{G^{(2)}_i}{G^{(2)}_{i_0}} \\dn{i_0}{A'A}.\n\\end{equation}\nHere we synthesize QFS-subtracted ISs $\\sdn{i}{A'A} \\ (i=431, 411, 467)$ with $i_0=578$ and construct the generalized 3D King plot, resulting in the nonlinearity down to $\\chi^2 = 1.0 \\times 10^3$ and $32 \\sigma$ significance (Supplementary Information, section \\RomanNumeralCaps{5}).\nAssuming that this nonlinearity originates from the PS, the favoured region shown as the green solid line and shaded area in Fig.~\\ref{fig: KP}c.\nAlternatively, we can select $G^{(2)}_i$ ratios to minimize the nonlinearity and set the stringent upper bound, shown as a green dashed line in Fig.~\\ref{fig: KP}c (Methods).\n\n\nFinally, we discuss the prospect of the Yb King plot approach by additionally using a radioactive bosonic isotope $^{166}$Yb with a half-life of $2.4$ days.\nHere we assume that $\\dn{i}{166, 176} \\ (i = 578, 431, 411, 467)$ and $\\w{166, 172}$ are determined with the same precision as that for stable isotope pairs, and the four-dimensional (4D) King linearity holds.\nThen, the upper bound is obtained as the red dotted line in Fig.~\\ref{fig: KP}c, suggesting that the Yb King plot approach might improve the best terrestrial bound without any additional theoretical input, especially in the mass range of around $10^3$--$10^5$ eV (Methods).",
+        "content_text": "[!tb] Fig/KP.pdf King plot analysis. a, 3D generalized King plot. Three axes represent modified ISs of 578 -nm [CITATION:Ono2022-oy], 411 -nm [CITATION:Door2025-jv] and 431 -nm (this work) transitions with the nuclear mass ratio measurement [CITATION:Door2025-jv]. The orange plane is a fit to four data points, corresponding to the 3D generalized King relation. b, Residuals from the best-fit plane along the axis of the 431 -nm transition. The error bars represent 1 statistical uncertainties of modified ISs of the 431 -nm transition, which are multiplied by 40 for visualization. c, Product of couplings |y_e y_n| of a new boson as a function of the mass m_ . The blue line and shaded area are the central value and the 95\\% confidence interval, respectively, under the assumption that the PS is the origin of the nonlinearity. The green solid line and shaded area represent the favoured region with QFS-subtracted ISs. The green dashed line is the upper bound with QFS-subtracted ISs when selecting G^ (2) _i ratio values to minimize the nonlinearity. The red dotted line represents the prospected upper bound with an unstable isotope of ^ 166 Yb. All shaded bands and upper bounds are evaluated at the 95\\% confidence level. For comparison, the constraint on y_e from a (g-2)_e measurement [CITATION:Fan2023-cz], times the constraint on y_n from neutron scattering measurements [CITATION:Leeb1992-vi, Pokotilovski2006-ct, Nesvizhevsky2008-mf] is shown as an orange solid line, and the orange shaded region is the corresponding excluded area. The pink solid line shows the favoured region from Yb King plot with the 578, 411, 467 transitions [CITATION:Door2025-jv]. The upper bound from the King plot analysis of calcium ions [CITATION:wilzewski2024nonlinearcalciumkingplot] is displayed as a grey solid line. fig: KP Considering only the two leading-order terms in Eq. ([REF:eq: IS]), we obtain a two-dimensional linear relation between two transitions i and j called the two-dimensional King linearity [CITATION:King1963-sb]: eq: original 2D KP j A'A = K_ ij + F_ ij i A'A , where F_ ij = F_j / F_i and K_ ij = K_j - F_ ij K_i are coefficients dependent only on transitions, and i A'A = i A'A / A'A is the modified IS. This relationship can be generalized to higher dimensions by incorporating additional transitions [CITATION:Mikami2017-oh]. By combining the measured ISs with those of the ^1S_0 \\, ^3P_0 transition ( i=578 ) in Yb [CITATION:Ono2022-oy] as well as the ^2S_ 1/2 \\, ^2D_ 5/2 transition ( i=411 ) in Yb ^+ [CITATION:Door2025-jv], we can construct the 3D generalized King plot (Fig. [REF:fig: KP]a). Although the data look almost aligned in a plane, Fig. [REF:fig: KP]b shows that the 3D generalized King linearity is clearly violated, corresponding to ^2 = 7.2 10^3 and 85 significance (Supplementary Information, section 5). This means that the data cannot be explained by a single higher-order effect such as the QFS, the next-leading-order Seltzer moment, or the PS, but at least two distinct higher-order terms are involved in the data. To extract the information on the new particle, therefore, we need to assume the origin of the observed nonlinearity. By naively assuming that the PS is the origin of this nonlinearity, we obtain the favoured region for the product of the coupling constants |y_e y_n| , as shown by the blue solid line and shaded area in Fig. [REF:fig: KP]c (Methods). The obtained region conflicts with the best terrestrial bound [CITATION:Fan2023-cz, Leeb1992-vi, Pokotilovski2006-ct, Nesvizhevsky2008-mf] (shown as the orange solid line and shaded area), suggesting that the observed nonlinearity originates not only from the PS but also from the higher-order SM terms. Using the ^2S_ 1/2 \\, ^2F_ 7/2 transition ( i=467 ) in Yb ^+ [CITATION:Door2025-jv] instead of the 411-nm transition provides another 3D King plot. Simultaneous analysis of these two independent linear relations results in a tighter constraint on PS (Supplementary Information, section 5). To obtain information on the new particle in the presence of two higher-order SM terms, the generalized King plot approach requires IS data for at least four distinct transitions with five isotope pairs. Although the precision IS data are available for four optical transitions, the number of isotope pairs is limited to four, rendering us to consider a subtracted IS approach based on a theory input. Here we assume that QFS is one of the two higher-order terms contributing to the observed nonlinearity. The QFS can be subtracted from the measured ISs by using the reference transition i_0 and theoretically calculated ratios of G_i^ (2) (Methods and Extended Data Table [REF:tab: electronic factor]): eq: QFS-subtracted IS i A'A = i A'A - G^ (2) _i G^ (2) _ i_0 i_0 A'A . Here we synthesize QFS-subtracted ISs i A'A \\ (i=431, 411, 467) with i_0=578 and construct the generalized 3D King plot, resulting in the nonlinearity down to ^2 = 1.0 10^3 and 32 significance (Supplementary Information, section 5). Assuming that this nonlinearity originates from the PS, the favoured region shown as the green solid line and shaded area in Fig. [REF:fig: KP]c. Alternatively, we can select G^ (2) _i ratios to minimize the nonlinearity and set the stringent upper bound, shown as a green dashed line in Fig. [REF:fig: KP]c (Methods). Finally, we discuss the prospect of the Yb King plot approach by additionally using a radioactive bosonic isotope ^ 166 Yb with a half-life of 2.4 days. Here we assume that i 166, 176 \\ (i = 578, 431, 411, 467) and 166, 172 are determined with the same precision as that for stable isotope pairs, and the four-dimensional (4D) King linearity holds. Then, the upper bound is obtained as the red dotted line in Fig. [REF:fig: KP]c, suggesting that the Yb King plot approach might improve the best terrestrial bound without any additional theoretical input, especially in the mass range of around 10^3 -- 10^5 eV (Methods).",
+        "citation_keys": [
+          "Ono2022-oy",
+          "Door2025-jv",
+          "Fan2023-cz",
+          "Leeb1992-vi",
+          "Pokotilovski2006-ct",
+          "Nesvizhevsky2008-mf",
+          "wilzewski2024nonlinearcalciumkingplot",
+          "King1963-sb",
+          "Mikami2017-oh"
+        ],
+        "equation_environment_count": 2,
+        "figure_refs": [
+          "fig: KP"
+        ],
+        "table_refs": [
+          "tab: electronic factor"
+        ],
+        "word_count_text": 963,
+        "section_origin": "latex_command",
+        "section_id": "08"
+      },
+      {
+        "level": "subsection",
+        "starred": true,
+        "heading_latex": "\\label{dual KP}Dual King plot and constraints on nuclear factors",
+        "heading_text": "dual KPDual King plot and constraints on nuclear factors",
+        "label": null,
+        "content_latex": "\\begin{figure*}[!tb]\n\\centering\n\\includegraphics[width = 0.9\\linewidth]{Fig/Fig5.pdf}\n\\caption{Constraints on nuclear factors by the dual King plot analysis. \\textbf{a}, A constraint on $\\dr{}$. The green plane represents the linear relation Eq.~(\\ref{subeq: dual dr}) with $\\alpha_m$ determined by the dual King plot analysis. Circles are theoretical values based on nuclear calculation, while squares are values obtained from the theoretically calculated electronic factors and experimentally measured ISs.\n\\textbf{b}, Deviations of the points from the constraint plane. The top figure shows the distance of each point from the best plane. The middle displays the distance normalized by the $1 \\sigma$ uncertainty of the plane, while the bottom is its magnified view. \n[SV-min; RD-min; UNEDF1; Fy($\\Delta$r); 411IS\\&GRASP; 411IS\\&AMBiT]:~\\cite{Hur2022-ua}, \n[1.8/2.0 (EM), VS1 and VS2; $\\Delta \\mathrm{N}^2 \\mathrm{LO}_{\\mathrm{GO}}$, VS1; Ab initio]:~\\cite{Door2025-jv},\n[Angeli2013]:~\\cite{Angeli2013-pc}.\n`Ab initio' is defined as the weighted average of `1.8/2.0 (EM), VS1' and `$\\Delta \\mathrm{N}^2 \\mathrm{LO}_{\\mathrm{GO}}$, VS1'. \n\\textbf{c, d}, A constraint on $\\drr{}$.\n[SV-min; RD-min; UNEDF1; Fy($\\Delta$r)]:~\\cite{Hur2022-ua}, \n[1.8/2.0 (EM), VS1 and VS2; $\\Delta \\mathrm{N}^2 \\mathrm{LO}_{\\mathrm{GO}}$, VS1; Ab initio; 411IS\\&AMBiT]:~\\cite{Door2025-jv}.\nNote that the error bars are associated with the $1\\sigma$ uncertainties given in their references.\n}\n\\label{fig: dual KP}\n\\end{figure*}\n\nNext, we present the dual King plot analysis~\\cite{Yamamoto2023-zq}.\nIn contrast to the original King plot, the role of isotope pairs and transitions are exchanged in the dual King plot; the IS for each transition is plotted in the space spanned by the isotope pairs.\nThese points satisfy the linear relationship called the dual King relation, whose coefficients provide stringent constraints on the nuclear factors.\n\nHere we suppose that the contribution of the PS is negligibly small within the current measurement precision, and the IS consists of the two leading-order SM terms and the two higher-order field shift terms.\nThen, the IS and the nuclear factors are shown to satisfy the following equations (Methods provides the derivation):\n\\begin{align}\n    &\\sum_{m} \\alpha_m \\dn{i}{A_mA_0} = G^{(2)}_i, \\label{subeq: dual IS} \\\\\n    &\\sum_{m} \\alpha_m \\w{A_mA_0} = 0, \\label{subeq: dual mu} \\\\\n    &\\sum_{m} \\alpha_m \\dr{A_mA_0} = 0, \\label{subeq: dual dr} \\\\\n    &\\sum_{m} \\alpha_m \\drr{A_mA_0} = 0, \\label{subeq: dual drr} \\\\\n    &\\sum_{m} \\alpha_m \\ddr{A_mA_0} = 1, \\label{subeq: dual ddr}\n\\end{align}\nwhere $m=1,2,3,4$ correspond to four isotope pairs consisting of four isotopes $A_m = 168, 170, 172, 174$, respectively, with respect to the reference isotope $A_0 = 176$.\nBy determining $\\alpha_m$ by a fit with Eqs.~(\\ref{subeq: dual IS}) and (\\ref{subeq: dual mu}), constraints on $\\dr{A_mA_0}$ and $\\drr{A_mA_0}$ are acquired from Eqs.~(\\ref{subeq: dual dr}) and (\\ref{subeq: dual drr}).\n\nFigure~\\ref{fig: dual KP} shows constraints for $\\dr{}$ and $\\drr{}$ obtained by using the ISs of the 578-nm, 431-nm, 411-nm and 467-nm transitions as well as nuclear mass ratios, which are compared with theoretical and experimental values~\\cite{Hur2022-ua, Door2025-jv, Angeli2013-pc} (Methods).\nAs shown in Fig.~\\ref{fig: dual KP}, the dual King plot analysis gives us much more stringent constraints for nuclear factors than the previous experiments~\\cite{Angeli2013-pc, Hur2022-ua}, labelled as Angeli2013 and 411IS\\&AMBiT in Fig.~\\ref{fig: dual KP}b,d.\nWe note that the obtained constraints can be used as a benchmark for nuclear theories.",
+        "content_text": "[!tb] Fig/Fig5.pdf Constraints on nuclear factors by the dual King plot analysis. a, A constraint on . The green plane represents the linear relation Eq. ([REF:subeq: dual dr]) with _m determined by the dual King plot analysis. Circles are theoretical values based on nuclear calculation, while squares are values obtained from the theoretically calculated electronic factors and experimentally measured ISs. b, Deviations of the points from the constraint plane. The top figure shows the distance of each point from the best plane. The middle displays the distance normalized by the 1 uncertainty of the plane, while the bottom is its magnified view. [SV-min; RD-min; UNEDF1; Fy( r); 411IS\\&GRASP; 411IS\\&AMBiT]: [CITATION:Hur2022-ua], [1.8/2.0 (EM), VS1 and VS2; N^2 LO_ GO , VS1; Ab initio]: [CITATION:Door2025-jv], [Angeli2013]: [CITATION:Angeli2013-pc]. `Ab initio' is defined as the weighted average of `1.8/2.0 (EM), VS1' and ` N^2 LO_ GO , VS1'. c, d, A constraint on . [SV-min; RD-min; UNEDF1; Fy( r)]: [CITATION:Hur2022-ua], [1.8/2.0 (EM), VS1 and VS2; N^2 LO_ GO , VS1; Ab initio; 411IS\\&AMBiT]: [CITATION:Door2025-jv]. Note that the error bars are associated with the 1 uncertainties given in their references. fig: dual KP Next, we present the dual King plot analysis [CITATION:Yamamoto2023-zq]. In contrast to the original King plot, the role of isotope pairs and transitions are exchanged in the dual King plot; the IS for each transition is plotted in the space spanned by the isotope pairs. These points satisfy the linear relationship called the dual King relation, whose coefficients provide stringent constraints on the nuclear factors. Here we suppose that the contribution of the PS is negligibly small within the current measurement precision, and the IS consists of the two leading-order SM terms and the two higher-order field shift terms. Then, the IS and the nuclear factors are shown to satisfy the following equations (Methods provides the derivation): & _ m _m i A_mA_0 = G^ (2) _i, subeq: dual IS & _ m _m A_mA_0 = 0, subeq: dual mu & _ m _m A_mA_0 = 0, subeq: dual dr & _ m _m A_mA_0 = 0, subeq: dual drr & _ m _m A_mA_0 = 1, subeq: dual ddr where m=1,2,3,4 correspond to four isotope pairs consisting of four isotopes A_m = 168, 170, 172, 174 , respectively, with respect to the reference isotope A_0 = 176 . By determining _m by a fit with Eqs. ([REF:subeq: dual IS]) and ([REF:subeq: dual mu]), constraints on A_mA_0 and A_mA_0 are acquired from Eqs. ([REF:subeq: dual dr]) and ([REF:subeq: dual drr]). Figure [REF:fig: dual KP] shows constraints for and obtained by using the ISs of the 578-nm, 431-nm, 411-nm and 467-nm transitions as well as nuclear mass ratios, which are compared with theoretical and experimental values [CITATION:Hur2022-ua, Door2025-jv, Angeli2013-pc] (Methods). As shown in Fig. [REF:fig: dual KP], the dual King plot analysis gives us much more stringent constraints for nuclear factors than the previous experiments [CITATION:Angeli2013-pc, Hur2022-ua], labelled as Angeli2013 and 411IS\\&AMBiT in Fig. [REF:fig: dual KP]b,d. We note that the obtained constraints can be used as a benchmark for nuclear theories.",
+        "citation_keys": [
+          "Hur2022-ua",
+          "Door2025-jv",
+          "Angeli2013-pc",
+          "Yamamoto2023-zq"
+        ],
+        "equation_environment_count": 1,
+        "figure_refs": [
+          "fig: dual KP"
+        ],
+        "table_refs": [],
+        "word_count_text": 509,
+        "section_origin": "latex_command",
+        "section_id": "09"
+      },
+      {
+        "level": "section",
+        "starred": true,
+        "heading_latex": "\\label{Discussion}Discussion",
+        "heading_text": "DiscussionDiscussion",
+        "label": null,
+        "content_latex": "In this work, we report the orders-of-magnitude improvement in precision spectroscopy of the $\\clock$ transition of Yb atoms.\nBy this development, we reveal important basic properties of this inner-orbital clock transition: the transition moment, the intrinsic lifetime of the excited state and the interorbital Feshbach resonance.\nMoreover, we measure ISs with uncertainties of less than 10~Hz, which are used to set constraints on new physics and nuclear parameters with the King plot approach.\n\nWe show that the intrinsic lifetime of the excited state is longer than that of other metastable states calculated in Ref.~\\cite{Dzuba2018-kc}. \nThis indicates that the inner-shell clock transition has the potential to improve the performance of the optical clock beyond that of the $^1S_0 \\leftrightarrow \\, ^3P_0$ transition of $^{171}$Yb, which is adopted as the secondary representation of the second.\nAlso, our successful observation of the Feshbach resonance opens the door to the quantum simulation of the two-orbital Bose-Hubbard model with controllable interaction.\nEspecially, it is interesting to search Feshbach resonances for the fermionic isotopes $^{171}$Yb and $^{173}$Yb towards studies of the crossover between a Bose-Einstein condensate and a Bardeen-Cooper-Schriefer superfluid~\\cite{Chin2010-zv}.\nOur King plot analysis of the observed precision IS measurements reveals a huge nonlinearity of $85\\sigma$, enabling constraints on the coupling constants of the new particle under reasonable assumptions, as well as implications for the Yb nucleus by the dual King plot approach.\nTo further improve the constraint on new physics, IS measurements and nuclear mass measurement including the unstable $^{166}$Yb~\\cite{Saito2019-qf} are highly desired.\nFinally, new physics search experiments using the inner-orbital clock transition, such as ultralight dark matter~\\cite{Dzuba2018-kc, Safronova2018-ry, Tang2023-ju} and Lorentz violation~\\cite{Shaniv2018-gc}, are fairly promising. \nOur work opens up wide applications of this new clock transition.",
+        "content_text": "In this work, we report the orders-of-magnitude improvement in precision spectroscopy of the transition of Yb atoms. By this development, we reveal important basic properties of this inner-orbital clock transition: the transition moment, the intrinsic lifetime of the excited state and the interorbital Feshbach resonance. Moreover, we measure ISs with uncertainties of less than 10 Hz, which are used to set constraints on new physics and nuclear parameters with the King plot approach. We show that the intrinsic lifetime of the excited state is longer than that of other metastable states calculated in Ref. [CITATION:Dzuba2018-kc]. This indicates that the inner-shell clock transition has the potential to improve the performance of the optical clock beyond that of the ^1S_0 \\, ^3P_0 transition of ^ 171 Yb, which is adopted as the secondary representation of the second. Also, our successful observation of the Feshbach resonance opens the door to the quantum simulation of the two-orbital Bose-Hubbard model with controllable interaction. Especially, it is interesting to search Feshbach resonances for the fermionic isotopes ^ 171 Yb and ^ 173 Yb towards studies of the crossover between a Bose-Einstein condensate and a Bardeen-Cooper-Schriefer superfluid [CITATION:Chin2010-zv]. Our King plot analysis of the observed precision IS measurements reveals a huge nonlinearity of 85 , enabling constraints on the coupling constants of the new particle under reasonable assumptions, as well as implications for the Yb nucleus by the dual King plot approach. To further improve the constraint on new physics, IS measurements and nuclear mass measurement including the unstable ^ 166 Yb [CITATION:Saito2019-qf] are highly desired. Finally, new physics search experiments using the inner-orbital clock transition, such as ultralight dark matter [CITATION:Dzuba2018-kc, Safronova2018-ry, Tang2023-ju] and Lorentz violation [CITATION:Shaniv2018-gc], are fairly promising. Our work opens up wide applications of this new clock transition.",
+        "citation_keys": [
+          "Dzuba2018-kc",
+          "Chin2010-zv",
+          "Saito2019-qf",
+          "Safronova2018-ry",
+          "Tang2023-ju",
+          "Shaniv2018-gc"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 295,
+        "section_origin": "latex_command",
+        "section_id": "10"
+      },
+      {
+        "level": "section",
+        "starred": true,
+        "heading_latex": "Acknowledgments",
+        "heading_text": "Acknowledgments",
+        "label": null,
+        "content_latex": "We thank Amar Vutha,  Tomoya Naito and Naoya Ozawa for useful discussions.\nThis work was supported by\nthe Grant-in-Aid for Scientific Research of JSPS (No. JP17H06138, No. JP18H05405, No. JP18H05228, No. JP21H01014, No. JP22K20356, No. 24K16995, No. 24KJ1347, No. 24K07018), \nJST PRESTO (No. JP-MJPR23F5), \nJST CREST (Nos. JPMJCR1673 and JP-MJCR23I3), \nMEXT Quantum Leap Flagship Program (MEXT Q-LEAP) Grant No. JPMXS0118069021, \nJST Moon-shot R\\&D (Grant No. JPMJMS2268 and JP-MJMS2269), \nand JST ASPIRE (No. JPMJAP24C2).\nKO acknowledges support from Graduate School of Science, Kyoto University under Ginpu Fund.\nAS acknowledges financial support from the JSPS KAKENHI (Grant No. 21K14643).\nThe work of YY was supported by the National Science and Technology Council, the Ministry of Education (Higher Education Sprout Project NTU-112L104022), and the National Center for Theoretical Sciences of Taiwan.\nWe used the supercomputer of ACCMS, Kyoto University (Service Course and Collaborative Research Project for Enhancing Performance of Programming), and the computer resource offered under the category of General Projects by the Research Institute for Information Technology, Kyushu University.",
+        "content_text": "We thank Amar Vutha, Tomoya Naito and Naoya Ozawa for useful discussions. This work was supported by the Grant-in-Aid for Scientific Research of JSPS (No. JP17H06138, No. JP18H05405, No. JP18H05228, No. JP21H01014, No. JP22K20356, No. 24K16995, No. 24KJ1347, No. 24K07018), JST PRESTO (No. JP-MJPR23F5), JST CREST (Nos. JPMJCR1673 and JP-MJCR23I3), MEXT Quantum Leap Flagship Program (MEXT Q-LEAP) Grant No. JPMXS0118069021, JST Moon-shot R\\&D (Grant No. JPMJMS2268 and JP-MJMS2269), and JST ASPIRE (No. JPMJAP24C2). KO acknowledges support from Graduate School of Science, Kyoto University under Ginpu Fund. AS acknowledges financial support from the JSPS KAKENHI (Grant No. 21K14643). The work of YY was supported by the National Science and Technology Council, the Ministry of Education (Higher Education Sprout Project NTU-112L104022), and the National Center for Theoretical Sciences of Taiwan. We used the supercomputer of ACCMS, Kyoto University (Service Course and Collaborative Research Project for Enhancing Performance of Programming), and the computer resource offered under the category of General Projects by the Research Institute for Information Technology, Kyushu University.",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 167,
+        "section_origin": "latex_command",
+        "section_id": "11"
+      },
+      {
+        "level": "section",
+        "starred": true,
+        "heading_latex": "Author contributions",
+        "heading_text": "Author contributions",
+        "label": null,
+        "content_latex": "TI, KO, HK, TT and RA carried out experiments.\nTI, KO, YY and MT implemented the data analysis.\nAS carried out the atomic theoretical calculation.\nYT supervised the whole project.\nAll the authors contributed to the writing of the manuscript.",
+        "content_text": "TI, KO, HK, TT and RA carried out experiments. TI, KO, YY and MT implemented the data analysis. AS carried out the atomic theoretical calculation. YT supervised the whole project. All the authors contributed to the writing of the manuscript.",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 40,
+        "section_origin": "latex_command",
+        "section_id": "12"
+      },
+      {
+        "level": "section",
+        "starred": true,
+        "heading_latex": "Competing interests",
+        "heading_text": "Competing interests",
+        "label": null,
+        "content_latex": "The authors declare no competing interests.",
+        "content_text": "The authors declare no competing interests.",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 6,
+        "section_origin": "latex_command",
+        "section_id": "13"
+      },
+      {
+        "level": "section",
+        "starred": true,
+        "heading_latex": "Data availability",
+        "heading_text": "Data availability",
+        "label": null,
+        "content_latex": "The data supporting the results presented in this paper are provided with this paper as Source data files.\n\n\n\n\n\n\n\n\n\\clearpage",
+        "content_text": "The data supporting the results presented in this paper are provided with this paper as Source data files.",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 18,
+        "section_origin": "latex_command",
+        "section_id": "14"
+      },
+      {
+        "level": "section",
+        "starred": true,
+        "heading_latex": "Methods",
+        "heading_text": "Methods",
+        "label": null,
+        "content_latex": "",
+        "content_text": "",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 0,
+        "section_origin": "latex_command",
+        "section_id": "15"
+      },
+      {
+        "level": "subsection",
+        "starred": true,
+        "heading_latex": "Experimental setups",
+        "heading_text": "Experimental setups",
+        "label": null,
+        "content_latex": "Ultracold Yb atoms are prepared in the same manner as in our previous works~\\cite{Ono2022-oy, Ishiyama2023-tv}.\nFor the optical lattice, we use a titanium-sapphire laser as the $x$ axis lattice laser.\nIt is also used as a seed light for two TAs whose output light beams are utilized for the $y$- and $z$ axis lattices.\nNote that we make use of volume Bragg gratings to eliminate amplified spontaneous emissions.\nThe lattice depth is calibrated using a pulsed lattice technique~\\cite{Denschlag2002-hb}, and the laser power is stabilized with AOMs.\n\n\nFor frequency stabilization of the clock excitation lasers at 431 nm, we utilize a stability transfer method via an optical frequency comb~\\cite{Yamaguchi2012-zf} (Fig.~\\ref{fig: setup}c).\nTwo 862-nm IFDLs are used as the fundamentals of the excitation lasers.\nAs a reference laser, we use an 1,156-nm IFDL~\\cite{Takata2019-hj} stabilized to an optical cavity made of an ULE glass with the Pound-Drever-Hall method~\\cite{Black2001-bi}.\nThen, the repetition rate of the comb is stabilized using the 1,156-nm IFDL, whereas the carrier-envelope offset frequency is stabilized to a 10-MHz reference oscillator using an $f$-2$f$ interferometer method.\nFinally, the stability of the comb is transferred to the 862-nm IFDL-1 by offset-locking to the comb, whereas 862-nm IFDL-2 is offset-locked to the 862-nm IFDL-1 device with an offset of an IS between $^{174}\\mathrm{Yb}$ and a target isotope.\nNote that all the radio-frequency generators relevant to the excitation lasers are referenced to the frequency standard in the National Metrology Institute of Japan via the global positioning system common-view method.\n\nThese 862-nm lasers are amplified with TAs, and their wavelengths are converted to 431 nm with second-harmonic generation (SHG).\nIn this work, we exploit two distinct methods for SHG.\nFor precision spectroscopy including IS measurements, commercially available wave-guided periodically poled lithium niobate crystals are used.\nThe typical power at the atomic position is $36$~{\\textmu}W and the corresponding peak intensity is 1.8 W cm$^{-2}$.\nBy contrast, we develop an SHG cavity with a lithium triborate crystal because much more power is desirable for the other experiments, such as the observations of the Rabi oscillation, the relaxation dynamics and the Feshbach resonance.\nThe typical power and peak intensity at the atomic position are 10 mW and 78 W cm$^{-2}$, respectively.\nThe 431-nm lasers are delivered to the atom through the same fibre. \nTheir powers are stabilized by monitoring the fibre outputs and feeding them back to AOM-1 and AOM-2.\nDuring the excitation, we apply a magnetic field to set the quantization axis and enable the magnetic-field-induced E1 transition.\nThe strength of the magnetic field is calibrated with the spectroscopy using the $^1S_0 \\leftrightarrow \\, ^3P_1$ transition~\\cite{Budick1967-tt, Baumann1968-hx}.\n\nThe number of $\\ket{g}$ atoms is measured by the absorption imaging with the $\\g \\leftrightarrow \\: ^1P_1$ transition.\nTo measure the number of $\\ket{e}$ atoms, we first blast the remaining $\\ket{g}$ atoms with the same transition as for the absorption imaging, and then shine a 599-nm laser resonant to the $\\e \\leftrightarrow 4f^{13}5d6s6p \\: (J=2)$ transition for repumping the atoms to the $\\ket{g}$ state.\nWe obtain the number of $\\ket{e}$ atoms by measuring the number of atoms back in the $\\ket{g}$ state after the correction for the finite repumping efficiency with the experimentally measured value of 59\\%.",
+        "content_text": "Ultracold Yb atoms are prepared in the same manner as in our previous works [CITATION:Ono2022-oy, Ishiyama2023-tv]. For the optical lattice, we use a titanium-sapphire laser as the x axis lattice laser. It is also used as a seed light for two TAs whose output light beams are utilized for the y - and z axis lattices. Note that we make use of volume Bragg gratings to eliminate amplified spontaneous emissions. The lattice depth is calibrated using a pulsed lattice technique [CITATION:Denschlag2002-hb], and the laser power is stabilized with AOMs. For frequency stabilization of the clock excitation lasers at 431 nm, we utilize a stability transfer method via an optical frequency comb [CITATION:Yamaguchi2012-zf] (Fig. [REF:fig: setup]c). Two 862-nm IFDLs are used as the fundamentals of the excitation lasers. As a reference laser, we use an 1,156-nm IFDL [CITATION:Takata2019-hj] stabilized to an optical cavity made of an ULE glass with the Pound-Drever-Hall method [CITATION:Black2001-bi]. Then, the repetition rate of the comb is stabilized using the 1,156-nm IFDL, whereas the carrier-envelope offset frequency is stabilized to a 10-MHz reference oscillator using an f -2 f interferometer method. Finally, the stability of the comb is transferred to the 862-nm IFDL-1 by offset-locking to the comb, whereas 862-nm IFDL-2 is offset-locked to the 862-nm IFDL-1 device with an offset of an IS between ^ 174 Yb and a target isotope. Note that all the radio-frequency generators relevant to the excitation lasers are referenced to the frequency standard in the National Metrology Institute of Japan via the global positioning system common-view method. These 862-nm lasers are amplified with TAs, and their wavelengths are converted to 431 nm with second-harmonic generation (SHG). In this work, we exploit two distinct methods for SHG. For precision spectroscopy including IS measurements, commercially available wave-guided periodically poled lithium niobate crystals are used. The typical power at the atomic position is 36 W and the corresponding peak intensity is 1.8 W cm ^ -2 . By contrast, we develop an SHG cavity with a lithium triborate crystal because much more power is desirable for the other experiments, such as the observations of the Rabi oscillation, the relaxation dynamics and the Feshbach resonance. The typical power and peak intensity at the atomic position are 10 mW and 78 W cm ^ -2 , respectively. The 431-nm lasers are delivered to the atom through the same fibre. Their powers are stabilized by monitoring the fibre outputs and feeding them back to AOM-1 and AOM-2. During the excitation, we apply a magnetic field to set the quantization axis and enable the magnetic-field-induced E1 transition. The strength of the magnetic field is calibrated with the spectroscopy using the ^1S_0 \\, ^3P_1 transition [CITATION:Budick1967-tt, Baumann1968-hx]. The number of g atoms is measured by the absorption imaging with the \\: ^1P_1 transition. To measure the number of e atoms, we first blast the remaining g atoms with the same transition as for the absorption imaging, and then shine a 599-nm laser resonant to the 4f^ 13 5d6s6p \\: (J=2) transition for repumping the atoms to the g state. We obtain the number of e atoms by measuring the number of atoms back in the g state after the correction for the finite repumping efficiency with the experimentally measured value of 59\\%.",
+        "citation_keys": [
+          "Ono2022-oy",
+          "Ishiyama2023-tv",
+          "Denschlag2002-hb",
+          "Yamaguchi2012-zf",
+          "Takata2019-hj",
+          "Black2001-bi",
+          "Budick1967-tt",
+          "Baumann1968-hx"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [
+          "fig: setup"
+        ],
+        "table_refs": [],
+        "word_count_text": 543,
+        "section_origin": "latex_command",
+        "section_id": "16"
+      },
+      {
+        "level": "subsection",
+        "starred": true,
+        "heading_latex": "Coherent control of optical clock transition",
+        "heading_text": "Coherent control of optical clock transition",
+        "label": null,
+        "content_latex": "",
+        "content_text": "",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 0,
+        "section_origin": "latex_command",
+        "section_id": "17"
+      },
+      {
+        "level": "subsubsection",
+        "starred": true,
+        "heading_latex": "Measurement procedure",
+        "heading_text": "Measurement procedure",
+        "label": null,
+        "content_latex": "To determine the M2 transition moment, we utilize the M2 transition mechanism for excitation.\nThe peak intensity of the excitation laser is $I = 78(7)$ W cm$^{-2}$.\nTo set the quantization axis, the magnetic field of about 0.19~mT is applied in the $x$-$y$ plane, and the relative angle to the propagation of the excitation laser is $\\theta = 36(2)^\\circ$.\nThe polarization of the excitation laser remains along the $z$ axis to satisfy the M2 selection rule.\nIn addition, we adjust the polarization of all three lattice lasers so that the magic condition holds.\nOther parameters are similar to those for the precision spectroscopy.",
+        "content_text": "To determine the M2 transition moment, we utilize the M2 transition mechanism for excitation. The peak intensity of the excitation laser is I = 78(7) W cm ^ -2 . To set the quantization axis, the magnetic field of about 0.19 mT is applied in the x - y plane, and the relative angle to the propagation of the excitation laser is = 36(2)^ . The polarization of the excitation laser remains along the z axis to satisfy the M2 selection rule. In addition, we adjust the polarization of all three lattice lasers so that the magic condition holds. Other parameters are similar to those for the precision spectroscopy.",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 109,
+        "section_origin": "latex_command",
+        "section_id": "18"
+      },
+      {
+        "level": "subsubsection",
+        "starred": true,
+        "heading_latex": "Experimental determination of the M2 transition rate",
+        "heading_text": "Experimental determination of the M2 transition rate",
+        "label": null,
+        "content_latex": "When the polarization of the excitation laser is orthogonal to the plane spanned by the propagation and the quantization axis, the matrix element of the $\\ket{J_g=0, m_g=0} \\leftrightarrow \\ket{J_e=2, m_e=0}$ M2 transition is given by~\\cite{Trautmann2023-vn}\n\\begin{eqnarray}\n    && \\langle J_e, m_e | H_\\mathrm{M2} | J_g, m_g \\rangle \\nonumber \\\\\n    && = \\sqrt{\\frac{\\mu_0 k^2 I}{10 c}} \\sin{\\theta} \\cos{\\theta} \\langle J_e || Q^{\\mathrm{mg}}_{2} || J_g \\rangle.\n\\end{eqnarray}\nHere $H_\\mathrm{M2}$ denotes the M2 component of the light--matter interaction Hamiltonian in the Coulomb gauge, $\\mu_0$ is the vacuum permeability, and $k$ is the wave number of the excitation laser.\n$\\langle J_e || Q^{\\mathrm{mg}}_{2} || J_g \\rangle$ is the reduced matrix element of the M2 transition operator.\nUsing the measured value of $\\Omega_{\\mathrm{M2}} \\equiv \\langle J_e, m_e | H_\\mathrm{M2} | J_g, m_g \\rangle / \\hbar = 2 \\pi \\times 321(3)$~Hz, the M2 transition moment is obtained as $\\langle J_e || Q^{\\mathrm{mg}}_{2} || J_g \\rangle = 1.69(9) \\times 10^{-33} \\ \\mathrm{A} \\, \\mathrm{m}^3$.\nThe value in the parenthesis is the $1\\sigma$ total uncertainty, dominated by the systematic uncertainty of $I$.\nNote that, to obtain an accurate Rabi frequency, we extract the data with excitation time of less than 4 ms in Fig.~\\ref{fig: basic}a, and fit them with a sinusoidal function with an exponential damping.",
+        "content_text": "When the polarization of the excitation laser is orthogonal to the plane spanned by the propagation and the quantization axis, the matrix element of the J_g=0, m_g=0 J_e=2, m_e=0 M2 transition is given by [CITATION:Trautmann2023-vn] && J_e, m_e | H_M2 | J_g, m_g && = \\mu_0 k^2 I 10 c \\theta \\theta J_e || Q^ mg _ 2 || J_g . Here H_M2 denotes the M2 component of the light--matter interaction Hamiltonian in the Coulomb gauge, _0 is the vacuum permeability, and k is the wave number of the excitation laser. J_e || Q^ mg _ 2 || J_g is the reduced matrix element of the M2 transition operator. Using the measured value of _ M2 J_e, m_e | H_M2 | J_g, m_g / = 2 321(3) Hz, the M2 transition moment is obtained as J_e || Q^ mg _ 2 || J_g = 1.69(9) 10^ -33 \\ A \\, m^3 . The value in the parenthesis is the 1 total uncertainty, dominated by the systematic uncertainty of I . Note that, to obtain an accurate Rabi frequency, we extract the data with excitation time of less than 4 ms in Fig. [REF:fig: basic]a, and fit them with a sinusoidal function with an exponential damping.",
+        "citation_keys": [
+          "Trautmann2023-vn"
+        ],
+        "equation_environment_count": 1,
+        "figure_refs": [
+          "fig: basic"
+        ],
+        "table_refs": [],
+        "word_count_text": 205,
+        "section_origin": "latex_command",
+        "section_id": "19"
+      },
+      {
+        "level": "subsection",
+        "starred": true,
+        "heading_latex": "Intrinsic lifetime of the \\texorpdfstring{$\\e$}{e} state",
+        "heading_text": "Intrinsic lifetime of the \\e e state",
+        "label": null,
+        "content_latex": "",
+        "content_text": "",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 0,
+        "section_origin": "latex_command",
+        "section_id": "20"
+      },
+      {
+        "level": "subsubsection",
+        "starred": true,
+        "heading_latex": "Measurement procedure",
+        "heading_text": "Measurement procedure",
+        "label": null,
+        "content_latex": "The temporal evolution of the number of $\\ket{g}$ and $\\ket{e}$ atoms in a 3D optical lattice is measured as follows.\nWe prepare $\\ket{g}$ atoms in a 3D optical lattice and excite them to the $\\ket{e}$ state by applying a $\\pi$-pulse with the M2 excitation mechanism.\nAfter the excitation, the remaining $\\ket{g}$ atoms are blasted with a resonant $399$-nm laser.\nThen, we measure the time dependence of the atom numbers $N_g$ and $N_e$ during a hold time.\nIn the analysis, the trap loss rate of the $\\ket{g}$ state is fixed to the experimentally measured value $\\Gamma_g = (70 \\ \\mbox{s})^{-1}$.",
+        "content_text": "The temporal evolution of the number of g and e atoms in a 3D optical lattice is measured as follows. We prepare g atoms in a 3D optical lattice and excite them to the e state by applying a -pulse with the M2 excitation mechanism. After the excitation, the remaining g atoms are blasted with a resonant 399 -nm laser. Then, we measure the time dependence of the atom numbers N_g and N_e during a hold time. In the analysis, the trap loss rate of the g state is fixed to the experimentally measured value _g = (70 \\ s)^ -1 .",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 102,
+        "section_origin": "latex_command",
+        "section_id": "21"
+      },
+      {
+        "level": "subsubsection",
+        "starred": true,
+        "heading_latex": "Calculation of the BBR quenching rate",
+        "heading_text": "Calculation of the BBR quenching rate",
+        "label": null,
+        "content_latex": "We consider a three-level system: the excited state of the clock transition $\\ket{e}$, an upper state $\\ket{i} = \\ket{J_i, m_i}$ to which $\\ket{e}$ is excited by BBR, and a lower state $\\ket{q} = \\ket{J_q, m_q}$ to which $\\ket{i}$ decays.\nAssuming that the population in $\\ket{i}$ is negligible, the rate equation is given by~\\cite{Sutur1997-hu}\n\\begin{eqnarray}\\label{eq: BBR rate}\n    \\dot{N_q}\n    && = \\gamma_{e \\rightarrow i \\rightarrow q} \\times N_e  \\nonumber \\\\\n    && = \\Gamma_{i \\rightarrow q} \\int \\frac{\\widetilde{\\Omega}_{ei}^2}{4 (\\omega - \\omega_{ei})^2 + \\Gamma_i^2} I(\\omega, T) d\\omega \\times N_e.\n\\end{eqnarray}\nHere $N_{e(q)}$ is the number of $\\ket{e(q)}$ atoms.\n$\\gamma_{e \\rightarrow i \\rightarrow q}$ is the BBR quenching rate from $\\ket{e}$ to $\\ket{q}$ via $\\ket{i}$.\n$\\Gamma_{i \\rightarrow q}$ is the decay rate from $\\ket{i}$ to $\\ket{q}$, whereas $\\Gamma_i$ is the sum of $\\Gamma_{i \\rightarrow q}$ over all possible decay channels including the magnetic sublevels of the $\\e$ state.\n$\\omega_{ei}$ is the resonant angular frequency between $\\ket{e}$ and $\\ket{i}$.\nIn addition, $\\widetilde{\\Omega}_{ei}$ is the intensity-normalized Rabi frequency when driven by a monochromatic laser light with the resonance angular frequency $\\omega_{ei}$.\nThe intensity of BBR at temperature $T$ in the frequency range of $[\\omega, \\omega + d\\omega]$ is denoted as $I(\\omega, T) d\\omega$.\n\nExtended Data Fig.~\\ref{fig:lifetime_BBR} shows $\\ket{i}$ and $\\ket{q}$ states considered in this work.\nAs for the BBR excitation, we consider four E1 transitions close to the BBR intensity peak at $\\SI{10}{\\mu}$m: $\\ket{e}$ to $^3D_1$, $^3D_2$, $^3D_3$ and $^1D_2$, the transition wavelengths of which correspond to 7.689, 6.396, 4.802 and $\\SI{2.228}{\\mu}$m, respectively~\\cite{Dzuba2018-kc}.\nNote that, since these states have the same parity as $\\g$, they do not directly decay to the ground state.\nAs possible $\\ket{q}$ states, except magnetic sublevels in the $\\e$ state, Ref.~\\cite{Porsev1999-ja} considered four low-lying odd-parity states $^3P_0$, $^3P_1$, $^3P_2$ and $^1P_1$.\nSumming $\\gamma_{e \\rightarrow i \\rightarrow q}$ for all $\\ket{i}$ and $\\ket{q}$, the quenching rate from the $\\ket{e}$ state is defined as $\\gamma_{e} = \\sum_{i, q}{\\gamma_{e \\rightarrow i \\rightarrow q}}$.\n\nBy measuring the temperature of the heat-generating objects such as coils as well as the temperature of the room with thermistors, the quenching rate is estimated to be $\\gamma_{e} = 0.060$~Hz, with contributions of $\\gamma_{e \\rightarrow \\; ^1S_0} = 0.025$~Hz, $\\gamma_{e \\rightarrow \\; ^3P_0} = 0.0028$~Hz and $\\gamma_{e \\rightarrow \\; ^3P_2} = 0.033$~Hz.\nHere we define $\\gamma_{e \\rightarrow \\; ^1S_0} \\equiv \\gamma_{e \\rightarrow \\; ^3P_1} + \\gamma_{e \\rightarrow \\; ^1P_1}$ since atoms in the $^3P_1$ and $^1P_1$ states decay to the $\\g$ state in a much shorter timescale of less than $\\SI{1}{\\mu}$s and 10~ns, respectively, compared with the observed time constant.\nNote that our theoretical estimation shows that the quenching rate to the magnetic sublevels of the $\\e$ state is negligibly small.",
+        "content_text": "We consider a three-level system: the excited state of the clock transition e , an upper state i = J_i, m_i to which e is excited by BBR, and a lower state q = J_q, m_q to which i decays. Assuming that the population in i is negligible, the rate equation is given by [CITATION:Sutur1997-hu] eq: BBR rate N_q && = _ e i q N_e && = _ i q \\Omega_ ei ^2 4 ( - _ ei )^2 + _i^2 I( , T) d N_e. Here N_ e(q) is the number of e(q) atoms. _ e i q is the BBR quenching rate from e to q via i . _ i q is the decay rate from i to q , whereas _i is the sum of _ i q over all possible decay channels including the magnetic sublevels of the state. _ ei is the resonant angular frequency between e and i . In addition, \\Omega_ ei is the intensity-normalized Rabi frequency when driven by a monochromatic laser light with the resonance angular frequency _ ei . The intensity of BBR at temperature T in the frequency range of [ , + d ] is denoted as I( , T) d . Extended Data Fig. [REF:fig:lifetime_BBR] shows i and q states considered in this work. As for the BBR excitation, we consider four E1 transitions close to the BBR intensity peak at 10 m: e to ^3D_1 , ^3D_2 , ^3D_3 and ^1D_2 , the transition wavelengths of which correspond to 7.689, 6.396, 4.802 and 2.228 m, respectively [CITATION:Dzuba2018-kc]. Note that, since these states have the same parity as , they do not directly decay to the ground state. As possible q states, except magnetic sublevels in the state, Ref. [CITATION:Porsev1999-ja] considered four low-lying odd-parity states ^3P_0 , ^3P_1 , ^3P_2 and ^1P_1 . Summing _ e i q for all i and q , the quenching rate from the e state is defined as _ e = _ i, q _ e i q . By measuring the temperature of the heat-generating objects such as coils as well as the temperature of the room with thermistors, the quenching rate is estimated to be _ e = 0.060 Hz, with contributions of _ e \\; ^1S_0 = 0.025 Hz, _ e \\; ^3P_0 = 0.0028 Hz and _ e \\; ^3P_2 = 0.033 Hz. Here we define _ e \\; ^1S_0 _ e \\; ^3P_1 + _ e \\; ^1P_1 since atoms in the ^3P_1 and ^1P_1 states decay to the state in a much shorter timescale of less than 1 s and 10 ns, respectively, compared with the observed time constant. Note that our theoretical estimation shows that the quenching rate to the magnetic sublevels of the state is negligibly small.",
+        "citation_keys": [
+          "Sutur1997-hu",
+          "Dzuba2018-kc",
+          "Porsev1999-ja"
+        ],
+        "equation_environment_count": 1,
+        "figure_refs": [
+          "fig:lifetime_BBR"
+        ],
+        "table_refs": [],
+        "word_count_text": 466,
+        "section_origin": "latex_command",
+        "section_id": "22"
+      },
+      {
+        "level": "subsection",
+        "starred": true,
+        "heading_latex": "Interorbital Feshbach resonance",
+        "heading_text": "Interorbital Feshbach resonance",
+        "label": null,
+        "content_latex": "",
+        "content_text": "",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 0,
+        "section_origin": "latex_command",
+        "section_id": "23"
+      },
+      {
+        "level": "subsubsection",
+        "starred": true,
+        "heading_latex": "Occupancy-resolved spectroscopy",
+        "heading_text": "Occupancy-resolved spectroscopy",
+        "label": null,
+        "content_latex": "To measure the interaction shift $\\Delta f$, we perform the occupancy-resolved spectroscopy.\nWe load ultracold Yb atoms into the 3D isotropic optical lattice at the depth of $45E_r$ per axis, and perform the spectroscopy by applying a $\\pi$-pulse of $n=1$ sites.\nWe adjust the atomic density with evaporation parameters so that there are as many $n=2$ sites but as few $n=3$ sites as possible, since the $n=3$ sites might contaminate the signals of $n=1$ and $n=2$ sites.\nOther experimental conditions are similar to those for the coherent control of optical clock transition and the intrinsic lifetime measurement.",
+        "content_text": "To measure the interaction shift f , we perform the occupancy-resolved spectroscopy. We load ultracold Yb atoms into the 3D isotropic optical lattice at the depth of 45E_r per axis, and perform the spectroscopy by applying a -pulse of n=1 sites. We adjust the atomic density with evaporation parameters so that there are as many n=2 sites but as few n=3 sites as possible, since the n=3 sites might contaminate the signals of n=1 and n=2 sites. Other experimental conditions are similar to those for the coherent control of optical clock transition and the intrinsic lifetime measurement.",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 97,
+        "section_origin": "latex_command",
+        "section_id": "24"
+      },
+      {
+        "level": "subsubsection",
+        "starred": true,
+        "heading_latex": "Determination of the interorbital scattering length \\texorpdfstring{$a_{ge}$}{age}",
+        "heading_text": "Determination of the interorbital scattering length a_ ge age",
+        "label": "eq: delta f",
+        "content_latex": "The frequency shift $\\Delta f$ between the $n=1$ and $n=2$ sites is related to the interatomic interaction as~\\cite{Kato2013-jz}\n\\begin{equation} \\label{eq: delta f}\n    h \\Delta f = U_{ge} - U_{gg},\n\\end{equation}\nwhere $U_{gg(e)}$ represents the interaction energy between $\\ket{g}$ and $\\ket{g(e)}$.\nThe interaction energy $U_{gg}$ is given by~\\cite{Bloch2008-cq}\n\\begin{equation} \\label{eq: Ugg}\n    U_{gg} = \\frac{\\sqrt{8}}{\\pi} k_L a_{gg} E_r s^{3/4}.\n\\end{equation}\nHere $k_L$ is the wave number of the optical lattice, $s$ is the lattice depth in units of $E_r$, and $a_{gg}=5.55812(50)$~nm is the $s$-wave scattering length between $\\ket{g}$ atoms~\\cite{Borkowski2017-ed}.\nNote that the interatomic interaction is well described by the $s$-wave scattering length since the atomic temperature before loading into the optical lattice is as low as about 300 nK.\n\nCombining the measured $\\Delta f$ and the calculated $U_{gg}$, $U_{ge}$ is obtained straightforwardly from Eq.~(\\ref{eq: delta f}).\nTo convert it to the $s$-wave scattering length $a_{ge}$, we use the analytic formula for a harmonically trapped atom pair~\\cite{Busch1998-xh}:\n\\begin{equation}\\label{eq:a_ge}\n    a_{ge} = \\frac{a_{\\mathrm{ho}}}{\\sqrt{2}} \\frac{\\Gamma(-U_{ge}/(2 \\hbar \\omega_t) - 1/2)}{\\Gamma(-U_{ge}/(2 \\hbar \\omega_t))},\n\\end{equation}\nwhere $\\omega_t$ is the trap angular frequency, $a_{\\mathrm{ho}}$ is the harmonic oscillator length, and $\\Gamma(x)$ denotes the gamma function.",
+        "content_text": "The frequency shift f between the n=1 and n=2 sites is related to the interatomic interaction as [CITATION:Kato2013-jz] eq: delta f h f = U_ ge - U_ gg , where U_ gg(e) represents the interaction energy between g and g(e) . The interaction energy U_ gg is given by [CITATION:Bloch2008-cq] eq: Ugg U_ gg = 8 k_L a_ gg E_r s^ 3/4 . Here k_L is the wave number of the optical lattice, s is the lattice depth in units of E_r , and a_ gg =5.55812(50) nm is the s -wave scattering length between g atoms [CITATION:Borkowski2017-ed]. Note that the interatomic interaction is well described by the s -wave scattering length since the atomic temperature before loading into the optical lattice is as low as about 300 nK. Combining the measured f and the calculated U_ gg , U_ ge is obtained straightforwardly from Eq. ([REF:eq: delta f]). To convert it to the s -wave scattering length a_ ge , we use the analytic formula for a harmonically trapped atom pair [CITATION:Busch1998-xh]: eq:a_ge a_ ge = a_ ho 2 (-U_ ge /(2 _t) - 1/2) (-U_ ge /(2 _t)) , where _t is the trap angular frequency, a_ ho is the harmonic oscillator length, and (x) denotes the gamma function.",
+        "citation_keys": [
+          "Kato2013-jz",
+          "Bloch2008-cq",
+          "Borkowski2017-ed",
+          "Busch1998-xh"
+        ],
+        "equation_environment_count": 3,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 212,
+        "section_origin": "latex_command",
+        "section_id": "25"
+      },
+      {
+        "level": "subsection",
+        "starred": true,
+        "heading_latex": "IS measurements",
+        "heading_text": "IS measurements",
+        "label": null,
+        "content_latex": "",
+        "content_text": "",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 0,
+        "section_origin": "latex_command",
+        "section_id": "26"
+      },
+      {
+        "level": "subsubsection",
+        "starred": true,
+        "heading_latex": "Interleaved clock operation",
+        "heading_text": "Interleaved clock operation",
+        "label": null,
+        "content_latex": "For each isotope, we measure excitation fractions at the left and right shoulders of atomic spectra, the difference of which is fed back to the AOM frequency as an error signal.\nThe frequency interval between two shoulders is set constant as $80$~Hz, which is the typical full-width at half-maximum of our spectrum.\nWe alternately perform this sequence for two isotopes for the interleaved clock operation.\nThe IS is obtained as the frequency difference between AOM-1 and AOM-2 considering the constant offset frequency between two 862-nm IFDLs.\nNote that we estimate and correct a resonance frequency drift of the ULE cavity during the cycle by fitting the time trace of the resulting frequency drift of AOM-1.",
+        "content_text": "For each isotope, we measure excitation fractions at the left and right shoulders of atomic spectra, the difference of which is fed back to the AOM frequency as an error signal. The frequency interval between two shoulders is set constant as 80 Hz, which is the typical full-width at half-maximum of our spectrum. We alternately perform this sequence for two isotopes for the interleaved clock operation. The IS is obtained as the frequency difference between AOM-1 and AOM-2 considering the constant offset frequency between two 862-nm IFDLs. Note that we estimate and correct a resonance frequency drift of the ULE cavity during the cycle by fitting the time trace of the resulting frequency drift of AOM-1.",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 116,
+        "section_origin": "latex_command",
+        "section_id": "27"
+      },
+      {
+        "level": "subsubsection",
+        "starred": true,
+        "heading_latex": "Evaluation of statistical uncertainties",
+        "heading_text": "Evaluation of statistical uncertainties",
+        "label": null,
+        "content_latex": "To measure the ISs and their statistical uncertainties, the standard condition of the clock operation is set to the experimental condition shown in the ``precision spectroscopy\" section.\nFor each isotope pair, we perform two measurements on different days.\nExtended Data Fig.~\\ref{fig: IS_time_trace} shows the time traces of IS measurements.\nFor each measurement, we evaluate the stability of the interleaved clock operation as shown in Fig.~\\ref{fig: IS}a, and determine the averaging time until which the overlapping Allan deviation can be fitted well with a line assuming a white frequency noise.\nThe whole dataset is divided, and the average of each segment is displayed as a blue point (Extended Data Fig.~\\ref{fig: IS_time_trace}) after correcting all the systematic effects.\nFor the error bars, we adopt the overlapping Allan deviation at the averaging time determined above.\nThe IS is determined as the weighted average of all segments.\nFor the $1 \\sigma$ statistical uncertainty shown as the blue shaded area, we conservatively adopt the larger of the weighted standard error and the error propagation of the error bars.\nFor comparison, the $1\\sigma$ systematic uncertainties are also displayed as orange shaded regions (see Fig.~\\ref{fig: IS}c), indicating that the two measurements performed on two distinct days are consistent within the systematic uncertainties for all isotope pairs.",
+        "content_text": "To measure the ISs and their statistical uncertainties, the standard condition of the clock operation is set to the experimental condition shown in the ``precision spectroscopy\" section. For each isotope pair, we perform two measurements on different days. Extended Data Fig. [REF:fig: IS_time_trace] shows the time traces of IS measurements. For each measurement, we evaluate the stability of the interleaved clock operation as shown in Fig. [REF:fig: IS]a, and determine the averaging time until which the overlapping Allan deviation can be fitted well with a line assuming a white frequency noise. The whole dataset is divided, and the average of each segment is displayed as a blue point (Extended Data Fig. [REF:fig: IS_time_trace]) after correcting all the systematic effects. For the error bars, we adopt the overlapping Allan deviation at the averaging time determined above. The IS is determined as the weighted average of all segments. For the 1 statistical uncertainty shown as the blue shaded area, we conservatively adopt the larger of the weighted standard error and the error propagation of the error bars. For comparison, the 1 systematic uncertainties are also displayed as orange shaded regions (see Fig. [REF:fig: IS]c), indicating that the two measurements performed on two distinct days are consistent within the systematic uncertainties for all isotope pairs.",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [
+          "fig: IS_time_trace",
+          "fig: IS"
+        ],
+        "table_refs": [],
+        "word_count_text": 212,
+        "section_origin": "latex_command",
+        "section_id": "28"
+      },
+      {
+        "level": "subsubsection",
+        "starred": true,
+        "heading_latex": "Evaluation of systematic effects",
+        "heading_text": "Evaluation of systematic effects",
+        "label": null,
+        "content_latex": "\\textit{Lattice light shift.}\nThe lattice light shift, which is an a.c. Stark shift induced by the optical lattice, gives a major contribution since each isotope has a slightly different magic condition.\nExtended Data Fig.~\\ref{fig: IS_LLS} summarizes the measured lattice light shifts as a function of the lattice depth for different isotope pairs.\nWe estimate the lattice light shifts at a lattice depth of $30 E_r$ for the operational condition by fitting the data with the formula considering the nonlinear effect due to the zero-point energy~\\cite{Ushijima2018-qc}: \n\\begin{equation} \\label{eq: LLS}\n    f(s) = a \\left( s + \\frac{\\sqrt{s}}{2} \\right) + b,\n\\end{equation}\nwhere $s$ is the lattice depth in units of $E_r$, and $a$ and $b$ are fitting parameters.\nHere we suppose that multi-polar effects~\\cite{Ushijima2018-qc} are almost common for each isotope.\nThe uncertainties of the lattice light shifts are evaluated by considering the fitting errors and the lattice depth uncertainty of about 12\\%.\n\n\\textit{Quadratic Zeeman shift.}\nThe quadratic Zeeman shift arises from the magnetic-field-induced mixing between the $\\ket{e}$ state and others.\nReference~\\cite{Dzuba2018-kc} estimated the quadratic Zeeman shift coefficient of the $\\gtoe$ transition to be $-4.3 \\times 10^5$ Hz T$^{-2}$, corresponding to $-92$~Hz at $14.6$~mT of the current experiment.\nIf this is common for all isotopes, there would be no systematic shift.\nThe measurement of the magnetic field dependence of ISs is shown in Extended Data Fig.~\\ref{fig: IS_QZS}, indicating no notable dependence on the magnitude of the magnetic field.\nThis is reasonable since the isotope dependence of the quadratic Zeeman shift is estimated approximately 0.01\\% smaller, corresponding to a shift no greater than 10~mHz, much smaller than the statistical uncertainties.\nWe thus set the correction of the quadratic Zeeman shift as zero and take the $1\\sigma$ statistical uncertainties of three or four measurements as the uncertainty.\n\n\\textit{Probe light shift.}\nThe probe light shift is also investigated as shown in Extended Data Fig.~\\ref{fig: IS_PLS}, indicating no systematic dependence of ISs on the excitation laser intensities.\nThus, we evaluate the corrections and uncertainties in a similar way to that for the quadratic Zeeman shift.\n\n\\textit{Servo error.}\nThe servo error in the clock operation is evaluated with the mean values and the overlapping Allan deviations of the excitation fractions on both shoulders of the excitation profile.\n\n\\textit{BBR shift.}\nIn Ref.~\\cite{Dzuba2018-kc}, the BBR shift at the temperature of $300$~K is estimated as $0.2$~Hz, which is, in principle, a common perturbation for different isotopes, similar to the quadratic Zeeman shift and the probe light shift.\nHowever, the evaporation time heavily depends on isotopes, causing the possible change of the temperature of coils surrounding the atoms.\nWe measure the temperatures of the coils with thermistors and evaluate the isotope dependence of the BBR shift with the calculated BBR coefficient~\\cite{Dzuba2018-kc}.\nConsequently, the BBR shift turns out to be well below $1$~mHz.\n\n\\textit{AOM chirp.}\nThe AOM chirp is caused by a phase shift that arises when the excitation laser is switched on and off.\nSince we employ the same products for AOM-1 and AOM-2 as Ref.~\\cite{Ono2022-oy}, we adopt the same value $9(6)$~mHz.",
+        "content_text": "Lattice light shift. The lattice light shift, which is an a.c. Stark shift induced by the optical lattice, gives a major contribution since each isotope has a slightly different magic condition. Extended Data Fig. [REF:fig: IS_LLS] summarizes the measured lattice light shifts as a function of the lattice depth for different isotope pairs. We estimate the lattice light shifts at a lattice depth of 30 E_r for the operational condition by fitting the data with the formula considering the nonlinear effect due to the zero-point energy [CITATION:Ushijima2018-qc]: eq: LLS f(s) = a ( s + s 2 ) + b, where s is the lattice depth in units of E_r , and a and b are fitting parameters. Here we suppose that multi-polar effects [CITATION:Ushijima2018-qc] are almost common for each isotope. The uncertainties of the lattice light shifts are evaluated by considering the fitting errors and the lattice depth uncertainty of about 12\\%. Quadratic Zeeman shift. The quadratic Zeeman shift arises from the magnetic-field-induced mixing between the e state and others. Reference [CITATION:Dzuba2018-kc] estimated the quadratic Zeeman shift coefficient of the transition to be -4.3 10^5 Hz T ^ -2 , corresponding to -92 Hz at 14.6 mT of the current experiment. If this is common for all isotopes, there would be no systematic shift. The measurement of the magnetic field dependence of ISs is shown in Extended Data Fig. [REF:fig: IS_QZS], indicating no notable dependence on the magnitude of the magnetic field. This is reasonable since the isotope dependence of the quadratic Zeeman shift is estimated approximately 0.01\\% smaller, corresponding to a shift no greater than 10 mHz, much smaller than the statistical uncertainties. We thus set the correction of the quadratic Zeeman shift as zero and take the 1 statistical uncertainties of three or four measurements as the uncertainty. Probe light shift. The probe light shift is also investigated as shown in Extended Data Fig. [REF:fig: IS_PLS], indicating no systematic dependence of ISs on the excitation laser intensities. Thus, we evaluate the corrections and uncertainties in a similar way to that for the quadratic Zeeman shift. Servo error. The servo error in the clock operation is evaluated with the mean values and the overlapping Allan deviations of the excitation fractions on both shoulders of the excitation profile. BBR shift. In Ref. [CITATION:Dzuba2018-kc], the BBR shift at the temperature of 300 K is estimated as 0.2 Hz, which is, in principle, a common perturbation for different isotopes, similar to the quadratic Zeeman shift and the probe light shift. However, the evaporation time heavily depends on isotopes, causing the possible change of the temperature of coils surrounding the atoms. We measure the temperatures of the coils with thermistors and evaluate the isotope dependence of the BBR shift with the calculated BBR coefficient [CITATION:Dzuba2018-kc]. Consequently, the BBR shift turns out to be well below 1 mHz. AOM chirp. The AOM chirp is caused by a phase shift that arises when the excitation laser is switched on and off. Since we employ the same products for AOM-1 and AOM-2 as Ref. [CITATION:Ono2022-oy], we adopt the same value 9(6) mHz.",
+        "citation_keys": [
+          "Ushijima2018-qc",
+          "Dzuba2018-kc",
+          "Ono2022-oy"
+        ],
+        "equation_environment_count": 1,
+        "figure_refs": [
+          "fig: IS_LLS",
+          "fig: IS_QZS",
+          "fig: IS_PLS"
+        ],
+        "table_refs": [],
+        "word_count_text": 517,
+        "section_origin": "latex_command",
+        "section_id": "29"
+      },
+      {
+        "level": "subsection",
+        "starred": true,
+        "heading_latex": "Atomic calculations for electronic factors",
+        "heading_text": "Atomic calculations for electronic factors",
+        "label": null,
+        "content_latex": "The relativistic calculations for the electronic factors ($F_i,$ \\Gtwo and $X_i$) are carried out using the DIRAC code~\\cite{saue2020dirac,DIRAC22}. The equation-of-motion coupled cluster (EOM-CC) method~\\cite{shee2018equation} is used for the transitions $\\g \\leftrightarrow \\:$\\Dtw, $^2S_{1/2} \\leftrightarrow \\:$\\DD, $^2S_{1/2} \\leftrightarrow \\:$\\Dth and $\\g \\leftrightarrow \\:$\\PP\\ transitions, and generalized-active-space configuration interaction (GASCI) method~\\cite{Fleig2003JCP,Knecht2010JCP} is used for the $\\g\\: \\leftrightarrow \\:$\\JJ\\ and $^2S_{1/2} \\leftrightarrow \\:$\\FF\\ transitions.\n$F_i$ and $G^{(2)}_i$ are calculated using the existing property module in the DIRAC code. The one-electron integral for the Yukawa potential is newly implemented in this study. The uncertainties of the calculations are estimated from the effect of various computational parameters. The details are provided in Supplementary Information, section \\RomanNumeralCaps{4}. The calculated electronic factors are summarized in Extended Data Table~\\ref{tab: electronic factor} and Extended Data Fig.~\\ref{fig: X}.",
+        "content_text": "The relativistic calculations for the electronic factors ( F_i, and X_i ) are carried out using the DIRAC code [CITATION:saue2020dirac,DIRAC22]. The equation-of-motion coupled cluster (EOM-CC) method [CITATION:shee2018equation] is used for the transitions \\: , ^2S_ 1/2 \\: , ^2S_ 1/2 \\: and \\: \\ transitions, and generalized-active-space configuration interaction (GASCI) method [CITATION:Fleig2003JCP,Knecht2010JCP] is used for the \\: \\: \\ and ^2S_ 1/2 \\: \\ transitions. F_i and G^ (2) _i are calculated using the existing property module in the DIRAC code. The one-electron integral for the Yukawa potential is newly implemented in this study. The uncertainties of the calculations are estimated from the effect of various computational parameters. The details are provided in Supplementary Information, section 4. The calculated electronic factors are summarized in Extended Data Table [REF:tab: electronic factor] and Extended Data Fig. [REF:fig: X].",
+        "citation_keys": [
+          "saue2020dirac",
+          "DIRAC22",
+          "shee2018equation",
+          "Fleig2003JCP",
+          "Knecht2010JCP"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [
+          "fig: X"
+        ],
+        "table_refs": [
+          "tab: electronic factor"
+        ],
+        "word_count_text": 136,
+        "section_origin": "latex_command",
+        "section_id": "30"
+      },
+      {
+        "level": "subsection",
+        "starred": true,
+        "heading_latex": "King plot analysis",
+        "heading_text": "King plot analysis",
+        "label": null,
+        "content_latex": "",
+        "content_text": "",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 0,
+        "section_origin": "latex_command",
+        "section_id": "31"
+      },
+      {
+        "level": "subsubsection",
+        "starred": true,
+        "heading_latex": "Constraint on the new particle by the 3D generalized King plot",
+        "heading_text": "Constraint on the new particle by the 3D generalized King plot",
+        "label": null,
+        "content_latex": "To obtain the favoured region of $|y_e y_n|$ from the 3D generalized King plot, shown by the blue solid line and shaded area in Fig.~\\ref{fig: KP}c, we consider the two leading-order SM terms, one higher-order SM term and the PS.\nThe relation between ISs of three transitions is then given by\n\\begin{eqnarray} \\label{eq: alpha_NP}\n    \\dn{3}{AA_0} = k \\w{AA_0} + f_1 \\dn{1}{AA_0} + f_2\\dn{2}{AA_0} \\nonumber\\\\\n    + \\alpha_{\\mathrm{NP}} (X_3 - f_1 X_1 - f_2 X_2) (A - A_0),\n\\end{eqnarray}\nwhere $k$, $f_1$, $f_2$ and $\\alpha_{\\mathrm{NP}}$ are fitting parameters.\nBy a fit to the data of $\\w{AA_0}$ and $\\dn{i}{AA_0} \\ (i=1,2,3)$, the central value and the $95\\%$ confidence interval of $\\alpha_{\\mathrm{NP}}$ is obtained.",
+        "content_text": "To obtain the favoured region of |y_e y_n| from the 3D generalized King plot, shown by the blue solid line and shaded area in Fig. [REF:fig: KP]c, we consider the two leading-order SM terms, one higher-order SM term and the PS. The relation between ISs of three transitions is then given by eq: alpha_NP 3 AA_0 = k AA_0 + f_1 1 AA_0 + f_22 AA_0 + _ NP (X_3 - f_1 X_1 - f_2 X_2) (A - A_0), where k , f_1 , f_2 and _ NP are fitting parameters. By a fit to the data of AA_0 and i AA_0 \\ (i=1,2,3) , the central value and the 95\\% confidence interval of _ NP is obtained.",
+        "citation_keys": [],
+        "equation_environment_count": 1,
+        "figure_refs": [
+          "fig: KP"
+        ],
+        "table_refs": [],
+        "word_count_text": 118,
+        "section_origin": "latex_command",
+        "section_id": "32"
+      },
+      {
+        "level": "subsubsection",
+        "starred": true,
+        "heading_latex": "QFS-subtracted IS",
+        "heading_text": "QFS-subtracted IS",
+        "label": null,
+        "content_latex": "Assuming that an IS consists of the two leading-order SM terms and the two higher-order field shift terms, ISs of four transitions and four isotope pairs can be written in the matrix form as $V = EN$, where\n\\begin{equation}\n    V = \n    \\begin{pmatrix}\n    \\dn{1}{A_1A_0} & \\dn{1}{A_2A_0} & \\dn{1}{A_3A_0} & \\dn{1}{A_4A_0} \\\\\n    \\dn{2}{A_1A_0} & \\dn{2}{A_2A_0} & \\dn{2}{A_3A_0} & \\dn{2}{A_4A_0} \\\\\n    \\dn{3}{A_1A_0} & \\dn{3}{A_2A_0} & \\dn{3}{A_3A_0} & \\dn{3}{A_4A_0} \\\\\n    \\dn{4}{A_1A_0} & \\dn{4}{A_2A_0} & \\dn{4}{A_3A_0} & \\dn{4}{A_4A_0} \\\\\n\\end{pmatrix}, \n\\end{equation}\n\\begin{equation}\n    E = \n    \\begin{pmatrix}\n    K_1 & F_1 & G^{(4)}_1 & G^{(2)}_1 \\\\\n    K_2 & F_2 & G^{(4)}_2 & G^{(2)}_2 \\\\\n    K_3 & F_3 & G^{(4)}_3 & G^{(2)}_3 \\\\\n    K_4 & F_4 & G^{(4)}_4 & G^{(2)}_4 \\\\\n\\end{pmatrix}, \n\\end{equation}\n\\begin{eqnarray}\n    && N =  \\\\\n    && \\begin{pmatrix}\n    \\w{A_1A_0} & \\w{A_2A_0} & \\w{A_3A_0} & \\w{A_4A_0} \\\\\n    \\dr{A_1A_0} & \\dr{A_2A_0} & \\dr{A_3A_0} & \\dr{A_4A_0} \\\\\n    \\drr{A_1A_0} & \\drr{A_2A_0} & \\drr{A_3A_0} & \\drr{A_4A_0} \\\\\n    \\ddr{A_1A_0} & \\ddr{A_2A_0} & \\ddr{A_3A_0} & \\ddr{A_4A_0} \\\\\n    \\end{pmatrix}. \\nonumber\n\\end{eqnarray}\nTo subtract the QFS, we define a matrix $W$ with theoretically calculated $G_i^{(2)}$ ratios:\n\\begin{equation}\n    W = \n    \\begin{pmatrix}\n    1 & 0 & 0 & 0 \\\\\n    -G^{(2)}_2 / G^{(2)}_1 & 1 & 0 & 0 \\\\\n    -G^{(2)}_3 / G^{(2)}_1 & 0 & 1 & 0 \\\\\n    -G^{(2)}_4 / G^{(2)}_1 & 0 & 0 & 1 \\\\\n    \\end{pmatrix}.\n\\end{equation}\nBy multiplying $W$ from the left, the formula is transformed as $\\widetilde{V} = \\widetilde{E} N$.\nHere $\\widetilde{V}$ consists of the QFS-subtracted IS $\\widetilde{\\dn{}{}}$ defined in Eq.~(\\ref{eq: QFS-subtracted IS}):\n\\begin{equation}\n    \\widetilde{V} = \n    \\begin{pmatrix}\n    \\dn{1}{A_1A_0} & \\dn{1}{A_2A_0} & \\dn{1}{A_3A_0} & \\dn{1}{A_4A_0} \\\\\n    \\sdn{2}{A_1A_0} & \\sdn{2}{A_2A_0} & \\sdn{2}{A_3A_0} & \\sdn{2}{A_4A_0} \\\\\n    \\sdn{3}{A_1A_0} & \\sdn{3}{A_2A_0} & \\sdn{3}{A_3A_0} & \\sdn{3}{A_4A_0} \\\\\n    \\sdn{4}{A_1A_0} & \\sdn{4}{A_2A_0} & \\sdn{4}{A_3A_0} & \\sdn{4}{A_4A_0} \\\\\n\\end{pmatrix}.\n\\end{equation}\n$\\widetilde{E}$ is given by\n\\begin{equation}\n    \\widetilde{E}\n    = \\begin{pmatrix}\n    \\widetilde{K_1} & \\widetilde{F_1} & \\widetilde{G}^{(4)}_1 & G^{(2)}_1 \\\\\n    \\widetilde{K_2} & \\widetilde{F_2} & \\widetilde{G}^{(4)}_2 & 0 \\\\\n    \\widetilde{K_3} & \\widetilde{F_3} & \\widetilde{G}^{(4)}_3 & 0 \\\\\n    \\widetilde{K_4} & \\widetilde{F_4} & \\widetilde{G}^{(4)}_4 & 0 \\\\\n    \\end{pmatrix}, \n\\end{equation}\nclearly indicating that the QFS is subtracted.\nGenerally, by utilizing one reference transition and the theoretical values of electronic factor ratios, one higher-order source can be eliminated, and the effective degree of freedom increases by one.\n\nTo obtain the information of the new particle with the QFS-subtracted ISs $\\sdn{i}{A'A}$, $X_i$ should also be modified as\n\\begin{equation}\n    \\widetilde{X_i} = X_i - \\frac{G^{(2)}_i}{G^{(2)}_{i_0}} X_{i_0}.\n\\end{equation}\nReplacing $\\dn{}{}$ and $X_i$ in Eq.~(\\ref{eq: alpha_NP}) with their QFS-subtracted counterparts, the product of the coupling constants is obtained in a similar way as in the previous section.",
+        "content_text": "Assuming that an IS consists of the two leading-order SM terms and the two higher-order field shift terms, ISs of four transitions and four isotope pairs can be written in the matrix form as V = EN , where V = 1 A_1A_0 & 1 A_2A_0 & 1 A_3A_0 & 1 A_4A_0 2 A_1A_0 & 2 A_2A_0 & 2 A_3A_0 & 2 A_4A_0 3 A_1A_0 & 3 A_2A_0 & 3 A_3A_0 & 3 A_4A_0 4 A_1A_0 & 4 A_2A_0 & 4 A_3A_0 & 4 A_4A_0 , E = K_1 & F_1 & G^ (4) _1 & G^ (2) _1 K_2 & F_2 & G^ (4) _2 & G^ (2) _2 K_3 & F_3 & G^ (4) _3 & G^ (2) _3 K_4 & F_4 & G^ (4) _4 & G^ (2) _4 , && N = && A_1A_0 & A_2A_0 & A_3A_0 & A_4A_0 A_1A_0 & A_2A_0 & A_3A_0 & A_4A_0 A_1A_0 & A_2A_0 & A_3A_0 & A_4A_0 A_1A_0 & A_2A_0 & A_3A_0 & A_4A_0 . To subtract the QFS, we define a matrix W with theoretically calculated G_i^ (2) ratios: W = 1 & 0 & 0 & 0 -G^ (2) _2 / G^ (2) _1 & 1 & 0 & 0 -G^ (2) _3 / G^ (2) _1 & 0 & 1 & 0 -G^ (2) _4 / G^ (2) _1 & 0 & 0 & 1 . By multiplying W from the left, the formula is transformed as V = E N . Here V consists of the QFS-subtracted IS defined in Eq. ([REF:eq: QFS-subtracted IS]): V = 1 A_1A_0 & 1 A_2A_0 & 1 A_3A_0 & 1 A_4A_0 2 A_1A_0 & 2 A_2A_0 & 2 A_3A_0 & 2 A_4A_0 3 A_1A_0 & 3 A_2A_0 & 3 A_3A_0 & 3 A_4A_0 4 A_1A_0 & 4 A_2A_0 & 4 A_3A_0 & 4 A_4A_0 . E is given by E = K_1 & F_1 & G^ (4) _1 & G^ (2) _1 K_2 & F_2 & G^ (4) _2 & 0 K_3 & F_3 & G^ (4) _3 & 0 K_4 & F_4 & G^ (4) _4 & 0 , clearly indicating that the QFS is subtracted. Generally, by utilizing one reference transition and the theoretical values of electronic factor ratios, one higher-order source can be eliminated, and the effective degree of freedom increases by one. To obtain the information of the new particle with the QFS-subtracted ISs i A'A , X_i should also be modified as X_i = X_i - G^ (2) _i G^ (2) _ i_0 X_ i_0 . Replacing and X_i in Eq. ([REF:eq: alpha_NP]) with their QFS-subtracted counterparts, the product of the coupling constants is obtained in a similar way as in the previous section.",
+        "citation_keys": [],
+        "equation_environment_count": 7,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 450,
+        "section_origin": "latex_command",
+        "section_id": "33"
+      },
+      {
+        "level": "subsubsection",
+        "starred": true,
+        "heading_latex": "\\texorpdfstring{$G^{(2)}_i$}{G2} ratios to minimize the nonlinearity",
+        "heading_text": "G^ (2) _i G2 ratios to minimize the nonlinearity",
+        "label": null,
+        "content_latex": "We determine $G^{(2)}_i$ ratios to minimize $\\chi^2$ in the 3D generalized King plot with the QFS-subtracted ISs $\\sdn{}{}$ as follows.\nBy defining the inverse of $E$ as \n\\begin{equation} \\label{eq: alpha of original KP}\n\\begin{split}\n    E^{-1} \n    \\equiv\n    \\begin{pmatrix}\n        \\beta_1 & \\beta_2 & \\beta_3 & \\beta_4 \\\\\n        \\hdotsfor{4} \\\\\n        \\hdotsfor{4} \\\\\n        \\hdotsfor{4} \\\\\n    \\end{pmatrix}\n\\end{split},\n\\end{equation}\nwe obtain $N = E^{-1} V$, where the first row corresponds to the 4D generalized King linearity and allow us to determine $\\beta_i \\ (i=1,2,3,4)$ from the fit.\nFrom $E^{-1}E=I_4$, where $I_4$ is the $4\\times4$ identity matrix, the $G^{(2)}_i$ ratios should satisfy the following equation:\n\\begin{equation} \\label{eq: G2 ratio for zero chi2}\n    \\frac{G^{(2)}_4}{G^{(2)}_1} = \\beta_1'  + \\beta_2' \\frac{G^{(2)}_2}{G^{(2)}_1} + \\beta_3' \\frac{G^{(2)}_3}{G^{(2)}_1},\n\\end{equation}\nwhere $\\beta_i' = -\\beta_i/\\beta_4 \\: (i=1,2,3)$.\n$G^{(2)}_i / {G^{(2)}_{578}} \\ (i=431, 411, 467)$ are determined as a point such that it is on the 3D plane by Eq.~(\\ref{eq: G2 ratio for zero chi2}) and has the shortest distance from the calculated value in Extended Data Table~\\ref{tab: electronic factor}, yielding $G^{(2)}_i / {G^{(2)}_{578}} = -1.804, 1.584,$ and $-3.676$ for $i=431, 411,$ and 467, respectively.\nThese values are within the theoretical uncertainties, suggesting that the QFS is one of the sources contributing to the measured ISs within the current measurement precision.",
+        "content_text": "We determine G^ (2) _i ratios to minimize ^2 in the 3D generalized King plot with the QFS-subtracted ISs as follows. By defining the inverse of E as eq: alpha of original KP E^ -1 _1 & _2 & _3 & _4 4 4 4 , we obtain N = E^ -1 V , where the first row corresponds to the 4D generalized King linearity and allow us to determine _i \\ (i=1,2,3,4) from the fit. From E^ -1 E=I_4 , where I_4 is the 4 4 identity matrix, the G^ (2) _i ratios should satisfy the following equation: eq: G2 ratio for zero chi2 G^ (2) _4 G^ (2) _1 = _1' + _2' G^ (2) _2 G^ (2) _1 + _3' G^ (2) _3 G^ (2) _1 , where _i' = - _i/ _4 \\: (i=1,2,3) . G^ (2) _i / G^ (2) _ 578 \\ (i=431, 411, 467) are determined as a point such that it is on the 3D plane by Eq. ([REF:eq: G2 ratio for zero chi2]) and has the shortest distance from the calculated value in Extended Data Table [REF:tab: electronic factor], yielding G^ (2) _i / G^ (2) _ 578 = -1.804, 1.584, and -3.676 for i=431, 411, and 467, respectively. These values are within the theoretical uncertainties, suggesting that the QFS is one of the sources contributing to the measured ISs within the current measurement precision.",
+        "citation_keys": [],
+        "equation_environment_count": 2,
+        "figure_refs": [],
+        "table_refs": [
+          "tab: electronic factor"
+        ],
+        "word_count_text": 234,
+        "section_origin": "latex_command",
+        "section_id": "34"
+      },
+      {
+        "level": "subsubsection",
+        "starred": true,
+        "heading_latex": "Projection of 4D King plot",
+        "heading_text": "Projection of 4D King plot",
+        "label": null,
+        "content_latex": "We present how to set the prospected bound by the 4D King plot approach with an unstable isotope of $^{166}$Yb.\nSince the atomic masses of $^{172}$Yb and $^{166}$Yb were measured~\\cite{Wang2021-ar}, the central value of $\\w{166, 176}$ is easily obtained by converting atomic masses to nuclear masses $m_A$ (see Appendix A in Ref.~\\cite{Ono2022-oy}).\nWe assume its uncertainty in the future measurement could be improved at the same level as for stable isotope pairs, namely $4 \\times 10^{-12}$~\\cite{Door2025-jv}.\n$\\dn{i}{166, 176} \\ (i=578, 431, 411)$ are estimated using the two-dimensional King relation between the $^1S_0 \\; \\leftrightarrow \\: ^3P_1$ transition~\\cite{Fricke2004}.\nThen, $\\dn{467}{166, 176}$ is obtained to satisfy the 4D King relation, which holds for four stable isotope pairs.\nThe uncertainties of four $\\dn{}{166, 176}$ are set to be 10 Hz, similar to those of stable isotope pairs.\nIn addition, we suppose that one certain higher-order SM term mostly causes the nonlinearity observed in the 3D King plot and others do not contribute within the measured uncertainties, meaning that the 4D King linearity holds.\nConsequently, the projected upper bound is set in a similar way as for the 3D generalized King plot, as shown by the red dotted line in Fig.~\\ref{fig: KP}c.",
+        "content_text": "We present how to set the prospected bound by the 4D King plot approach with an unstable isotope of ^ 166 Yb. Since the atomic masses of ^ 172 Yb and ^ 166 Yb were measured [CITATION:Wang2021-ar], the central value of 166, 176 is easily obtained by converting atomic masses to nuclear masses m_A (see Appendix A in Ref. [CITATION:Ono2022-oy]). We assume its uncertainty in the future measurement could be improved at the same level as for stable isotope pairs, namely 4 10^ -12 [CITATION:Door2025-jv]. i 166, 176 \\ (i=578, 431, 411) are estimated using the two-dimensional King relation between the ^1S_0 \\; \\: ^3P_1 transition [CITATION:Fricke2004]. Then, 467 166, 176 is obtained to satisfy the 4D King relation, which holds for four stable isotope pairs. The uncertainties of four 166, 176 are set to be 10 Hz, similar to those of stable isotope pairs. In addition, we suppose that one certain higher-order SM term mostly causes the nonlinearity observed in the 3D King plot and others do not contribute within the measured uncertainties, meaning that the 4D King linearity holds. Consequently, the projected upper bound is set in a similar way as for the 3D generalized King plot, as shown by the red dotted line in Fig. [REF:fig: KP]c.",
+        "citation_keys": [
+          "Wang2021-ar",
+          "Ono2022-oy",
+          "Door2025-jv",
+          "Fricke2004"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [
+          "fig: KP"
+        ],
+        "table_refs": [],
+        "word_count_text": 210,
+        "section_origin": "latex_command",
+        "section_id": "35"
+      },
+      {
+        "level": "subsection",
+        "starred": true,
+        "heading_latex": "Dual King plot analysis",
+        "heading_text": "Dual King plot analysis",
+        "label": null,
+        "content_latex": "",
+        "content_text": "",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 0,
+        "section_origin": "latex_command",
+        "section_id": "36"
+      },
+      {
+        "level": "subsubsection",
+        "starred": true,
+        "heading_latex": "Generalization of the dual King linearity",
+        "heading_text": "Generalization of the dual King linearity",
+        "label": null,
+        "content_latex": "Here we briefly summarize the basic idea of the dual King plot~\\cite{Yamamoto2023-zq} and derive Eqs.~(\\ref{subeq: dual IS})-(\\ref{subeq: dual ddr}).\nConsidering four isotope pairs, four transitions, and the four SM terms, ISs are written as $V^T = N^T E^T$.\nHere let us define the inverse of $N^T$ as\n\\begin{equation}\n    \\left( N^T \\right)^{-1} =\n    \\begin{pmatrix}\n        \\hdotsfor{4} \\\\\n        \\hdotsfor{4} \\\\\n        \\hdotsfor{4} \\\\\n        \\alpha_1 & \\alpha_2 & \\alpha_3 & \\alpha_4 \\\\\n    \\end{pmatrix},\n    \\label{eq: dual 4D 2}\n\\end{equation}\nand obtain $\\left(N^T\\right)^{-1} V^T = E^T$.\nBy focusing on the linear relation to the $G^{(2)}_i$ column in $E^T$ on the right-hand side, the linear relationship between ISs is obtained as Eq.~(\\ref{subeq: dual IS}).\nEqs.~(\\ref{subeq: dual mu})-(\\ref{subeq: dual ddr}) are obtained from the forth row of the matrix relation $\\left(N^T\\right)^{-1} N^T = I_4$.",
+        "content_text": "Here we briefly summarize the basic idea of the dual King plot [CITATION:Yamamoto2023-zq] and derive Eqs. ([REF:subeq: dual IS])-([REF:subeq: dual ddr]). Considering four isotope pairs, four transitions, and the four SM terms, ISs are written as V^T = N^T E^T . Here let us define the inverse of N^T as ( N^T )^ -1 = 4 4 4 _1 & _2 & _3 & _4 , eq: dual 4D 2 and obtain (N^T )^ -1 V^T = E^T . By focusing on the linear relation to the G^ (2) _i column in E^T on the right-hand side, the linear relationship between ISs is obtained as Eq. ([REF:subeq: dual IS]). Eqs. ([REF:subeq: dual mu])-([REF:subeq: dual ddr]) are obtained from the forth row of the matrix relation (N^T )^ -1 N^T = I_4 .",
+        "citation_keys": [
+          "Yamamoto2023-zq"
+        ],
+        "equation_environment_count": 1,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 132,
+        "section_origin": "latex_command",
+        "section_id": "37"
+      },
+      {
+        "level": "subsubsection",
+        "starred": true,
+        "heading_latex": "Constraints on nuclear factors",
+        "heading_text": "Constraints on nuclear factors",
+        "label": null,
+        "content_latex": "In setting the constraints on $\\dr{}$ and $\\drr{}$, to account for the uncertainties of the atomic calculation for $G^{(2)}_i$, we employ the following procedure.\nFirst, the value of $G^{(2)}_i$ is sampled using the Monte Carlo method, where a uniform distribution with the width of the uncertainty, shown in Extended Data Table ~\\ref{tab: electronic factor}, is considered. \nThen, the coefficients $\\alpha_m \\ (m=1,2,3,4)$ of Eqs.~(\\ref{subeq: dual dr}) and (\\ref{subeq: dual drr}) are obtained using Eq.~(\\ref{subeq: dual IS}) and (\\ref{subeq: dual mu}).\nWe iterate the above procedure 1000 times to construct the histogram for $\\alpha_m$.\nThen, the best-fitted plane is obtained as the highest probability plane, while the $68 \\%$ confidence region is used for the uncertainty of the plane.\n\nThe distance from the plane shown in Fig.~\\ref{fig: dual KP} is given as follows. \nFor convenience, let us consider a point located at coordinates $(x, y, z)$ in the nuclear-factor-ratio space.\nHere $z$ axis corresponds to $\\eta^{168, 176}/\\eta^{174, 176}$, where $\\eta \\in \\left( \\dr{}, \\drr{} \\right)$. \nThe normalized distance is defined as the residual in units of the $1 \\sigma$ uncertainty along the $z$ axis. \nThe error bar is defined as the interval to cover the region associated with the $1\\sigma$ interval of the point. \n\n\n\\renewcommand{\\figurename}{Extended Data Fig.}\n\\renewcommand{\\tablename}{Extended Data Table}\n\\setcounter{figure}{0}\n\\setcounter{table}{0}\n\\onecolumngrid\n\\clearpage\n\n\\begin{figure*}[!t]\n\\centering\n\\includegraphics[width = 0.9\\linewidth]{Fig/lifetime_BBR.pdf}\n\\caption{Schematic diagram of the BBR quenching of the $\\ket{e}$ state. In this figure, we show the case where the $\\ket{e}$ state is excited to $\\ket{i} = \\: ^1D_2 \\ (m_J = +1)$ by BBR.}\n\\label{fig:lifetime_BBR}\n\\end{figure*}\n\\clearpage\n\n\\begin{figure*}[!h]\n\\centering\n\\includegraphics[width = 0.7\\linewidth]{Fig/IS_timetrace.pdf}\n\\caption{Time traces of IS measurements. Each panel presents the result for a specific isotope pair: $^{168}$Yb--$^{174}$Yb (\\textbf{a}), $^{170}$Yb--$^{174}$Yb (\\textbf{b}), $^{172}$Yb--$^{174}$Yb (\\textbf{c}) and $^{176}$Yb--$^{174}$Yb (\\textbf{d}). A blue data point is the mean value of each segment after the systematic correction, while an error bar shows the overlapping Allan deviation. Blue (orange) shaded regions represent the $1\\sigma$ statistical (systematic) uncertainties. Note that \\textbf{d} is the same as Fig.~\\ref{fig: IS}b.}\n\\label{fig: IS_time_trace}\n\\end{figure*}\n\\clearpage\n\n\\begin{figure*}[!h]\n\\centering\n\\includegraphics[width = 0.7\\linewidth]{Fig/IS_LLS.pdf}\n\\caption{Lattice light shift. The measured ISs $\\dn{431}{A, 174}$ are plotted with respect to the lattice depth per axis, where $A =$ 168 (\\textbf{a}), 170 (\\textbf{b}), 172 (\\textbf{c}) and 176 (\\textbf{d}). Points and error bars denote the mean values and the $1\\sigma$ statistical uncertainties, respectively, with the latter derived from the overlapping Allan deviations. Green solid lines are fitting curves by Eq.~(\\ref{eq: LLS}) and the determined $y$ axis intercepts are subtracted from the data. During the measurement, we keep the lattice depth ratio for the three axes. To satisfy the Lamb-Dicke condition, the lattice depth per axis is set to be more than $15 E_r$, at which the Lamb-Dicke factor is $0.66$.}\n\\label{fig: IS_LLS}\n\\end{figure*}\n\\clearpage\n\n\\begin{figure*}[!h]\n\\centering\n\\includegraphics[width = 0.7\\linewidth]{Fig/IS_QZS.pdf}\n\\caption{Investigation of the quadratic Zeeman shift. The magnetic field dependences of $\\dn{431}{A, 174}$ are shown, where $A =$ 168 (\\textbf{a}), 170 (\\textbf{b}), 172 (\\textbf{c}) and 176 (\\textbf{d}). Points and error bars denote the mean values and the $1\\sigma$ statistical uncertainties, respectively, with the latter derived from the overlapping Allan deviations. Green shaded regions represent the average of error bars, while orange shaded areas denote the standard deviation of three or four data points.}\n\\label{fig: IS_QZS}\n\\end{figure*}\n\\clearpage\n\n\\begin{figure*}[!h]\n\\centering\n\\includegraphics[width = 0.7\\linewidth]{Fig/IS_PLS.pdf}\n\\caption{Investigation of the probe light shift. The probe laser intensity  dependences of $\\dn{431}{A, 174}$ are shown, where $A =$ 168 (\\textbf{a}), 170 (\\textbf{b}), 172 (\\textbf{c}) and 176 (\\textbf{d}). Points and error bars denote the mean values and the $1\\sigma$ statistical uncertainties, respectively, with the latter derived from the overlapping Allan deviations. The definitions of the two shaded areas are the same as Extended Data Fig.~\\ref{fig: IS_QZS}.}\n\\label{fig: IS_PLS}\n\\end{figure*}\n\\clearpage\n\n\\begin{figure*}[!t]\n\\centering\n\\includegraphics[width = 0.7\\linewidth]{Fig/X.pdf}\n\\caption{PS electronic factor $X_i$ for six transitions. The calculated values of $X_i$ are plotted as a function of the new-particle mass $m_{\\phi}$.}\n\\label{fig: X}\n\\end{figure*}\n\\clearpage\n\n\\begin{table*}[!t]\n\\tabcolsep = 0.2cm\n    \\centering\n    \\begin{tabular}{c SSS}\n    \\hline\n        Transition & {$F_i$ (GHz/fm$^2$)} & {$G^{(2)}_i$ (MHz/fm$^4$)} & {$X_i$ ($\\times 10^3$ THz)} \\\\\n        \\hline\n        361 &  &  & 9.3176 \\\\\n        431 & 19.3(0.5) & -54.5(1.4) & -206.53 \\\\\n        578 & -10.4(0.2) & 29.9(0.5) & -42.333 \\\\\n        411 & -17.0(0.3) & 48.6(1.2) & 40.545 \\\\\n        436 &  &  & 46.749 \\\\\n        467 & 38.4(1.0) & -109(3) & -293.02 \\\\\n    \\hline\n    \\end{tabular}\n    \\caption{Summary of the calculated $F_i$, $G^{(2)}_i$, and $X_i$ at $m_{\\phi}=1$~eV. The estimated $1\\sigma$ uncertainties of the calculation are provided in parentheses. `361' and `436' refer to the transitions  $\\g\\: \\leftrightarrow \\:$ \\Dtw\\ and $^2S_{1/2} \\: \\leftrightarrow \\:$ \\Dth, respectively. The mass dependence of $X_i$ is displayed in Extended Data Fig.~\\ref{fig: X}.}\n    \\label{tab: electronic factor}\n\\end{table*}\n\\clearpage",
+        "content_text": "In setting the constraints on and , to account for the uncertainties of the atomic calculation for G^ (2) _i , we employ the following procedure. First, the value of G^ (2) _i is sampled using the Monte Carlo method, where a uniform distribution with the width of the uncertainty, shown in Extended Data Table [REF:tab: electronic factor], is considered. Then, the coefficients _m \\ (m=1,2,3,4) of Eqs. ([REF:subeq: dual dr]) and ([REF:subeq: dual drr]) are obtained using Eq. ([REF:subeq: dual IS]) and ([REF:subeq: dual mu]). We iterate the above procedure 1000 times to construct the histogram for _m . Then, the best-fitted plane is obtained as the highest probability plane, while the 68 \\% confidence region is used for the uncertainty of the plane. The distance from the plane shown in Fig. [REF:fig: dual KP] is given as follows. For convenience, let us consider a point located at coordinates (x, y, z) in the nuclear-factor-ratio space. Here z axis corresponds to ^ 168, 176 / ^ 174, 176 , where ( , ) . The normalized distance is defined as the residual in units of the 1 uncertainty along the z axis. The error bar is defined as the interval to cover the region associated with the 1 interval of the point. \\figurename Extended Data Fig. \\tablename Extended Data Table figure 0 table 0 [!t] Fig/lifetime_BBR.pdf Schematic diagram of the BBR quenching of the e state. In this figure, we show the case where the e state is excited to i = \\: ^1D_2 \\ (m_J = +1) by BBR. fig:lifetime_BBR [!h] Fig/IS_timetrace.pdf Time traces of IS measurements. Each panel presents the result for a specific isotope pair: ^ 168 Yb-- ^ 174 Yb (a), ^ 170 Yb-- ^ 174 Yb (b), ^ 172 Yb-- ^ 174 Yb (c) and ^ 176 Yb-- ^ 174 Yb (d). A blue data point is the mean value of each segment after the systematic correction, while an error bar shows the overlapping Allan deviation. Blue (orange) shaded regions represent the 1 statistical (systematic) uncertainties. Note that d is the same as Fig. [REF:fig: IS]b. fig: IS_time_trace [!h] Fig/IS_LLS.pdf Lattice light shift. The measured ISs 431 A, 174 are plotted with respect to the lattice depth per axis, where A = 168 (a), 170 (b), 172 (c) and 176 (d). Points and error bars denote the mean values and the 1 statistical uncertainties, respectively, with the latter derived from the overlapping Allan deviations. Green solid lines are fitting curves by Eq. ([REF:eq: LLS]) and the determined y axis intercepts are subtracted from the data. During the measurement, we keep the lattice depth ratio for the three axes. To satisfy the Lamb-Dicke condition, the lattice depth per axis is set to be more than 15 E_r , at which the Lamb-Dicke factor is 0.66 . fig: IS_LLS [!h] Fig/IS_QZS.pdf Investigation of the quadratic Zeeman shift. The magnetic field dependences of 431 A, 174 are shown, where A = 168 (a), 170 (b), 172 (c) and 176 (d). Points and error bars denote the mean values and the 1 statistical uncertainties, respectively, with the latter derived from the overlapping Allan deviations. Green shaded regions represent the average of error bars, while orange shaded areas denote the standard deviation of three or four data points. fig: IS_QZS [!h] Fig/IS_PLS.pdf Investigation of the probe light shift. The probe laser intensity dependences of 431 A, 174 are shown, where A = 168 (a), 170 (b), 172 (c) and 176 (d). Points and error bars denote the mean values and the 1 statistical uncertainties, respectively, with the latter derived from the overlapping Allan deviations. The definitions of the two shaded areas are the same as Extended Data Fig. [REF:fig: IS_QZS]. fig: IS_PLS [!t] Fig/X.pdf PS electronic factor X_i for six transitions. The calculated values of X_i are plotted as a function of the new-particle mass m_ . fig: X [!t] = 0.2cm c SSS Transition & F_i (GHz/fm ^2 ) & G^ (2) _i (MHz/fm ^4 ) & X_i ( 10^3 THz) 361 & & & 9.3176 431 & 19.3(0.5) & -54.5(1.4) & -206.53 578 & -10.4(0.2) & 29.9(0.5) & -42.333 411 & -17.0(0.3) & 48.6(1.2) & 40.545 436 & & & 46.749 467 & 38.4(1.0) & -109(3) & -293.02 Summary of the calculated F_i , G^ (2) _i , and X_i at m_ =1 eV. The estimated 1 uncertainties of the calculation are provided in parentheses. `361' and `436' refer to the transitions \\: \\: \\ and ^2S_ 1/2 \\: \\: , respectively. The mass dependence of X_i is displayed in Extended Data Fig. [REF:fig: X]. tab: electronic factor",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [
+          "fig: dual KP",
+          "fig: IS",
+          "fig: IS_QZS",
+          "fig: X"
+        ],
+        "table_refs": [
+          "tab: electronic factor"
+        ],
+        "word_count_text": 771,
+        "section_origin": "latex_command",
+        "section_id": "38"
+      }
+    ],
+    "figures": [
+      {
+        "index": 1,
+        "label": "fig: setup",
+        "caption_latex": "\\label{fig: setup}Experimental setup and precision spectroscopy. \\textbf{a}, Energy diagram of neutral Yb atoms relevant to our experiments. \\textbf{b}, Laser configuration for precision spectroscopy and IS measurements. Different directions of the magnetic field and polarizations of three optical lattice lasers are adopted for other measurements (Methods). \\textbf{c}, Schematic diagram of our excitation laser system. Dashed arrows depict the locks of the stability transfer. The fibre-noise-cancellation (FNC) system~\\cite{Ma1994-bh} is installed for all the optical fibres longer than three meters. All the radio-frequency sources used for the frequency stabilization are referenced to the global positioning system (GPS)-disciplined reference oscillator shown in the grey shaded region. Note that IFDL-1 is mainly used throughout this work, whereas IFDL-2 is used in IS measurements. TA, tapered amplifier. \\textbf{d}, A typical spectrum of the $\\ket{g} = \\, ^1S_0 \\leftrightarrow \\ket{e} = \\, 4f^{13}5d6s^2 \\: (J=2, m_J = 0)$ transition in $^{174}$Yb. The blue solid line is a fitting curve by a Lorentzian function. The full-width at half-maximum and the maximum excitation fraction are 77(11) Hz and 0.34(3), respectively, where the values in parentheses are the $1\\sigma$ fitting uncertainties. Note that $1\\sigma$ uncertainties of excitation fractions from the absorption imaging are smaller than the symbol size.",
+        "caption_text": "fig: setupExperimental setup and precision spectroscopy. a, Energy diagram of neutral Yb atoms relevant to our experiments. b, Laser configuration for precision spectroscopy and IS measurements. Different directions of the magnetic field and polarizations of three optical lattice lasers are adopted for other measurements (Methods). c, Schematic diagram of our excitation laser system. Dashed arrows depict the locks of the stability transfer. The fibre-noise-cancellation (FNC) system [CITATION:Ma1994-bh] is installed for all the optical fibres longer than three meters. All the radio-frequency sources used for the frequency stabilization are referenced to the global positioning system (GPS)-disciplined reference oscillator shown in the grey shaded region. Note that IFDL-1 is mainly used throughout this work, whereas IFDL-2 is used in IS measurements. TA, tapered amplifier. d, A typical spectrum of the g = \\, ^1S_0 e = \\, 4f^ 13 5d6s^2 \\: (J=2, m_J = 0) transition in ^ 174 Yb. The blue solid line is a fitting curve by a Lorentzian function. The full-width at half-maximum and the maximum excitation fraction are 77(11) Hz and 0.34(3), respectively, where the values in parentheses are the 1 fitting uncertainties. Note that 1 uncertainties of excitation fractions from the absorption imaging are smaller than the symbol size.",
+        "content_sha256": "5ec5e1d56c808e42e2c459a2acbd077827cf13c84296a91bb08222fcdee35405"
+      },
+      {
+        "index": 2,
+        "label": "fig: basic",
+        "caption_latex": "\\label{fig: basic} Basic properties of the new clock transition. \\textbf{a}, Rabi oscillation. The blue points and error bars represent the average and standard deviation of three measurements, respectively. The orange solid line is a fitting curve by a sinusoidal function with an exponential damping. The Rabi frequency and the $1/e$ decay time are $2 \\pi \\times 335.8(7)$ Hz and $11.3(6)$ ms, respectively. When adding an offset to the fitting function, shown as the green solid line, the $1/e$ decay time is $20.1(1.9)$ ms with the Rabi frequency of $335.9(5)$~Hz. \\textbf{b-d}, Lifetime measurement of the $\\ket{e}$ state. \\textbf{b}, Schematic of the loss mechanism of the $\\ket{e}$ state. \\textbf{c}, Relaxation dynamics of $\\ket{g}$ (blue) and $\\ket{e}$ (orange) atoms at the lattice depth of $45E_r$ per axis. The points and error bars represent the average and standard deviation of four measurements, respectively. The solid lines are the fitting curves by Eq.~(\\ref{eq:lifetime_rate}).  \\textbf{d}, Lattice depth dependence of the decay rate $\\Gamma_\\mathrm{tot}$. The data points and error bars represent the mean values and $1\\sigma $ statistical uncertainties, respectively, derived from the fit. The solid line is a linear fit. \\textbf{e-f}, Interorbital Feshbach resonance. \\textbf{e}, Occupancy-resolved spectroscopy of $^{174}$Yb at the magnetic field of $0.276$~mT. A blue point and error bar are the average and standard deviation of four scans, respectively. The blue solid line is a fitting curve by a combination of a Rabi excitation spectrum for $n=1$ and a Lorentzian spectrum for $n=2$. \\textbf{f}, Magnetic field dependence of $a_{ge}$. The blue solid line is a fitting curve by Eq.~(\\ref{eq: Feshbach}), yielding $B_0 = 0.442(4)$~mT, $\\Delta B = 0.068(4)$~mT and $a_{ge}^{\\mathrm{BG}} = 10.6(5)$~nm. Numbers in parentheses are the $1\\sigma$ total uncertainties, including fitting and systematic uncertainties, such as the lattice depth and magnetic field calibration.",
+        "caption_text": "fig: basic Basic properties of the new clock transition. a, Rabi oscillation. The blue points and error bars represent the average and standard deviation of three measurements, respectively. The orange solid line is a fitting curve by a sinusoidal function with an exponential damping. The Rabi frequency and the 1/e decay time are 2 335.8(7) Hz and 11.3(6) ms, respectively. When adding an offset to the fitting function, shown as the green solid line, the 1/e decay time is 20.1(1.9) ms with the Rabi frequency of 335.9(5) Hz. b-d, Lifetime measurement of the e state. b, Schematic of the loss mechanism of the e state. c, Relaxation dynamics of g (blue) and e (orange) atoms at the lattice depth of 45E_r per axis. The points and error bars represent the average and standard deviation of four measurements, respectively. The solid lines are the fitting curves by Eq. ([REF:eq:lifetime_rate]). d, Lattice depth dependence of the decay rate _tot . The data points and error bars represent the mean values and 1 statistical uncertainties, respectively, derived from the fit. The solid line is a linear fit. e-f, Interorbital Feshbach resonance. e, Occupancy-resolved spectroscopy of ^ 174 Yb at the magnetic field of 0.276 mT. A blue point and error bar are the average and standard deviation of four scans, respectively. The blue solid line is a fitting curve by a combination of a Rabi excitation spectrum for n=1 and a Lorentzian spectrum for n=2 . f, Magnetic field dependence of a_ ge . The blue solid line is a fitting curve by Eq. ([REF:eq: Feshbach]), yielding B_0 = 0.442(4) mT, B = 0.068(4) mT and a_ ge ^ BG = 10.6(5) nm. Numbers in parentheses are the 1 total uncertainties, including fitting and systematic uncertainties, such as the lattice depth and magnetic field calibration.",
+        "content_sha256": "06a75019ed365a37dd1b2f7b527a7dad05636bff75b6a3c62b144719c7a51b90"
+      },
+      {
+        "index": 3,
+        "label": "fig: IS",
+        "caption_latex": "IS measurements. \\textbf{a}, Overlapping Allan deviation $\\sigma_{\\delta \\nu} (\\tau)$ representing stability of $\\dn{431}{176, 174}$ measurements. The error bars indicate $1\\sigma$ standard errors. The blue solid line is a fitting line assuming a white frequency noise, yielding $\\sigma_{\\delta \\nu}(\\tau) = 249(8)~\\mbox{Hz} / \\sqrt{\\tau}$. \\textbf{b}, Time traces of $\\dn{431}{176, 174}$. A data point and error bar show the mean value and the overlapping Allan deviation of each segment, respectively. Blue (orange) shaded regions represent the $1\\sigma$ statistical (systematic) uncertainties. Note that the stability shown in \\textbf{a} corresponds to the latter half of \\textbf{b}. \\textbf{c}, Systematic corrections and uncertainties for $\\dn{431}{A'A}$ in Hz. AOM chirp and BBR shift are not shown here since they are negligibly small. \\textbf{d}, Summary of measured ISs. Statistical, systematic and total $1\\sigma$ uncertainties are shown in the parentheses.",
+        "caption_text": "IS measurements. a, Overlapping Allan deviation _ ( ) representing stability of 431 176, 174 measurements. The error bars indicate 1 standard errors. The blue solid line is a fitting line assuming a white frequency noise, yielding _ ( ) = 249(8) Hz / \\tau . b, Time traces of 431 176, 174 . A data point and error bar show the mean value and the overlapping Allan deviation of each segment, respectively. Blue (orange) shaded regions represent the 1 statistical (systematic) uncertainties. Note that the stability shown in a corresponds to the latter half of b. c, Systematic corrections and uncertainties for 431 A'A in Hz. AOM chirp and BBR shift are not shown here since they are negligibly small. d, Summary of measured ISs. Statistical, systematic and total 1 uncertainties are shown in the parentheses.",
+        "content_sha256": "cb9f14dc2d4966802895d09ea56f3db81c214cb3dcec7c175162aa0b5748660d"
+      },
+      {
+        "index": 4,
+        "label": "fig: KP",
+        "caption_latex": "King plot analysis. \n\\textbf{a}, 3D generalized King plot. Three axes represent modified ISs of $578$-nm~\\cite{Ono2022-oy}, $411$-nm~\\cite{Door2025-jv} and $431$-nm (this work) transitions with the nuclear mass ratio measurement~\\cite{Door2025-jv}. The orange plane is a fit to four data points, corresponding to the 3D generalized King relation. \n\\textbf{b}, Residuals from the best-fit plane along the axis of the $431$-nm transition. The error bars represent $1\\sigma$ statistical uncertainties of modified ISs of the $431$-nm transition, which are multiplied by 40 for visualization.\n\\textbf{c}, Product of couplings $|y_e y_n|$ of a new boson as a function of the mass $m_\\phi$. \nThe blue line and shaded area are the central value and the 95\\% confidence interval, respectively, under the assumption that the PS is the origin of the nonlinearity. \nThe green solid line and shaded area represent the favoured region with QFS-subtracted ISs.\nThe green dashed line is the upper bound with QFS-subtracted ISs when selecting $G^{(2)}_i$ ratio values to minimize the nonlinearity.\nThe red dotted line represents the prospected upper bound with an unstable isotope of $^{166}$Yb.\nAll shaded bands and upper bounds are evaluated at the 95\\% confidence level.\nFor comparison, the constraint on $y_e$ from a $(g-2)_e$ measurement~\\cite{Fan2023-cz}, times the constraint on $y_n$ from neutron scattering measurements~\\cite{Leeb1992-vi, Pokotilovski2006-ct, Nesvizhevsky2008-mf} is shown as an orange solid line, and the orange shaded region is the corresponding excluded area.\nThe pink solid line shows the favoured region from Yb King plot with the 578, 411, 467 transitions~\\cite{Door2025-jv}.\nThe upper bound from the King plot analysis of calcium ions~\\cite{wilzewski2024nonlinearcalciumkingplot} is displayed as a grey solid line.",
+        "caption_text": "King plot analysis. a, 3D generalized King plot. Three axes represent modified ISs of 578 -nm [CITATION:Ono2022-oy], 411 -nm [CITATION:Door2025-jv] and 431 -nm (this work) transitions with the nuclear mass ratio measurement [CITATION:Door2025-jv]. The orange plane is a fit to four data points, corresponding to the 3D generalized King relation. b, Residuals from the best-fit plane along the axis of the 431 -nm transition. The error bars represent 1 statistical uncertainties of modified ISs of the 431 -nm transition, which are multiplied by 40 for visualization. c, Product of couplings |y_e y_n| of a new boson as a function of the mass m_ . The blue line and shaded area are the central value and the 95\\% confidence interval, respectively, under the assumption that the PS is the origin of the nonlinearity. The green solid line and shaded area represent the favoured region with QFS-subtracted ISs. The green dashed line is the upper bound with QFS-subtracted ISs when selecting G^ (2) _i ratio values to minimize the nonlinearity. The red dotted line represents the prospected upper bound with an unstable isotope of ^ 166 Yb. All shaded bands and upper bounds are evaluated at the 95\\% confidence level. For comparison, the constraint on y_e from a (g-2)_e measurement [CITATION:Fan2023-cz], times the constraint on y_n from neutron scattering measurements [CITATION:Leeb1992-vi, Pokotilovski2006-ct, Nesvizhevsky2008-mf] is shown as an orange solid line, and the orange shaded region is the corresponding excluded area. The pink solid line shows the favoured region from Yb King plot with the 578, 411, 467 transitions [CITATION:Door2025-jv]. The upper bound from the King plot analysis of calcium ions [CITATION:wilzewski2024nonlinearcalciumkingplot] is displayed as a grey solid line.",
+        "content_sha256": "c73585fba7341cfb3d8b5378f8128eda2b5c9af94cdf0e7711ded7918c8968f7"
+      },
+      {
+        "index": 5,
+        "label": "fig: dual KP",
+        "caption_latex": "Constraints on nuclear factors by the dual King plot analysis. \\textbf{a}, A constraint on $\\dr{}$. The green plane represents the linear relation Eq.~(\\ref{subeq: dual dr}) with $\\alpha_m$ determined by the dual King plot analysis. Circles are theoretical values based on nuclear calculation, while squares are values obtained from the theoretically calculated electronic factors and experimentally measured ISs.\n\\textbf{b}, Deviations of the points from the constraint plane. The top figure shows the distance of each point from the best plane. The middle displays the distance normalized by the $1 \\sigma$ uncertainty of the plane, while the bottom is its magnified view. \n[SV-min; RD-min; UNEDF1; Fy($\\Delta$r); 411IS\\&GRASP; 411IS\\&AMBiT]:~\\cite{Hur2022-ua}, \n[1.8/2.0 (EM), VS1 and VS2; $\\Delta \\mathrm{N}^2 \\mathrm{LO}_{\\mathrm{GO}}$, VS1; Ab initio]:~\\cite{Door2025-jv},\n[Angeli2013]:~\\cite{Angeli2013-pc}.\n`Ab initio' is defined as the weighted average of `1.8/2.0 (EM), VS1' and `$\\Delta \\mathrm{N}^2 \\mathrm{LO}_{\\mathrm{GO}}$, VS1'. \n\\textbf{c, d}, A constraint on $\\drr{}$.\n[SV-min; RD-min; UNEDF1; Fy($\\Delta$r)]:~\\cite{Hur2022-ua}, \n[1.8/2.0 (EM), VS1 and VS2; $\\Delta \\mathrm{N}^2 \\mathrm{LO}_{\\mathrm{GO}}$, VS1; Ab initio; 411IS\\&AMBiT]:~\\cite{Door2025-jv}.\nNote that the error bars are associated with the $1\\sigma$ uncertainties given in their references.",
+        "caption_text": "Constraints on nuclear factors by the dual King plot analysis. a, A constraint on . The green plane represents the linear relation Eq. ([REF:subeq: dual dr]) with _m determined by the dual King plot analysis. Circles are theoretical values based on nuclear calculation, while squares are values obtained from the theoretically calculated electronic factors and experimentally measured ISs. b, Deviations of the points from the constraint plane. The top figure shows the distance of each point from the best plane. The middle displays the distance normalized by the 1 uncertainty of the plane, while the bottom is its magnified view. [SV-min; RD-min; UNEDF1; Fy( r); 411IS\\&GRASP; 411IS\\&AMBiT]: [CITATION:Hur2022-ua], [1.8/2.0 (EM), VS1 and VS2; N^2 LO_ GO , VS1; Ab initio]: [CITATION:Door2025-jv], [Angeli2013]: [CITATION:Angeli2013-pc]. `Ab initio' is defined as the weighted average of `1.8/2.0 (EM), VS1' and ` N^2 LO_ GO , VS1'. c, d, A constraint on . [SV-min; RD-min; UNEDF1; Fy( r)]: [CITATION:Hur2022-ua], [1.8/2.0 (EM), VS1 and VS2; N^2 LO_ GO , VS1; Ab initio; 411IS\\&AMBiT]: [CITATION:Door2025-jv]. Note that the error bars are associated with the 1 uncertainties given in their references.",
+        "content_sha256": "bf834a6b182f8ad9c117c03ec3c2b9884d45f1778b668fe9613ca768ea18e8f8"
+      },
+      {
+        "index": 6,
+        "label": "fig:lifetime_BBR",
+        "caption_latex": "Schematic diagram of the BBR quenching of the $\\ket{e}$ state. In this figure, we show the case where the $\\ket{e}$ state is excited to $\\ket{i} = \\: ^1D_2 \\ (m_J = +1)$ by BBR.",
+        "caption_text": "Schematic diagram of the BBR quenching of the e state. In this figure, we show the case where the e state is excited to i = \\: ^1D_2 \\ (m_J = +1) by BBR.",
+        "content_sha256": "c32bff91cc67732414afe9b081fba55cf8cc39ffeb7b438482073117782fb54b"
+      },
+      {
+        "index": 7,
+        "label": "fig: IS_time_trace",
+        "caption_latex": "Time traces of IS measurements. Each panel presents the result for a specific isotope pair: $^{168}$Yb--$^{174}$Yb (\\textbf{a}), $^{170}$Yb--$^{174}$Yb (\\textbf{b}), $^{172}$Yb--$^{174}$Yb (\\textbf{c}) and $^{176}$Yb--$^{174}$Yb (\\textbf{d}). A blue data point is the mean value of each segment after the systematic correction, while an error bar shows the overlapping Allan deviation. Blue (orange) shaded regions represent the $1\\sigma$ statistical (systematic) uncertainties. Note that \\textbf{d} is the same as Fig.~\\ref{fig: IS}b.",
+        "caption_text": "Time traces of IS measurements. Each panel presents the result for a specific isotope pair: ^ 168 Yb-- ^ 174 Yb (a), ^ 170 Yb-- ^ 174 Yb (b), ^ 172 Yb-- ^ 174 Yb (c) and ^ 176 Yb-- ^ 174 Yb (d). A blue data point is the mean value of each segment after the systematic correction, while an error bar shows the overlapping Allan deviation. Blue (orange) shaded regions represent the 1 statistical (systematic) uncertainties. Note that d is the same as Fig. [REF:fig: IS]b.",
+        "content_sha256": "e80a4e1b5b87a060aacf2f313a77d8206a8245c29513a865fcd36a05289b942b"
+      },
+      {
+        "index": 8,
+        "label": "fig: IS_LLS",
+        "caption_latex": "Lattice light shift. The measured ISs $\\dn{431}{A, 174}$ are plotted with respect to the lattice depth per axis, where $A =$ 168 (\\textbf{a}), 170 (\\textbf{b}), 172 (\\textbf{c}) and 176 (\\textbf{d}). Points and error bars denote the mean values and the $1\\sigma$ statistical uncertainties, respectively, with the latter derived from the overlapping Allan deviations. Green solid lines are fitting curves by Eq.~(\\ref{eq: LLS}) and the determined $y$ axis intercepts are subtracted from the data. During the measurement, we keep the lattice depth ratio for the three axes. To satisfy the Lamb-Dicke condition, the lattice depth per axis is set to be more than $15 E_r$, at which the Lamb-Dicke factor is $0.66$.",
+        "caption_text": "Lattice light shift. The measured ISs 431 A, 174 are plotted with respect to the lattice depth per axis, where A = 168 (a), 170 (b), 172 (c) and 176 (d). Points and error bars denote the mean values and the 1 statistical uncertainties, respectively, with the latter derived from the overlapping Allan deviations. Green solid lines are fitting curves by Eq. ([REF:eq: LLS]) and the determined y axis intercepts are subtracted from the data. During the measurement, we keep the lattice depth ratio for the three axes. To satisfy the Lamb-Dicke condition, the lattice depth per axis is set to be more than 15 E_r , at which the Lamb-Dicke factor is 0.66 .",
+        "content_sha256": "51106ca50c9c94842ada0e30c4b2a5207f70126069e4a1efd2e542f5aad1543e"
+      },
+      {
+        "index": 9,
+        "label": "fig: IS_QZS",
+        "caption_latex": "Investigation of the quadratic Zeeman shift. The magnetic field dependences of $\\dn{431}{A, 174}$ are shown, where $A =$ 168 (\\textbf{a}), 170 (\\textbf{b}), 172 (\\textbf{c}) and 176 (\\textbf{d}). Points and error bars denote the mean values and the $1\\sigma$ statistical uncertainties, respectively, with the latter derived from the overlapping Allan deviations. Green shaded regions represent the average of error bars, while orange shaded areas denote the standard deviation of three or four data points.",
+        "caption_text": "Investigation of the quadratic Zeeman shift. The magnetic field dependences of 431 A, 174 are shown, where A = 168 (a), 170 (b), 172 (c) and 176 (d). Points and error bars denote the mean values and the 1 statistical uncertainties, respectively, with the latter derived from the overlapping Allan deviations. Green shaded regions represent the average of error bars, while orange shaded areas denote the standard deviation of three or four data points.",
+        "content_sha256": "1b64e9dfbd9a1a3b0d858c47829281c644d09c657045c5e6874eeea984cc398c"
+      },
+      {
+        "index": 10,
+        "label": "fig: IS_PLS",
+        "caption_latex": "Investigation of the probe light shift. The probe laser intensity  dependences of $\\dn{431}{A, 174}$ are shown, where $A =$ 168 (\\textbf{a}), 170 (\\textbf{b}), 172 (\\textbf{c}) and 176 (\\textbf{d}). Points and error bars denote the mean values and the $1\\sigma$ statistical uncertainties, respectively, with the latter derived from the overlapping Allan deviations. The definitions of the two shaded areas are the same as Extended Data Fig.~\\ref{fig: IS_QZS}.",
+        "caption_text": "Investigation of the probe light shift. The probe laser intensity dependences of 431 A, 174 are shown, where A = 168 (a), 170 (b), 172 (c) and 176 (d). Points and error bars denote the mean values and the 1 statistical uncertainties, respectively, with the latter derived from the overlapping Allan deviations. The definitions of the two shaded areas are the same as Extended Data Fig. [REF:fig: IS_QZS].",
+        "content_sha256": "60c8ec1c8a1884aae66b5272ceaea5982f03b12cf025f7c1c4171d1091f6630f"
+      },
+      {
+        "index": 11,
+        "label": "fig: X",
+        "caption_latex": "PS electronic factor $X_i$ for six transitions. The calculated values of $X_i$ are plotted as a function of the new-particle mass $m_{\\phi}$.",
+        "caption_text": "PS electronic factor X_i for six transitions. The calculated values of X_i are plotted as a function of the new-particle mass m_ .",
+        "content_sha256": "da2059edc66fb4e3c0d01ed96bb3a48e46a2928234897a4fbf639cb517bfa6b5"
+      }
+    ],
+    "tables": [
+      {
+        "index": 1,
+        "label": "tab: electronic factor",
+        "caption_latex": "Summary of the calculated $F_i$, $G^{(2)}_i$, and $X_i$ at $m_{\\phi}=1$~eV. The estimated $1\\sigma$ uncertainties of the calculation are provided in parentheses. `361' and `436' refer to the transitions  $\\g\\: \\leftrightarrow \\:$ \\Dtw\\ and $^2S_{1/2} \\: \\leftrightarrow \\:$ \\Dth, respectively. The mass dependence of $X_i$ is displayed in Extended Data Fig.~\\ref{fig: X}.",
+        "caption_text": "Summary of the calculated F_i , G^ (2) _i , and X_i at m_ =1 eV. The estimated 1 uncertainties of the calculation are provided in parentheses. `361' and `436' refer to the transitions \\: \\: \\ and ^2S_ 1/2 \\: \\: , respectively. The mass dependence of X_i is displayed in Extended Data Fig. [REF:fig: X].",
+        "content_sha256": "bf2f463a89c8fcd2bbddc031406447a857f76b82cad522df088b3d56ce08def1"
+      }
+    ],
+    "citation_keys_all": [
+      "Aeppli2024-vr",
+      "Dimarcq2024-uh",
+      "Takano2016-vw",
+      "Lisdat2016-pi",
+      "Safronova2018-xl",
+      "Lis2023-go",
+      "Madjarov2020-pu",
+      "Schafer2020-bs",
+      "Dzuba2018-kc",
+      "Safronova2018-ry",
+      "Shaniv2018-gc",
+      "Tang2023-ju",
+      "Ono2022-oy",
+      "Figueroa2022-cm",
+      "Counts2020-ca",
+      "Hur2022-ua",
+      "Door2025-jv",
+      "Berengut2018-su",
+      "Mikami2017-oh",
+      "Tanaka2020-pb",
+      "Berengut2020-mx",
+      "Berengut2025-yy",
+      "Ishiyama2023-tv",
+      "Katori2003-hb",
+      "Kawasaki2023-bx",
+      "Kawasaki2024-co",
+      "Wang2025-oi",
+      "Qiao2024-jf",
+      "Ma1994-bh",
+      "Yamamoto2023-zq",
+      "Yamaguchi2012-zf",
+      "Taichenachev2006-cu",
+      "Lange2021-wz",
+      "Klusener2024-yh",
+      "Yasuda2004-hy",
+      "Walhout1995-pl",
+      "Chin2010-zv",
+      "Kato2013-jz",
+      "Fan2023-cz",
+      "Leeb1992-vi",
+      "Pokotilovski2006-ct",
+      "Nesvizhevsky2008-mf",
+      "wilzewski2024nonlinearcalciumkingplot",
+      "King1963-sb",
+      "Angeli2013-pc",
+      "Saito2019-qf",
+      "Denschlag2002-hb",
+      "Takata2019-hj",
+      "Black2001-bi",
+      "Budick1967-tt",
+      "Baumann1968-hx",
+      "Trautmann2023-vn",
+      "Sutur1997-hu",
+      "Porsev1999-ja",
+      "Bloch2008-cq",
+      "Borkowski2017-ed",
+      "Busch1998-xh",
+      "Ushijima2018-qc",
+      "saue2020dirac",
+      "DIRAC22",
+      "shee2018equation",
+      "Fleig2003JCP",
+      "Knecht2010JCP",
+      "Wang2021-ar",
+      "Fricke2004"
+    ],
+    "equation_environment_count_total": 24
+  },
+  "stats": {
+    "section_count": 38,
+    "figure_count": 11,
+    "table_count": 1,
+    "word_count_abstract": 160,
+    "word_count_body_text": 9670
+  },
+  "warnings": []
+}

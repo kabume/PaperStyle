@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "figure_id": "figure_05",
+  "index": 5,
+  "label": "fig:S.1",
+  "caption_text": "Experimental sequence used in this work to determine the coherence time for N=1 parity-doublet states, as read left to right. Pushout pulses use resonant mainline light to deplete all molecules in negative parity ground states.",
+  "caption_word_count": 35,
+  "source_sha256": "67cd6d3a3b6dfb957b9ab6e070a09aa8fd3ee4cadbeff6036832ef53ba1ee81c",
+  "source_document_id": "01_2602.17540",
+  "source_journal": "Nature",
+  "guardrails": [
+    "Treat the caption as the minimum usable metadata for downstream writing and validation.",
+    "Do not widen the caption scope beyond the content already present in the source figure legend."
+  ]
+}

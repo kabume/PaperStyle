@@ -1,0 +1,667 @@
+{
+  "document_id": "08_2506.05823",
+  "kind": "empirical_paper",
+  "priority_class": "empirical_examples",
+  "source_files": {
+    "paper_dir": "data/targets/nature_family_optics/raw_sources/08_2506.05823",
+    "source_dir": "data/targets/nature_family_optics/raw_sources/08_2506.05823/source",
+    "main_tex": "data/targets/nature_family_optics/raw_sources/08_2506.05823/source/main.tex",
+    "resolved_includes": [],
+    "skipped_supplementary_includes": []
+  },
+  "paper_metadata": {
+    "rank": 8,
+    "title": "Interferometric measurement of nuclear resonant phase shift with a nanoscale Young double waveguide",
+    "doi": "https://doi.org/10.1038/s41566-026-01892-5",
+    "journal": {
+      "name": "Nature Photonics",
+      "openalex_source_id": "https://openalex.org/S120392215",
+      "publication_date": "2026-04-14"
+    },
+    "openalex": {
+      "id": "https://openalex.org/W4417078333"
+    },
+    "topic_filter": {
+      "label": "journal-scope",
+      "reason": "journal-scope: Nature Photonics"
+    },
+    "arxiv": {
+      "id": "2506.05823",
+      "versioned_id": "2506.05823v1",
+      "title": "Interferometric measurement of nuclear resonant phase shift with a nanoscale Young double waveguide",
+      "published": "2025-06-06T07:41:56Z",
+      "updated": "2025-06-06T07:41:56Z",
+      "doi": "10.1038/s41566-026-01892-5",
+      "categories": [
+        "physics.optics"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2506.05823",
+      "source_url": "https://arxiv.org/e-print/2506.05823",
+      "source_mime_type": "application/gzip",
+      "source_verified": true
+    },
+    "matching": {
+      "title_match_score": 1.0
+    }
+  },
+  "download_metadata": {
+    "downloaded_at_utc": "2026-05-01T08:32:00+00:00",
+    "archive_path": "data/targets/nature_family_optics/raw_sources/08_2506.05823/source_archive.tar.gz",
+    "archive_kind": "tar.gz",
+    "observed_content_type": "application/gzip",
+    "sha256": "ba83acf910cdeac1af862e5807edf8f3574a9d8241bafd4d902e0d4b713545a5",
+    "extracted_dir": "data/targets/nature_family_optics/raw_sources/08_2506.05823/source",
+    "extracted_file_count": 8,
+    "reused_existing": true
+  },
+  "main_file_detection": {
+    "selected_main_tex": "data/targets/nature_family_optics/raw_sources/08_2506.05823/source/main.tex",
+    "selected_score": 241.0,
+    "selected_score_breakdown": {
+      "title_present": 80.0,
+      "abstract_present": 50.0,
+      "section_count": 36.0,
+      "uses_input_bonus": 0.0,
+      "main_name_bonus": 15.0,
+      "supplement_penalty": 0.0,
+      "title_similarity": 60.0
+    },
+    "candidates": [
+      {
+        "path": "data/targets/nature_family_optics/raw_sources/08_2506.05823/source/main.tex",
+        "title": "Interferometric measurement of nuclear resonant phase shift with a nanoscale Young double waveguide",
+        "has_abstract": true,
+        "uses_input": false,
+        "section_count": 17,
+        "score": 241.0
+      }
+    ]
+  },
+  "latex_metadata": {
+    "documentclass": {
+      "class_name": "article",
+      "options": [],
+      "raw_options": null
+    },
+    "packages": [
+      {
+        "packages": [
+          "inputenc"
+        ],
+        "options": [
+          "utf8"
+        ]
+      },
+      {
+        "packages": [
+          "fontenc"
+        ],
+        "options": [
+          "T1"
+        ]
+      },
+      {
+        "packages": [
+          "geometry"
+        ],
+        "options": [
+          "a4paper",
+          "left=15mm",
+          "right=15mm"
+        ]
+      },
+      {
+        "packages": [
+          "graphicx"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "physics"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "siunitx"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "hyperref"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "amsmath"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "amssymb"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "csquotes"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "todonotes"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "booktabs"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "authblk"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "lineno"
+        ],
+        "options": []
+      }
+    ],
+    "comment_directives": [
+      "\\date{}",
+      "\\linenumbers",
+      "the importance of phase",
+      "phase measurement in the hard x-ray regime",
+      "this work",
+      "\\paragraph{Sample:}",
+      "\\paragraph{Setup:}",
+      "\\paragraph{Interference patterns:}",
+      "\\paragraph{Phase shifts:}",
+      "\\paragraph{Theoretical model:}"
+    ],
+    "keywords_latex": null,
+    "keywords_text": "",
+    "uses_input_or_include": false
+  },
+  "content": {
+    "title_latex": "Interferometric measurement of nuclear resonant phase shift with a nanoscale Young double waveguide",
+    "title_text": "Interferometric measurement of nuclear resonant phase shift with a nanoscale Young double waveguide",
+    "abstract_latex": "The phase shift of an electromagnetic wave, imprinted by its interaction with atomic scatterers, is a central quantity in optics and photonics.\nIn particular, it encodes information about optical resonances and photon-matter interaction.\nWhile being a routine task in the optical regime, interferometric measurements of phase shifts in the x-ray frequency regime are notoriously challenging due to the short wavelengths and associated stability requirements. As a result, the methods demonstrated to date are unsuitable for nanoscopic systems.\nHere, we demonstrate a nanoscale interferometer, inspired by Young's double-slit experiment, to measure the dispersive phase shift due to the \\SI{14.4}{\\keV} nuclear resonance of the Mössbauer isotope $^{57}$Fe coupled to an x-ray waveguide. \nFrom the single-photon interference patterns, we precisely extract the phase shifts in the vicinity of the nuclear resonance resolved in photon energy by using Bayesian inference. \nWe find that the combined information from phase shift and absorbance reveals microscopic coupling parameters, which are not accessible from the intensity data alone.\nThe demonstrated principle lays a basis for integrated x-ray interferometric sensors.",
+    "abstract_text": "The phase shift of an electromagnetic wave, imprinted by its interaction with atomic scatterers, is a central quantity in optics and photonics. In particular, it encodes information about optical resonances and photon-matter interaction. While being a routine task in the optical regime, interferometric measurements of phase shifts in the x-ray frequency regime are notoriously challenging due to the short wavelengths and associated stability requirements. As a result, the methods demonstrated to date are unsuitable for nanoscopic systems. Here, we demonstrate a nanoscale interferometer, inspired by Young's double-slit experiment, to measure the dispersive phase shift due to the 14.4 nuclear resonance of the Mössbauer isotope ^ 57 Fe coupled to an x-ray waveguide. From the single-photon interference patterns, we precisely extract the phase shifts in the vicinity of the nuclear resonance resolved in photon energy by using Bayesian inference. We find that the combined information from phase shift and absorbance reveals microscopic coupling parameters, which are not accessible from the intensity data alone. The demonstrated principle lays a basis for integrated x-ray interferometric sensors.",
+    "abstract_source": "abstract_paragraph",
+    "front_matter": {
+      "pre_section_latex": "",
+      "pre_section_text": "",
+      "pre_section_word_count": 0,
+      "lead_paragraph_latex": "",
+      "lead_paragraph_text": "",
+      "lead_paragraph_word_count": 0,
+      "lead_paragraph_is_bold": false
+    },
+    "sections": [
+      {
+        "level": "section",
+        "starred": true,
+        "heading_latex": "Introduction",
+        "heading_text": "Introduction",
+        "label": null,
+        "content_latex": "The phase of an electromagnetic wave is shifted upon scattering from an atom, a microscopic effect which adds up coherently and determines the macroscopic properties of wave propagation, as described by the index of refraction $n$. Near atomic transitions, resonant effects become particularly pronounced and \na wealth of information about the photon-atom interactions and the involved atomic energy levels is encoded in the optical response.\nBoth for the resonant and non-resonant case, wave propagation phenomena are relevant for nearly all methods for the manipulation of light. Examples are plenty: from passive shaping with lenses and phase plates, guiding of light in fiber optics and waveguides, all the way to the precise active control, for example in liquid crystal displays, electro-optical modulators, and integrated photonic devices. \nThese optical properties and functionalities crucially rely on precisely known and controllable phase shifts.\nAt the same time, when a wave propagates through an object with a spatially dependent index of refraction $n({\\bf r})$, the local variations in the accumulated phase shifts reflect its internal structure, offering a contrast mechanism for phase-sensitive imaging.\nNote that phase contrast can not only be significantly more prominent than attenuation contrast \\cite{Hawkes_SH_2019}, for example in X-ray imaging of biological matter,\nbut also more dose-efficient \\cite{Spiecker_O_2023}, because the underlying elastic scattering process does not deposit any energy in the specimen.\n\nGuided modes offer a particular benefit to control light propagation and phase effects.  \nIn optical waveguides, photons can be coupled to individual quantum emitters such as resonant atoms, in a controllable manner. This is exploited in the emerging field of waveguide quantum electrodynamics in order to investigate quantum many-body physics and to develop integrated functional quantum technologies, see \\cite{Tuerschmann_N_2019,Sheremet_RoMP_2023} for a review. The resulting quantum-optical systems are often non-linear \\cite{Tuerschmann_N_2019}, and can become increasingly complex so that refractive index models are no longer valid. Yet the phase shift imposed by individual emitters remains a central quantity, which can even become a function of the number of photons \\cite{Staunstrup_NC_2024}. Further, the phase shift can be manipulated, for example, in quantum phase switches with single atoms \\cite{Tiecke_N_2014,Volz_NP_2014}, a building block that may pave the way to photon-photon quantum gates.\nTo observe any of this experimentally, one crucially relies on methods for precise and accurate measurements of phase shifts. \n\n\nIn the optical regime, instruments such as the Mach-Zehnder interferometer are readily available to measure phase shifts. They can be assembled on optical tables from  discrete components, but are also routinely realized in integrated photonic devices. In the x-ray regime on the other hand, the situation is quite different, because the short wavelengths require extreme stability and translation precision in the order of picometers. Bonse and Hart realized the first interferometer for hard x-rays \\cite{Bonse_APL_1965}, a Mach-Zehnder-type setup, achieving the necessary stability by cutting the entire interferometer from one solid single crystal. This principle based on crystal reflections \\cite{Colella__1996,Bowen__1996,Lider_P_2014} has enabled the design of   \ninterferometers that have been used to measure refractive indices and dispersion corrections to the atomic form factors close to absorption edges \\cite{Bonse_ZfPAHan_1969,Templeton_ACSA_1980}.\nIn most cases, however, refractive indices in the hard x-ray regime are obtained indirectly from absorption spectra based on Kramers-Kronig relation \\cite{Henke_ADaNDT_1993,Lengeler__1994},\na method which relies on precisely measured absorption spectra over a wide frequency range. \nUnfortunately, neither bulky crystal interferometers nor any of the other methods \\cite{Lengeler__1994} are suitable to measure phase shifts at the nanometer scale.\n\nThis limitation is particularly regrettable, since x-ray photon-matter interaction within nanostructures exhibits many interesting phenomena \\cite{Shi_PiQE_2024}.\nThese include x-ray generation in nanostructures \\cite{Vassholz_SA_2021}, Purcell-enhanced x-ray scintillation, and enhanced interaction in waveguide-cavities \\cite{Lentrodt__2024}.\nNanometer-sized x-ray waveguides have been realized for double-waveguide phase-contrast imaging \\cite{Fuhse_PRL_2006}, curved x-ray waveguides \\cite{Salditt_PRL_2015}, and integrated x-ray beam splitters \\cite{HoffmannUrlaub_ACSA_2016}, representing first steps towards \\enquote{x-ray optics on a chip}.\nRecently, ensembles of Mössbauer nuclei coupled to an x-ray waveguide were experimentally investigated with synchrotron radiation, demonstrating a platform for waveguide quantum electrodynamics in the hard x-ray regime \\cite{Andrejic_PRA_2024,Lohse__2024}.\nSuch Mössbauer isotopes constitute exceptionally clean quantum systems due to their extremely narrow resonances \\cite{Roehlsberger__2021}, making them a particularly successful experimental platform for quantum-optics in the hard x-ray frequency regime \\cite{Roehlsberger_S_2010,Heeg_N_2021,Khairulin_SR_2021,Bocklage_SA_2021,Shvyd’ko_N_2023,Velten_SA_2024}. \nDespite the tremendous importance of the phase shift in these examples, however, it has been elusive to direct measurement.\n\n\nIn this work, we interferometrically measure the phase shift that an ultrathin layer of $^{57}\\mathrm{Fe}$ Mössbauer nuclei coherently imprints onto photons propagating through a single-mode x-ray waveguide. To that end, we have devised a nanoscale double-waveguide interferometer, reminiscent of Young's celebrated double-slit experiment \\cite{Young_PTotRSoL_1802}. It coherently superimposes the exit fields of the signal waveguide (SWG) and a reference waveguide (RWG) which is free of resonant nuclei, and directly converts the resonant phase shift in the SWG into a measurable lateral shift of the far-field interference pattern (see Fig.\\ \\ref{fig:principle}\\textbf{b}).\n\\begin{figure}[htb]\n    \\centering\n    \\includegraphics{principle_new.pdf}\n    \\caption{\\textbf{Principle of the double-waveguide interferometer.} \\textbf{a} A resonant atom (here, the nuclear resonance of $^{57}\\mathrm{Fe}$ between states with nuclear spin $I_g = 1/2$ and $I_e = 3/2$) causes a phase shift depending on the detuning $\\Delta = \\omega - \\omega_0$ of the light frequency $\\omega$ to the resonance $\\omega_0$. This is described by the real part of the complex susceptibility $\\chi$. \\textbf{b} An ensemble of resonant atoms (red) in a nanoscopic waveguide coherently shifts the phase of photons propagating through this \\enquote{signal waveguide} (SWG) compared to a reference waveguide (RWG) without the atoms. \\textbf{c} The phase shift results in a shift of the far-field double-slit interference pattern (filled blue curve) of the two exit waves compared to the unshifted pattern (dashed line). Blocking the reference waveguide results in a single-slit diffraction pattern (green filled curve) that is unaffected by the phase shift.}\n    \\label{fig:principle}\n\\end{figure}\nThis allows to extract the nuclear phase shift from just a small number of detected photons.\nThe isotope $^{57}\\mathrm{Fe}$ has a low-lying nuclear resonance at $\\hbar \\omega_0 = \\SI{14.41}{\\keV}$ with a linewidth of only $\\hbar \\Gamma = \\SI{4.7}{\\nano\\eV}$ (Fig.\\ \\ref{fig:principle}\\textbf{a}). \nWhile several methods to measure the phase shift induced by macroscopic samples containing resonant nuclei have been proposed \\cite{Sturhahn_PRB_2001} and demonstrated \\cite{Sturhahn_ELE_2004,Callens_PRB_2005,Heeg_PRL_2015,Goerttler_PRL_2019,Wolff_PRR_2023,Yuan_NC_2025,Negi__2025}, they are all indirect methods that rely on computational reconstruction of the spectral phase shift from measured time-domain response functions, which requires a large number of detected photons. To that end, the sample and a resonant reference absorber are usually illuminated with short broad-band pulses and temporal interference patterns are recorded. \nBy contrast, here we directly measure the spectral phase shift $\\phi(\\Delta)$ resolved in detuning from the resonance $\\Delta = \\omega - \\omega_0$ using monochromatic narrowband illumination by coherently interfering individual photons. \nThe measured phase shifts unambigously reveal the value of hyperfine broadening and the coupling strength between the nuclei and photons propagating in the waveguide, beyond the information that is accessible from absorption measurements alone.",
+        "content_text": "The phase of an electromagnetic wave is shifted upon scattering from an atom, a microscopic effect which adds up coherently and determines the macroscopic properties of wave propagation, as described by the index of refraction n . Near atomic transitions, resonant effects become particularly pronounced and a wealth of information about the photon-atom interactions and the involved atomic energy levels is encoded in the optical response. Both for the resonant and non-resonant case, wave propagation phenomena are relevant for nearly all methods for the manipulation of light. Examples are plenty: from passive shaping with lenses and phase plates, guiding of light in fiber optics and waveguides, all the way to the precise active control, for example in liquid crystal displays, electro-optical modulators, and integrated photonic devices. These optical properties and functionalities crucially rely on precisely known and controllable phase shifts. At the same time, when a wave propagates through an object with a spatially dependent index of refraction n( r ) , the local variations in the accumulated phase shifts reflect its internal structure, offering a contrast mechanism for phase-sensitive imaging. Note that phase contrast can not only be significantly more prominent than attenuation contrast [CITATION:Hawkes_SH_2019], for example in X-ray imaging of biological matter, but also more dose-efficient [CITATION:Spiecker_O_2023], because the underlying elastic scattering process does not deposit any energy in the specimen. Guided modes offer a particular benefit to control light propagation and phase effects. In optical waveguides, photons can be coupled to individual quantum emitters such as resonant atoms, in a controllable manner. This is exploited in the emerging field of waveguide quantum electrodynamics in order to investigate quantum many-body physics and to develop integrated functional quantum technologies, see [CITATION:Tuerschmann_N_2019,Sheremet_RoMP_2023] for a review. The resulting quantum-optical systems are often non-linear [CITATION:Tuerschmann_N_2019], and can become increasingly complex so that refractive index models are no longer valid. Yet the phase shift imposed by individual emitters remains a central quantity, which can even become a function of the number of photons [CITATION:Staunstrup_NC_2024]. Further, the phase shift can be manipulated, for example, in quantum phase switches with single atoms [CITATION:Tiecke_N_2014,Volz_NP_2014], a building block that may pave the way to photon-photon quantum gates. To observe any of this experimentally, one crucially relies on methods for precise and accurate measurements of phase shifts. In the optical regime, instruments such as the Mach-Zehnder interferometer are readily available to measure phase shifts. They can be assembled on optical tables from discrete components, but are also routinely realized in integrated photonic devices. In the x-ray regime on the other hand, the situation is quite different, because the short wavelengths require extreme stability and translation precision in the order of picometers. Bonse and Hart realized the first interferometer for hard x-rays [CITATION:Bonse_APL_1965], a Mach-Zehnder-type setup, achieving the necessary stability by cutting the entire interferometer from one solid single crystal. This principle based on crystal reflections [CITATION:Colella__1996,Bowen__1996,Lider_P_2014] has enabled the design of interferometers that have been used to measure refractive indices and dispersion corrections to the atomic form factors close to absorption edges [CITATION:Bonse_ZfPAHan_1969,Templeton_ACSA_1980]. In most cases, however, refractive indices in the hard x-ray regime are obtained indirectly from absorption spectra based on Kramers-Kronig relation [CITATION:Henke_ADaNDT_1993,Lengeler__1994], a method which relies on precisely measured absorption spectra over a wide frequency range. Unfortunately, neither bulky crystal interferometers nor any of the other methods [CITATION:Lengeler__1994] are suitable to measure phase shifts at the nanometer scale. This limitation is particularly regrettable, since x-ray photon-matter interaction within nanostructures exhibits many interesting phenomena [CITATION:Shi_PiQE_2024]. These include x-ray generation in nanostructures [CITATION:Vassholz_SA_2021], Purcell-enhanced x-ray scintillation, and enhanced interaction in waveguide-cavities [CITATION:Lentrodt__2024]. Nanometer-sized x-ray waveguides have been realized for double-waveguide phase-contrast imaging [CITATION:Fuhse_PRL_2006], curved x-ray waveguides [CITATION:Salditt_PRL_2015], and integrated x-ray beam splitters [CITATION:HoffmannUrlaub_ACSA_2016], representing first steps towards x-ray optics on a chip. Recently, ensembles of Mössbauer nuclei coupled to an x-ray waveguide were experimentally investigated with synchrotron radiation, demonstrating a platform for waveguide quantum electrodynamics in the hard x-ray regime [CITATION:Andrejic_PRA_2024,Lohse__2024]. Such Mössbauer isotopes constitute exceptionally clean quantum systems due to their extremely narrow resonances [CITATION:Roehlsberger__2021], making them a particularly successful experimental platform for quantum-optics in the hard x-ray frequency regime [CITATION:Roehlsberger_S_2010,Heeg_N_2021,Khairulin_SR_2021,Bocklage_SA_2021,Shvyd’ko_N_2023,Velten_SA_2024]. Despite the tremendous importance of the phase shift in these examples, however, it has been elusive to direct measurement. In this work, we interferometrically measure the phase shift that an ultrathin layer of ^ 57 Fe Mössbauer nuclei coherently imprints onto photons propagating through a single-mode x-ray waveguide. To that end, we have devised a nanoscale double-waveguide interferometer, reminiscent of Young's celebrated double-slit experiment [CITATION:Young_PTotRSoL_1802]. It coherently superimposes the exit fields of the signal waveguide (SWG) and a reference waveguide (RWG) which is free of resonant nuclei, and directly converts the resonant phase shift in the SWG into a measurable lateral shift of the far-field interference pattern (see Fig.\\ [REF:fig:principle]b). [htb] principle_new.pdf Principle of the double-waveguide interferometer. a A resonant atom (here, the nuclear resonance of ^ 57 Fe between states with nuclear spin I_g = 1/2 and I_e = 3/2 ) causes a phase shift depending on the detuning = - _0 of the light frequency to the resonance _0 . This is described by the real part of the complex susceptibility . b An ensemble of resonant atoms (red) in a nanoscopic waveguide coherently shifts the phase of photons propagating through this signal waveguide (SWG) compared to a reference waveguide (RWG) without the atoms. c The phase shift results in a shift of the far-field double-slit interference pattern (filled blue curve) of the two exit waves compared to the unshifted pattern (dashed line). Blocking the reference waveguide results in a single-slit diffraction pattern (green filled curve) that is unaffected by the phase shift. fig:principle This allows to extract the nuclear phase shift from just a small number of detected photons. The isotope ^ 57 Fe has a low-lying nuclear resonance at _0 = 14.41 with a linewidth of only = 4.7 (Fig.\\ [REF:fig:principle]a). While several methods to measure the phase shift induced by macroscopic samples containing resonant nuclei have been proposed [CITATION:Sturhahn_PRB_2001] and demonstrated [CITATION:Sturhahn_ELE_2004,Callens_PRB_2005,Heeg_PRL_2015,Goerttler_PRL_2019,Wolff_PRR_2023,Yuan_NC_2025,Negi__2025], they are all indirect methods that rely on computational reconstruction of the spectral phase shift from measured time-domain response functions, which requires a large number of detected photons. To that end, the sample and a resonant reference absorber are usually illuminated with short broad-band pulses and temporal interference patterns are recorded. By contrast, here we directly measure the spectral phase shift ( ) resolved in detuning from the resonance = - _0 using monochromatic narrowband illumination by coherently interfering individual photons. The measured phase shifts unambigously reveal the value of hyperfine broadening and the coupling strength between the nuclei and photons propagating in the waveguide, beyond the information that is accessible from absorption measurements alone.",
+        "citation_keys": [
+          "Hawkes_SH_2019",
+          "Spiecker_O_2023",
+          "Tuerschmann_N_2019",
+          "Sheremet_RoMP_2023",
+          "Staunstrup_NC_2024",
+          "Tiecke_N_2014",
+          "Volz_NP_2014",
+          "Bonse_APL_1965",
+          "Colella__1996",
+          "Bowen__1996",
+          "Lider_P_2014",
+          "Bonse_ZfPAHan_1969",
+          "Templeton_ACSA_1980",
+          "Henke_ADaNDT_1993",
+          "Lengeler__1994",
+          "Shi_PiQE_2024",
+          "Vassholz_SA_2021",
+          "Lentrodt__2024",
+          "Fuhse_PRL_2006",
+          "Salditt_PRL_2015",
+          "HoffmannUrlaub_ACSA_2016",
+          "Andrejic_PRA_2024",
+          "Lohse__2024",
+          "Roehlsberger__2021",
+          "Roehlsberger_S_2010",
+          "Heeg_N_2021",
+          "Khairulin_SR_2021",
+          "Bocklage_SA_2021",
+          "Shvyd’ko_N_2023",
+          "Velten_SA_2024",
+          "Young_PTotRSoL_1802",
+          "Sturhahn_PRB_2001",
+          "Sturhahn_ELE_2004",
+          "Callens_PRB_2005",
+          "Heeg_PRL_2015",
+          "Goerttler_PRL_2019",
+          "Wolff_PRR_2023",
+          "Yuan_NC_2025",
+          "Negi__2025"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [
+          "fig:principle"
+        ],
+        "table_refs": [],
+        "word_count_text": 1117,
+        "section_origin": "latex_command",
+        "section_id": "01"
+      },
+      {
+        "level": "section",
+        "starred": true,
+        "heading_latex": "Results",
+        "heading_text": "Results",
+        "label": null,
+        "content_latex": "To implement the nano-interferometer, we have fabricated a pair of \\SI{0.5}{\\mm} long planar x-ray waveguides, stacked on top of each other, one of which (the signal waveguide) contains a \\SI{0.6}{\\nm}-thin film (about two atomic layers) of isotope-enriched $^{57}\\mathrm{Fe}$ (see Fig. \\ref{fig:principle}). The waveguides consist of a \\SI{20}{\\nm}-thick boron carbide ($\\mathrm{B}_4\\mathrm{C}$) guiding core surrounded by \\SI{30}{\\nm} of molybdenum cladding, resulting in the interferometer baseline of \\SI{50}{\\nm}. The design ensures that only a single guided mode of the electromagnetic field is transmitted by each waveguide. The waveguides are enclosed in \\SI{1}{\\mm} thick germanium wafers to block the tails of the illuminating focus \\cite{Krueger_JoSR_2012}.\nIn addition, as control experiments, we have prepared a double-waveguide without the resonant nuclei, as well as a single waveguide containing resonant nuclei. The latter conceptually corresponds to blocking the reference \\enquote{slit}.\n\n\nThe experiment requires a beam of hard x-rays at photon energy $\\hbar \\omega_0 = \\SI{14.4}{\\keV}$ which is both highly monochromatic, on the order of the natural linewidth of $^{57}\\mathrm{Fe}$, and tightly focused, to couple efficiently into the front face of the two single-mode waveguides \\cite{Fuhse_APL_2004}.\nTo this end, the experiments were performed at the nuclear resonance beamline ID18 \\cite{Rueffer_HI_1996} of the European Synchrotron Radiation Facility (ESRF), utilizing the \\enquote{Synchrotron Mössbauer Source} (SMS) \\cite{Potapkin_JoSR_2012} to provide a monochromatic beam, which is subsequently focused to a spot of about \\SI{0.5}{\\um} in diameter by a pair of elliptical focusing mirrors in Kirkpatrick-Baez geometry \\cite{Kupenko_HPR_2024}. A sketch of the experimental setup is shown in Fig.\\ \\ref{fig:setup}. The SMS employs an electronically forbidden but nuclear allowed Bragg reflection of an isotopically enriched iron borate ($^{57}\\mathrm{FeBO}_3$) crystal to extract a bandwidth of a few neV with practically zero background \\cite{Smirnov_PRA_2011}. To tune the photon energy over the target resonance, the iron borate is mounted on a Doppler velocity transducer, which is harmonically oscillating (the motion is harmonic for optimal stability), thus periodically shifting the energy via the Doppler effect. \nThe photons transmitted by the waveguides are detected by a time-resolving pixel array detector based on Timepix3 \\cite{Turecek_JoI_2016}. \nThe detector is synchronized to the velocity transducer so that the photon time-of-arrival encodes the transducer oscillation phase and thereby the detuning of the photon energy. The detector is installed \\SI{1}{\\metre} downstream of the waveguides, where the \\SI{55}{\\um} pixel pitch provides an angular resolution of the interference pattern of about \\ang{0.003}, with a total photon detection rate on the order of \\SI{10}{\\per\\second}.\n\n\\begin{figure}[htb]\n    \\centering\n    \\includegraphics{sms_setup.pdf}\n    \\caption{\\textbf{Experimental scheme of the waveguide nano-interferometer.} \\textbf{a} The broadband undulator radiation, pre-monochromatized to about \\SI{2}{\\eV} with a high heat load monochromator (HHLM), is further monochromatized to the nuclear linewidth by the Synchrotron Mössbauer source, then focussed by elliptical mirrors in Kirkpatrick-Baez (KB) geometry and front-coupled into the double-waveguide (WGs). The far-field pattern of the double-waveguide is observed by a time-resolving pixel detector (Timepix3). Internally, the SMS consists of a high-resolution monochromator (HRM), a deflector and the iron borate (IB) crystal. The IB is mounted on a velocity transducer, which periodically Doppler-shifts the photon energy, controlled by a function generator (FG). The detector is synchronized to the IB oscillation so that the photon time of arrival encodes the instantaneous frequency detuning. \\textbf{b} Cross-sectional scanning transmission electron microscopy image of the double-waveguide.}\n    \\label{fig:setup}\n\\end{figure}\n\n\n\\begin{figure}[htb]\n    \\centering\n    \\includegraphics{interference_patterns_new.pdf}\n    \\caption{\\textbf{Measured energy-resolved interference patterns and corresponding absorption spectra.}  The sketches illustrate the 3 different cases, within which the red line indicates the layer of Mössbauer nuclei. \\textbf{a}-\\textbf{c} Far-field interference pattern in terms of exit angle $\\xi$ and detuning $\\Delta = \\omega - \\omega_0$ for the three cases: \\textbf{a} signal and reference waveguide, \\textbf{b} signal waveguide only,\n    \\textbf{c} two reference waveguides (no Mössbauer nuclei).\n    The color encodes the total number of detected photons per bin.  \\textbf{d}-\\textbf{f} Waveguide transmission coefficients (\\enquote{Mössbauer absorption spectra}) for the 3 cases, respectively (column-wise sum of the interference patterns). $I_0$ indicates the total number of detected photons per interference pattern. }\n    \\label{fig:interference}\n\\end{figure}\nFigure \\ref{fig:interference} shows the measured far-field interference patterns as a function of photon energy detuning (see Methods for a detailed account of the data pre-processing) for the three interferometer\nconfigurations: \\textbf{a} \\emph{with} resonant nuclei in the signal waveguide, \\textbf{b} with nuclei in the signal waveguide\nbut reference waveguide blocked (no reference), and \\textbf{c} both waveguides \\emph{without} resonant nuclei.\nHence, \\textbf{b} and \\textbf{c} can be considered \\enquote{control} experiments to the case of interest \\textbf{a}. \nThe lower panels show the corresponding absorption spectra, obtained by summing the interference pattern column-wise. The single waveguide \\textbf{e} exhibits a broadened resonant absorption dip, which is reproduced by the interferometer \\textbf{d} with a unit offset due to the reference waveguide.\nNote that the interference patterns encode the phase difference between the fields at the exits of the two waveguides, including shifts accumulated within the waveguides as well as phase differences already present at the waveguide entrances. In particular, a slightly tilted wave front results in a frequency-independent shift of the interference pattern, a global offset. \nThis effectively limited the maximum acquisition time and consequently the total number of detected photons in the interference patterns, because of gradual drifts of the wave front of the illuminating focus, likely due to the ambient temperature (see Methods).\n\nThe far-field interference pattern can be modeled by (see Methods)\n\\begin{equation}\n\\label{eq:interference}\n    I(\\xi) = I_0(\\xi) \\left[ 1 + T + V_0 \\sqrt{T} \\cos(\\phi + k b \\xi) \\right],\n\\end{equation}\nwhere $I_0(\\xi)$ is the far-field diffraction pattern of a single waveguide mode, $\\xi$ is the observation angle, $b$ the baseline (waveguide separation in $z$), $\\phi$ the phase shift between the two waveguides, $k = \\omega_0/c$ the on-resonance wavenumber, and $T$ the intensity transmission coefficient of the SWG. The parameter $V_0 \\le 1$ accounts for a global loss of fringe visibility.\nOn resonance, the nuclei fully absorb the photons ($T = 0$) which results in \n\\SI{0}{\\percent} and \\SI{50}{\\percent} transmission in the single and double waveguide, respectively. Further away from resonance, the interference pattern is clearly visible and continuously shifts with varying detuning. \n\n\n\nFrom the measured interference pattern, we have extracted the phase shifts $\\phi(\\Delta)$ induced by the nuclear resonance, using Bayesian inference \\cite{Gelman__2004} taking the Poissonian probability distribution of the data into account.\nTo that end, we have computed the full \\emph{posterior probability density} of the phase shift $p(\\phi \\mid \\mathrm{data})$, conditional on the respective observed interference pattern, using a Markov Chain Monte Carlo ensemble sampler \\cite{ForemanMackey_PotASotP_2013}, independently for each frequency detuning $\\Delta$. This approach gives us not only the most likely value of the phase shift but its entire probability distribution and hence a robust estimate of the uncertainty.\n\n\\begin{figure}[htb]\n    \\centering\n    \\includegraphics{extracted_phase.pdf}\n    \\caption{\\textbf{Extracted phase shifts.} Phase shift $\\phi$ extracted from the data shown in Fig.\\ \\ref{fig:interference}\\textbf{a} by the Bayesian phase retrieval procedure. The color encodes the posterior probability density for $\\phi(\\Delta)$ given the measured interference patterns at a certain detuning $\\Delta$. Due to the strong absorption, the phase is undetermined in a frequency band of $\\pm 6\\, \\Gamma$ around the resonance frequency. Outside of that band, the phase is well determined.}\n    \\label{fig:phase}\n\\end{figure}\nFigure \\ref{fig:phase} shows the resulting probability densities for the phase shift. For larger detunings, the phase shift is precisely localized (standard deviation of \\SI{0.13}{rad}) and exhibits the expected resonance. On the other hand, within $\\pm 6\\, \\Gamma$ of the resonance, the visibility is practically zero (compare Fig. \\ref{fig:interference}\\textbf{a}) so that the interference pattern contains no information on the phase shift. As can be seen by the values of $I_0$ in Fig.\\ \\ref{fig:interference}\\textbf{d}, the phases were extracted from interference patterns with less than 300 photons each.",
+        "content_text": "To implement the nano-interferometer, we have fabricated a pair of 0.5 long planar x-ray waveguides, stacked on top of each other, one of which (the signal waveguide) contains a 0.6 -thin film (about two atomic layers) of isotope-enriched ^ 57 Fe (see Fig. [REF:fig:principle]). The waveguides consist of a 20 -thick boron carbide ( B_4C ) guiding core surrounded by 30 of molybdenum cladding, resulting in the interferometer baseline of 50 . The design ensures that only a single guided mode of the electromagnetic field is transmitted by each waveguide. The waveguides are enclosed in 1 thick germanium wafers to block the tails of the illuminating focus [CITATION:Krueger_JoSR_2012]. In addition, as control experiments, we have prepared a double-waveguide without the resonant nuclei, as well as a single waveguide containing resonant nuclei. The latter conceptually corresponds to blocking the reference slit. The experiment requires a beam of hard x-rays at photon energy _0 = 14.4 which is both highly monochromatic, on the order of the natural linewidth of ^ 57 Fe , and tightly focused, to couple efficiently into the front face of the two single-mode waveguides [CITATION:Fuhse_APL_2004]. To this end, the experiments were performed at the nuclear resonance beamline ID18 [CITATION:Rueffer_HI_1996] of the European Synchrotron Radiation Facility (ESRF), utilizing the Synchrotron Mössbauer Source (SMS) [CITATION:Potapkin_JoSR_2012] to provide a monochromatic beam, which is subsequently focused to a spot of about 0.5 in diameter by a pair of elliptical focusing mirrors in Kirkpatrick-Baez geometry [CITATION:Kupenko_HPR_2024]. A sketch of the experimental setup is shown in Fig.\\ [REF:fig:setup]. The SMS employs an electronically forbidden but nuclear allowed Bragg reflection of an isotopically enriched iron borate ( ^ 57 FeBO_3 ) crystal to extract a bandwidth of a few neV with practically zero background [CITATION:Smirnov_PRA_2011]. To tune the photon energy over the target resonance, the iron borate is mounted on a Doppler velocity transducer, which is harmonically oscillating (the motion is harmonic for optimal stability), thus periodically shifting the energy via the Doppler effect. The photons transmitted by the waveguides are detected by a time-resolving pixel array detector based on Timepix3 [CITATION:Turecek_JoI_2016]. The detector is synchronized to the velocity transducer so that the photon time-of-arrival encodes the transducer oscillation phase and thereby the detuning of the photon energy. The detector is installed 1 downstream of the waveguides, where the 55 pixel pitch provides an angular resolution of the interference pattern of about 0.003, with a total photon detection rate on the order of 10 . [htb] sms_setup.pdf Experimental scheme of the waveguide nano-interferometer. a The broadband undulator radiation, pre-monochromatized to about 2 \\eV with a high heat load monochromator (HHLM), is further monochromatized to the nuclear linewidth by the Synchrotron Mössbauer source, then focussed by elliptical mirrors in Kirkpatrick-Baez (KB) geometry and front-coupled into the double-waveguide (WGs). The far-field pattern of the double-waveguide is observed by a time-resolving pixel detector (Timepix3). Internally, the SMS consists of a high-resolution monochromator (HRM), a deflector and the iron borate (IB) crystal. The IB is mounted on a velocity transducer, which periodically Doppler-shifts the photon energy, controlled by a function generator (FG). The detector is synchronized to the IB oscillation so that the photon time of arrival encodes the instantaneous frequency detuning. b Cross-sectional scanning transmission electron microscopy image of the double-waveguide. fig:setup [htb] interference_patterns_new.pdf Measured energy-resolved interference patterns and corresponding absorption spectra. The sketches illustrate the 3 different cases, within which the red line indicates the layer of Mössbauer nuclei. a-c Far-field interference pattern in terms of exit angle \\xi and detuning \\Delta = \\omega - \\omega_0 for the three cases: a signal and reference waveguide, b signal waveguide only, c two reference waveguides (no Mössbauer nuclei). The color encodes the total number of detected photons per bin. d-f Waveguide transmission coefficients (Mössbauer absorption spectra) for the 3 cases, respectively (column-wise sum of the interference patterns). I_0 indicates the total number of detected photons per interference pattern. fig:interference Figure [REF:fig:interference] shows the measured far-field interference patterns as a function of photon energy detuning (see Methods for a detailed account of the data pre-processing) for the three interferometer configurations: a with resonant nuclei in the signal waveguide, b with nuclei in the signal waveguide but reference waveguide blocked (no reference), and c both waveguides without resonant nuclei. Hence, b and c can be considered control experiments to the case of interest a. The lower panels show the corresponding absorption spectra, obtained by summing the interference pattern column-wise. The single waveguide e exhibits a broadened resonant absorption dip, which is reproduced by the interferometer d with a unit offset due to the reference waveguide. Note that the interference patterns encode the phase difference between the fields at the exits of the two waveguides, including shifts accumulated within the waveguides as well as phase differences already present at the waveguide entrances. In particular, a slightly tilted wave front results in a frequency-independent shift of the interference pattern, a global offset. This effectively limited the maximum acquisition time and consequently the total number of detected photons in the interference patterns, because of gradual drifts of the wave front of the illuminating focus, likely due to the ambient temperature (see Methods). The far-field interference pattern can be modeled by (see Methods) eq:interference I( ) = I_0( ) , where I_0( ) is the far-field diffraction pattern of a single waveguide mode, is the observation angle, b the baseline (waveguide separation in z ), the phase shift between the two waveguides, k = _0/c the on-resonance wavenumber, and T the intensity transmission coefficient of the SWG. The parameter V_0 1 accounts for a global loss of fringe visibility. On resonance, the nuclei fully absorb the photons ( T = 0 ) which results in 0 and 50 transmission in the single and double waveguide, respectively. Further away from resonance, the interference pattern is clearly visible and continuously shifts with varying detuning. From the measured interference pattern, we have extracted the phase shifts ( ) induced by the nuclear resonance, using Bayesian inference [CITATION:Gelman__2004] taking the Poissonian probability distribution of the data into account. To that end, we have computed the full posterior probability density of the phase shift p( data) , conditional on the respective observed interference pattern, using a Markov Chain Monte Carlo ensemble sampler [CITATION:ForemanMackey_PotASotP_2013], independently for each frequency detuning . This approach gives us not only the most likely value of the phase shift but its entire probability distribution and hence a robust estimate of the uncertainty. [htb] extracted_phase.pdf Extracted phase shifts. Phase shift \\phi extracted from the data shown in Fig.\\ [REF:fig:interference]a by the Bayesian phase retrieval procedure. The color encodes the posterior probability density for \\phi(\\Delta) given the measured interference patterns at a certain detuning \\Delta . Due to the strong absorption, the phase is undetermined in a frequency band of \\pm 6\\, \\Gamma around the resonance frequency. Outside of that band, the phase is well determined. fig:phase Figure [REF:fig:phase] shows the resulting probability densities for the phase shift. For larger detunings, the phase shift is precisely localized (standard deviation of 0.13 rad) and exhibits the expected resonance. On the other hand, within 6\\, of the resonance, the visibility is practically zero (compare Fig. [REF:fig:interference]a) so that the interference pattern contains no information on the phase shift. As can be seen by the values of I_0 in Fig.\\ [REF:fig:interference]d, the phases were extracted from interference patterns with less than 300 photons each.",
+        "citation_keys": [
+          "Krueger_JoSR_2012",
+          "Fuhse_APL_2004",
+          "Rueffer_HI_1996",
+          "Potapkin_JoSR_2012",
+          "Kupenko_HPR_2024",
+          "Smirnov_PRA_2011",
+          "Turecek_JoI_2016",
+          "Gelman__2004",
+          "ForemanMackey_PotASotP_2013"
+        ],
+        "equation_environment_count": 1,
+        "figure_refs": [
+          "fig:principle",
+          "fig:setup",
+          "fig:interference",
+          "fig:phase"
+        ],
+        "table_refs": [],
+        "word_count_text": 1233,
+        "section_origin": "latex_command",
+        "section_id": "02"
+      },
+      {
+        "level": "subsection",
+        "starred": true,
+        "heading_latex": "Connecting the phase shifts to photon-matter interaction",
+        "heading_text": "Connecting the phase shifts to photon-matter interaction",
+        "label": null,
+        "content_latex": "The phase shift contains information about the photon-nuclei coupling and helps to disambiguate parameters that lead to similar absorption spectra.\nBased on a recently developed theoretical model \\cite{Andrejic_PRA_2024}, the harmonic components of the field which is propagating (along $x$) through the waveguide while coherently interacting with the nuclei can be written as\n\\begin{equation}\n\\label{eq:field}\n    E(\\omega, x) = E_0(\\omega, x) \\exp\\left[i k \\zeta_m \\chi(\\omega) x/2\\right],\n\\end{equation}\nwhere $E_0$ is the reference field without nuclei and $\\zeta_m$ quantifies the coupling between the single guided mode and the nuclear layer (see Methods). \nThe bare nuclear resonance corresponds to the magnetic susceptibility\n\\begin{equation}\n\\label{eq:susceptibility}\n    \\chi_0(\\omega) = - \\rho_\\mathrm{n} \\frac{\\sigma_\\mathrm{rad}}{k} \\frac{\\Gamma / 2}{\\omega - \\omega_0 + i \\Gamma/2}\n\\end{equation}\n($\\sigma_\\mathrm{rad}$: radiative cross section, $k = \\omega_0 /c$: wavenumber, $\\rho_n$: number density of resonant nuclei) as shown in Fig.\\ \\ref{fig:principle}\\textbf{a}. \nThe nuclear levels are generally split due to electric and magnetic hyperfine interactions, leading to a modified susceptibility $\\chi$. Since the thin iron layer, which is only about two atomic layers thick, does not develop long range magnetic order at room temperature, we do not expect magnetic hyperfine splitting here. Yet, even small differences of the environment and electric field gradients of the nuclei in the thin iron film lead to inhomogeneous line broadening and possibly a quadrupole splitting of the resonance line. We assume a Gaussian broadened susceptibility $\\chi$ governed by two effective hyperfine parameters---net central shift and line broadening (see methods). \n\\begin{figure}[htb]\n    \\centering\n    \\includegraphics{modelfits_new.pdf}\n    \\caption{\\textbf{Absorption spectra and phase shifts.} \\textbf{a} Measured intensity transmission as a function of detuning $\\Delta = \\omega - \\omega_0$ together with two model curves (see main text). \\textbf{b} Extracted phase shifts (first moment of the posterior probability density) together with the corresponding model curves from \\textbf{a}. The red area indicates the $\\pm 6\\ \\Gamma$ band of nearly full absorption, for which the data does not contain any phase information.}\n    \\label{fig:fits}\n\\end{figure}\n\nFigure \\ref{fig:fits}\\textbf{a} shows the measured absorption spectrum and two theory curves based on \\eqref{eq:field}, for which the hyperfine parameters and coupling strength $\\abs{\\zeta_m}$ were found with maximum likelihood estimations with respect to either the absorption spectrum alone (dashed line), or the absorption spectrum combined with the phase shifts (solid line). More precisely, the former shows the model for which the measured absorption spectrum is most likely, with no regard for the phase shift. For the latter, on the other hand, the two hyperfine parameters were optimized with respect to the absorption spectrum and the coupling strength with respect to the phase shift. In both cases, only the modulus $\\abs{\\zeta_m}$ of the complex coupling coefficient $\\zeta_m = \\abs{\\zeta_m} \\exp\\bqty{i \\arg \\zeta_m}$ was varied and the complex argument was fixed at the value $\\arg \\zeta_m^\\dagger = \\num{0.03}$, which was obtained from simulations using the design parameters of the layer structure.\n\\begin{table}[tbh]\n    \\centering\n    \\caption{\\textbf{Hyperfine parameters and coupling strength extracted from the data.} The parameters ($\\abs{\\zeta_m}$: coupling strength, $w_\\mathrm{HF}$: line broadening (FWHM), and $\\delta_\\mathrm{HF}$: central shift with respect to $\\alpha$-iron) were found numerically via maximum likelihood estimation from the absorption spectrum alone, or the absorption spectrum combined with the phase shifts (see main text).}\n    \\label{tab:hyperfine}\n    \\begin{tabular}{l c c c}\n    \\toprule\n       model & $\\abs{\\zeta_m}$ & $w_\\mathrm{HF}$ &$\\delta_\\mathrm{HF}$ \\\\\n       \\midrule\n       absorption & \\num{4.5e-3} & $11\\,\\Gamma$ & $\\num{1.6}\\,\\Gamma$ \\\\ \n       combined  & \\num{7.1e-3} & $9\\,\\Gamma$ & $\\num{1.6}\\,\\Gamma$ \\\\\n       \\bottomrule\n    \\end{tabular}\n\\end{table}\n\nThe parameters extracted in this way are listed in Tab.\\ \\ref{tab:hyperfine}. \nThe coupling strength of the combined model closely matches the design value from theory calculations of $\\abs{\\zeta_m^\\dagger} = \\num{7.1e-3}$ (see methods), while the absorption model corresponds to substantially smaller coupling of \\num{4.5e-3}.\nBoth models describe the absorption spectrum (Fig.\\ \\ref{fig:fits}\\textbf{a}) well, which is the result of line broadening and the coupling strength being anticorrelated with respect to the absorption spectra.\nIn the phase shifts (Fig.\\ \\ref{fig:fits}\\textbf{b}), however, we can clearly disambiguate the two models. It is evident that the first model does not reproduce the phase shifts at all, while the second model does. Thus, only the combination of the two observables allows us to uniquely extract the model parameters and in particular quantify the coupling parameter. \n\nThe higher sensitivity and information content of the phase compared to the absorption signal can be attributed to the fact that  the phase shift asymptotically decays like $\\phi \\propto \\Delta^{-1}$, whereas the absorbance decays like $\\mu \\propto \\Delta^{-2}$. Consequently, even noisy measurements of the phase shift reveal quantitative information over a frequency range much wider than the width of the absorption line.",
+        "content_text": "The phase shift contains information about the photon-nuclei coupling and helps to disambiguate parameters that lead to similar absorption spectra. Based on a recently developed theoretical model [CITATION:Andrejic_PRA_2024], the harmonic components of the field which is propagating (along x ) through the waveguide while coherently interacting with the nuclei can be written as eq:field E( , x) = E_0( , x) , where E_0 is the reference field without nuclei and _m quantifies the coupling between the single guided mode and the nuclear layer (see Methods). The bare nuclear resonance corresponds to the magnetic susceptibility eq:susceptibility _0( ) = - _n \\sigma_rad k \\Gamma / 2 - _0 + i /2 ( _rad : radiative cross section, k = _0 /c : wavenumber, _n : number density of resonant nuclei) as shown in Fig.\\ [REF:fig:principle]a. The nuclear levels are generally split due to electric and magnetic hyperfine interactions, leading to a modified susceptibility . Since the thin iron layer, which is only about two atomic layers thick, does not develop long range magnetic order at room temperature, we do not expect magnetic hyperfine splitting here. Yet, even small differences of the environment and electric field gradients of the nuclei in the thin iron film lead to inhomogeneous line broadening and possibly a quadrupole splitting of the resonance line. We assume a Gaussian broadened susceptibility governed by two effective hyperfine parameters---net central shift and line broadening (see methods). [htb] modelfits_new.pdf Absorption spectra and phase shifts. a Measured intensity transmission as a function of detuning \\Delta = \\omega - \\omega_0 together with two model curves (see main text). b Extracted phase shifts (first moment of the posterior probability density) together with the corresponding model curves from a. The red area indicates the \\pm 6\\ \\Gamma band of nearly full absorption, for which the data does not contain any phase information. fig:fits Figure [REF:fig:fits]a shows the measured absorption spectrum and two theory curves based on eq:field, for which the hyperfine parameters and coupling strength \\zeta_m were found with maximum likelihood estimations with respect to either the absorption spectrum alone (dashed line), or the absorption spectrum combined with the phase shifts (solid line). More precisely, the former shows the model for which the measured absorption spectrum is most likely, with no regard for the phase shift. For the latter, on the other hand, the two hyperfine parameters were optimized with respect to the absorption spectrum and the coupling strength with respect to the phase shift. In both cases, only the modulus \\zeta_m of the complex coupling coefficient _m = \\zeta_m i \\arg \\zeta_m was varied and the complex argument was fixed at the value _m^ = 0.03 , which was obtained from simulations using the design parameters of the layer structure. [tbh] Hyperfine parameters and coupling strength extracted from the data. The parameters ( \\zeta_m : coupling strength, w_HF : line broadening (FWHM), and _HF : central shift with respect to -iron) were found numerically via maximum likelihood estimation from the absorption spectrum alone, or the absorption spectrum combined with the phase shifts (see main text). tab:hyperfine l c c c model & \\zeta_m & w_HF & _HF absorption & 4.5e-3 & 11\\, & 1.6\\, combined & 7.1e-3 & 9\\, & 1.6\\, The parameters extracted in this way are listed in Tab.\\ [REF:tab:hyperfine]. The coupling strength of the combined model closely matches the design value from theory calculations of \\zeta_m^\\dagger = 7.1e-3 (see methods), while the absorption model corresponds to substantially smaller coupling of 4.5e-3. Both models describe the absorption spectrum (Fig.\\ [REF:fig:fits]a) well, which is the result of line broadening and the coupling strength being anticorrelated with respect to the absorption spectra. In the phase shifts (Fig.\\ [REF:fig:fits]b), however, we can clearly disambiguate the two models. It is evident that the first model does not reproduce the phase shifts at all, while the second model does. Thus, only the combination of the two observables allows us to uniquely extract the model parameters and in particular quantify the coupling parameter. The higher sensitivity and information content of the phase compared to the absorption signal can be attributed to the fact that the phase shift asymptotically decays like ^ -1 , whereas the absorbance decays like ^ -2 . Consequently, even noisy measurements of the phase shift reveal quantitative information over a frequency range much wider than the width of the absorption line.",
+        "citation_keys": [
+          "Andrejic_PRA_2024"
+        ],
+        "equation_environment_count": 2,
+        "figure_refs": [
+          "fig:principle",
+          "fig:fits"
+        ],
+        "table_refs": [
+          "tab:hyperfine"
+        ],
+        "word_count_text": 728,
+        "section_origin": "latex_command",
+        "section_id": "03"
+      },
+      {
+        "level": "section",
+        "starred": true,
+        "heading_latex": "Discussion",
+        "heading_text": "Discussion",
+        "label": null,
+        "content_latex": "In summary, we have directly measured the resonant phase shift imprinted onto photons that propagate through an x-ray waveguide, while coherently interacting with an ensemble of nuclear resonances, using a nano-interferometer operated in the single photon regime. \nThe method is based on two-path interference of individual photons and has allowed us to accurately extract the phase shifts from only on the order of 100 detected photons (for each energy detuning value) by employing Bayesian inference.\nUsing the extracted phase shift, we were able to quantify the coupling strength between waveguide mode and the nuclei, which was not possible from the absorption spectrum alone, since line broadening and optical thickness lead to ambiguous signatures (see Fig.\\ \\ref{fig:fits}).\nThe observed phase-shift and absorption spectra are consistently described by a recently derived theoretical model \\cite{Andrejic_PRA_2024,Lohse_OE_2024}.\n\nOur results demonstrate the interferometric measurement of phase shifts in the x-ray regime on the nanometer scale, using a few individual photons. The technique is not restricted to nuclear resonances but can analogously be applied to electronic resonances.\nThis paves the way for a new generation of \\enquote{x-ray photonics on a chip}, combining curved waveguides \\cite{Salditt_PRL_2015}, beamsplitters \\cite{HoffmannUrlaub_ACSA_2016}, and x-ray sources \\cite{Vassholz_SA_2021} with integrated interferometric sensors. \n\nHaving accurately measured the phase shift, one can envision its control. A thicker layer of resonant iron nuclei will develop long range magnetic order so that the degenerate resonance splits into a sextet. The phase shift for a fixed photon energy could then be tuned by controlling the magnetic hyperfine spectrum, either by applying a static magnetic field or transiently with RF pulses as demonstrated in Ref.\\ \\cite{Bocklage_SA_2021}. This would enable active control of the phase for narrowband pulses in a nanophotonic device in the hard x-ray frequency range.\n\n\n\\clearpage\n\\newpage",
+        "content_text": "In summary, we have directly measured the resonant phase shift imprinted onto photons that propagate through an x-ray waveguide, while coherently interacting with an ensemble of nuclear resonances, using a nano-interferometer operated in the single photon regime. The method is based on two-path interference of individual photons and has allowed us to accurately extract the phase shifts from only on the order of 100 detected photons (for each energy detuning value) by employing Bayesian inference. Using the extracted phase shift, we were able to quantify the coupling strength between waveguide mode and the nuclei, which was not possible from the absorption spectrum alone, since line broadening and optical thickness lead to ambiguous signatures (see Fig.\\ [REF:fig:fits]). The observed phase-shift and absorption spectra are consistently described by a recently derived theoretical model [CITATION:Andrejic_PRA_2024,Lohse_OE_2024]. Our results demonstrate the interferometric measurement of phase shifts in the x-ray regime on the nanometer scale, using a few individual photons. The technique is not restricted to nuclear resonances but can analogously be applied to electronic resonances. This paves the way for a new generation of x-ray photonics on a chip, combining curved waveguides [CITATION:Salditt_PRL_2015], beamsplitters [CITATION:HoffmannUrlaub_ACSA_2016], and x-ray sources [CITATION:Vassholz_SA_2021] with integrated interferometric sensors. Having accurately measured the phase shift, one can envision its control. A thicker layer of resonant iron nuclei will develop long range magnetic order so that the degenerate resonance splits into a sextet. The phase shift for a fixed photon energy could then be tuned by controlling the magnetic hyperfine spectrum, either by applying a static magnetic field or transiently with RF pulses as demonstrated in Ref.\\ [CITATION:Bocklage_SA_2021]. This would enable active control of the phase for narrowband pulses in a nanophotonic device in the hard x-ray frequency range.",
+        "citation_keys": [
+          "Andrejic_PRA_2024",
+          "Lohse_OE_2024",
+          "Salditt_PRL_2015",
+          "HoffmannUrlaub_ACSA_2016",
+          "Vassholz_SA_2021",
+          "Bocklage_SA_2021"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [
+          "fig:fits"
+        ],
+        "table_refs": [],
+        "word_count_text": 287,
+        "section_origin": "latex_command",
+        "section_id": "04"
+      },
+      {
+        "level": "section",
+        "starred": true,
+        "heading_latex": "Methods",
+        "heading_text": "Methods",
+        "label": null,
+        "content_latex": "",
+        "content_text": "",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 0,
+        "section_origin": "latex_command",
+        "section_id": "05"
+      },
+      {
+        "level": "subsection",
+        "starred": true,
+        "heading_latex": "Waveguide design",
+        "heading_text": "Waveguide design",
+        "label": null,
+        "content_latex": "The waveguides were designed using the xwglib software from Ref.\\ \\cite{Lohse_OE_2024}. Materials, layer thicknesses, and length was chosen to effectively absorb everything but a single guided mode of the electromagnetic field. The iron layer was dimensioned to produce a resonant phase shift in the order of $\\pm \\pi$.",
+        "content_text": "The waveguides were designed using the xwglib software from Ref.\\ [CITATION:Lohse_OE_2024]. Materials, layer thicknesses, and length was chosen to effectively absorb everything but a single guided mode of the electromagnetic field. The iron layer was dimensioned to produce a resonant phase shift in the order of .",
+        "citation_keys": [
+          "Lohse_OE_2024"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 47,
+        "section_origin": "latex_command",
+        "section_id": "06"
+      },
+      {
+        "level": "subsection",
+        "starred": true,
+        "heading_latex": "Waveguide fabrication",
+        "heading_text": "Waveguide fabrication",
+        "label": null,
+        "content_latex": "The waveguide samples were fabricated via magnetron sputter deposition, using an argon plasma at a pressure of \\SI{5e-3}{\\milli\\bar} at a target-to-substrate distance of about \\SI{7}{\\cm} with sputtering guns from the A300-XP series (AJA Inter-\nnational, Massachusetts, USA). The residual base pressure prior to deposition was typically less than \\SI{4e-7}{\\milli\\bar}.\nMolybdenum and the $^{57}\\mathrm{Fe}$-isotope-enriched iron (\\SI{97}{\\percent}) were deposited using targets with diameter \\SI{3.81}{\\cm} at \\SI{12}{\\watt} DC, and $\\mathrm{B}_4\\mathrm{C}$ using a target with diameter \\SI{5.08}{\\cm} at \\SI{53}{\\watt}  RF power. The deposition rates were calibrated based on x-ray reflectivity measurements.\nThe waveguides were deposited onto \\SI{1}{\\mm} thick polished germanium wafers.\nTo block the over-illuminating part of the x-ray focus. A second \\SI{1}{\\mm}-thick germanium wafer was bonded on top of the layer structure, using soft alloy bonding as detailed in Ref. \\cite{Krueger_JoSR_2012}. \n\nHigh-angle annular dark-field (HAADF-STEM) imaging was performed in an FEI Titan 80-300 E-TEM using an acceleration voltage of \\SI{300}{\\kilo\\volt} and a convergence semi-angle of \\SI{10}{mrad} yielding a probe size of approximately \\SI{0.14}{\\nano\\metre}.",
+        "content_text": "The waveguide samples were fabricated via magnetron sputter deposition, using an argon plasma at a pressure of 5e-3 at a target-to-substrate distance of about 7 with sputtering guns from the A300-XP series (AJA Inter- national, Massachusetts, USA). The residual base pressure prior to deposition was typically less than 4e-7 . Molybdenum and the ^ 57 Fe -isotope-enriched iron (97 ) were deposited using targets with diameter 3.81 at 12 DC, and B_4C using a target with diameter 5.08 at 53 RF power. The deposition rates were calibrated based on x-ray reflectivity measurements. The waveguides were deposited onto 1 thick polished germanium wafers. To block the over-illuminating part of the x-ray focus. A second 1 -thick germanium wafer was bonded on top of the layer structure, using soft alloy bonding as detailed in Ref. [CITATION:Krueger_JoSR_2012]. High-angle annular dark-field (HAADF-STEM) imaging was performed in an FEI Titan 80-300 E-TEM using an acceleration voltage of 300 and a convergence semi-angle of 10 mrad yielding a probe size of approximately 0.14 .",
+        "citation_keys": [
+          "Krueger_JoSR_2012"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 168,
+        "section_origin": "latex_command",
+        "section_id": "07"
+      },
+      {
+        "level": "subsection",
+        "starred": true,
+        "heading_latex": "Event-based detection",
+        "heading_text": "Event-based detection",
+        "label": null,
+        "content_latex": "To detect the photons in the far-field, we used an AdvaPIX TPX3 (ADVACAM s.r.o., Czech Republic) with a \\SI{500}{\\um}-thick silicon sensor (\\SI{70}{\\percent} efficiency at \\SI{14.4}{\\keV} photon energy). We operated this Timepix3-based \\cite{Turecek_JoI_2016,Poikela_JoI_2014} detector in event-based mode, so that it produces a list of detection events with pixel coordinates, time-of-arrival (ToA), and time-over-threshold data.\nThe velocity transducer of the SMS was controlled by a DFG-1200 digital function generator (Wissenschaftliche Elektronik GmbH, Germany) set to sinusoidal mode. We fed the TTL output of the DFG through a custom-built signal converter into the external synchronization interface of the AdvaPIX. In this way, we set the detector to reset its ToA counter in each oscillation period of the velocity transducer. The temporal resolution of the synchronization was limited by the detector clock frequency of \\SI{40}{\\MHz}---significantly exceeding the resolution required for the \\SI{10}{\\Hz} oscillation of the velocity transducer. As a result, the ToA data of the detected photons encodes the velocity of the transducer and thereby the energy detuning.\n\nThe total number of detected photons is limited by the fact that the interference pattern is highly sensitive to small relative changes in the wave front (phase) of the illuminating focus. It could only be kept stable for about \\SI{1}{\\hour} because the beamline optics had to be periodically realigned due to temperature drifts in the building, which slightly altered the wave front in the focus and shifted the interference patterns. We remark that this instability has been substantially reduced shortly after our experiment, as the beamline has been moved into temperature-controlled hutches.",
+        "content_text": "To detect the photons in the far-field, we used an AdvaPIX TPX3 (ADVACAM s.r.o., Czech Republic) with a 500 -thick silicon sensor (70 efficiency at 14.4 photon energy). We operated this Timepix3-based [CITATION:Turecek_JoI_2016,Poikela_JoI_2014] detector in event-based mode, so that it produces a list of detection events with pixel coordinates, time-of-arrival (ToA), and time-over-threshold data. The velocity transducer of the SMS was controlled by a DFG-1200 digital function generator (Wissenschaftliche Elektronik GmbH, Germany) set to sinusoidal mode. We fed the TTL output of the DFG through a custom-built signal converter into the external synchronization interface of the AdvaPIX. In this way, we set the detector to reset its ToA counter in each oscillation period of the velocity transducer. The temporal resolution of the synchronization was limited by the detector clock frequency of 40 ---significantly exceeding the resolution required for the 10 oscillation of the velocity transducer. As a result, the ToA data of the detected photons encodes the velocity of the transducer and thereby the energy detuning. The total number of detected photons is limited by the fact that the interference pattern is highly sensitive to small relative changes in the wave front (phase) of the illuminating focus. It could only be kept stable for about 1 because the beamline optics had to be periodically realigned due to temperature drifts in the building, which slightly altered the wave front in the focus and shifted the interference patterns. We remark that this instability has been substantially reduced shortly after our experiment, as the beamline has been moved into temperature-controlled hutches.",
+        "citation_keys": [
+          "Turecek_JoI_2016",
+          "Poikela_JoI_2014"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 258,
+        "section_origin": "latex_command",
+        "section_id": "08"
+      },
+      {
+        "level": "subsection",
+        "starred": true,
+        "heading_latex": "Photon energy calibration",
+        "heading_text": "Photon energy calibration",
+        "label": null,
+        "content_latex": "The photon energy detuning was calibrated based on the absorption spectrum of a natural $\\alpha$-iron reference absorber foil used for synchrotron and conventional Mössbauer spectroscopy. Zero detuning ($\\Delta = 0$) corresponds to the center of the $\\alpha$-iron absorption spectrum.",
+        "content_text": "The photon energy detuning was calibrated based on the absorption spectrum of a natural -iron reference absorber foil used for synchrotron and conventional Mössbauer spectroscopy. Zero detuning ( = 0 ) corresponds to the center of the -iron absorption spectrum.",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 40,
+        "section_origin": "latex_command",
+        "section_id": "09"
+      },
+      {
+        "level": "subsection",
+        "starred": true,
+        "heading_latex": "Data preprocessing",
+        "heading_text": "Data preprocessing",
+        "label": null,
+        "content_latex": "Several preprocessing steps were applied to the data to generate the interference patterns.\n\\begin{enumerate}\n    \\item Apply a photon-energy filter to reduce spurious events due to environmental and cosmic radiation as well as charge-sharing events. For this, events outside a time-over-threshold range were discarded.\n    \\item Select data from a time window during which the beam was most stable by visual inspection.\n    \\item Select a horizontal range of the data that is as homogeneous as possible by visual inspection. This was necessary because the illuminating wave field had a visibly tilted phase gradient.\n    \\item Project the detection position onto the vertical axis.\n    \\item Convert ToA data to energy detuning based on the calibration and vertical pixel position $z$ to raw observation angle, i.e.\\ $\\xi_\\mathrm{raw} = \\arctan(z/D)$ where $D = \\SI{1.18}{\\metre}$ is the distance between waveguide and detector and $z$ the vertical position on the detector.\n\\end{enumerate}",
+        "content_text": "Several preprocessing steps were applied to the data to generate the interference patterns. Apply a photon-energy filter to reduce spurious events due to environmental and cosmic radiation as well as charge-sharing events. For this, events outside a time-over-threshold range were discarded. Select data from a time window during which the beam was most stable by visual inspection. Select a horizontal range of the data that is as homogeneous as possible by visual inspection. This was necessary because the illuminating wave field had a visibly tilted phase gradient. Project the detection position onto the vertical axis. Convert ToA data to energy detuning based on the calibration and vertical pixel position z to raw observation angle, i.e.\\ _raw = (z/D) where D = 1.18 is the distance between waveguide and detector and z the vertical position on the detector.",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 137,
+        "section_origin": "latex_command",
+        "section_id": "10"
+      },
+      {
+        "level": "subsection",
+        "starred": true,
+        "heading_latex": "Interference pattern",
+        "heading_text": "Interference pattern",
+        "label": null,
+        "content_latex": "Two (partially) coherent wave fields $E_1(x_0, z) = A_0(z+b/2)$ and $E_2(x_0, z) = A_0(z-b/2) \\sqrt{T} e^{i \\phi}$ with wavelength $\\lambda$ centered at $z = \\pm b/2$, where $A_0(z)$ describes a complex amplitude with finite width $w$, produce a far-field Fraunhofer diffraction pattern that can be described by equation \\eqref{eq:interference} (see Ref.\\ \\cite{Saleh__2019}, for example).\nThe fringe visibility parameter $V_0 \\in [0,1]$ accounts for the partial coherence \\cite{Born__2019} and $I_0(\\xi)$ is the Fraunhofer diffraction pattern of $A_0(z)$.\nSetting $T_\\mathrm{eff} = 1 + T$ and $V_\\mathrm{eff} = \\sqrt{T} V_0$ yields \n\\begin{equation}\n\\label{eq:bayesmodel}\n    I(\\xi; \\vec \\theta) = I_0(\\xi) T_\\mathrm{eff} \\left[ 1 + V_\\mathrm{eff} \\cos(\\phi + k b \\xi) \\right],\n\\end{equation}\nwith model parameters $\\vec \\theta = (\\phi, T_\\mathrm{eff}, V_\\mathrm{eff})$ and global (constant) parameters: wave number $k=2 \\pi / \\lambda$, mode width $w$, waveguide separation $b$, central angle $\\xi_0$, total intensity $I_\\mathrm{tot}$.\nWe approximate the exit field of the waveguide to be Gaussian, so that its far-field intensity distribution is\n\\begin{equation}\n    I_0(\\xi) = \\frac{I_\\mathrm{tot}}{\\sigma \\sqrt{\\pi}} \\exp[- (\\xi - \\xi_0)^2 / \\sigma^2]\n\\end{equation}\nwhere $\\sigma = \\num{2.355}/(kw)$.",
+        "content_text": "Two (partially) coherent wave fields E_1(x_0, z) = A_0(z+b/2) and E_2(x_0, z) = A_0(z-b/2) T e^ i with wavelength centered at z = b/2 , where A_0(z) describes a complex amplitude with finite width w , produce a far-field Fraunhofer diffraction pattern that can be described by equation eq:interference (see Ref.\\ [CITATION:Saleh__2019], for example). The fringe visibility parameter V_0 [0,1] accounts for the partial coherence [CITATION:Born__2019] and I_0( ) is the Fraunhofer diffraction pattern of A_0(z) . Setting T_eff = 1 + T and V_eff = T V_0 yields eq:bayesmodel I( ; ) = I_0( ) T_eff , with model parameters = ( , T_eff, V_eff) and global (constant) parameters: wave number k=2 / , mode width w , waveguide separation b , central angle _0 , total intensity I_tot . We approximate the exit field of the waveguide to be Gaussian, so that its far-field intensity distribution is I_0( ) = I_tot \\pi where = 2.355/(kw) .",
+        "citation_keys": [
+          "Saleh__2019",
+          "Born__2019"
+        ],
+        "equation_environment_count": 2,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 158,
+        "section_origin": "latex_command",
+        "section_id": "11"
+      },
+      {
+        "level": "subsection",
+        "starred": true,
+        "heading_latex": "Statistical model",
+        "heading_text": "Statistical model",
+        "label": null,
+        "content_latex": "We employ a statistical model to implement phase retrieval from the sparse interference patterns.\nThe model parameters $\\vec \\theta$ will be extracted for each detuning $\\Delta$ independently.\nThe probability to measure $y_j$ counts at angle $\\xi_j$ conditional on certain values of $\\vec \\theta$ is\n$p(y_j \\mid \\vec \\theta) = \\left.\\operatorname{Pr}(Y_j = y_j \\mid \\lambda)\\right|_{\\lambda = I(\\xi_j; \\vec \\theta)}$,\nwhere\n\\begin{equation}\n   \\operatorname{Pr}(Y_j = y_j \\mid \\lambda) = \\frac{\\lambda^y_j e^{-\\lambda}}{y_j!} \n\\end{equation}\nis the Poisson distribution. Since measurements for different angles are independent, we have $p(\\vec y \\mid \\vec \\theta) = \\prod_j p(y_j \\mid \\vec \\theta)$.\nBayes theorem implies for the \\emph{posterior} distribution\n\\begin{equation}\n\\label{eq:bayes}\n    p(\\vec \\theta \\mid \\vec y) \\propto p(\\vec \\theta) \\cdot p(\\vec y \\mid \\vec \\theta),\n\\end{equation}\nwhere the proportionality constant only depends on the data $\\vec y$ and is independent of the parameters $\\vec \\theta$ \\cite{Gelman__2004}.\nWe use the \\enquote{emcee} Markov Chain Monte Carlo (MCMC) ensemble sampler \\cite{ForemanMackey_PotASotP_2013} to compute the posterior as detailed below.\n\nThe MCMC sampler is based on the logarithm of the right hand side of \\eqref{eq:bayes}, which can be computed as follows.\nThe log-likelihood for a given angle $\\xi$ is\n\\begin{equation}\n\\begin{split}\n    \\ell_1(\\vec \\theta; y) &\\equiv \\log p(y \\mid \\vec \\theta )  \\\\\n    &=  - I(\\xi; \\vec \\theta) + y \\log I(\\xi; \\vec \\theta) - \\log(y!).\n\\end{split}\n\\end{equation}\nThe total log-likelihood is therefore\n\\begin{equation}\n    \\ell(\\vec \\theta; \\vec y) = \\sum_j \\left[ - I(\\xi_j; \\vec \\theta) + y_j \\log I(\\xi_j; \\vec \\theta)\\right] + \\text{const.}\n\\end{equation}\nWe assume uniform prior distributions as follows:\n$\\phi \\sim U(-\\pi, \\pi)$, $V_\\mathrm{eff} \\sim U(0, 1)$, and $T_\\mathrm{eff}\\sim U(\\num{0.3}, \\num{1.3})$. While the real part of the exponent in \\eqref{eq:field} can take any value, the interferometer signal is $2 \\pi$ periodic and hence, the phase is only uniquely retrievable within an interval of length $2 \\pi$.",
+        "content_text": "We employ a statistical model to implement phase retrieval from the sparse interference patterns. The model parameters will be extracted for each detuning independently. The probability to measure y_j counts at angle _j conditional on certain values of is p(y_j ) = .Pr(Y_j = y_j ) |_ = I( _j; ) , where Pr(Y_j = y_j ) = ^y_j e^ - y_j! is the Poisson distribution. Since measurements for different angles are independent, we have p( y ) = _j p(y_j ) . Bayes theorem implies for the posterior distribution eq:bayes p( y) p( ) p( y ), where the proportionality constant only depends on the data y and is independent of the parameters [CITATION:Gelman__2004]. We use the emcee Markov Chain Monte Carlo (MCMC) ensemble sampler [CITATION:ForemanMackey_PotASotP_2013] to compute the posterior as detailed below. The MCMC sampler is based on the logarithm of the right hand side of eq:bayes, which can be computed as follows. The log-likelihood for a given angle is _1( ; y) & p(y ) &= - I( ; ) + y I( ; ) - (y!). The total log-likelihood is therefore ( ; y) = _j + const. We assume uniform prior distributions as follows: U(- , ) , V_eff U(0, 1) , and T_eff U(0.3, 1.3) . While the real part of the exponent in eq:field can take any value, the interferometer signal is 2 periodic and hence, the phase is only uniquely retrievable within an interval of length 2 .",
+        "citation_keys": [
+          "Gelman__2004",
+          "ForemanMackey_PotASotP_2013"
+        ],
+        "equation_environment_count": 4,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 246,
+        "section_origin": "latex_command",
+        "section_id": "12"
+      },
+      {
+        "level": "subsection",
+        "starred": true,
+        "heading_latex": "Phase retrieval",
+        "heading_text": "Phase retrieval",
+        "label": null,
+        "content_latex": "Phase retrieval proceeds as follows.\n\\begin{enumerate}\n    \\item Estimate $\\xi_0$, $w$ and $I_\\mathrm{tot}$ from the interference patterns on resonance with $V_\\mathrm{eff} = 0$ and $T_\\mathrm{eff} = 1$.\n    \\item Estimate $b$ from a narrow range of off-resonance interference patterns, using the parameters from step 1.\n    \\item Compute a sample ensemble of $\\vec \\theta$ given the data $\\vec y$ with \\enquote{emcee}, using the global parameters of step 1 and 2.\n    \\item Estimate the probability density of the phase shift parameter $\\phi$ from a marginal histogram of the ensemble.\n    \\item Shift the phase shift globally such that $\\operatorname{E}[\\phi(+\\Delta)] = -\\operatorname{E}[\\phi(-\\Delta)]$ for $\\Delta = 20\\ \\Gamma$.\n\\end{enumerate}",
+        "content_text": "Phase retrieval proceeds as follows. Estimate _0 , w and I_tot from the interference patterns on resonance with V_eff = 0 and T_eff = 1 . Estimate b from a narrow range of off-resonance interference patterns, using the parameters from step 1. Compute a sample ensemble of given the data y with emcee, using the global parameters of step 1 and 2. Estimate the probability density of the phase shift parameter from a marginal histogram of the ensemble. Shift the phase shift globally such that E[ (+ )] = -E[ (- )] for = 20\\ .",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 96,
+        "section_origin": "latex_command",
+        "section_id": "13"
+      },
+      {
+        "level": "subsection",
+        "starred": true,
+        "heading_latex": "Coupling constant",
+        "heading_text": "Coupling constant",
+        "label": null,
+        "content_latex": "The coupling constant $\\zeta_m$ in \\eqref{eq:field} is defined as\n\\begin{equation}\n    \\zeta_m = \\frac{[u_m(z_0)]^2}{\\nu_m} d,\n\\end{equation}\nwhere $\\nu_m$ is the (complex) effective refractive index of the mode, $d$ the thickness of the iron layer, $z_0$ the position of the iron layer, and $u_m(z)$ is the transversal profile of the guided mode, which is bi-normalized to $\\int [u_m(z)]^2 / \\epsilon(z) \\dd z = 1$ ($\\epsilon(z)$ being the relative electric permeability at height $z$ in the layer system) \\cite{Lohse_OE_2024}. It can be computed numerically, for example with the xwglib library (see Ref.\\ \\cite{Lohse_OE_2024}).",
+        "content_text": "The coupling constant _m in eq:field is defined as _m = [u_m(z_0)]^2 _m d, where _m is the (complex) effective refractive index of the mode, d the thickness of the iron layer, z_0 the position of the iron layer, and u_m(z) is the transversal profile of the guided mode, which is bi-normalized to [u_m(z)]^2 / (z) z = 1 ( (z) being the relative electric permeability at height z in the layer system) [CITATION:Lohse_OE_2024]. It can be computed numerically, for example with the xwglib library (see Ref.\\ [CITATION:Lohse_OE_2024]).",
+        "citation_keys": [
+          "Lohse_OE_2024"
+        ],
+        "equation_environment_count": 1,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 88,
+        "section_origin": "latex_command",
+        "section_id": "14"
+      },
+      {
+        "level": "subsection",
+        "starred": true,
+        "heading_latex": "Hyperfine splitting",
+        "heading_text": "Hyperfine splitting",
+        "label": null,
+        "content_latex": "The \\SI{0.6}{\\nm}-thin iron layer is amorphous and too thin to develop long range-magnetic order. Thus, it does not exhibit magnetic hyperfine splitting. However, the individual nuclei can generally experience different isomeric shifts and possibly quadrupole splittings, due to their inhomogeneous environments in the film, which is only about two atomic layers thick. We account for this by introducing an effective Gaussian line broadening and a net central shift,\n\\begin{equation}\n    \\chi(\\omega; \\delta_\\mathrm{HF}, \\sigma_\\mathrm{HF}) = f(\\omega; \\sigma_\\mathrm{HF}) * \\chi_0(\\omega - \\delta_\\mathrm{HF})\n\\end{equation}\nwith\n\\begin{equation}\nf(\\omega; \\sigma_\\mathrm{HF}) = \\frac{1}{\\sigma_\\mathrm{HF} \\sqrt{2 \\pi}} \\exp\\left\\{-\\frac{1}{2} \\left(\\frac{\\omega}{\\sigma_\\mathrm{HF} } \\right)^2\\right\\}.\n\\end{equation}",
+        "content_text": "The 0.6 -thin iron layer is amorphous and too thin to develop long range-magnetic order. Thus, it does not exhibit magnetic hyperfine splitting. However, the individual nuclei can generally experience different isomeric shifts and possibly quadrupole splittings, due to their inhomogeneous environments in the film, which is only about two atomic layers thick. We account for this by introducing an effective Gaussian line broadening and a net central shift, ( ; _HF, _HF) = f( ; _HF) * _0( - _HF) with f( ; _HF) = 1 _HF 2 \\pi \\ -1 2 (\\omega _HF )^2 \\ .",
+        "citation_keys": [],
+        "equation_environment_count": 2,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 98,
+        "section_origin": "latex_command",
+        "section_id": "15"
+      },
+      {
+        "level": "section",
+        "starred": true,
+        "heading_latex": "Acknowledgements",
+        "heading_text": "Acknowledgements",
+        "label": null,
+        "content_latex": "We thank Mike Kanbach for preparing the waveguide assemblies, Matthias Hahn and Tobias Meyer for providing and supporting the electron microscope, Ilya Kupenko for supporting the nanoscope at ID18, and Dieter Lott and Helmholtz-Zentrum Hereon for providing and supporting the reflectometer to calibrate the thin film samples. \nWe acknowledge the European Synchrotron Radiation Facility (ESRF) for provision of synchrotron radiation facilities at ID18 under proposal number MI-1454.\nWe acknowledge partial funding by Max Planck School of Photonics and Deutsche Forschungsgemeinschaft (DFG) (432680300 SFB 1456/C03; 390715994 EXC 2056). LML, PM, RR, and TS are part of the Max Planck School of Photonics.",
+        "content_text": "We thank Mike Kanbach for preparing the waveguide assemblies, Matthias Hahn and Tobias Meyer for providing and supporting the electron microscope, Ilya Kupenko for supporting the nanoscope at ID18, and Dieter Lott and Helmholtz-Zentrum Hereon for providing and supporting the reflectometer to calibrate the thin film samples. We acknowledge the European Synchrotron Radiation Facility (ESRF) for provision of synchrotron radiation facilities at ID18 under proposal number MI-1454. We acknowledge partial funding by Max Planck School of Photonics and Deutsche Forschungsgemeinschaft (DFG) (432680300 SFB 1456/C03; 390715994 EXC 2056). LML, PM, RR, and TS are part of the Max Planck School of Photonics.",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 101,
+        "section_origin": "latex_command",
+        "section_id": "16"
+      }
+    ],
+    "figures": [
+      {
+        "index": 1,
+        "label": "fig:principle",
+        "caption_latex": "\\textbf{Principle of the double-waveguide interferometer.} \\textbf{a} A resonant atom (here, the nuclear resonance of $^{57}\\mathrm{Fe}$ between states with nuclear spin $I_g = 1/2$ and $I_e = 3/2$) causes a phase shift depending on the detuning $\\Delta = \\omega - \\omega_0$ of the light frequency $\\omega$ to the resonance $\\omega_0$. This is described by the real part of the complex susceptibility $\\chi$. \\textbf{b} An ensemble of resonant atoms (red) in a nanoscopic waveguide coherently shifts the phase of photons propagating through this \\enquote{signal waveguide} (SWG) compared to a reference waveguide (RWG) without the atoms. \\textbf{c} The phase shift results in a shift of the far-field double-slit interference pattern (filled blue curve) of the two exit waves compared to the unshifted pattern (dashed line). Blocking the reference waveguide results in a single-slit diffraction pattern (green filled curve) that is unaffected by the phase shift.",
+        "caption_text": "Principle of the double-waveguide interferometer. a A resonant atom (here, the nuclear resonance of ^ 57 Fe between states with nuclear spin I_g = 1/2 and I_e = 3/2 ) causes a phase shift depending on the detuning = - _0 of the light frequency to the resonance _0 . This is described by the real part of the complex susceptibility . b An ensemble of resonant atoms (red) in a nanoscopic waveguide coherently shifts the phase of photons propagating through this signal waveguide (SWG) compared to a reference waveguide (RWG) without the atoms. c The phase shift results in a shift of the far-field double-slit interference pattern (filled blue curve) of the two exit waves compared to the unshifted pattern (dashed line). Blocking the reference waveguide results in a single-slit diffraction pattern (green filled curve) that is unaffected by the phase shift.",
+        "content_sha256": "4fc93f3b22c9562ad76448b1f8a455a2eb6a34ab8a5e348332723e19284c1038"
+      },
+      {
+        "index": 2,
+        "label": "fig:setup",
+        "caption_latex": "\\textbf{Experimental scheme of the waveguide nano-interferometer.} \\textbf{a} The broadband undulator radiation, pre-monochromatized to about \\SI{2}{\\eV} with a high heat load monochromator (HHLM), is further monochromatized to the nuclear linewidth by the Synchrotron Mössbauer source, then focussed by elliptical mirrors in Kirkpatrick-Baez (KB) geometry and front-coupled into the double-waveguide (WGs). The far-field pattern of the double-waveguide is observed by a time-resolving pixel detector (Timepix3). Internally, the SMS consists of a high-resolution monochromator (HRM), a deflector and the iron borate (IB) crystal. The IB is mounted on a velocity transducer, which periodically Doppler-shifts the photon energy, controlled by a function generator (FG). The detector is synchronized to the IB oscillation so that the photon time of arrival encodes the instantaneous frequency detuning. \\textbf{b} Cross-sectional scanning transmission electron microscopy image of the double-waveguide.",
+        "caption_text": "Experimental scheme of the waveguide nano-interferometer. a The broadband undulator radiation, pre-monochromatized to about 2 with a high heat load monochromator (HHLM), is further monochromatized to the nuclear linewidth by the Synchrotron Mössbauer source, then focussed by elliptical mirrors in Kirkpatrick-Baez (KB) geometry and front-coupled into the double-waveguide (WGs). The far-field pattern of the double-waveguide is observed by a time-resolving pixel detector (Timepix3). Internally, the SMS consists of a high-resolution monochromator (HRM), a deflector and the iron borate (IB) crystal. The IB is mounted on a velocity transducer, which periodically Doppler-shifts the photon energy, controlled by a function generator (FG). The detector is synchronized to the IB oscillation so that the photon time of arrival encodes the instantaneous frequency detuning. b Cross-sectional scanning transmission electron microscopy image of the double-waveguide.",
+        "content_sha256": "e09c766ae4ce3aaceb877e1d3923f715f79a285622fee484f09abd6489607c42"
+      },
+      {
+        "index": 3,
+        "label": "fig:interference",
+        "caption_latex": "\\textbf{Measured energy-resolved interference patterns and corresponding absorption spectra.}  The sketches illustrate the 3 different cases, within which the red line indicates the layer of Mössbauer nuclei. \\textbf{a}-\\textbf{c} Far-field interference pattern in terms of exit angle $\\xi$ and detuning $\\Delta = \\omega - \\omega_0$ for the three cases: \\textbf{a} signal and reference waveguide, \\textbf{b} signal waveguide only,\n    \\textbf{c} two reference waveguides (no Mössbauer nuclei).\n    The color encodes the total number of detected photons per bin.  \\textbf{d}-\\textbf{f} Waveguide transmission coefficients (\\enquote{Mössbauer absorption spectra}) for the 3 cases, respectively (column-wise sum of the interference patterns). $I_0$ indicates the total number of detected photons per interference pattern.",
+        "caption_text": "Measured energy-resolved interference patterns and corresponding absorption spectra. The sketches illustrate the 3 different cases, within which the red line indicates the layer of Mössbauer nuclei. a-c Far-field interference pattern in terms of exit angle and detuning = - _0 for the three cases: a signal and reference waveguide, b signal waveguide only, c two reference waveguides (no Mössbauer nuclei). The color encodes the total number of detected photons per bin. d-f Waveguide transmission coefficients (Mössbauer absorption spectra) for the 3 cases, respectively (column-wise sum of the interference patterns). I_0 indicates the total number of detected photons per interference pattern.",
+        "content_sha256": "e9f2a73c4f1083b24a59017edfbded0f4114a43c146cf78b6f0e8629d3254245"
+      },
+      {
+        "index": 4,
+        "label": "fig:phase",
+        "caption_latex": "\\textbf{Extracted phase shifts.} Phase shift $\\phi$ extracted from the data shown in Fig.\\ \\ref{fig:interference}\\textbf{a} by the Bayesian phase retrieval procedure. The color encodes the posterior probability density for $\\phi(\\Delta)$ given the measured interference patterns at a certain detuning $\\Delta$. Due to the strong absorption, the phase is undetermined in a frequency band of $\\pm 6\\, \\Gamma$ around the resonance frequency. Outside of that band, the phase is well determined.",
+        "caption_text": "Extracted phase shifts. Phase shift extracted from the data shown in Fig.\\ [REF:fig:interference]a by the Bayesian phase retrieval procedure. The color encodes the posterior probability density for ( ) given the measured interference patterns at a certain detuning . Due to the strong absorption, the phase is undetermined in a frequency band of 6\\, around the resonance frequency. Outside of that band, the phase is well determined.",
+        "content_sha256": "e9eb26bc03fb440beab3974e563fa8034d3bd192be30ece0a12573908064614a"
+      },
+      {
+        "index": 5,
+        "label": "fig:fits",
+        "caption_latex": "\\textbf{Absorption spectra and phase shifts.} \\textbf{a} Measured intensity transmission as a function of detuning $\\Delta = \\omega - \\omega_0$ together with two model curves (see main text). \\textbf{b} Extracted phase shifts (first moment of the posterior probability density) together with the corresponding model curves from \\textbf{a}. The red area indicates the $\\pm 6\\ \\Gamma$ band of nearly full absorption, for which the data does not contain any phase information.",
+        "caption_text": "Absorption spectra and phase shifts. a Measured intensity transmission as a function of detuning = - _0 together with two model curves (see main text). b Extracted phase shifts (first moment of the posterior probability density) together with the corresponding model curves from a. The red area indicates the 6\\ band of nearly full absorption, for which the data does not contain any phase information.",
+        "content_sha256": "3e42bd55adff6c82cb4c0c1313f12d19dc4004b1332c37153a7ffe3aac7480f8"
+      }
+    ],
+    "tables": [
+      {
+        "index": 1,
+        "label": "tab:hyperfine",
+        "caption_latex": "\\textbf{Hyperfine parameters and coupling strength extracted from the data.} The parameters ($\\abs{\\zeta_m}$: coupling strength, $w_\\mathrm{HF}$: line broadening (FWHM), and $\\delta_\\mathrm{HF}$: central shift with respect to $\\alpha$-iron) were found numerically via maximum likelihood estimation from the absorption spectrum alone, or the absorption spectrum combined with the phase shifts (see main text).",
+        "caption_text": "Hyperfine parameters and coupling strength extracted from the data. The parameters ( \\zeta_m : coupling strength, w_HF : line broadening (FWHM), and _HF : central shift with respect to -iron) were found numerically via maximum likelihood estimation from the absorption spectrum alone, or the absorption spectrum combined with the phase shifts (see main text).",
+        "content_sha256": "764d9bbb9aafcdf4ac4e932e873d2ac7001fced6ee7e0bb3966f188d6fb1db53"
+      }
+    ],
+    "citation_keys_all": [
+      "Hawkes_SH_2019",
+      "Spiecker_O_2023",
+      "Tuerschmann_N_2019",
+      "Sheremet_RoMP_2023",
+      "Staunstrup_NC_2024",
+      "Tiecke_N_2014",
+      "Volz_NP_2014",
+      "Bonse_APL_1965",
+      "Colella__1996",
+      "Bowen__1996",
+      "Lider_P_2014",
+      "Bonse_ZfPAHan_1969",
+      "Templeton_ACSA_1980",
+      "Henke_ADaNDT_1993",
+      "Lengeler__1994",
+      "Shi_PiQE_2024",
+      "Vassholz_SA_2021",
+      "Lentrodt__2024",
+      "Fuhse_PRL_2006",
+      "Salditt_PRL_2015",
+      "HoffmannUrlaub_ACSA_2016",
+      "Andrejic_PRA_2024",
+      "Lohse__2024",
+      "Roehlsberger__2021",
+      "Roehlsberger_S_2010",
+      "Heeg_N_2021",
+      "Khairulin_SR_2021",
+      "Bocklage_SA_2021",
+      "Shvyd’ko_N_2023",
+      "Velten_SA_2024",
+      "Young_PTotRSoL_1802",
+      "Sturhahn_PRB_2001",
+      "Sturhahn_ELE_2004",
+      "Callens_PRB_2005",
+      "Heeg_PRL_2015",
+      "Goerttler_PRL_2019",
+      "Wolff_PRR_2023",
+      "Yuan_NC_2025",
+      "Negi__2025",
+      "Krueger_JoSR_2012",
+      "Fuhse_APL_2004",
+      "Rueffer_HI_1996",
+      "Potapkin_JoSR_2012",
+      "Kupenko_HPR_2024",
+      "Smirnov_PRA_2011",
+      "Turecek_JoI_2016",
+      "Gelman__2004",
+      "ForemanMackey_PotASotP_2013",
+      "Lohse_OE_2024",
+      "Poikela_JoI_2014",
+      "Saleh__2019",
+      "Born__2019"
+    ],
+    "equation_environment_count_total": 12
+  },
+  "stats": {
+    "section_count": 16,
+    "figure_count": 5,
+    "table_count": 1,
+    "word_count_abstract": 173,
+    "word_count_body_text": 4802
+  },
+  "warnings": []
+}

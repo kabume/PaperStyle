@@ -1,0 +1,57 @@
+{
+  "target_id": "nature_family_optics",
+  "display_name": "Nature Family Optics",
+  "project_role": "sample_room",
+  "description": "Sample-room target spec for validating the reusable top-journal style distillation workflow.",
+  "selector": {
+    "publishers": [
+      "Springer Nature"
+    ],
+    "journal_family": "Nature family",
+    "journals": [
+      "Nature",
+      "Nature Photonics",
+      "Nature Physics",
+      "Nature Materials",
+      "Nature Nanotechnology",
+      "Nature Electronics"
+    ],
+    "topics": [
+      "optics",
+      "photonics"
+    ],
+    "authors": [],
+    "time_range": {
+      "from": "2024-01-01"
+    }
+  },
+  "hard_requirements": {
+    "require_formal_publication": true,
+    "require_arxiv_source": true,
+    "require_latex_downloadability": true
+  },
+  "normative_source_policy": {
+    "allow_official_template": true,
+    "allow_formatting_guide": true,
+    "allow_author_instructions": true
+  },
+  "storage_layout": {
+    "data_root": "data/targets/nature_family_optics",
+    "artifact_root": "artifacts/targets/nature_family_optics"
+  },
+  "empirical_policy": {
+    "selection_strategy": "recent_published_with_arxiv_source",
+    "top_n": 20,
+    "sort_field": "arxiv_first_submission_date",
+    "sort_order": "desc"
+  },
+  "config_links": {
+    "corpus_query": "configs/corpus_queries/nature_family_optics.json",
+    "corpus_recipe": "configs/corpus_recipes/nature_family_optics.json",
+    "style_profile": "configs/style_profiles/nature_family_optics.json"
+  },
+  "notes": [
+    "This is the first deterministic sample-room target, not the boundary of the whole project.",
+    "Future target specs may represent publishers, journals, topics, author corpora, or mixed constraints."
+  ]
+}

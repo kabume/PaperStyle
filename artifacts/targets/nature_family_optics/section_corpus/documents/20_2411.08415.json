@@ -1,0 +1,1116 @@
+{
+  "document_id": "20_2411.08415",
+  "kind": "empirical_paper",
+  "priority_class": "empirical_examples",
+  "source_files": {
+    "paper_dir": "data/targets/nature_family_optics/raw_sources/20_2411.08415",
+    "source_dir": "data/targets/nature_family_optics/raw_sources/20_2411.08415/source",
+    "main_tex": "data/targets/nature_family_optics/raw_sources/20_2411.08415/source/main.tex",
+    "resolved_includes": [],
+    "skipped_supplementary_includes": []
+  },
+  "paper_metadata": {
+    "rank": 20,
+    "title": "Advances in quantum imaging",
+    "doi": "https://doi.org/10.1038/s41566-024-01516-w",
+    "journal": {
+      "name": "Nature Photonics",
+      "openalex_source_id": "https://openalex.org/S120392215",
+      "publication_date": "2024-09-30"
+    },
+    "openalex": {
+      "id": "https://openalex.org/W4402992563"
+    },
+    "topic_filter": {
+      "label": "journal-scope",
+      "reason": "journal-scope: Nature Photonics"
+    },
+    "arxiv": {
+      "id": "2411.08415",
+      "versioned_id": "2411.08415v1",
+      "title": "Advances in quantum imaging",
+      "published": "2024-11-13T08:07:54Z",
+      "updated": "2024-11-13T08:07:54Z",
+      "doi": "10.1038/s41566-024-01516-w",
+      "categories": [
+        "quant-ph"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2411.08415",
+      "source_url": "https://arxiv.org/e-print/2411.08415",
+      "source_mime_type": "application/gzip",
+      "source_verified": true
+    },
+    "matching": {
+      "title_match_score": 1.0
+    }
+  },
+  "download_metadata": {
+    "downloaded_at_utc": "2026-05-01T08:33:21+00:00",
+    "archive_path": "data/targets/nature_family_optics/raw_sources/20_2411.08415/source_archive.tar.gz",
+    "archive_kind": "tar.gz",
+    "observed_content_type": "application/gzip",
+    "sha256": "3377929c1d7f084ccb24bca15851558e2cab69b7653983607c2b6630593a4059",
+    "extracted_dir": "data/targets/nature_family_optics/raw_sources/20_2411.08415/source",
+    "extracted_file_count": 12,
+    "reused_existing": true
+  },
+  "main_file_detection": {
+    "selected_main_tex": "data/targets/nature_family_optics/raw_sources/20_2411.08415/source/main.tex",
+    "selected_score": 241.0,
+    "selected_score_breakdown": {
+      "title_present": 80.0,
+      "abstract_present": 50.0,
+      "section_count": 36.0,
+      "uses_input_bonus": 0.0,
+      "main_name_bonus": 15.0,
+      "supplement_penalty": 0.0,
+      "title_similarity": 60.0
+    },
+    "candidates": [
+      {
+        "path": "data/targets/nature_family_optics/raw_sources/20_2411.08415/source/main.tex",
+        "title": "Advances in Quantum Imaging",
+        "has_abstract": true,
+        "uses_input": false,
+        "section_count": 29,
+        "score": 241.0
+      }
+    ]
+  },
+  "latex_metadata": {
+    "documentclass": {
+      "class_name": "wlscirep",
+      "options": [
+        "fleqn",
+        "10pt"
+      ],
+      "raw_options": "fleqn,10pt"
+    },
+    "packages": [
+      {
+        "packages": [
+          "amsmath"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "inputenc"
+        ],
+        "options": [
+          "utf8"
+        ]
+      },
+      {
+        "packages": [
+          "fontenc"
+        ],
+        "options": [
+          "T1"
+        ]
+      },
+      {
+        "packages": [
+          "color"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "bm"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "array"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "tcolorbox"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "makecell"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "xcolor",
+          "colortbl"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "float"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "tabu"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "ulem"
+        ],
+        "options": []
+      }
+    ],
+    "comment_directives": [
+      "\\cite{white1998interaction}",
+      "\\hline",
+      "\\bibliography{Biblio}",
+      "bibliography",
+      "Figures"
+    ],
+    "keywords_latex": null,
+    "keywords_text": "",
+    "uses_input_or_include": false
+  },
+  "content": {
+    "title_latex": "Advances in Quantum Imaging",
+    "title_text": "Advances in Quantum Imaging",
+    "abstract_latex": "Modern imaging technologies are widely based on classical principles of light or electromagnetic wave propagation. They can be remarkably sophisticated, with recent successes ranging from single molecule microscopy to imaging far-distant galaxies. However, new imaging technologies based on quantum principles are gradually emerging. They can either surpass classical approaches or provide novel imaging capabilities that would not otherwise be possible. {Here }we provide an overview  {of the most recently developed quantum imaging systems, highlighting the non-classical properties of sources such as bright squeezed light, entangled photons, and single-photon emitters that enable their functionality.} We outline potential upcoming trends and the associated challenges, all driven by a central inquiry, which is to understand whether quantum light can make visible the invisible.",
+    "abstract_text": "Modern imaging technologies are widely based on classical principles of light or electromagnetic wave propagation. They can be remarkably sophisticated, with recent successes ranging from single molecule microscopy to imaging far-distant galaxies. However, new imaging technologies based on quantum principles are gradually emerging. They can either surpass classical approaches or provide novel imaging capabilities that would not otherwise be possible. Here we provide an overview of the most recently developed quantum imaging systems, highlighting the non-classical properties of sources such as bright squeezed light, entangled photons, and single-photon emitters that enable their functionality. We outline potential upcoming trends and the associated challenges, all driven by a central inquiry, which is to understand whether quantum light can make visible the invisible.",
+    "abstract_source": "abstract_environment",
+    "front_matter": {
+      "pre_section_latex": "\\thispagestyle{empty}\n\nFrom microscopy, {delving into} the complex microcosms of biology, to the far reaches of astronomy, where we {marvel} at the cosmos, imaging {serves as our lens for exploring and understanding the} universe. However, despite the remarkable capabilities of modern imaging systems, {they encounter} limitations stemming from technical and fundamental boundaries. A prime example is spatial resolution~\\cite{lupo2016ultimate}.\nOnce a microscope is technically optimized, its ability to resolve the smallest details is constrained by {fundamental limits including diffraction (due to light's wave-like nature) and shot noise (related to light's particle-like behavior)}. Improving resolution thus requires reducing one or both, necessitating an exploration of light's fundamental nature at its core. The quantum limit of information content carried by light can only be computed taking into account these two aspects, and shows that classical criteria are orders of magnitude away from the fundamental limits.\n{In biology, this could mean observing and understanding previously invisible microscopic mechanisms, while in astronomy, where sources are inaccessible and photon numbers are limited, it could enable surpassing Rayleigh's criterion to resolve distant stars.} \nThese are some of the exciting prospects that quantum imaging, and more broadly, quantum-informed imaging protocols bring to the table — a domain where quantum phenomena and optics combine to reduce the boundaries of what was once deemed impossible. \n\nExpanding upon quantum metrology and sensing~\\cite{giovannetti2011advances}, the notion of utilizing quantum {light properties} to {enhance imaging} emerged {in the last} 40 years. Technological advances in detectors and sources, coupled with conceptual progress {in quantum phenomena like entanglement and non-locality}, have progressively led towards applications.  In the past five years, we have for instance witnessed the first {proof-of-principle} demonstrations of quantum microscopes  utilizing squeezed light~\\cite{casacio2021quantum}, single-photon emitters~\\cite{tenne2019super} and entangled photons~\\cite{kviatkovsky2020microscopy}. {Despite their} limited scope, some of {these devices} enable the observation of {otherwise indiscernible} structures~\\cite{casacio2021quantum} . {Beyond bioimaging,} fields such as remote sensing~\\cite{lloyd2008enhanced}, material science~\\cite{boto2000quantum} and astronomy~\\cite{crawford2023towards} {also} benefit from {quantum imaging} research and advancements. \n\nHowever, while quantum imaging holds promise, practical implementation {faces challenges}. Many protocols {are hindered} by the very low intensity of non-classical sources and the precariousness of the benefits they yield. {Today' researchers strive to develop robust quantum imaging technologies for real-world use. }\n\nThis review {aims} to highlight recent advances in quantum imaging, focus{ing} on {developments poised to practical use, notably in optical microscopy.}\nReaders {can refer} to previous reviews in the field~\\cite{kolobov2007quantum,genovese2016real,moreau2019imaging,gatti2008quantum,gilaberte2019perspectives,magana2019quantum,shih2007quantum,lubin2022photon,moodley2024advances} {and} the historical overview in Box 1 for additional context. \n \n\\begin{mybox}",
+      "pre_section_text": "empty From microscopy, delving into the complex microcosms of biology, to the far reaches of astronomy, where we marvel at the cosmos, imaging serves as our lens for exploring and understanding the universe. However, despite the remarkable capabilities of modern imaging systems, they encounter limitations stemming from technical and fundamental boundaries. A prime example is spatial resolution [CITATION:lupo2016ultimate]. Once a microscope is technically optimized, its ability to resolve the smallest details is constrained by fundamental limits including diffraction (due to light's wave-like nature) and shot noise (related to light's particle-like behavior) . Improving resolution thus requires reducing one or both, necessitating an exploration of light's fundamental nature at its core. The quantum limit of information content carried by light can only be computed taking into account these two aspects, and shows that classical criteria are orders of magnitude away from the fundamental limits. In biology, this could mean observing and understanding previously invisible microscopic mechanisms, while in astronomy, where sources are inaccessible and photon numbers are limited, it could enable surpassing Rayleigh's criterion to resolve distant stars. These are some of the exciting prospects that quantum imaging, and more broadly, quantum-informed imaging protocols bring to the table — a domain where quantum phenomena and optics combine to reduce the boundaries of what was once deemed impossible. Expanding upon quantum metrology and sensing [CITATION:giovannetti2011advances], the notion of utilizing quantum light properties to enhance imaging emerged in the last 40 years. Technological advances in detectors and sources, coupled with conceptual progress in quantum phenomena like entanglement and non-locality , have progressively led towards applications. In the past five years, we have for instance witnessed the first proof-of-principle demonstrations of quantum microscopes utilizing squeezed light [CITATION:casacio2021quantum], single-photon emitters [CITATION:tenne2019super] and entangled photons [CITATION:kviatkovsky2020microscopy]. Despite their limited scope, some of these devices enable the observation of otherwise indiscernible structures [CITATION:casacio2021quantum] . Beyond bioimaging, fields such as remote sensing [CITATION:lloyd2008enhanced], material science [CITATION:boto2000quantum] and astronomy [CITATION:crawford2023towards] also benefit from quantum imaging research and advancements. However, while quantum imaging holds promise, practical implementation faces challenges . Many protocols are hindered by the very low intensity of non-classical sources and the precariousness of the benefits they yield. Today' researchers strive to develop robust quantum imaging technologies for real-world use. This review aims to highlight recent advances in quantum imaging, focus ing on developments poised to practical use, notably in optical microscopy. Readers can refer to previous reviews in the field [CITATION:kolobov2007quantum,genovese2016real,moreau2019imaging,gatti2008quantum,gilaberte2019perspectives,magana2019quantum,shih2007quantum,lubin2022photon,moodley2024advances] and the historical overview in Box 1 for additional context.",
+      "pre_section_word_count": 414,
+      "lead_paragraph_latex": "\\thispagestyle{empty}",
+      "lead_paragraph_text": "empty",
+      "lead_paragraph_word_count": 1,
+      "lead_paragraph_is_bold": false
+    },
+    "sections": [
+      {
+        "level": "implicit_section",
+        "starred": false,
+        "heading_latex": "Unheaded main text",
+        "heading_text": "Unheaded main text",
+        "label": null,
+        "content_latex": "\\thispagestyle{empty}\n\nFrom microscopy, {delving into} the complex microcosms of biology, to the far reaches of astronomy, where we {marvel} at the cosmos, imaging {serves as our lens for exploring and understanding the} universe. However, despite the remarkable capabilities of modern imaging systems, {they encounter} limitations stemming from technical and fundamental boundaries. A prime example is spatial resolution~\\cite{lupo2016ultimate}.\nOnce a microscope is technically optimized, its ability to resolve the smallest details is constrained by {fundamental limits including diffraction (due to light's wave-like nature) and shot noise (related to light's particle-like behavior)}. Improving resolution thus requires reducing one or both, necessitating an exploration of light's fundamental nature at its core. The quantum limit of information content carried by light can only be computed taking into account these two aspects, and shows that classical criteria are orders of magnitude away from the fundamental limits.\n{In biology, this could mean observing and understanding previously invisible microscopic mechanisms, while in astronomy, where sources are inaccessible and photon numbers are limited, it could enable surpassing Rayleigh's criterion to resolve distant stars.} \nThese are some of the exciting prospects that quantum imaging, and more broadly, quantum-informed imaging protocols bring to the table — a domain where quantum phenomena and optics combine to reduce the boundaries of what was once deemed impossible. \n\nExpanding upon quantum metrology and sensing~\\cite{giovannetti2011advances}, the notion of utilizing quantum {light properties} to {enhance imaging} emerged {in the last} 40 years. Technological advances in detectors and sources, coupled with conceptual progress {in quantum phenomena like entanglement and non-locality}, have progressively led towards applications.  In the past five years, we have for instance witnessed the first {proof-of-principle} demonstrations of quantum microscopes  utilizing squeezed light~\\cite{casacio2021quantum}, single-photon emitters~\\cite{tenne2019super} and entangled photons~\\cite{kviatkovsky2020microscopy}. {Despite their} limited scope, some of {these devices} enable the observation of {otherwise indiscernible} structures~\\cite{casacio2021quantum} . {Beyond bioimaging,} fields such as remote sensing~\\cite{lloyd2008enhanced}, material science~\\cite{boto2000quantum} and astronomy~\\cite{crawford2023towards} {also} benefit from {quantum imaging} research and advancements. \n\nHowever, while quantum imaging holds promise, practical implementation {faces challenges}. Many protocols {are hindered} by the very low intensity of non-classical sources and the precariousness of the benefits they yield. {Today' researchers strive to develop robust quantum imaging technologies for real-world use. }\n\nThis review {aims} to highlight recent advances in quantum imaging, focus{ing} on {developments poised to practical use, notably in optical microscopy.}\nReaders {can refer} to previous reviews in the field~\\cite{kolobov2007quantum,genovese2016real,moreau2019imaging,gatti2008quantum,gilaberte2019perspectives,magana2019quantum,shih2007quantum,lubin2022photon,moodley2024advances} {and} the historical overview in Box 1 for additional context. \n \n\\begin{mybox}",
+        "content_text": "empty From microscopy, delving into the complex microcosms of biology, to the far reaches of astronomy, where we marvel at the cosmos, imaging serves as our lens for exploring and understanding the universe. However, despite the remarkable capabilities of modern imaging systems, they encounter limitations stemming from technical and fundamental boundaries. A prime example is spatial resolution [CITATION:lupo2016ultimate]. Once a microscope is technically optimized, its ability to resolve the smallest details is constrained by fundamental limits including diffraction (due to light's wave-like nature) and shot noise (related to light's particle-like behavior) . Improving resolution thus requires reducing one or both, necessitating an exploration of light's fundamental nature at its core. The quantum limit of information content carried by light can only be computed taking into account these two aspects, and shows that classical criteria are orders of magnitude away from the fundamental limits. In biology, this could mean observing and understanding previously invisible microscopic mechanisms, while in astronomy, where sources are inaccessible and photon numbers are limited, it could enable surpassing Rayleigh's criterion to resolve distant stars. These are some of the exciting prospects that quantum imaging, and more broadly, quantum-informed imaging protocols bring to the table — a domain where quantum phenomena and optics combine to reduce the boundaries of what was once deemed impossible. Expanding upon quantum metrology and sensing [CITATION:giovannetti2011advances], the notion of utilizing quantum light properties to enhance imaging emerged in the last 40 years. Technological advances in detectors and sources, coupled with conceptual progress in quantum phenomena like entanglement and non-locality , have progressively led towards applications. In the past five years, we have for instance witnessed the first proof-of-principle demonstrations of quantum microscopes utilizing squeezed light [CITATION:casacio2021quantum], single-photon emitters [CITATION:tenne2019super] and entangled photons [CITATION:kviatkovsky2020microscopy]. Despite their limited scope, some of these devices enable the observation of otherwise indiscernible structures [CITATION:casacio2021quantum] . Beyond bioimaging, fields such as remote sensing [CITATION:lloyd2008enhanced], material science [CITATION:boto2000quantum] and astronomy [CITATION:crawford2023towards] also benefit from quantum imaging research and advancements. However, while quantum imaging holds promise, practical implementation faces challenges . Many protocols are hindered by the very low intensity of non-classical sources and the precariousness of the benefits they yield. Today' researchers strive to develop robust quantum imaging technologies for real-world use. This review aims to highlight recent advances in quantum imaging, focus ing on developments poised to practical use, notably in optical microscopy. Readers can refer to previous reviews in the field [CITATION:kolobov2007quantum,genovese2016real,moreau2019imaging,gatti2008quantum,gilaberte2019perspectives,magana2019quantum,shih2007quantum,lubin2022photon,moodley2024advances] and the historical overview in Box 1 for additional context.",
+        "citation_keys": [
+          "lupo2016ultimate",
+          "giovannetti2011advances",
+          "casacio2021quantum",
+          "tenne2019super",
+          "kviatkovsky2020microscopy",
+          "lloyd2008enhanced",
+          "boto2000quantum",
+          "crawford2023towards",
+          "kolobov2007quantum",
+          "genovese2016real",
+          "moreau2019imaging",
+          "gatti2008quantum",
+          "gilaberte2019perspectives",
+          "magana2019quantum",
+          "shih2007quantum",
+          "lubin2022photon",
+          "moodley2024advances"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 414,
+        "section_origin": "implicit_pre_section",
+        "section_id": "01"
+      },
+      {
+        "level": "paragraph",
+        "starred": false,
+        "heading_latex": "Box 1 | Brief history of quantum imaging",
+        "heading_text": "Box 1 | Brief history of quantum imaging",
+        "label": "History",
+        "content_latex": "\\label{History}\nBasic types of nonclassical light {emerged during} the 1960's – 1980's{.} {These encompassed} entangled photons emitted through cascaded transitions in atoms~\\cite{kocher1967} or spontaneous parametric down-conversion (SPDC)~\\cite{burnham1970observation}, single photons emitted by atoms~\\cite{kimble1977}, {and} squeezed light obtained {via} four-wave mixing~\\cite{slusher1985} and SPDC~\\cite{xiao1987precision}. Soon after that, various ideas for the applications of nonclassical light {arose} - most notably, for imaging. \n\nOne {remarkable aspect} was the noise reduction {achieved by} squeezed light. Sub-shot-noise fluctuations of the photon number enable both low-noise imaging and improvements in spatial resolution~\\cite{kolobov1991}. In the first experiment demonstrating enhanced resolution, a split detector registered the position of a squeezed-light beam better than  a coherent beam~\\cite{treps2002surpassing}. Later, it was understood that a flux of single photons or any other sub-Poissonian light {could achieve similar results}, {leading to} experiments with single-photon emitters~\\cite{schwartz2013superresolution,monticone2014beating}. {This was facilitated by} the discovery of solid-state ‘artificial atoms’: color centers in diamond, single molecules, and quantum dots.\n\nMeanwhile, photon pairs offered another rich resource for imaging. The first idea, ghost imaging~\\cite{pittman1995optical}, used position-momentum entanglement between the signal and idler photons of a pair. To image an object in the signal channel, it was sufficient to measure correlations between the signal photons registered by a `bucket’ detector and a spatially-resolving detector in the idler channel, which contained no object (Fig.~B1.a). The same technique was later implemented using sources with classical intensity correlations~\\cite{bennink2002,valencia2005}, albeit with a lower image contrast. \n\nFurther, Boto et al.~\\cite{boto2000quantum} {highlighted} another striking feature of a photon pair: it behaves as a single quantum object with the frequency equal to the sum of signal and idler frequencies. Therefore, as demonstrated in Ref.~\\cite{d2001two}, it shows a diffraction pattern with a reduced wavelength and could be used to create sharper images.\n\nIn 1977, Klyshko~\\cite{klyshko1977} suggested that beams consisting of pairs of distinguishable photons - twin beams – provide a light source with a given number of photons if detection of one photon is used to ‘herald’ the arrival of the other. Later, such sources were demonstrated experimentally~\\cite{hong1986,rarity1987}. This opened a path for obtaining brighter sub-Poissonian beams by detecting one of the twin beams and imposing a condition on its photon number~\\cite{laurat2003}. Spatially multimode sub-Poissonian beams, prepared {similarly}~\\cite{iskhakov2016}, are {well-suited} for sub-shot-noise imaging.\n\nBut is it necessary to prepare a sub-Poissonian beam {beforehand} for imaging? Brambilla et al. proposed~\\cite{brambilla2008} and Brida et al. implemented~\\cite{brida2010experimental} sub-shot-noise imaging {using} twin beams: the object is placed into one beam, the resulting images are subtracted, and the noise is reduced due to the photon-number correlations (Fig.~B1.b). \n\n{In 1991,} a very different effect with entangled photons, {termed} induced coherence, was first demonstrated~\\cite{wang1991}: if photon pairs are generated by two coherently pumped but spatially separated sources, the signal photons from both sources become coherent whenever their idler photons {share} a common path. {Placing an object} between these sources partly breaks this coherence{, allowing imaging} by registering only signal photons~\\cite{lemos2014quantum} (Fig.~B1.c).\n\n\\begin{figure}[H]\n\\centering\n\\includegraphics[width=1\\linewidth]{Figure1.png}\n\\caption*{\\textbf {Figure B1. Examples of quantum imaging schemes.} {\\textbf{a,}} Ghost imaging~\\cite{pittman1995optical}. A source S emits pairs of spatially entangled photons. Signal photons pass through an absorptive object and are then collected by a `bucket' detector. The object shape is recovered by scanning a spatially-resolving detector in the idler channel and registering signal-idler correlations. {\\textbf{b,}} Sub-shot-noise imaging with twin beams~\\cite{brida2010experimental}. A weakly absorbing object is placed in the signal beam and the images of both beams are detected by cameras and subtracted. The image noise is then reduced due to the signal-idler photon-number correlations. {\\textbf{c,}} Imaging with undetected photons~\\cite{lemos2014quantum}. Coherently pumped sources S1 and S2 generate photon pairs, so that idler photons from S1 pass through S2. Signal photons from both sources are overlapped on a beam splitter and they interfere if their idler partners are indistinguishable. An object placed in the idler channel between the two sources breaks this indistinguishability, {allowing} a camera in the signal channel {to} reveal the shape of the object.} \n\\label{Figure1}\n\\end{figure}\n\n\\end{mybox}",
+        "content_text": "History Basic types of nonclassical light emerged during the 1960's – 1980's . These encompassed entangled photons emitted through cascaded transitions in atoms [CITATION:kocher1967] or spontaneous parametric down-conversion (SPDC) [CITATION:burnham1970observation], single photons emitted by atoms [CITATION:kimble1977], and squeezed light obtained via four-wave mixing [CITATION:slusher1985] and SPDC [CITATION:xiao1987precision]. Soon after that, various ideas for the applications of nonclassical light arose - most notably, for imaging. One remarkable aspect was the noise reduction achieved by squeezed light. Sub-shot-noise fluctuations of the photon number enable both low-noise imaging and improvements in spatial resolution [CITATION:kolobov1991]. In the first experiment demonstrating enhanced resolution, a split detector registered the position of a squeezed-light beam better than a coherent beam [CITATION:treps2002surpassing]. Later, it was understood that a flux of single photons or any other sub-Poissonian light could achieve similar results , leading to experiments with single-photon emitters [CITATION:schwartz2013superresolution,monticone2014beating]. This was facilitated by the discovery of solid-state ‘artificial atoms’: color centers in diamond, single molecules, and quantum dots. Meanwhile, photon pairs offered another rich resource for imaging. The first idea, ghost imaging [CITATION:pittman1995optical], used position-momentum entanglement between the signal and idler photons of a pair. To image an object in the signal channel, it was sufficient to measure correlations between the signal photons registered by a `bucket’ detector and a spatially-resolving detector in the idler channel, which contained no object (Fig. B1.a). The same technique was later implemented using sources with classical intensity correlations [CITATION:bennink2002,valencia2005], albeit with a lower image contrast. Further, Boto et al. [CITATION:boto2000quantum] highlighted another striking feature of a photon pair: it behaves as a single quantum object with the frequency equal to the sum of signal and idler frequencies. Therefore, as demonstrated in Ref. [CITATION:d2001two], it shows a diffraction pattern with a reduced wavelength and could be used to create sharper images. In 1977, Klyshko [CITATION:klyshko1977] suggested that beams consisting of pairs of distinguishable photons - twin beams – provide a light source with a given number of photons if detection of one photon is used to ‘herald’ the arrival of the other. Later, such sources were demonstrated experimentally [CITATION:hong1986,rarity1987]. This opened a path for obtaining brighter sub-Poissonian beams by detecting one of the twin beams and imposing a condition on its photon number [CITATION:laurat2003]. Spatially multimode sub-Poissonian beams, prepared similarly [CITATION:iskhakov2016], are well-suited for sub-shot-noise imaging. But is it necessary to prepare a sub-Poissonian beam beforehand for imaging? Brambilla et al. proposed [CITATION:brambilla2008] and Brida et al. implemented [CITATION:brida2010experimental] sub-shot-noise imaging using twin beams: the object is placed into one beam, the resulting images are subtracted, and the noise is reduced due to the photon-number correlations (Fig. B1.b). In 1991, a very different effect with entangled photons, termed induced coherence, was first demonstrated [CITATION:wang1991]: if photon pairs are generated by two coherently pumped but spatially separated sources, the signal photons from both sources become coherent whenever their idler photons share a common path. Placing an object between these sources partly breaks this coherence , allowing imaging by registering only signal photons [CITATION:lemos2014quantum] (Fig. B1.c). [H] Figure1.png Figure B1. Examples of quantum imaging schemes. a, Ghost imaging [CITATION:pittman1995optical]. A source S emits pairs of spatially entangled photons. Signal photons pass through an absorptive object and are then collected by a `bucket' detector. The object shape is recovered by scanning a spatially-resolving detector in the idler channel and registering signal-idler correlations. b, Sub-shot-noise imaging with twin beams [CITATION:brida2010experimental]. A weakly absorbing object is placed in the signal beam and the images of both beams are detected by cameras and subtracted. The image noise is then reduced due to the signal-idler photon-number correlations. c, Imaging with undetected photons [CITATION:lemos2014quantum]. Coherently pumped sources S1 and S2 generate photon pairs, so that idler photons from S1 pass through S2. Signal photons from both sources are overlapped on a beam splitter and they interfere if their idler partners are indistinguishable. An object placed in the idler channel between the two sources breaks this indistinguishability, allowing a camera in the signal channel to reveal the shape of the object. Figure1",
+        "citation_keys": [
+          "kocher1967",
+          "burnham1970observation",
+          "kimble1977",
+          "slusher1985",
+          "xiao1987precision",
+          "kolobov1991",
+          "treps2002surpassing",
+          "schwartz2013superresolution",
+          "monticone2014beating",
+          "pittman1995optical",
+          "bennink2002",
+          "valencia2005",
+          "boto2000quantum",
+          "d2001two",
+          "klyshko1977",
+          "hong1986",
+          "rarity1987",
+          "laurat2003",
+          "iskhakov2016",
+          "brambilla2008",
+          "brida2010experimental",
+          "wang1991",
+          "lemos2014quantum"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 670,
+        "section_origin": "latex_command",
+        "section_id": "02"
+      },
+      {
+        "level": "section",
+        "starred": false,
+        "heading_latex": "Classical and quantum bounds on image resolution",
+        "heading_text": "Classical and quantum bounds on image resolution",
+        "label": "part0",
+        "content_latex": "\\label{part0}\n\nWhen dealing with resolution, or measurement sensitivity, benchmarking is {crucial.} Resolution is bounded by measurement design, detectors sensitivity, light source noise and, ultimately, the quantum nature of light. Quantum metrology provides the framework to compute the ultimate precision limit on the estimation of any parameter encoded in a beam of light. The Cram\\'er-Rao bound~\\cite{cramer1999mathematical,rao1947minimum} indicates the minimum variance of any unbiased estimator for a given measurement setting. The Quantum Cram\\'er-Rao bound (QCRB)~\\cite{caves1981quantum,helstrom1969quantum} is the optimization of the Cram\\'er Rao bound over all measurements allowed by quantum mechanics, {providing} a limit independent of the measurement strategy. It {is} calculated as the inverse of the Quantum Fisher Information, {requiring understanding} how the input light quantum state varies with the parameter under consideration~\\cite{giovannetti2011advances}.",
+        "content_text": "part0 When dealing with resolution, or measurement sensitivity, benchmarking is crucial. Resolution is bounded by measurement design, detectors sensitivity, light source noise and, ultimately, the quantum nature of light. Quantum metrology provides the framework to compute the ultimate precision limit on the estimation of any parameter encoded in a beam of light. The Cram\\'er-Rao bound [CITATION:cramer1999mathematical,rao1947minimum] indicates the minimum variance of any unbiased estimator for a given measurement setting. The Quantum Cram\\'er-Rao bound (QCRB) [CITATION:caves1981quantum,helstrom1969quantum] is the optimization of the Cram\\'er Rao bound over all measurements allowed by quantum mechanics, providing a limit independent of the measurement strategy. It is calculated as the inverse of the Quantum Fisher Information, requiring understanding how the input light quantum state varies with the parameter under consideration [CITATION:giovannetti2011advances].",
+        "citation_keys": [
+          "cramer1999mathematical",
+          "rao1947minimum",
+          "caves1981quantum",
+          "helstrom1969quantum",
+          "giovannetti2011advances"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 124,
+        "section_origin": "latex_command",
+        "section_id": "03"
+      },
+      {
+        "level": "paragraph",
+        "starred": false,
+        "heading_latex": "Optimal measurement.",
+        "heading_text": "Optimal measurement.",
+        "label": null,
+        "content_latex": "While mathematically involved in the general case, a simple situation arises when the parameter is imprinted via a unitary transformation with a parameter-independent Hamiltonian. {In this situation, }for pure states, one has \n$i\\ \\hbarhorizline\\frac{\\partial |\\psi\\rangle}{\\partial\\theta} = \\hat H|\\psi\\rangle$ and the quantum Fisher information is $F_Q[|\\psi\\rangle,\\hat H] = 4\\Delta^2\\hat H_{|\\psi\\rangle}$. The variance of any estimator is {thus} bounded by the inverse of the variance of the Hamiltonian governing the state evolution under the parameter $\\theta$~\\cite{braunstein1994statistical}. {For} example, this is why NOON states{,} $\\frac{1}{\\sqrt{2}}(|N,0\\rangle + |0,N\\rangle)${,} that are superpositions of $N$-photons Fock states and vacuum states {over two arms of an interferometer}, are optimal for phase measurement~\\cite{pezze2018quantum}. This state maximizes the energy variance when the energy observable is the Hamiltonian for phase evolution. \n\nIn practical applications, however, optimizing a measurement cannot be reduced to finding the optimal state as this will often be impractical. First, sensitivity or standard deviation of the estimator is always proportional to some power of the inverse of the number of detected photons. {Increasing photon flux is thus the primary} and most efficient strategy{, with different scaling depending} on the light source:  with coherent states one finds the usual shot noise limit $\\propto \\frac{1}{\\sqrt{N}}$, while using NOON states standard deviation scales as $ \\frac{1}{{N}}$. Squeezed states, {though theoretically capable of} $\\propto \\frac{1}{\\sqrt{N}}$ scaling, are mainly used in situations where they multiply the global sensitivity by a fixed factor, equal to the squeezing factor~\\cite{caves1981quantum}. This has the advantage {of being} compatible with the large photon number regime, {thereby improving} practical scenarios. Furthermore, the general sensitivity, especially in imaging, {relies} on how the mean classical field {or} image varies {with} the parameter. For instance, it is more efficient to use short wavelength for phase estimation, or a focused beam for position sensors. Optimal measurement and estimators are necessary to experimentally reach  the Cram\\'er Rao bound.\n\nWhen using light for optimal measurement, and before considering any purely quantum effects, one has to ascertain saturation of the QCRB with classical sources. \nThis key point should become a strategy when optimising or proposing new imaging systems. It is so important that a research community has emerged around this concept alone. For example,  saturation of the QCRB is particularly relevant in the context of  parameters encoded in the modal structure of a light beam~\\cite{fabre2020modes,gessner2023estimation}. These parameters{, typically considered in imaging devices,} do not change the quantum state but the underlying classical mode basis on which it is built. {They encompass} spatial intensity distribution, frequency spectrum, polarization and even phase of the light field. Measurement sensitivity {in these situations} directly depends on the {chosen} mode basis, and choosing {it} properly can induce a dramatic scaling change~\\cite{gessner2020superresolution}.",
+        "content_text": "While mathematically involved in the general case, a simple situation arises when the parameter is imprinted via a unitary transformation with a parameter-independent Hamiltonian. In this situation, for pure states, one has i\\ \\partial |\\psi\\rangle = H| and the quantum Fisher information is F_Q[| , H] = 4 ^2 H_ | . The variance of any estimator is thus bounded by the inverse of the variance of the Hamiltonian governing the state evolution under the parameter [CITATION:braunstein1994statistical]. For example, this is why NOON states , 1 2 (|N,0 + |0,N ) , that are superpositions of N -photons Fock states and vacuum states over two arms of an interferometer , are optimal for phase measurement [CITATION:pezze2018quantum]. This state maximizes the energy variance when the energy observable is the Hamiltonian for phase evolution. In practical applications, however, optimizing a measurement cannot be reduced to finding the optimal state as this will often be impractical. First, sensitivity or standard deviation of the estimator is always proportional to some power of the inverse of the number of detected photons. Increasing photon flux is thus the primary and most efficient strategy , with different scaling depending on the light source: with coherent states one finds the usual shot noise limit 1 N , while using NOON states standard deviation scales as 1 N . Squeezed states, though theoretically capable of 1 N scaling, are mainly used in situations where they multiply the global sensitivity by a fixed factor, equal to the squeezing factor [CITATION:caves1981quantum]. This has the advantage of being compatible with the large photon number regime, thereby improving practical scenarios. Furthermore, the general sensitivity, especially in imaging, relies on how the mean classical field or image varies with the parameter. For instance, it is more efficient to use short wavelength for phase estimation, or a focused beam for position sensors. Optimal measurement and estimators are necessary to experimentally reach the Cram\\'er Rao bound. When using light for optimal measurement, and before considering any purely quantum effects, one has to ascertain saturation of the QCRB with classical sources. This key point should become a strategy when optimising or proposing new imaging systems. It is so important that a research community has emerged around this concept alone. For example, saturation of the QCRB is particularly relevant in the context of parameters encoded in the modal structure of a light beam [CITATION:fabre2020modes,gessner2023estimation]. These parameters , typically considered in imaging devices, do not change the quantum state but the underlying classical mode basis on which it is built. They encompass spatial intensity distribution, frequency spectrum, polarization and even phase of the light field. Measurement sensitivity in these situations directly depends on the chosen mode basis, and choosing it properly can induce a dramatic scaling change [CITATION:gessner2020superresolution].",
+        "citation_keys": [
+          "braunstein1994statistical",
+          "pezze2018quantum",
+          "caves1981quantum",
+          "fabre2020modes",
+          "gessner2023estimation",
+          "gessner2020superresolution"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 459,
+        "section_origin": "latex_command",
+        "section_id": "04"
+      },
+      {
+        "level": "paragraph",
+        "starred": false,
+        "heading_latex": "Separating sources.",
+        "heading_text": "Separating sources.",
+        "label": null,
+        "content_latex": "{Let's delve into a} simple case{:} transverse localisation of point-like incoherent optical sources. The transverse displacement of such sources corresponds to a displacement of the mode basis. A measurement device sensitive to the spatial mode proportional to the transverse derivative of the mean field is optimal, and can reach the QCRB~\\cite{fabre2020modes,pinel2012ultimate}. Only then, using squeezing in this derivative mode, one can go beyond the classical limit~\\cite{treps2003quantum}. This {concept extends} to the separation measurement of two incoherent sources, where modal decomposition plus intensity measurement reach{es} the QCRB~\\cite{tsang2016quantum}{, as recently demonstrated experimentally~\\cite{boucher2020spatial,santamaria2023spatial,rouviere2023ultra}}. {In the experiment of Ref. ~\\cite{rouviere2023ultra}, illustrated in Figure~\\ref{Figure2}, researchers used spatial-mode demultiplexing (SPADE)} {to enhance the} sensitivity five orders of magnitude beyond the Rayleigh limit,{practically reaching a sensitivity of 20 nm with an accuracy of 1 µm for a 1 mm beam size for bright sources.} {Even for faint sources, their approach {exhibited precision of 20 µm for a 1mm beam size with around 200 measured photons in the chosen mode, surpassing the} performance {of} ideal direct imaging methods (infinite resolution, no noise, equivalent losses). This experiment is a practical demonstration of passive imaging that significantly exceeds the Rayleigh limit using {SPADE}, {with} a straightforward setup adaptable to standard practices.}",
+        "content_text": "Let's delve into a simple case : transverse localisation of point-like incoherent optical sources. The transverse displacement of such sources corresponds to a displacement of the mode basis. A measurement device sensitive to the spatial mode proportional to the transverse derivative of the mean field is optimal, and can reach the QCRB [CITATION:fabre2020modes,pinel2012ultimate]. Only then, using squeezing in this derivative mode, one can go beyond the classical limit [CITATION:treps2003quantum]. This concept extends to the separation measurement of two incoherent sources, where modal decomposition plus intensity measurement reach es the QCRB [CITATION:tsang2016quantum] , as recently demonstrated experimentally [CITATION:boucher2020spatial,santamaria2023spatial,rouviere2023ultra] . In the experiment of Ref. [CITATION:rouviere2023ultra], illustrated in Figure [REF:Figure2], researchers used spatial-mode demultiplexing (SPADE) to enhance the sensitivity five orders of magnitude beyond the Rayleigh limit, practically reaching a sensitivity of 20 nm with an accuracy of 1 µm for a 1 mm beam size for bright sources. Even for faint sources, their approach exhibited precision of 20 µm for a 1mm beam size with around 200 measured photons in the chosen mode, surpassing the performance of ideal direct imaging methods (infinite resolution, no noise, equivalent losses). This experiment is a practical demonstration of passive imaging that significantly exceeds the Rayleigh limit using SPADE , with a straightforward setup adaptable to standard practices.",
+        "citation_keys": [
+          "fabre2020modes",
+          "pinel2012ultimate",
+          "treps2003quantum",
+          "tsang2016quantum",
+          "boucher2020spatial",
+          "santamaria2023spatial",
+          "rouviere2023ultra"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 212,
+        "section_origin": "latex_command",
+        "section_id": "05"
+      },
+      {
+        "level": "paragraph",
+        "starred": false,
+        "heading_latex": "{Challenges and applications.}",
+        "heading_text": "Challenges and applications.",
+        "label": null,
+        "content_latex": "Recent work has extended results to the time domain \\cite{Silberhorn21} and, for spatial imaging, to the estimation of the 2D source position rather than just 1D separation \\cite{Tan:23}. However, despite these extensions and therefore the first attempts to extend SPADE and related techniques, {localizing} multiple (>2) sources and/or {conducting} 2D imaging of spatially extended or complex shapes remains {challenging}. Although there {is not} a fundamental reason {prohibiting} QCRB-limited 2D imaging, the complexity of estimating the correct mode basis and subsequent{tly} {estimating} the full range of parameters, even for several point-like sources, is prohibitively difficult. Opportunities may therefore lie at the boundary of `hard imaging problems' and constrained-parameter estimation that still allow forms of SPADE superresolution.",
+        "content_text": "Recent work has extended results to the time domain [CITATION:Silberhorn21] and, for spatial imaging, to the estimation of the 2D source position rather than just 1D separation [CITATION:Tan:23]. However, despite these extensions and therefore the first attempts to extend SPADE and related techniques, localizing multiple (>2) sources and/or conducting 2D imaging of spatially extended or complex shapes remains challenging . Although there is not a fundamental reason prohibiting QCRB-limited 2D imaging, the complexity of estimating the correct mode basis and subsequent tly estimating the full range of parameters, even for several point-like sources, is prohibitively difficult. Opportunities may therefore lie at the boundary of `hard imaging problems' and constrained-parameter estimation that still allow forms of SPADE superresolution.",
+        "citation_keys": [
+          "Silberhorn21",
+          "Tan:23"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 117,
+        "section_origin": "latex_command",
+        "section_id": "06"
+      },
+      {
+        "level": "section",
+        "starred": false,
+        "heading_latex": "Imaging with {bright} squeezed light",
+        "heading_text": "Imaging with bright squeezed light",
+        "label": "part1",
+        "content_latex": "\\label{part1}\n\n{In most optical imaging approaches}, information is encoded in the intensity or phase of an optical field. Phase contrast and absorption microscopy are obvious examples, but this is also true for other imaging systems. For instance, fluorescence microscopy {encodes information} {in fluorescence intensity}, Raman microscopy {in the} intensity of the Stokes-scattered field, and polarisation microscopy {in the} relative phase shifts of polarisations.",
+        "content_text": "part1 In most optical imaging approaches , information is encoded in the intensity or phase of an optical field. Phase contrast and absorption microscopy are obvious examples, but this is also true for other imaging systems. For instance, fluorescence microscopy encodes information in fluorescence intensity , Raman microscopy in the intensity of the Stokes-scattered field, and polarisation microscopy in the relative phase shifts of polarisations.",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 65,
+        "section_origin": "latex_command",
+        "section_id": "07"
+      },
+      {
+        "level": "paragraph",
+        "starred": false,
+        "heading_latex": "{Beating shot noise.}",
+        "heading_text": "Beating shot noise.",
+        "label": null,
+        "content_latex": "Quantum mechanics imposes limits {on simultaneously knowing} the intensity and phase of an optical field {due to} the Heisenberg uncertainty principle, {introducing} a fundamental source of noise in optical imaging. In the absence of quantum correlations between photons, this noise is {called} {\\it shot noise} and {arises} from the random arrival of photons at the {detector}. Bright squeezed-light based imaging systems use nonlinear processes {like} optical parametric amplification~\\cite{bowen2002recovery} and four wave mixing~\\cite{mccormick2007strong} to manipulate {this} noise, {introducing} quantum correlations. While {respecting} the Heisenberg uncertainty principle, squeezing {reduces} noise {in} intensity at the expense of increased {phase} noise, or vice versa. {This reduction in noise  on the information-carrying variable enhances the signal-to-noise ratio (SNR), constituting a form of quantum-enhanced measurement.}\n\n{Interest in} quantum-enhanced measurements using bright squeezed light {surged in} the 1980's, motivated especially by possible applications in gravitational wave detection, which requires {detecting} exceptionally weak signals~\\cite{harry2010advanced}. This application has now been realised, with squeezed light routinely {improving} the noise floor of science runs in the LIGO and GEO600 gravitational wave observatories~\\cite{dwyer2022squeezing}. While other sources of quantum light {offer} enhanced SNR, bright squeezed light was chosen for two primary reasons. First, \nsqueezing is compatible with bright optical fields, thus overcoming the common `low-light' drawback in quantum sensing~\\cite{taylor2016quantum}. Second, high levels of quantum enhancement are possible using standard photoreceivers, albeit with high-efficiency and low noise. Noise suppression of as much as 15~dB has been reported~\\cite{vahlbruch2016detection}.\n\nLike gravitational wave observatories, many imaging systems are used to detect faint signals against a large noise background. For instance, in microscopy, the smaller a structure the weaker its interaction with light and the harder it is to detect. A long running trend has been to use bright illumination sources to increase {signals strength}~\\cite{taylor2016quantum}. However, the specimen {'s nature} ultimately constrains {the brightness of} illumination {it can withstand without degrading.}  This limits {imposes a} maximum {achievable} SNR without quantum correlations, especially strong for biological imaging where light can alter biological structures, {generate} toxic free radicals, affect function, and ultimately kill the specimen~\\cite{taylor2016quantum}. \n\nBright squeezed light is ideally suited to overcome the photo-damage limit to SNR in \nimaging {due to} its compatibility with bright optical fields and {its easy integration with} standard imaging systems and detectors~\\cite{taylor2016quantum,lawrie2019quantum}. It has been applied {in various} imaging and imaging-related experiments, including optical tweezers~\\cite{taylor2013biological, taylor2014subdiffraction}, atomic-force microscopy~\\cite{treps2003quantum, pooser2020truncated}, plasmonic sensing~\\cite{dowran2018quantum, pooser2016plasmonic}, Raman microscopy~\\cite{casacio2021quantum,de2020quantum,xu2022stimulated,xu2022quantum,xu2023dual}, and Brillouin microscopy~\\cite{li2022quantum}.",
+        "content_text": "Quantum mechanics imposes limits on simultaneously knowing the intensity and phase of an optical field due to the Heisenberg uncertainty principle, introducing a fundamental source of noise in optical imaging. In the absence of quantum correlations between photons, this noise is called shot noise and arises from the random arrival of photons at the detector . Bright squeezed-light based imaging systems use nonlinear processes like optical parametric amplification [CITATION:bowen2002recovery] and four wave mixing [CITATION:mccormick2007strong] to manipulate this noise, introducing quantum correlations. While respecting the Heisenberg uncertainty principle, squeezing reduces noise in intensity at the expense of increased phase noise, or vice versa. This reduction in noise on the information-carrying variable enhances the signal-to-noise ratio (SNR), constituting a form of quantum-enhanced measurement. Interest in quantum-enhanced measurements using bright squeezed light surged in the 1980's, motivated especially by possible applications in gravitational wave detection, which requires detecting exceptionally weak signals [CITATION:harry2010advanced]. This application has now been realised, with squeezed light routinely improving the noise floor of science runs in the LIGO and GEO600 gravitational wave observatories [CITATION:dwyer2022squeezing]. While other sources of quantum light offer enhanced SNR, bright squeezed light was chosen for two primary reasons. First, squeezing is compatible with bright optical fields, thus overcoming the common `low-light' drawback in quantum sensing [CITATION:taylor2016quantum]. Second, high levels of quantum enhancement are possible using standard photoreceivers, albeit with high-efficiency and low noise. Noise suppression of as much as 15 dB has been reported [CITATION:vahlbruch2016detection]. Like gravitational wave observatories, many imaging systems are used to detect faint signals against a large noise background. For instance, in microscopy, the smaller a structure the weaker its interaction with light and the harder it is to detect. A long running trend has been to use bright illumination sources to increase signals strength [CITATION:taylor2016quantum]. However, the specimen 's nature ultimately constrains the brightness of illumination it can withstand without degrading. This limits imposes a maximum achievable SNR without quantum correlations, especially strong for biological imaging where light can alter biological structures, generate toxic free radicals, affect function, and ultimately kill the specimen [CITATION:taylor2016quantum]. Bright squeezed light is ideally suited to overcome the photo-damage limit to SNR in imaging due to its compatibility with bright optical fields and its easy integration with standard imaging systems and detectors [CITATION:taylor2016quantum,lawrie2019quantum]. It has been applied in various imaging and imaging-related experiments, including optical tweezers [CITATION:taylor2013biological, taylor2014subdiffraction], atomic-force microscopy [CITATION:treps2003quantum, pooser2020truncated], plasmonic sensing [CITATION:dowran2018quantum, pooser2016plasmonic], Raman microscopy [CITATION:casacio2021quantum,de2020quantum,xu2022stimulated,xu2022quantum,xu2023dual], and Brillouin microscopy [CITATION:li2022quantum].",
+        "citation_keys": [
+          "bowen2002recovery",
+          "mccormick2007strong",
+          "harry2010advanced",
+          "dwyer2022squeezing",
+          "taylor2016quantum",
+          "vahlbruch2016detection",
+          "lawrie2019quantum",
+          "taylor2013biological",
+          "taylor2014subdiffraction",
+          "treps2003quantum",
+          "pooser2020truncated",
+          "dowran2018quantum",
+          "pooser2016plasmonic",
+          "casacio2021quantum",
+          "de2020quantum",
+          "xu2022stimulated",
+          "xu2022quantum",
+          "xu2023dual",
+          "li2022quantum"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 408,
+        "section_origin": "latex_command",
+        "section_id": "08"
+      },
+      {
+        "level": "paragraph",
+        "starred": false,
+        "heading_latex": "{Biological imaging with {bright} squeezed light.}",
+        "heading_text": "Biological imaging with bright squeezed light.",
+        "label": null,
+        "content_latex": "The first quantum-enhanced biological measurements using {bright} squeezed light were reported in Refs.~\\cite{taylor2013biological, taylor2014subdiffraction}. Bright squeezed light reduce{d} optical noise associated with tracking {particle positions} in optical tweezer{s}, {increasing the} information extracted about {their} environment. This was applied to track lipid particles within a yeast cell {to} measure the local viscosity with quantum-enhanced sensitivity. As the particle explored the cell, it was possible to extract one-dimensional maps of {cellular} structures with {about} 10~nm {resolution,} enhanced by 14\\% compared to measurements without squeezing. \n\nThe first quantum-enhanced two-dimensional images generated using bright squeezed light were reported in Ref.~\\cite{casacio2021quantum}. Squeezing was used to reduce the noise floor of a stimulated Raman microscope. {This} microscope uses a pair of bright different-frequency illumination fields~\\cite{cheng2015vibrational,camp2015chemically} {, with} the frequency difference match{ing} the vibration frequency of a particular molecular bond, such as the C-H stretch bond. The presence of molecules {containing} that bond introduces scattering from one field into the other{, enabling} unlabelled chemically specific imaging. Stimulated Raman microscopy is a powerful technique {increasingly} used in biological imaging~\\cite{cheng2015vibrational,camp2015chemically}. However, state-of-the-art microscopes already operate at the shot noise limit and photo-damage constrains the optical intensities~\\cite{fu2006characterization}. {Thus, improving}  SNR requires new approaches, motivating the application of bright squeezed light in Ref.~\\cite{casacio2021quantum}.\n\nIn Ref.~\\cite{casacio2021quantum}, the authors imaged {lipid concentrations} in yeast cells, achieving a {35\\%} improvement in SNR (see Figure~\\ref{Figure2}). Importantly, {they} showed that {even a small increase in illumination intensity caused} irreversible {cell} damage. {Thus}, the experiment demonstrated a form of absolute quantum advantage{:} the {achieved} SNR {was unattainable} without quantum correlations. {However, }{this advantage was limited} to the {specific} apparatus and optical fields {used}. {Demonstrating apparatus-independent} quantum advantage {remains a significant challenge}.",
+        "content_text": "The first quantum-enhanced biological measurements using bright squeezed light were reported in Refs. [CITATION:taylor2013biological, taylor2014subdiffraction]. Bright squeezed light reduce d optical noise associated with tracking particle positions in optical tweezer s , increasing the information extracted about their environment. This was applied to track lipid particles within a yeast cell to measure the local viscosity with quantum-enhanced sensitivity. As the particle explored the cell, it was possible to extract one-dimensional maps of cellular structures with about 10 nm resolution, enhanced by 14\\% compared to measurements without squeezing. The first quantum-enhanced two-dimensional images generated using bright squeezed light were reported in Ref. [CITATION:casacio2021quantum]. Squeezing was used to reduce the noise floor of a stimulated Raman microscope. This microscope uses a pair of bright different-frequency illumination fields [CITATION:cheng2015vibrational,camp2015chemically] , with the frequency difference match ing the vibration frequency of a particular molecular bond, such as the C-H stretch bond. The presence of molecules containing that bond introduces scattering from one field into the other , enabling unlabelled chemically specific imaging. Stimulated Raman microscopy is a powerful technique increasingly used in biological imaging [CITATION:cheng2015vibrational,camp2015chemically]. However, state-of-the-art microscopes already operate at the shot noise limit and photo-damage constrains the optical intensities [CITATION:fu2006characterization]. Thus, improving SNR requires new approaches, motivating the application of bright squeezed light in Ref. [CITATION:casacio2021quantum]. In Ref. [CITATION:casacio2021quantum], the authors imaged lipid concentrations in yeast cells, achieving a 35\\% improvement in SNR (see Figure [REF:Figure2]). Importantly, they showed that even a small increase in illumination intensity caused irreversible cell damage. Thus , the experiment demonstrated a form of absolute quantum advantage : the achieved SNR was unattainable without quantum correlations. However, this advantage was limited to the specific apparatus and optical fields used . Demonstrating apparatus-independent quantum advantage remains a significant challenge .",
+        "citation_keys": [
+          "taylor2013biological",
+          "taylor2014subdiffraction",
+          "casacio2021quantum",
+          "cheng2015vibrational",
+          "camp2015chemically",
+          "fu2006characterization"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 292,
+        "section_origin": "latex_command",
+        "section_id": "09"
+      },
+      {
+        "level": "paragraph",
+        "starred": false,
+        "heading_latex": "{Challenges and applications.}",
+        "heading_text": "Challenges and applications.",
+        "label": null,
+        "content_latex": "Bright squeezed light is {increasingly applied in imaging and} biological microscopy, {improving} SNR{, } resolution, and observing structures obscured {by} regular light sources. Major challenges remain to see broad impact from squeezing, {such as enhancing} noise suppression, demonstrating applications in {various} microscopes and imaging systems, and developing easy-to-use{, } robust methods {for} use outside of physics laboratories.",
+        "content_text": "Bright squeezed light is increasingly applied in imaging and biological microscopy, improving SNR , resolution, and observing structures obscured by regular light sources. Major challenges remain to see broad impact from squeezing, such as enhancing noise suppression, demonstrating applications in various microscopes and imaging systems, and developing easy-to-use , robust methods for use outside of physics laboratories.",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 57,
+        "section_origin": "latex_command",
+        "section_id": "10"
+      },
+      {
+        "level": "section",
+        "starred": false,
+        "heading_latex": "Imaging with {two-photon states}",
+        "heading_text": "Imaging with two-photon states",
+        "label": "part2",
+        "content_latex": "\\label{part2}\n\nPrevious sections have dealt with enhancements {using} squeezed states of light occupying a single spatial mode of the electromagnetic field.\nHowever, squeezing can also occur between multiple modes.\nTwo-mode squeezed vacuum states, for example, are {easily} produce{d} through spontaneous parametric down conversion (SPDC)~\\cite{burnham1970observation}. In the low-gain regime, these states can be approximated by entangled two-photon states. Such states provide an additional resource{, enabling the utilization} of correlated-photon imaging techniques. For instance, they can be used to achieve sub-shot-noise imaging, as demonstrated with low-absorptive~\\cite{brida2010experimental,samantaray2017realization} and phase objects~\\cite{ortolano2023quantum}. In such schemes, illustrated in Figure~B1.b, intensity fluctuations are {identical} at specific transverse position{s} on each side of the camera. {Consequently, } measurement noise in one {beam} {is} reduced by subtracting the signal intensity image from the idler intensity image.\n\nHowever, photon-pair have applications beyond noise reduction. As illustrated in Figure~\\ref{Figure4}a, recent advances in utilizing single-photon sensitive cameras to capture their quantum properties~\\cite{moreau2019imaging,madonini2021single,vidyapin2023characterisation} have {spurred} innovative quantum imaging approaches. {These} include protocols addressing specific classical limitations, such as spatial resolution or phase sensitivity, enhancing technical aspects {like} background light reduction, and {introducing} novel \nimaging modalities with no classical counterparts.",
+        "content_text": "part2 Previous sections have dealt with enhancements using squeezed states of light occupying a single spatial mode of the electromagnetic field. However, squeezing can also occur between multiple modes. Two-mode squeezed vacuum states, for example, are easily produce d through spontaneous parametric down conversion (SPDC) [CITATION:burnham1970observation]. In the low-gain regime, these states can be approximated by entangled two-photon states. Such states provide an additional resource , enabling the utilization of correlated-photon imaging techniques. For instance, they can be used to achieve sub-shot-noise imaging, as demonstrated with low-absorptive [CITATION:brida2010experimental,samantaray2017realization] and phase objects [CITATION:ortolano2023quantum]. In such schemes, illustrated in Figure B1.b, intensity fluctuations are identical at specific transverse position s on each side of the camera. Consequently, measurement noise in one beam is reduced by subtracting the signal intensity image from the idler intensity image. However, photon-pair have applications beyond noise reduction. As illustrated in Figure [REF:Figure4]a, recent advances in utilizing single-photon sensitive cameras to capture their quantum properties [CITATION:moreau2019imaging,madonini2021single,vidyapin2023characterisation] have spurred innovative quantum imaging approaches. These include protocols addressing specific classical limitations, such as spatial resolution or phase sensitivity, enhancing technical aspects like background light reduction, and introducing novel imaging modalities with no classical counterparts.",
+        "citation_keys": [
+          "burnham1970observation",
+          "brida2010experimental",
+          "samantaray2017realization",
+          "ortolano2023quantum",
+          "moreau2019imaging",
+          "madonini2021single",
+          "vidyapin2023characterisation"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 194,
+        "section_origin": "latex_command",
+        "section_id": "11"
+      },
+      {
+        "level": "paragraph",
+        "starred": false,
+        "heading_latex": "Enhancing spatial resolution.",
+        "heading_text": "Enhancing spatial resolution.",
+        "label": "resopair",
+        "content_latex": "\\label{resopair}\n{Imaging} beyond the diffraction limit, especially in microscopy, reveals finer, previously unseen structures compared to conventional systems. Section~\\ref{part0} {highlighted} how {optimizing} the detection mode basis can enhance imaging beyond the Rayleigh limit. {Additionally, }one can also optimise the input state. Multi-photon Fock states with {enable} correlation-based detection approaches{,} where simultaneous detection of $N$ photons enhances the transverse spatial resolution by a factor of $1/\\sqrt{N}$, reaching the standard quantum limit (SQL)~\\cite{giovannetti2009sub}. {Recent} non-fluorescent full-field imaging systems have {approached} this limit {with} photon pairs i.e. $N=2$~\\cite{reichert2018massively,toninelli2019resolution}. This was achieved with Electron Multiplied Charge Coupled Devices (EMCCDs) {to detect} photon coincidences between adjacent pixels~\\cite{reichert2018massively} or by using a centroid approach~\\cite{toninelli2019resolution}. The resulting image is formed by convolving the object with a resolution-enhanced point spread function (PSF), {$h^2$}, where $h$ is the classical, coherent PSF. {This} enhanced-resolution approach was {recently} implemented in a bright-field transmission microscope~\\cite{he2023quantum}, enabling the observation of cells with improved resolution and contrast at very low flux (Fig.~\\ref{Figure4}.d). \n\nHarnessing the quantum coherence of an $N$-photon entangled state {allows} reaching the Heisenberg limit, providing a $1/N$ resolution enhancement~\\cite{giovannetti2009sub}. This can be achieved by detecting photons in a diffraction plane, forming the foundation of quantum lithography~\\cite{boto2000quantum, d2001two}. In practice, however, this approach is hampered by the {inefficiency of} multi-photon-absorbing materials. When imaging the object, a recent scheme reached this limit using photon pairs~\\cite{unternahrer2018super}. {Here}, the object is placed in the pump beam's path {before} the crystal. The resulting coincidence image, captured with a single photon avalanche diode (SPAD) camera, results from convolving the object with an effective PSF, $[h* h](2 \\textbf{r})$. This doubles the resolution based on the photon-pair wavelength, yet the object still requires illumination from the pump at half the photon-pair wavelength.",
+        "content_text": "resopair Imaging beyond the diffraction limit, especially in microscopy, reveals finer, previously unseen structures compared to conventional systems. Section [REF:part0] highlighted how optimizing the detection mode basis can enhance imaging beyond the Rayleigh limit. Additionally, one can also optimise the input state. Multi-photon Fock states with enable correlation-based detection approaches , where simultaneous detection of N photons enhances the transverse spatial resolution by a factor of 1/N , reaching the standard quantum limit (SQL) [CITATION:giovannetti2009sub]. Recent non-fluorescent full-field imaging systems have approached this limit with photon pairs i.e. N=2 [CITATION:reichert2018massively,toninelli2019resolution]. This was achieved with Electron Multiplied Charge Coupled Devices (EMCCDs) to detect photon coincidences between adjacent pixels [CITATION:reichert2018massively] or by using a centroid approach [CITATION:toninelli2019resolution]. The resulting image is formed by convolving the object with a resolution-enhanced point spread function (PSF), h^2 , where h is the classical, coherent PSF. This enhanced-resolution approach was recently implemented in a bright-field transmission microscope [CITATION:he2023quantum], enabling the observation of cells with improved resolution and contrast at very low flux (Fig. [REF:Figure4].d). Harnessing the quantum coherence of an N -photon entangled state allows reaching the Heisenberg limit, providing a 1/N resolution enhancement [CITATION:giovannetti2009sub]. This can be achieved by detecting photons in a diffraction plane, forming the foundation of quantum lithography [CITATION:boto2000quantum, d2001two]. In practice, however, this approach is hampered by the inefficiency of multi-photon-absorbing materials. When imaging the object, a recent scheme reached this limit using photon pairs [CITATION:unternahrer2018super]. Here , the object is placed in the pump beam's path before the crystal. The resulting coincidence image, captured with a single photon avalanche diode (SPAD) camera, results from convolving the object with an effective PSF, [h* h](2 r) . This doubles the resolution based on the photon-pair wavelength, yet the object still requires illumination from the pump at half the photon-pair wavelength.",
+        "citation_keys": [
+          "giovannetti2009sub",
+          "reichert2018massively",
+          "toninelli2019resolution",
+          "he2023quantum",
+          "boto2000quantum",
+          "d2001two",
+          "unternahrer2018super"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 298,
+        "section_origin": "latex_command",
+        "section_id": "12"
+      },
+      {
+        "level": "paragraph",
+        "starred": false,
+        "heading_latex": "Improving phase sensitivity.",
+        "heading_text": "Improving phase sensitivity.",
+        "label": null,
+        "content_latex": "Phase imaging provides an alternative way to exploit the coherence of $N$-photon states, as seen in quantum metrology using $NOON$ states~\\cite{giovannetti2011advances}. The de Broglie wavelength scales as $\\lambda/N$, {providing} a $\\sqrt{N}$-fold improvement in phase measurement sensitivity {over} classical interferometry. Initially {used} in scanning imaging systems~\\cite{ono2013entanglement,israel2014supersensitive}, this concept was recently extended to full-field imaging with photon pairs{, }implemented with SPAD~\\cite{camphausen2021quantum} and EMCCD~\\cite{defienne2022pixel} cameras. In a related context, recent techniques exploit the Hong-Ou-Mandel effect across multiple pixels to enhance sensitivity when reconstructing transparent sample depth-profiles~\\cite{devaux2020imaging,ndagano2022quantum}. As a photon passes through the sample, it experiences a group velocity delay, shifting the HOM dip and {varying} photon coincidence rates. This enables precise measurement of sample optical thickness at the nanometer scale~\\cite{lyons_nm}.\n\n{Note} that the sensitivity and resolution {improvements} mentioned in previous paragraphs are relevant only when comparing imaging systems with equal noise level{s}. Proper definitions must {consider} both optical system parameters (e.g. optical resolution, contrast) and measurement noise~\\cite{tsang2016quantum}. Increasing photon flux is {indeed often} the best strategy for improving resolution and sensitivity, an aspect in which current $N$-photon sources are orders of magnitude inferior to classical sources.",
+        "content_text": "Phase imaging provides an alternative way to exploit the coherence of N -photon states, as seen in quantum metrology using NOON states [CITATION:giovannetti2011advances]. The de Broglie wavelength scales as /N , providing a N -fold improvement in phase measurement sensitivity over classical interferometry. Initially used in scanning imaging systems [CITATION:ono2013entanglement,israel2014supersensitive], this concept was recently extended to full-field imaging with photon pairs , implemented with SPAD [CITATION:camphausen2021quantum] and EMCCD [CITATION:defienne2022pixel] cameras. In a related context, recent techniques exploit the Hong-Ou-Mandel effect across multiple pixels to enhance sensitivity when reconstructing transparent sample depth-profiles [CITATION:devaux2020imaging,ndagano2022quantum]. As a photon passes through the sample, it experiences a group velocity delay, shifting the HOM dip and varying photon coincidence rates. This enables precise measurement of sample optical thickness at the nanometer scale [CITATION:lyons_nm]. Note that the sensitivity and resolution improvements mentioned in previous paragraphs are relevant only when comparing imaging systems with equal noise level s . Proper definitions must consider both optical system parameters (e.g. optical resolution, contrast) and measurement noise [CITATION:tsang2016quantum]. Increasing photon flux is indeed often the best strategy for improving resolution and sensitivity, an aspect in which current N -photon sources are orders of magnitude inferior to classical sources.",
+        "citation_keys": [
+          "giovannetti2011advances",
+          "ono2013entanglement",
+          "israel2014supersensitive",
+          "camphausen2021quantum",
+          "defienne2022pixel",
+          "devaux2020imaging",
+          "ndagano2022quantum",
+          "lyons_nm",
+          "tsang2016quantum"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 197,
+        "section_origin": "latex_command",
+        "section_id": "13"
+      },
+      {
+        "level": "paragraph",
+        "starred": false,
+        "heading_latex": "Reducing background noise.",
+        "heading_text": "Reducing background noise.",
+        "label": "noisepair",
+        "content_latex": "\\label{noisepair}\nMeasuring photon coincidences {often poses} a technical challenge, {yet} it can effectively reduce background noise and stray light. {Known} as quantum illumination~\\cite{lloyd2008enhanced}, this approach hinges on discerning the genuine coincidences between spatially entangled photons to distinguish {them} from accidental coincidences {stemming} from uncorrelated classical sources. Originally developed for target detection~\\cite{lopaeva2013experimental}, this concept has recently {been adapted for} full-field imaging setups employing entangled photon pairs that can differentiate or `distil' quantum from classical images~\\cite{defienne2019quantum,gregory2020imaging}. As depicted in Figure~\\ref{Figure4}. {f}, this separation is achieved through covariance measurements~\\cite{defienne2019quantum} or photon-pair identification~\\cite{gregory2020imaging} with EMCCDs. This approach has garnered significant interest in recent years for Light Detection and Ranging (LiDAR) applications. Recent studies have explored scenarios {where} a scene is illuminated {using either} entangled photons~\\cite{zhao2022light} or heralded {single-photons}~\\cite{england2019quantum}. By measuring correlations in the scattered light, this protects the received signal from ambient light or jamming, a concept that also inspired classical implementations~\\cite{liu2023compact}. Such stray light robustness was also {recently} used in a quantum scanning {microscope}~\\cite{zhang2023quantum}.",
+        "content_text": "noisepair Measuring photon coincidences often poses a technical challenge, yet it can effectively reduce background noise and stray light. Known as quantum illumination [CITATION:lloyd2008enhanced], this approach hinges on discerning the genuine coincidences between spatially entangled photons to distinguish them from accidental coincidences stemming from uncorrelated classical sources. Originally developed for target detection [CITATION:lopaeva2013experimental], this concept has recently been adapted for full-field imaging setups employing entangled photon pairs that can differentiate or `distil' quantum from classical images [CITATION:defienne2019quantum,gregory2020imaging]. As depicted in Figure [REF:Figure4]. f , this separation is achieved through covariance measurements [CITATION:defienne2019quantum] or photon-pair identification [CITATION:gregory2020imaging] with EMCCDs. This approach has garnered significant interest in recent years for Light Detection and Ranging (LiDAR) applications. Recent studies have explored scenarios where a scene is illuminated using either entangled photons [CITATION:zhao2022light] or heralded single-photons [CITATION:england2019quantum]. By measuring correlations in the scattered light, this protects the received signal from ambient light or jamming, a concept that also inspired classical implementations [CITATION:liu2023compact]. Such stray light robustness was also recently used in a quantum scanning microscope [CITATION:zhang2023quantum].",
+        "citation_keys": [
+          "lloyd2008enhanced",
+          "lopaeva2013experimental",
+          "defienne2019quantum",
+          "gregory2020imaging",
+          "zhao2022light",
+          "england2019quantum",
+          "liu2023compact",
+          "zhang2023quantum"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 172,
+        "section_origin": "latex_command",
+        "section_id": "14"
+      },
+      {
+        "level": "paragraph",
+        "starred": false,
+        "heading_latex": "Developing new modalities.",
+        "heading_text": "Developing new modalities.",
+        "label": "newpair",
+        "content_latex": "\\label{newpair}\nQuantum light also enables new imaging modalities. Like the pioneering works on\n\nGhost imaging~\\cite{pittman1995optical} (Box 1), these schemes are primarily driven by fundamental exploration rather than a specific need to surpass classical boundaries. Recent examples include quantum holography approaches {utilizing} photon pairs~\\cite{devaux2019quantum,defienne2021polarization}. One {such} schemes, shown in Figure~\\ref{Figure4}. {i}, leverages polarization entanglement for non-local holographic reconstruction of phase objects, offering advantages including enhanced resolution, noise robustness and resistance to random phase distortions. This relies on {maintaining} correlations across orthogonal polarization bases, underscoring the essential role of entanglement. Other examples encompass photon-pair-based methods for hyper-spectral imaging~\\cite{zhang2023snapshot}, multimodal microscopy~\\cite{hodgson2023reconfigurable}, adaptive optics~\\cite{cameron2023quantum}, non-degenerate~\\cite{aspden2015photon} and entanglement-swapped-based Ghost imaging~\\cite{bornman2019ghost}, as well as schemes based on induced coherence~\\cite{lemos2014quantum}, detailed in section~\\ref{part3}.",
+        "content_text": "newpair Quantum light also enables new imaging modalities. Like the pioneering works on Ghost imaging [CITATION:pittman1995optical] (Box 1), these schemes are primarily driven by fundamental exploration rather than a specific need to surpass classical boundaries. Recent examples include quantum holography approaches utilizing photon pairs [CITATION:devaux2019quantum,defienne2021polarization]. One such schemes, shown in Figure [REF:Figure4]. i , leverages polarization entanglement for non-local holographic reconstruction of phase objects, offering advantages including enhanced resolution, noise robustness and resistance to random phase distortions. This relies on maintaining correlations across orthogonal polarization bases, underscoring the essential role of entanglement. Other examples encompass photon-pair-based methods for hyper-spectral imaging [CITATION:zhang2023snapshot], multimodal microscopy [CITATION:hodgson2023reconfigurable], adaptive optics [CITATION:cameron2023quantum], non-degenerate [CITATION:aspden2015photon] and entanglement-swapped-based Ghost imaging [CITATION:bornman2019ghost], as well as schemes based on induced coherence [CITATION:lemos2014quantum], detailed in section [REF:part3].",
+        "citation_keys": [
+          "pittman1995optical",
+          "devaux2019quantum",
+          "defienne2021polarization",
+          "zhang2023snapshot",
+          "hodgson2023reconfigurable",
+          "cameron2023quantum",
+          "aspden2015photon",
+          "bornman2019ghost",
+          "lemos2014quantum"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 127,
+        "section_origin": "latex_command",
+        "section_id": "15"
+      },
+      {
+        "level": "paragraph",
+        "starred": false,
+        "heading_latex": "Challenges and applications.",
+        "heading_text": "Challenges and applications.",
+        "label": null,
+        "content_latex": "Despite recent progress, multi-photon Fock-state-based quantum imaging approaches have yet to outperform classical imaging techniques in practical applications. This limitation is primarily rooted in the sources employed. SPDC faces efficiency challenges when producing states with $N > 2$. Even for $N=2$, the fluxes are typically in the nanowatt range. Alternative technologies, such as semiconductor quantum dots~\\cite{somaschi2016near}, are under development and show promise. {Additionally}, significant progress is needed on the detector front to shorten acquisition time. Event-based cameras, exemplified by recent SPAD~\\cite{madonini2021single} and intensified camera~\\cite{vidyapin2023characterisation} models, {are among} the most encouraging technologies. As we await these developments, current quantum imaging systems mainly {find potential} in niche applications. {Promising} avenues include biological imaging in photo-sensitive samples~\\cite{he2023quantum,zhang2023quantum} (Fig.~\\ref{Figure4}. {d}) and in wavelength ranges that are difficult to detect~\\cite{lemos2014quantum,aspden2015photon}.",
+        "content_text": "Despite recent progress, multi-photon Fock-state-based quantum imaging approaches have yet to outperform classical imaging techniques in practical applications. This limitation is primarily rooted in the sources employed. SPDC faces efficiency challenges when producing states with N > 2 . Even for N=2 , the fluxes are typically in the nanowatt range. Alternative technologies, such as semiconductor quantum dots [CITATION:somaschi2016near], are under development and show promise. Additionally , significant progress is needed on the detector front to shorten acquisition time. Event-based cameras, exemplified by recent SPAD [CITATION:madonini2021single] and intensified camera [CITATION:vidyapin2023characterisation] models, are among the most encouraging technologies. As we await these developments, current quantum imaging systems mainly find potential in niche applications. Promising avenues include biological imaging in photo-sensitive samples [CITATION:he2023quantum,zhang2023quantum] (Fig. [REF:Figure4]. d ) and in wavelength ranges that are difficult to detect [CITATION:lemos2014quantum,aspden2015photon].",
+        "citation_keys": [
+          "somaschi2016near",
+          "madonini2021single",
+          "vidyapin2023characterisation",
+          "he2023quantum",
+          "zhang2023quantum",
+          "lemos2014quantum",
+          "aspden2015photon"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 135,
+        "section_origin": "latex_command",
+        "section_id": "16"
+      },
+      {
+        "level": "section",
+        "starred": false,
+        "heading_latex": "Imaging with undetected photons",
+        "heading_text": "Imaging with undetected photons",
+        "label": "part3",
+        "content_latex": "\\label{part3}\n\nAmong developments involving SPDC sources, `imaging with undetected photons (IUP)’, {also known} as `coherence induced imaging', shows strong {application} potential {by decoupling} the sensing and detection wavelengths. Illustrated in Figure~B1.c, the measurement scheme uses a nonlinear interferometer comprising two nonlinear crystals (S1 and S2) coherently pumped in the low-gain regime, {where} stimulated emission is negligible {compared to} spontaneous emission. Individually, the resulting signal and idler fields thus generated would have {random} or undefined  phases{, preventing}  first-order interference between the signal (or idler) fields. However, if one seeds the idler mode in both crystals with the same light field, {it induces} stimulated emission of {phase-locked} signal fields{, allowing} first-order coherence {and interference} between the signal fields of both crystals~\\cite{wang1991observation}. This scheme was used for imaging in {Ref.}~\\cite{Cardoso2017}. The ‘seeded’ processes{, known as} optical parametric amplifiers (OPA), have a classical explanation. Surprisingly, first-order coherence can still be fully preserved even without seeding and in the low gain regime\n \nFor this, the idler spatial mode from the first crystal must perfectly overlaps with that of the idler photon emitted in the second crystal, and certain path length criteria must be satisfied~\\cite{lemos2022quantum}. Even if the emission rates are now so low that the probability of both crystals emitting a pair at the same time and stimulated emission is negligible, first-order coherence is fully preserved. {Classical models fail} to explain this phenomenon{, requiring a} quantum description - this is the case of IUP~\\cite{lahiri2019nonclassicality}. Discovered by Ou, Wang, Zou and Mandel~\\cite{wang1991}, {they} provided a quantum mechanical explanation that uses the path indistinguishability of the photons emitted from the two crystals. They showed that {placing} a partially absorbing or reflecting object in the idler field between S1 and S2 reduces the interference fringe visibility {of combined} signal fields from S1 and S2, even {without detecting} the idler field. No coincidence detection is required. This concept was later generalized to multi-mode phase and absorption imaging by Lemos et al.~\\cite{lemos2014quantum}. {This} imaging method can also operate in the high-gain regime~\\cite{shapiro2015}, i.e. induced coherence with stimulated emission, but without external seeding. The advantages of {each regime must} be considered case by case~\\cite{kolobov2017, lemos2022quantum}.\n\nA key feature of IUP is that the idler photon from S1 {interacting} with the object can be at any desired wavelength {and} must never be detected{.} This removes all constraints on the detector technology{, as long as the} signal photons are easily {detectable,} typically in the visible or near-infrared region. The idler photon can then be used, for example, for imaging at mid-infrared wavelengths, {beyond} the sensitivity of Si-based camera{s,} for which cost-effective, multi-pixel sensors with low-light sensitivity and reasonable SNR and/or spatial resolution are hard or impossible to purchase. Most recent implementations of IUP {use} a `folded' setup {instead of two independent crystals, as illustrated in Figure~\\ref{Figure5}a.}",
+        "content_text": "part3 Among developments involving SPDC sources, `imaging with undetected photons (IUP)’, also known as `coherence induced imaging', shows strong application potential by decoupling the sensing and detection wavelengths. Illustrated in Figure B1.c, the measurement scheme uses a nonlinear interferometer comprising two nonlinear crystals (S1 and S2) coherently pumped in the low-gain regime, where stimulated emission is negligible compared to spontaneous emission. Individually, the resulting signal and idler fields thus generated would have random or undefined phases , preventing first-order interference between the signal (or idler) fields. However, if one seeds the idler mode in both crystals with the same light field, it induces stimulated emission of phase-locked signal fields , allowing first-order coherence and interference between the signal fields of both crystals [CITATION:wang1991observation]. This scheme was used for imaging in Ref. [CITATION:Cardoso2017]. The ‘seeded’ processes , known as optical parametric amplifiers (OPA), have a classical explanation. Surprisingly, first-order coherence can still be fully preserved even without seeding and in the low gain regime For this, the idler spatial mode from the first crystal must perfectly overlaps with that of the idler photon emitted in the second crystal, and certain path length criteria must be satisfied [CITATION:lemos2022quantum]. Even if the emission rates are now so low that the probability of both crystals emitting a pair at the same time and stimulated emission is negligible, first-order coherence is fully preserved. Classical models fail to explain this phenomenon , requiring a quantum description - this is the case of IUP [CITATION:lahiri2019nonclassicality]. Discovered by Ou, Wang, Zou and Mandel [CITATION:wang1991], they provided a quantum mechanical explanation that uses the path indistinguishability of the photons emitted from the two crystals. They showed that placing a partially absorbing or reflecting object in the idler field between S1 and S2 reduces the interference fringe visibility of combined signal fields from S1 and S2, even without detecting the idler field. No coincidence detection is required. This concept was later generalized to multi-mode phase and absorption imaging by Lemos et al. [CITATION:lemos2014quantum]. This imaging method can also operate in the high-gain regime [CITATION:shapiro2015], i.e. induced coherence with stimulated emission, but without external seeding. The advantages of each regime must be considered case by case [CITATION:kolobov2017, lemos2022quantum]. A key feature of IUP is that the idler photon from S1 interacting with the object can be at any desired wavelength and must never be detected . This removes all constraints on the detector technology , as long as the signal photons are easily detectable, typically in the visible or near-infrared region. The idler photon can then be used, for example, for imaging at mid-infrared wavelengths, beyond the sensitivity of Si-based camera s, for which cost-effective, multi-pixel sensors with low-light sensitivity and reasonable SNR and/or spatial resolution are hard or impossible to purchase. Most recent implementations of IUP use a `folded' setup instead of two independent crystals, as illustrated in Figure [REF:Figure5]a.",
+        "citation_keys": [
+          "wang1991observation",
+          "Cardoso2017",
+          "lemos2022quantum",
+          "lahiri2019nonclassicality",
+          "wang1991",
+          "lemos2014quantum",
+          "shapiro2015",
+          "kolobov2017"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 480,
+        "section_origin": "latex_command",
+        "section_id": "17"
+      },
+      {
+        "level": "paragraph",
+        "starred": false,
+        "heading_latex": "Spatial resolution and field-of-view.",
+        "heading_text": "Spatial resolution and field-of-view.",
+        "label": null,
+        "content_latex": "Besides choosing advantageous wavelength combinations for IUP, resolution and field-of-view (FOV) are crucial parameters {in real-world applications}. As with other imaging schemes using photon pairs, IUP uses transverse spatial correlations between signal and idler photons. Formulas for the ideal spatial resolution{,} derived from the quantum description of spatially entangled photon pairs~\\cite{viswanathan2021position,fuenzalida2020resolution,kviatkovsky2020microscopy,basset2023experimental}{, }are shown in Table~1 together with {some} recent experimental results. The derivations assume that the optical components do not impose stringent diffraction limits or partial obstructions to the beams. {Generally,} spatial resolution is diffraction-limited to the longer wavelength of the photon pair~\\cite{fuenzalida2020resolution}. This can be side-stepped by using near-field correlations {with} ultra-thin crystals~\\cite{santos2022subdiffraction}, also strongly reducing the rate of generated pairs.\n\n{In} IUP{,} distinct imaging conditions {include} the far-field (FF) {and the image-plane (IP) configurations.} {In the FF configuration,} {where} the imaged object and camera are placed at the Fourier-plane of both crystals{, the pump waist $w_{0p}$ determines the resolution $res$, while the crystal length $L$ determines the field of view (FOV).} In {the IP} configuration{, where} the sample and camera are in the image-plane of both crystals{, the pump waist affects the FOV and the crystal length affects the resolution}. {Any} specific resolution{s} (within the diffraction limit of the longer wavelength) can be obtained by appropriate magnification optics. However, the ratio $N={FOV}/{res}$, {indicating} the number of 1D-resolvable spatial elements within the FOV, is independent of magnification. $N$ is maximized for short crystals and large pump-waist {but decreases with} {a} larger ratio {$\\lambda_i/\\lambda_s$, where $\\lambda_i$ and $\\lambda_s$ are the signal and idler wavelengths, respectively~\\cite{kviatkovsky2022mid}.} {Typically,} $N$ {is large} for idler wavelengths in the Mid-IR {, while it becomes} impractically small for THz idler photons~\\cite{kutas2020terahertz}. \n\n\n\\begin{table}\n    \\centering\n    \\begin{tabular}{rcccccccl}\n    \\rowcolor{darkgreen}\n     \\multicolumn{9}{l}{ \\fontsize{11}{16} \\textbf{Table 1 | Resolution and field-of-view constraints for imaging with undetected photons.                   } }  \\\\\n    \n         \\rowcolor{lightgreen} &  \\multicolumn{4}{c}{\\textbf{FF-configuration}} & \\multicolumn{4}{c}{\\textbf{IP-configuration}} \\\\\n    \\hline \\rowcolor{lightgreen} \n         \\textbf{Resolution (FWHM)} &  \\multicolumn{4}{c}{$res_{FF}=f{\\sqrt{2Ln(2)/\\pi^2}}\\:\\lambda_i/w_{0p}/M$} & \\multicolumn{4}{c}{$res_{IP}=0.44\\sqrt{L}\\sqrt{(n_s\\lambda_i+n_i\\lambda_s)/(n_s n_i )}/M$} \\\\\n    \\rowcolor{lightgreen} \n         \\textbf{$FOV$ (FWHM)} &  \\multicolumn{4}{c}{$FOV_{FF}=1.88\\lambda_i\\frac{f}{\\sqrt{L}}\\sqrt{n_s n_i/(n_s\\lambda_i+n_i\\lambda_s)}/M$} & \\multicolumn{4}{c}{$FOV_{IP}=\\sqrt{2ln2}\\: w_{0p}/M$} \\\\\n    \\rowcolor{lightgreen} \n         \\textbf{$N$ (1D number of modes)} &  \\multicolumn{4}{c}{$N_{FF}=5.0\\frac{w_{0p}}{\\sqrt{L}}\\sqrt{n_s n_i/(n_s\\lambda_i+n_i\\lambda_s)}$} & \\multicolumn{4}{c}{$N_{IP}=2.7\\frac{w_{0p}}{\\sqrt{L}}\\sqrt{n_s n_i/(n_s\\lambda_i+n_i\\lambda_s)}$} \\\\\n        \\rowcolor{lightgreen} &&&&&&&& \\\\\n         \\rowcolor{lightgreen}  \\textbf{Experiments} &  \\textbf{$FF/IP$} &  \\textbf{$\\lambda_i$ ($\\mu m$)} &  \\textbf{$\\lambda_s$ ($nm$)} &  \\textbf{$L$} (mm) &  \\textbf{$w_{0p}$ ($\\mu m$)} &  \\textbf{$N$} (1D) &  \\textbf{$FOV$} (mm) & \\textbf{$res$ ($\\mu m$)} \\\\\n    \\hline \\rowcolor{lightgreen} \n         2014, Lemos et al. \\cite{lemos2014quantum} &  FF &  1.55 &  810 &  2 &  200 & 21  & 5.0  & 235 \\\\\n    \\rowcolor{lightgreen} \n         2020, Paterova at al. \\cite{paterova2020hyperspectral} &  FF &  2.8-3.4 &  630-650 &  10 &  400 &  32 &  0.55 & 17 \\\\\n    \\rowcolor{lightgreen} \n         2020, Paterova et al. \\cite{paterova2020quantum} &  FF & 1.55 & 810 & 10 & 500 & 62 & 2.4 / 0.5 & 39 / 7.8 \\\\\n    \\rowcolor{lightgreen} \n         2020, Kviatkovsky et al. \\cite{kviatkovsky2020microscopy} &  FF &  3.7 &  800 &  2 &  430 &  23 &  0.82 & 35 \\\\\n    \\rowcolor{lightgreen} \n         2020, Fuenzalida et al. \\cite{fuenzalida2020resolution} & FF & 1.55 & 810 & 2 & 180 & 10 & 1.8 & 180\\\\\n    \\rowcolor{lightgreen} \n         2021, Basset et al. \\cite{gilaberte2021video} & FF & 730 & 910 & 2 & 415 & 42 & 2.515 & 60 \\\\\n    \\rowcolor{lightgreen} \n         2022, Kviatkovsky et al. \\cite{kviatkovsky2022mid} & IP & 3.7 & 800 & 2 & 430 & 18 &  0.16 & 9\\\\\n    \\rowcolor{lightgreen} \n         2023, Pearce et al. \\cite{pearce2023practical} & FF & 1.45 & 840 & 10 & 500 & 20 &  4.0 & 200\\\\\n    \\rowcolor{lightgreen} \n         2023, Basset et al. \\cite{basset2023experimental} & IP & 910 & 730 & 2, 5 & 305 & 20, 12 & 0.32 & 16, 26 \\\\\n         \\hline\n    \\rowcolor{lightgreen} \\multicolumn{9}{l}{ \\fontsize{8}{8} \\textit{FF: far-field configuration. Object and camera positioned at the Fourier-plane of the first and second crystal, respectively.}} \\\\\n    \\rowcolor{lightgreen} \\multicolumn{9}{l}{ \\fontsize{8}{8} \\textit{IP: Image-plane configuration. Object and camera are in the image-plane of the first and second crystal, respectively.}}\\\\\n    \\rowcolor{lightgreen} \\multicolumn{9}{l}{ \\fontsize{8}{8} \\textit{$\\lambda_s,\\lambda_i$: signal and idler wavelength, respectively; $n_s,n_i$: crystal refraction indices for $\\lambda_s$ and $\\lambda_i$, respectively.} }\\\\\n    \\rowcolor{lightgreen} \\multicolumn{9}{l}{ \\fontsize{8}{8} \\textit{$w_{0p}$: pump waist; $L$: crystal length; $M$: system magnification.} }\n    \\end{tabular}\n    \\label{table}\n\\end{table}",
+        "content_text": "Besides choosing advantageous wavelength combinations for IUP, resolution and field-of-view (FOV) are crucial parameters in real-world applications . As with other imaging schemes using photon pairs, IUP uses transverse spatial correlations between signal and idler photons. Formulas for the ideal spatial resolution , derived from the quantum description of spatially entangled photon pairs [CITATION:viswanathan2021position,fuenzalida2020resolution,kviatkovsky2020microscopy,basset2023experimental] , are shown in Table 1 together with some recent experimental results. The derivations assume that the optical components do not impose stringent diffraction limits or partial obstructions to the beams. Generally, spatial resolution is diffraction-limited to the longer wavelength of the photon pair [CITATION:fuenzalida2020resolution]. This can be side-stepped by using near-field correlations with ultra-thin crystals [CITATION:santos2022subdiffraction], also strongly reducing the rate of generated pairs. In IUP , distinct imaging conditions include the far-field (FF) and the image-plane (IP) configurations. In the FF configuration, where the imaged object and camera are placed at the Fourier-plane of both crystals , the pump waist w_ 0p determines the resolution res , while the crystal length L determines the field of view (FOV). In the IP configuration , where the sample and camera are in the image-plane of both crystals , the pump waist affects the FOV and the crystal length affects the resolution . Any specific resolution s (within the diffraction limit of the longer wavelength) can be obtained by appropriate magnification optics. However, the ratio N= FOV / res , indicating the number of 1D-resolvable spatial elements within the FOV, is independent of magnification. N is maximized for short crystals and large pump-waist but decreases with a larger ratio _i/ _s , where _i and _s are the signal and idler wavelengths, respectively [CITATION:kviatkovsky2022mid]. Typically, N is large for idler wavelengths in the Mid-IR , while it becomes impractically small for THz idler photons [CITATION:kutas2020terahertz]. rcccccccl darkgreen 9 l 11 16 Table 1 | Resolution and field-of-view constraints for imaging with undetected photons. lightgreen & 4 c FF-configuration & 4 c IP-configuration lightgreen Resolution (FWHM) & 4 c res_ FF =f 2Ln(2)/\\pi^2 \\: _i/w_ 0p /M & 4 c res_ IP =0.44L(n_s\\lambda_i+n_i\\lambda_s)/(n_s n_i )/M lightgreen FOV (FWHM) & 4 c FOV_ FF =1.88 _if L n_s n_i/(n_s\\lambda_i+n_i\\lambda_s)/M & 4 c FOV_ IP =2ln2\\: w_ 0p /M lightgreen N (1D number of modes) & 4 c N_ FF =5.0 w_ 0p L n_s n_i/(n_s\\lambda_i+n_i\\lambda_s) & 4 c N_ IP =2.7 w_ 0p L n_s n_i/(n_s\\lambda_i+n_i\\lambda_s) lightgreen &&&&&&&& lightgreen Experiments & FF/IP & _i ( m ) & _s ( nm ) & L (mm) & w_ 0p ( m ) & N (1D) & FOV (mm) & res ( m ) lightgreen 2014, Lemos et al. [CITATION:lemos2014quantum] & FF & 1.55 & 810 & 2 & 200 & 21 & 5.0 & 235 lightgreen 2020, Paterova at al. [CITATION:paterova2020hyperspectral] & FF & 2.8-3.4 & 630-650 & 10 & 400 & 32 & 0.55 & 17 lightgreen 2020, Paterova et al. [CITATION:paterova2020quantum] & FF & 1.55 & 810 & 10 & 500 & 62 & 2.4 / 0.5 & 39 / 7.8 lightgreen 2020, Kviatkovsky et al. [CITATION:kviatkovsky2020microscopy] & FF & 3.7 & 800 & 2 & 430 & 23 & 0.82 & 35 lightgreen 2020, Fuenzalida et al. [CITATION:fuenzalida2020resolution] & FF & 1.55 & 810 & 2 & 180 & 10 & 1.8 & 180 lightgreen 2021, Basset et al. [CITATION:gilaberte2021video] & FF & 730 & 910 & 2 & 415 & 42 & 2.515 & 60 lightgreen 2022, Kviatkovsky et al. [CITATION:kviatkovsky2022mid] & IP & 3.7 & 800 & 2 & 430 & 18 & 0.16 & 9 lightgreen 2023, Pearce et al. [CITATION:pearce2023practical] & FF & 1.45 & 840 & 10 & 500 & 20 & 4.0 & 200 lightgreen 2023, Basset et al. [CITATION:basset2023experimental] & IP & 910 & 730 & 2, 5 & 305 & 20, 12 & 0.32 & 16, 26 lightgreen 9 l 8 8 FF: far-field configuration. Object and camera positioned at the Fourier-plane of the first and second crystal, respectively. lightgreen 9 l 8 8 IP: Image-plane configuration. Object and camera are in the image-plane of the first and second crystal, respectively. lightgreen 9 l 8 8 _s, _i : signal and idler wavelength, respectively; n_s,n_i : crystal refraction indices for _s and _i , respectively. lightgreen 9 l 8 8 w_ 0p : pump waist; L : crystal length; M : system magnification. table",
+        "citation_keys": [
+          "viswanathan2021position",
+          "fuenzalida2020resolution",
+          "kviatkovsky2020microscopy",
+          "basset2023experimental",
+          "santos2022subdiffraction",
+          "kviatkovsky2022mid",
+          "kutas2020terahertz",
+          "lemos2014quantum",
+          "paterova2020hyperspectral",
+          "paterova2020quantum",
+          "gilaberte2021video",
+          "pearce2023practical"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 725,
+        "section_origin": "latex_command",
+        "section_id": "18"
+      },
+      {
+        "level": "paragraph",
+        "starred": false,
+        "heading_latex": "Extension {to other imaging modalities}.",
+        "heading_text": "Extension to other imaging modalities .",
+        "label": null,
+        "content_latex": "{IUP was extended to} quantitative phase imaging by {phase-shifting} the signal or idler arm and extracting {the} relative phase value at each pixel~\\cite{kviatkovsky2020microscopy,fuenzalida2020resolution,topfer2022quantum}.\n\n3D-imaging can {also} be {achieved} {with} IUP{-based} optical coherence tomography (OCT), demonstrated first in the time-domain (TD-OCT)~\\cite{valles2018optical,paterova2018tunable} and later in the frequency-domain (FD-OCT)~\\cite{vanselow2020frequency}. Spectral noise{, }the dominating limitation for the SNR of FD-OCT, is fundamentally suppressed for SPDC{, allowing} {IUP-based} FD-OCT to reach shot-noise-limited sensitivity \\cite{vanselow2020frequency}. High-gain regime  FD-OCT with undetected photons was {also} demonstrated\\cite{machado2020optical}, exhibiting loss-resilient sensitivity.\nAnother example is spectral imaging which {is highly relevant for application}, especially in the mid-IR. Here, the abundant spectral and transverse spatial entanglement in SPDC can be leveraged. {For example,} the absorption spectrum of $CO_2$ at 4.3$\\mu m$ was obtained through the detection of visible light~\\cite{kalashnikov2016infrared}. This could be extended to spectral imaging by tuning the {SPDC} wavelength~\\cite{paterova2020hyperspectral} or by using variable spectral filtering~\\cite{kviatkovsky2020microscopy}. Other approaches include fast, grating-spectrometer based spectroscopy~\\cite{kaufmann2022mid}, which can be combined with point scanning{, and} wide-field Fourier-transform imaging~\\cite{placke2023fourier}.",
+        "content_text": "IUP was extended to quantitative phase imaging by phase-shifting the signal or idler arm and extracting the relative phase value at each pixel [CITATION:kviatkovsky2020microscopy,fuenzalida2020resolution,topfer2022quantum]. 3D-imaging can also be achieved with IUP -based optical coherence tomography (OCT), demonstrated first in the time-domain (TD-OCT) [CITATION:valles2018optical,paterova2018tunable] and later in the frequency-domain (FD-OCT) [CITATION:vanselow2020frequency]. Spectral noise , the dominating limitation for the SNR of FD-OCT, is fundamentally suppressed for SPDC , allowing IUP-based FD-OCT to reach shot-noise-limited sensitivity [CITATION:vanselow2020frequency]. High-gain regime FD-OCT with undetected photons was also demonstrated[CITATION:machado2020optical], exhibiting loss-resilient sensitivity. Another example is spectral imaging which is highly relevant for application , especially in the mid-IR. Here, the abundant spectral and transverse spatial entanglement in SPDC can be leveraged. For example, the absorption spectrum of CO_2 at 4.3 m was obtained through the detection of visible light [CITATION:kalashnikov2016infrared]. This could be extended to spectral imaging by tuning the SPDC wavelength [CITATION:paterova2020hyperspectral] or by using variable spectral filtering [CITATION:kviatkovsky2020microscopy]. Other approaches include fast, grating-spectrometer based spectroscopy [CITATION:kaufmann2022mid], which can be combined with point scanning , and wide-field Fourier-transform imaging [CITATION:placke2023fourier].",
+        "citation_keys": [
+          "kviatkovsky2020microscopy",
+          "fuenzalida2020resolution",
+          "topfer2022quantum",
+          "valles2018optical",
+          "paterova2018tunable",
+          "vanselow2020frequency",
+          "machado2020optical",
+          "kalashnikov2016infrared",
+          "paterova2020hyperspectral",
+          "kaufmann2022mid",
+          "placke2023fourier"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 176,
+        "section_origin": "latex_command",
+        "section_id": "19"
+      },
+      {
+        "level": "paragraph",
+        "starred": false,
+        "heading_latex": "{Challenges and applications.}",
+        "heading_text": "Challenges and applications.",
+        "label": null,
+        "content_latex": "While IUP has already been demonstrated for {various} modalities from microscopy to 3D-tomography and spectral imaging\\cite{lemos2022quantum}, it {has yet to become a} commercial technology. A first target commercialisation area could be for mid-IR imaging, where {IUP offers} advantages {in} foot-print, complexity, cost or measurement-speed. Applications could {include} Si-chip inspection, tissue imaging, micro-plastic identification and non-destructive testing of ceramics. {To make IUP competitive,} a general challenge is to significantly increase the source brightness. {Strategies include}  leveraging high peak power pulsed lasers~\\cite{hashimoto2023broadband} {to} push the SPDC process into the high-gain regime{, }employing cavity-enhancement for the pump laser~\\cite{lindner2023high} or significantly increasing the  length of non-linear crystals{, } both of which can boost brightness by 1-2 orders of magnitude. Seeding with a stronger light field in the signal (or idler) mode, such as in Ref.~\\cite{Cardoso2017}, {is another} fruitful direction to explore further.  A general  advantage of IUP is that it can be made very compact~\\cite{pearce2023practical} and could therefore enable mobile devices for commercially interesting application{s}{, } and even implementations on-chip can be envisioned.",
+        "content_text": "While IUP has already been demonstrated for various modalities from microscopy to 3D-tomography and spectral imaging[CITATION:lemos2022quantum], it has yet to become a commercial technology. A first target commercialisation area could be for mid-IR imaging, where IUP offers advantages in foot-print, complexity, cost or measurement-speed. Applications could include Si-chip inspection, tissue imaging, micro-plastic identification and non-destructive testing of ceramics. To make IUP competitive, a general challenge is to significantly increase the source brightness. Strategies include leveraging high peak power pulsed lasers [CITATION:hashimoto2023broadband] to push the SPDC process into the high-gain regime , employing cavity-enhancement for the pump laser [CITATION:lindner2023high] or significantly increasing the length of non-linear crystals , both of which can boost brightness by 1-2 orders of magnitude. Seeding with a stronger light field in the signal (or idler) mode, such as in Ref. [CITATION:Cardoso2017], is another fruitful direction to explore further. A general advantage of IUP is that it can be made very compact [CITATION:pearce2023practical] and could therefore enable mobile devices for commercially interesting application s , and even implementations on-chip can be envisioned.",
+        "citation_keys": [
+          "lemos2022quantum",
+          "hashimoto2023broadband",
+          "lindner2023high",
+          "Cardoso2017",
+          "pearce2023practical"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 175,
+        "section_origin": "latex_command",
+        "section_id": "20"
+      },
+      {
+        "level": "section",
+        "starred": false,
+        "heading_latex": "Imaging with single photon {states}",
+        "heading_text": "Imaging with single photon states",
+        "label": "part4",
+        "content_latex": "\\label{part4}\n\nOne factor hindering broader implementation of quantum optical methods in microscopy is the apparent requirement for a source of non-classical light. These sources are often considered beyond the reach of a common bio-imaging laboratory. {However}, several schemes have been proposed for superresolving statistically independent emitters only through intensity correlation measurements, obviating the need for a special light source~\\cite{thiel2007quantum,oppel2012}. This raises the question: can a practical quantum advantage be achieved {with} current microscopes? The perhaps counter-intuitive answer to this question is a clear yes. This is because most fluorophores used in bio-imaging are ‘quantum emitters’ incapable of simultaneously emitting a pair of photons. A dye molecule for example, relaxes to its electronic ground state after emitting a photon and needs time to re-excite before emit{ting} {another}. This property{,} known as ‘photon antibunching’{,} has no classical counterpart. Quantumness is {evident as} photons are more evenly spaced in time than classically allowed. A histogram of the number of emitted photons  per unit time {shows} variance less than the shot noise {predicted} by Poisson statistics. {Measuring this requires} at least a pair of single photon detectors in a Hanbury Brown and Twiss (HBT) setup, as shown in Figure~\\ref{Figure5}.f. The light from the emitter is split using a beamsplitter to two (or more) single photon detectors, and the coincidence rate is measured (Fig.~\\ref{Figure5}.g). To be practical, the {detectors' }time resolution should {match} the {emitter's }fluorescence lifetime, typically several nanoseconds.",
+        "content_text": "part4 One factor hindering broader implementation of quantum optical methods in microscopy is the apparent requirement for a source of non-classical light. These sources are often considered beyond the reach of a common bio-imaging laboratory. However , several schemes have been proposed for superresolving statistically independent emitters only through intensity correlation measurements, obviating the need for a special light source [CITATION:thiel2007quantum,oppel2012]. This raises the question: can a practical quantum advantage be achieved with current microscopes? The perhaps counter-intuitive answer to this question is a clear yes. This is because most fluorophores used in bio-imaging are ‘quantum emitters’ incapable of simultaneously emitting a pair of photons. A dye molecule for example, relaxes to its electronic ground state after emitting a photon and needs time to re-excite before emit ting another . This property , known as ‘photon antibunching’ , has no classical counterpart. Quantumness is evident as photons are more evenly spaced in time than classically allowed. A histogram of the number of emitted photons per unit time shows variance less than the shot noise predicted by Poisson statistics. Measuring this requires at least a pair of single photon detectors in a Hanbury Brown and Twiss (HBT) setup, as shown in Figure [REF:Figure5].f. The light from the emitter is split using a beamsplitter to two (or more) single photon detectors, and the coincidence rate is measured (Fig. [REF:Figure5].g). To be practical, the detectors' time resolution should match the emitter's fluorescence lifetime, typically several nanoseconds.",
+        "citation_keys": [
+          "thiel2007quantum",
+          "oppel2012"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 243,
+        "section_origin": "latex_command",
+        "section_id": "21"
+      },
+      {
+        "level": "paragraph",
+        "starred": false,
+        "heading_latex": "Antibunching gives rise to a resolution enhancement.",
+        "heading_text": "Antibunching gives rise to a resolution enhancement.",
+        "label": null,
+        "content_latex": "Photon antibunching can be used as a resource for enhancing the optical resolution of an imaging system. Antibunching is a quantum analog of stochastic classical intensity fluctuations {used in} superresolved imaging {methods} {like} Super-resolution Optical Fluctuation Imaging~\\cite{dertinger2009fast}. Both classical and quantum fluctuations {deviate} from Poisson statistics of the number of photons emitted per unit time. Classical fluctuations, {like} fluorophore blinking, lead to super-Poissonian statistics whereas antibunching leads to sub-Poissonian statistics. {For} resolution, however, only the deviation from Poisson statistics matters since the higher moments of the distribution are not determined by the mean photon count. The deviation from Poisson statistics of the N$^\\textrm{th}$ moment of the distribution, characterized by the correlation between detections from $N$ detectors, is associated with raising the PSF to the power of N {, resulting in approximately} $\\sqrt{N}$ resolution enhancement. Yet, since in reciprocal space the spatial frequency support of the PSF is N times broader, the resolution can be further increased up to a limit determined by the SNR but not exceeding N times. Using pair correlations{, } the resolution increase is similar to that obtained {using} centroid estimation with SPDC photon pairs in transmission imaging \\cite{unternahrer2018super,toninelli2019resolution}, described in section~\\ref{resopair}.",
+        "content_text": "Photon antibunching can be used as a resource for enhancing the optical resolution of an imaging system. Antibunching is a quantum analog of stochastic classical intensity fluctuations used in superresolved imaging methods like Super-resolution Optical Fluctuation Imaging [CITATION:dertinger2009fast]. Both classical and quantum fluctuations deviate from Poisson statistics of the number of photons emitted per unit time. Classical fluctuations, like fluorophore blinking, lead to super-Poissonian statistics whereas antibunching leads to sub-Poissonian statistics. For resolution, however, only the deviation from Poisson statistics matters since the higher moments of the distribution are not determined by the mean photon count. The deviation from Poisson statistics of the N ^th moment of the distribution, characterized by the correlation between detections from N detectors, is associated with raising the PSF to the power of N , resulting in approximately N resolution enhancement. Yet, since in reciprocal space the spatial frequency support of the PSF is N times broader, the resolution can be further increased up to a limit determined by the SNR but not exceeding N times. Using pair correlations , the resolution increase is similar to that obtained using centroid estimation with SPDC photon pairs in transmission imaging [CITATION:unternahrer2018super,toninelli2019resolution], described in section [REF:resopair].",
+        "citation_keys": [
+          "dertinger2009fast",
+          "unternahrer2018super",
+          "toninelli2019resolution"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 198,
+        "section_origin": "latex_command",
+        "section_id": "22"
+      },
+      {
+        "level": "paragraph",
+        "starred": false,
+        "heading_latex": "Direct use of antibunching for superresolution.",
+        "heading_text": "Direct use of antibunching for superresolution.",
+        "label": null,
+        "content_latex": "The main difficulty in implementing antibunching-based superresolution imaging relates to the availability of suitable detectors. Estimating antibunching requires numerous binary frames (a photon detected or not at each pixel) to form an image. For wide-field imaging, a large format (of the order of 1 megapixel) single-photon sensitive sensor is necessary. The first demonstration of this method used an EMCCD detector operated in Geiger mode, limited to a readout rate of 1 kHz \\cite{schwartz2013superresolution}. At such a low frame rate, the sample {must} be excited at a rate of one pulse per frame by pulses shorter than the radiative decay lifetime of the fluorescent marker (to avoid re-excitation) leading to {impractical} imaging times in any bio-imaging scenario. When much faster single photon imaging detectors with several tens of pixels became available (e.g. a fiber bundle camera~\\cite{israel2017quantum} or a SPAD array~\\cite{madonini2021single}), antibunching was used to augment the spatial resolution in confocal imaging~\\cite{monticone2014beating} and in image scanning confocal microscopy~\\cite{tenne2019super,lubin2019quantum}{. The latter} {achieved} up to threefold resolution increase beyond the diffraction limit by combining the resolution increase from image scanning microscopy and that from photon statistics. An example of this is shown in Figure~\\ref{Figure5}.h, comparing a confocal image of labeled microtubules with a quantum-enhanced image. In this case, the improvement in lateral resolution is accompanied by an improvement in axial resolution and pixel dwell times could go as short as a few milliseconds~\\cite{Sroda20}. Other superresolution modalities {like} Structured Illumination Microscopy~\\cite{classen2017superresolution}, random illumination microscopy \\cite{liu2022resolution} or Spatial Frequency-Modulated Imaging~\\cite{field2016superresolved} can also similarly benefit from antibunching data provided appropriate detectors and data analysis.",
+        "content_text": "The main difficulty in implementing antibunching-based superresolution imaging relates to the availability of suitable detectors. Estimating antibunching requires numerous binary frames (a photon detected or not at each pixel) to form an image. For wide-field imaging, a large format (of the order of 1 megapixel) single-photon sensitive sensor is necessary. The first demonstration of this method used an EMCCD detector operated in Geiger mode, limited to a readout rate of 1 kHz [CITATION:schwartz2013superresolution]. At such a low frame rate, the sample must be excited at a rate of one pulse per frame by pulses shorter than the radiative decay lifetime of the fluorescent marker (to avoid re-excitation) leading to impractical imaging times in any bio-imaging scenario. When much faster single photon imaging detectors with several tens of pixels became available (e.g. a fiber bundle camera [CITATION:israel2017quantum] or a SPAD array [CITATION:madonini2021single]), antibunching was used to augment the spatial resolution in confocal imaging [CITATION:monticone2014beating] and in image scanning confocal microscopy [CITATION:tenne2019super,lubin2019quantum] . The latter achieved up to threefold resolution increase beyond the diffraction limit by combining the resolution increase from image scanning microscopy and that from photon statistics. An example of this is shown in Figure [REF:Figure5].h, comparing a confocal image of labeled microtubules with a quantum-enhanced image. In this case, the improvement in lateral resolution is accompanied by an improvement in axial resolution and pixel dwell times could go as short as a few milliseconds [CITATION:Sroda20]. Other superresolution modalities like Structured Illumination Microscopy [CITATION:classen2017superresolution], random illumination microscopy [CITATION:liu2022resolution] or Spatial Frequency-Modulated Imaging [CITATION:field2016superresolved] can also similarly benefit from antibunching data provided appropriate detectors and data analysis.",
+        "citation_keys": [
+          "schwartz2013superresolution",
+          "israel2017quantum",
+          "madonini2021single",
+          "monticone2014beating",
+          "tenne2019super",
+          "lubin2019quantum",
+          "Sroda20",
+          "classen2017superresolution",
+          "liu2022resolution",
+          "field2016superresolved"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 266,
+        "section_origin": "latex_command",
+        "section_id": "23"
+      },
+      {
+        "level": "paragraph",
+        "starred": false,
+        "heading_latex": "Using photon statistics in localization based superresolution microscopy.",
+        "heading_text": "Using photon statistics in localization based superresolution microscopy.",
+        "label": null,
+        "content_latex": "Fluorescent labels in bio-imaging{, } {behaving as} quantum emitters{, } can provide estimates on emitter numbers in a diffraction limited volume. The magnitude of the antibunching dip in the second-order photon correlation function $g^{2}(0)$ depends on the number of (assumed identical) emitters $N$ as:\n$g^{2}(0)=1-1/N$, with extensions to higher orders \\cite{weston2002measuring}.\nCurrently, localization based superresolution is limited to relatively sparse scenes since overlapping emitters introduce {reconstruction} artifacts. Considering localization microscopy as an optimization problem while using the estimated number of emitters as input to the localization algorithm{, these artifacts can be avoided.} {It enables} operation at higher emitter densities{, reducing} the number of acquired frames and {expediting} the overall image acquisition process~\\cite{israel2017quantum}.",
+        "content_text": "Fluorescent labels in bio-imaging , behaving as quantum emitters , can provide estimates on emitter numbers in a diffraction limited volume. The magnitude of the antibunching dip in the second-order photon correlation function g^ 2 (0) depends on the number of (assumed identical) emitters N as: g^ 2 (0)=1-1/N , with extensions to higher orders [CITATION:weston2002measuring]. Currently, localization based superresolution is limited to relatively sparse scenes since overlapping emitters introduce reconstruction artifacts. Considering localization microscopy as an optimization problem while using the estimated number of emitters as input to the localization algorithm , these artifacts can be avoided. It enables operation at higher emitter densities , reducing the number of acquired frames and expediting the overall image acquisition process [CITATION:israel2017quantum].",
+        "citation_keys": [
+          "weston2002measuring",
+          "israel2017quantum"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 120,
+        "section_origin": "latex_command",
+        "section_id": "24"
+      },
+      {
+        "level": "paragraph",
+        "starred": false,
+        "heading_latex": "Challenges and applications.",
+        "heading_text": "Challenges and applications.",
+        "label": null,
+        "content_latex": "The use of photon statistics has gained ground in many spectroscopy applications in the past decade, driven to a great degree by developments in detector technology. {Currently}, high-performance small detector arrays are sufficiently evolved to enable implementations in laser scanning microscopy (e.g. confocal, image scanning, stimulated emission depletion microscopy) or in applications requiring a very small field of view. {These detectors} also offer access to fluorescence lifetime information which is often useful. {However,} technology {for} widefield imaging {is still not fully developed}, {although} significant progress is {underway}, both in SPAD arrays \\cite{wayne2022500} and in Superconducting Nanowire Single-Photon Detector (SNSPD) arrays~\\cite{resta2023gigahertz}. Equally important is {the} develop{ment of} analysis algorithms {capable of efficiently} extract{ing} information from the (typically noisy) antibunching signal{s}, using both physical constraints {, }such as the intensity image \\cite{rossman2019rapid} {,} and advanced data analysis schemes {like} deep learning \\cite{kudyshev2023machine}. Combined, these will likely broaden the use of antibunching in imaging as a change of the detector and data analysis is typically the only required modification from the 'standard' microscope configuration, making it readily {applicable} in bio-imaging.\n\n\\label{fluo}",
+        "content_text": "The use of photon statistics has gained ground in many spectroscopy applications in the past decade, driven to a great degree by developments in detector technology. Currently , high-performance small detector arrays are sufficiently evolved to enable implementations in laser scanning microscopy (e.g. confocal, image scanning, stimulated emission depletion microscopy) or in applications requiring a very small field of view. These detectors also offer access to fluorescence lifetime information which is often useful. However, technology for widefield imaging is still not fully developed , although significant progress is underway , both in SPAD arrays [CITATION:wayne2022500] and in Superconducting Nanowire Single-Photon Detector (SNSPD) arrays [CITATION:resta2023gigahertz]. Equally important is the develop ment of analysis algorithms capable of efficiently extract ing information from the (typically noisy) antibunching signal s , using both physical constraints , such as the intensity image [CITATION:rossman2019rapid] , and advanced data analysis schemes like deep learning [CITATION:kudyshev2023machine]. Combined, these will likely broaden the use of antibunching in imaging as a change of the detector and data analysis is typically the only required modification from the 'standard' microscope configuration, making it readily applicable in bio-imaging. fluo",
+        "citation_keys": [
+          "wayne2022500",
+          "resta2023gigahertz",
+          "rossman2019rapid",
+          "kudyshev2023machine"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 186,
+        "section_origin": "latex_command",
+        "section_id": "25"
+      },
+      {
+        "level": "section",
+        "starred": false,
+        "heading_latex": "Outlook",
+        "heading_text": "Outlook",
+        "label": null,
+        "content_latex": "Historically, optical imaging developed without {much consideration for} the quantum nature of light. This paradigm has shifted in the last 40 years, during which quantum imaging protocols evolved from scientific curiosities towards concrete applications. In their pursuit of enhancing imaging system performance, researchers have harnessed various non-classical states of light, coupled with advanced detection and manipulation methods to, for instance, surpass the resolution limit~\\cite{tenne2019super}, capture images below the shot noise~\\cite{treps2002surpassing}, operate in the presence of stray light~\\cite{defienne2019quantum}, or work at virtually undetectable wavelengths~\\cite{lemos2014quantum}. Under highly specific conditions and samples, recent quantum microscopy schemes have even unveil{ed} biological structures obscured by noise in classical approaches~\\cite{casacio2021quantum}.\n\nStill, it is important to underline that biologists are far from integrating quantum microscopes into their toolkit {due to several practical limitations, including} prohibitive acquisition times, very low illumination intensities and complex setup design. Nevertheless, the future holds great promise. Fueled by the second quantum revolution, recent technological advances {suggest} that quantum imaging systems will soon achieve the necessary performance levels for practical applications. Quantum light sources are becoming brighter, purer, involve more photons or higher squeezing levels~\\cite{somaschi2016near}. {Meanwhile}, detectors are improving in sensitivity, speed, spatial and temporal resolution, featuring technologies like SPAD cameras~\\cite{madonini2021single} or SNSPD arrays~\\cite{resta2023gigahertz}.\n\nAs these technologies mature, one can envision an initial stage where quantum imaging systems complement classical approaches. This could {lead to} hybrid quantum-classical imaging, {with} conventional microscopes {incorporating} a 'quantum' mode to gain advantage under specific imaging conditions. Looking {ahead}, we anticipate a genuine transformation in optical imaging where quantum aspects will naturally be considered in the development of new tools. As global research funding organizations emphasize the advancement of practical quantum technologies, we {believe} that quantum imaging will be a significant contributor to this progress.",
+        "content_text": "Historically, optical imaging developed without much consideration for the quantum nature of light. This paradigm has shifted in the last 40 years, during which quantum imaging protocols evolved from scientific curiosities towards concrete applications. In their pursuit of enhancing imaging system performance, researchers have harnessed various non-classical states of light, coupled with advanced detection and manipulation methods to, for instance, surpass the resolution limit [CITATION:tenne2019super], capture images below the shot noise [CITATION:treps2002surpassing], operate in the presence of stray light [CITATION:defienne2019quantum], or work at virtually undetectable wavelengths [CITATION:lemos2014quantum]. Under highly specific conditions and samples, recent quantum microscopy schemes have even unveil ed biological structures obscured by noise in classical approaches [CITATION:casacio2021quantum]. Still, it is important to underline that biologists are far from integrating quantum microscopes into their toolkit due to several practical limitations, including prohibitive acquisition times, very low illumination intensities and complex setup design. Nevertheless, the future holds great promise. Fueled by the second quantum revolution, recent technological advances suggest that quantum imaging systems will soon achieve the necessary performance levels for practical applications. Quantum light sources are becoming brighter, purer, involve more photons or higher squeezing levels [CITATION:somaschi2016near]. Meanwhile , detectors are improving in sensitivity, speed, spatial and temporal resolution, featuring technologies like SPAD cameras [CITATION:madonini2021single] or SNSPD arrays [CITATION:resta2023gigahertz]. As these technologies mature, one can envision an initial stage where quantum imaging systems complement classical approaches. This could lead to hybrid quantum-classical imaging, with conventional microscopes incorporating a 'quantum' mode to gain advantage under specific imaging conditions. Looking ahead , we anticipate a genuine transformation in optical imaging where quantum aspects will naturally be considered in the development of new tools. As global research funding organizations emphasize the advancement of practical quantum technologies, we believe that quantum imaging will be a significant contributor to this progress.",
+        "citation_keys": [
+          "tenne2019super",
+          "treps2002surpassing",
+          "defienne2019quantum",
+          "lemos2014quantum",
+          "casacio2021quantum",
+          "somaschi2016near",
+          "madonini2021single",
+          "resta2023gigahertz"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 298,
+        "section_origin": "latex_command",
+        "section_id": "26"
+      },
+      {
+        "level": "section",
+        "starred": true,
+        "heading_latex": "Acknowledgements",
+        "heading_text": "Acknowledgements",
+        "label": null,
+        "content_latex": "W.P.B. acknowledges support from the Air Force Office of Scientific Research under award numbers FA9550-20-1-0391 and FA9550-22-1-0047, the Australian Research Council Centre of Excellence for Engineered Quantum Systems (EQUS, CE170100009), and the Australian Research Council Centre of Excellence in Quantum Biotechnology (QUBIC, CE230100021). H.D. acknowledges funding from the ERC Starting Grant (Grant No. SQIMIC-101039375). GBL acknowledges CAPES, CNPq, FAPERJ (JCNE, E-26/201.438/2021), from the John Templeton Foundation ( Grant No. 62424). SR acknowledges funding by the Federal Ministry of Education and Research (BMBF) under project numbers 13N16384, 13N15402 and 13N15944, as well as by the Einstein Foundation Berlin (EJF-2021-681). D.F. is supported by the Royal Academy of Engineering through the Chairs in Emerging Technologies programme and the UKRI Frontier Research scheme.\n\n{",
+        "content_text": "W.P.B. acknowledges support from the Air Force Office of Scientific Research under award numbers FA9550-20-1-0391 and FA9550-22-1-0047, the Australian Research Council Centre of Excellence for Engineered Quantum Systems (EQUS, CE170100009), and the Australian Research Council Centre of Excellence in Quantum Biotechnology (QUBIC, CE230100021). H.D. acknowledges funding from the ERC Starting Grant (Grant No. SQIMIC-101039375). GBL acknowledges CAPES, CNPq, FAPERJ (JCNE, E-26/201.438/2021), from the John Templeton Foundation ( Grant No. 62424). SR acknowledges funding by the Federal Ministry of Education and Research (BMBF) under project numbers 13N16384, 13N15402 and 13N15944, as well as by the Einstein Foundation Berlin (EJF-2021-681). D.F. is supported by the Royal Academy of Engineering through the Chairs in Emerging Technologies programme and the UKRI Frontier Research scheme.",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 120,
+        "section_origin": "latex_command",
+        "section_id": "27"
+      },
+      {
+        "level": "section",
+        "starred": true,
+        "heading_latex": "{Competing interests}",
+        "heading_text": "Competing interests",
+        "label": null,
+        "content_latex": "The authors declare no competing interests.",
+        "content_text": "The authors declare no competing interests.",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 6,
+        "section_origin": "latex_command",
+        "section_id": "28"
+      },
+      {
+        "level": "section",
+        "starred": true,
+        "heading_latex": "{Additional information}",
+        "heading_text": "Additional information",
+        "label": null,
+        "content_latex": "\\textbf{Correspondence} should be addressed to H.D.}",
+        "content_text": "Correspondence should be addressed to H.D.",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 6,
+        "section_origin": "latex_command",
+        "section_id": "29"
+      },
+      {
+        "level": "section",
+        "starred": true,
+        "heading_latex": "{Author contributions}",
+        "heading_text": "Author contributions",
+        "label": null,
+        "content_latex": "All the authors contributed to writing the article.\n\n\n\n\n\n\n\n\n\n\\newpage\n\n\\begin{figure}[!t]\n\\centering\n\\includegraphics[width=0.65\\linewidth]{Figure3.pdf}\n\\caption{{\\textbf{Spatial-mode demultiplexing (SPADE) for optimal separation estimation.} SPADE  {decomposes} incoming light using the Hermite-Gaussian mode basis. Measuring the intensity {of} each mode is an optimal approach for transverse separation estimation. It provides orders of magnitude improvement in sensitivity for estimating closely spaced incoherent sources compared to direct diffraction-limited {imaging}. The numbers presented in this figure represent typical outcomes obtained using the {experiment} described in Ref.~\\cite{rouviere2023ultra}, where $d$ denotes the transverse {beam} separation in the image plane, and $w_0$ represents the {beams} waist in the same plane.}} \n\\label{Figure3}\n\\end{figure}\n\n\\begin{figure}[ht]\n\\centering\n\\includegraphics[width=0.6\\linewidth]{Figure2.pdf}\n\\caption{\\textbf{Biological imaging with {bright} squeezed light.}  A quantum-enhanced image of a live yeast cell using bright squeezed light in stimulated Raman microscopy~\\cite{casacio2021quantum}. The frequency difference between the two illumination lasers was {set to} 2,850~cm$^{-1}$, a frequency {yielding} a strong Raman signal {from lipids}. A signal-to-noise {(SNR)} enhancement of 35\\% was reported compared to the {SNR} achievable using shot noise limited light. On the right{, }a sequence of images {depicts} two cells illuminated with approximated twice the light intensity, showing visible photodamage after exposure for only a few seconds. }\n\\label{Figure2}\n\\end{figure}\n\n\\begin{figure}[ht]\n\\centering\n\\includegraphics[width=0.75\\linewidth]{Figure4.pdf}\n\\caption{\\textbf{Imaging with {two-photon} states.} \\textbf{a,} Imaging technique for detecting photons coincidences~\\cite{vidyapin2023characterisation}. Photon pairs from SPDC strike an image amplifier, converting {each} photon into a flash of light {recorded} {by a} time-tagging camera. {\\textbf{b, }}After cluster identification, the data contains all coincidence events (blue and red dots) detected over time per pixel {(}data from Ref.~\\cite{courme2023quantifying}{)}.{\\textbf{c, }}Properties such as strong spatial anti-correlations can thus be extracted. \n\\textbf{d,} Optical microscope based on entangled photons and correlation measurement~\\cite{he2023quantum}. \\textbf{e,} Image{s} of HeLa cell acquired by classical and quantum microscopy. {Scale bar, 20$\\mu m$.}\n{{\\textbf{f}},} Experimental realization of quantum illumination~\\cite{gregory2020imaging}. {\n\\textbf{g}, The stray light (cage) superimposed on the object (bird) in the intensity image almost disappears when the image is reconstructed from the spatial correlations of the photons. } {\\textbf{h, }} Similar {results are also obtained} by placing an object (sleeping cat) in a conjugate plane of the crystal~\\cite{defienne2019quantum}. {{\\textbf{i},}} Quantum holography enabled by entanglement~\\cite{defienne2021polarization}. One photon from an entangled pair illuminates a birefringent phase object (bird feather), while the phase $\\theta$ of its twin is controlled remotely using a spatial light modulator.\\textbf{ j,} By varying $\\theta$, the state {is measured in different polarization bases}, enabling reconstruction of the object's phase image. {Scale bar, 0.5mm.}}\n\\label{Figure4}\n\\end{figure}\n\n\\begin{figure}[ht]\n\\centering\n\\includegraphics[width=0.75 \\linewidth]{Figure5new_bis.png}\n\\caption{{{\\textbf{ Microscope{s} based on imaging with undetected photons (a-e)  {and single photon emitters (f-h)}}}}. {\\textbf{a,} {Reflected light microscope based using a `folded' imaging with undetected photon configuration~\\cite{kviatkovsky2022mid}. The sample is illuminated with mid-IR light while the image is formed onto the camera using near-IR.} \\textbf{b,} Image of a mouse heart sample {acquired using conventional} bright-field microscopy with visible light. \\textbf{c, d} and \\textbf{e}, Mid-IR microscopy of the identical sample using undetected photons for absorption imaging. \\textbf{f,} Detecting quantum emission from an individual nanoscale emitter accomplished using a Hanbury-Brown-Twiss (HBT) measurement~\\cite{lounis2000photon}. \\textbf{g},} The absence of coincidence detections, {analyzed} through the second-order correlation function $G^{(2)}(\\tau)$, {indicated} photon antibunching {experimentally}.\\textbf{ h,} Image scanning microscopy (ISM) and Quantum-ISM images obtained from a scan of microtubules in a fixed cell labeled with\nfluorescent quantum dots~\\cite{tenne2019super}. Following a confocal scan, $G^{(2)}(\\tau)$ is measured between pairs of detectors for every scan step. The zero-delay dip at $G^{(2)}(\\tau=0)$ serves as the contrast of Q-ISM. Scale bar is 0.5 $\\mu$m.}\n\\label{Figure5}\n\\end{figure}\n\n\\newpage",
+        "content_text": "All the authors contributed to writing the article. [!t] Figure3.pdf Spatial-mode demultiplexing (SPADE) for optimal separation estimation. SPADE decomposes incoming light using the Hermite-Gaussian mode basis. Measuring the intensity of each mode is an optimal approach for transverse separation estimation. It provides orders of magnitude improvement in sensitivity for estimating closely spaced incoherent sources compared to direct diffraction-limited imaging . The numbers presented in this figure represent typical outcomes obtained using the experiment described in Ref. [CITATION:rouviere2023ultra], where d denotes the transverse beam separation in the image plane, and w_0 represents the beams waist in the same plane. Figure3 [ht] Figure2.pdf Biological imaging with bright squeezed light. A quantum-enhanced image of a live yeast cell using bright squeezed light in stimulated Raman microscopy [CITATION:casacio2021quantum]. The frequency difference between the two illumination lasers was set to 2,850 cm ^ -1 , a frequency yielding a strong Raman signal from lipids . A signal-to-noise (SNR) enhancement of 35\\% was reported compared to the SNR achievable using shot noise limited light. On the right , a sequence of images depicts two cells illuminated with approximated twice the light intensity, showing visible photodamage after exposure for only a few seconds. Figure2 [ht] Figure4.pdf Imaging with two-photon states. a, Imaging technique for detecting photons coincidences [CITATION:vidyapin2023characterisation]. Photon pairs from SPDC strike an image amplifier, converting each photon into a flash of light recorded by a time-tagging camera. b, After cluster identification, the data contains all coincidence events (blue and red dots) detected over time per pixel ( data from Ref. [CITATION:courme2023quantifying] ) . c, Properties such as strong spatial anti-correlations can thus be extracted. d, Optical microscope based on entangled photons and correlation measurement [CITATION:he2023quantum]. e, Image s of HeLa cell acquired by classical and quantum microscopy. Scale bar, 20 m . f , Experimental realization of quantum illumination [CITATION:gregory2020imaging]. g, The stray light (cage) superimposed on the object (bird) in the intensity image almost disappears when the image is reconstructed from the spatial correlations of the photons. h, Similar results are also obtained by placing an object (sleeping cat) in a conjugate plane of the crystal [CITATION:defienne2019quantum]. i, Quantum holography enabled by entanglement [CITATION:defienne2021polarization]. One photon from an entangled pair illuminates a birefringent phase object (bird feather), while the phase of its twin is controlled remotely using a spatial light modulator. j, By varying , the state is measured in different polarization bases , enabling reconstruction of the object's phase image. Scale bar, 0.5mm. Figure4 [ht] Figure5new_bis.png Microscope s based on imaging with undetected photons (a-e) and single photon emitters (f-h) . a, Reflected light microscope based using a `folded' imaging with undetected photon configuration [CITATION:kviatkovsky2022mid]. The sample is illuminated with mid-IR light while the image is formed onto the camera using near-IR. b, Image of a mouse heart sample acquired using conventional bright-field microscopy with visible light. c, d and e, Mid-IR microscopy of the identical sample using undetected photons for absorption imaging. f, Detecting quantum emission from an individual nanoscale emitter accomplished using a Hanbury-Brown-Twiss (HBT) measurement [CITATION:lounis2000photon]. g, The absence of coincidence detections, analyzed through the second-order correlation function G^ (2) ( ) , indicated photon antibunching experimentally . h, Image scanning microscopy (ISM) and Quantum-ISM images obtained from a scan of microtubules in a fixed cell labeled with fluorescent quantum dots [CITATION:tenne2019super]. Following a confocal scan, G^ (2) ( ) is measured between pairs of detectors for every scan step. The zero-delay dip at G^ (2) ( =0) serves as the contrast of Q-ISM. Scale bar is 0.5 m. Figure5",
+        "citation_keys": [
+          "rouviere2023ultra",
+          "casacio2021quantum",
+          "vidyapin2023characterisation",
+          "courme2023quantifying",
+          "he2023quantum",
+          "gregory2020imaging",
+          "defienne2019quantum",
+          "defienne2021polarization",
+          "kviatkovsky2022mid",
+          "lounis2000photon",
+          "tenne2019super"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 590,
+        "section_origin": "latex_command",
+        "section_id": "30"
+      }
+    ],
+    "figures": [
+      {
+        "index": 1,
+        "label": "Figure1",
+        "caption_latex": null,
+        "caption_text": "",
+        "content_sha256": "910fe04042a2d115272f60ceea6e59439345f5a829717adb104d80e9c3285e93"
+      },
+      {
+        "index": 2,
+        "label": "Figure3",
+        "caption_latex": "{\\textbf{Spatial-mode demultiplexing (SPADE) for optimal separation estimation.} SPADE  {decomposes} incoming light using the Hermite-Gaussian mode basis. Measuring the intensity {of} each mode is an optimal approach for transverse separation estimation. It provides orders of magnitude improvement in sensitivity for estimating closely spaced incoherent sources compared to direct diffraction-limited {imaging}. The numbers presented in this figure represent typical outcomes obtained using the {experiment} described in Ref.~\\cite{rouviere2023ultra}, where $d$ denotes the transverse {beam} separation in the image plane, and $w_0$ represents the {beams} waist in the same plane.}",
+        "caption_text": "Spatial-mode demultiplexing (SPADE) for optimal separation estimation. SPADE decomposes incoming light using the Hermite-Gaussian mode basis. Measuring the intensity of each mode is an optimal approach for transverse separation estimation. It provides orders of magnitude improvement in sensitivity for estimating closely spaced incoherent sources compared to direct diffraction-limited imaging . The numbers presented in this figure represent typical outcomes obtained using the experiment described in Ref. [CITATION:rouviere2023ultra], where d denotes the transverse beam separation in the image plane, and w_0 represents the beams waist in the same plane.",
+        "content_sha256": "23752f27ea992823bdf2ab08e96815133ae4dc91cfae8d466ad323f7f33b7aa4"
+      },
+      {
+        "index": 3,
+        "label": "Figure2",
+        "caption_latex": "\\textbf{Biological imaging with {bright} squeezed light.}  A quantum-enhanced image of a live yeast cell using bright squeezed light in stimulated Raman microscopy~\\cite{casacio2021quantum}. The frequency difference between the two illumination lasers was {set to} 2,850~cm$^{-1}$, a frequency {yielding} a strong Raman signal {from lipids}. A signal-to-noise {(SNR)} enhancement of 35\\% was reported compared to the {SNR} achievable using shot noise limited light. On the right{, }a sequence of images {depicts} two cells illuminated with approximated twice the light intensity, showing visible photodamage after exposure for only a few seconds.",
+        "caption_text": "Biological imaging with bright squeezed light. A quantum-enhanced image of a live yeast cell using bright squeezed light in stimulated Raman microscopy [CITATION:casacio2021quantum]. The frequency difference between the two illumination lasers was set to 2,850 cm ^ -1 , a frequency yielding a strong Raman signal from lipids . A signal-to-noise (SNR) enhancement of 35\\% was reported compared to the SNR achievable using shot noise limited light. On the right , a sequence of images depicts two cells illuminated with approximated twice the light intensity, showing visible photodamage after exposure for only a few seconds.",
+        "content_sha256": "09245d87c85ddd4e2429b7781cfc685d04d2ba779b54904ff053d65c5663368f"
+      },
+      {
+        "index": 4,
+        "label": "Figure4",
+        "caption_latex": "\\textbf{Imaging with {two-photon} states.} \\textbf{a,} Imaging technique for detecting photons coincidences~\\cite{vidyapin2023characterisation}. Photon pairs from SPDC strike an image amplifier, converting {each} photon into a flash of light {recorded} {by a} time-tagging camera. {\\textbf{b, }}After cluster identification, the data contains all coincidence events (blue and red dots) detected over time per pixel {(}data from Ref.~\\cite{courme2023quantifying}{)}.{\\textbf{c, }}Properties such as strong spatial anti-correlations can thus be extracted. \n\\textbf{d,} Optical microscope based on entangled photons and correlation measurement~\\cite{he2023quantum}. \\textbf{e,} Image{s} of HeLa cell acquired by classical and quantum microscopy. {Scale bar, 20$\\mu m$.}\n{{\\textbf{f}},} Experimental realization of quantum illumination~\\cite{gregory2020imaging}. {\n\\textbf{g}, The stray light (cage) superimposed on the object (bird) in the intensity image almost disappears when the image is reconstructed from the spatial correlations of the photons. } {\\textbf{h, }} Similar {results are also obtained} by placing an object (sleeping cat) in a conjugate plane of the crystal~\\cite{defienne2019quantum}. {{\\textbf{i},}} Quantum holography enabled by entanglement~\\cite{defienne2021polarization}. One photon from an entangled pair illuminates a birefringent phase object (bird feather), while the phase $\\theta$ of its twin is controlled remotely using a spatial light modulator.\\textbf{ j,} By varying $\\theta$, the state {is measured in different polarization bases}, enabling reconstruction of the object's phase image. {Scale bar, 0.5mm.}",
+        "caption_text": "Imaging with two-photon states. a, Imaging technique for detecting photons coincidences [CITATION:vidyapin2023characterisation]. Photon pairs from SPDC strike an image amplifier, converting each photon into a flash of light recorded by a time-tagging camera. b, After cluster identification, the data contains all coincidence events (blue and red dots) detected over time per pixel ( data from Ref. [CITATION:courme2023quantifying] ) . c, Properties such as strong spatial anti-correlations can thus be extracted. d, Optical microscope based on entangled photons and correlation measurement [CITATION:he2023quantum]. e, Image s of HeLa cell acquired by classical and quantum microscopy. Scale bar, 20 m . f , Experimental realization of quantum illumination [CITATION:gregory2020imaging]. g, The stray light (cage) superimposed on the object (bird) in the intensity image almost disappears when the image is reconstructed from the spatial correlations of the photons. h, Similar results are also obtained by placing an object (sleeping cat) in a conjugate plane of the crystal [CITATION:defienne2019quantum]. i, Quantum holography enabled by entanglement [CITATION:defienne2021polarization]. One photon from an entangled pair illuminates a birefringent phase object (bird feather), while the phase of its twin is controlled remotely using a spatial light modulator. j, By varying , the state is measured in different polarization bases , enabling reconstruction of the object's phase image. Scale bar, 0.5mm.",
+        "content_sha256": "9ff027552349f3cb3697b2414091e5bd4845a1595ae5aaab614581368d5a3aea"
+      },
+      {
+        "index": 5,
+        "label": "Figure5",
+        "caption_latex": "{{\\textbf{ Microscope{s} based on imaging with undetected photons (a-e)  {and single photon emitters (f-h)}}}}. {\\textbf{a,} {Reflected light microscope based using a `folded' imaging with undetected photon configuration~\\cite{kviatkovsky2022mid}. The sample is illuminated with mid-IR light while the image is formed onto the camera using near-IR.} \\textbf{b,} Image of a mouse heart sample {acquired using conventional} bright-field microscopy with visible light. \\textbf{c, d} and \\textbf{e}, Mid-IR microscopy of the identical sample using undetected photons for absorption imaging. \\textbf{f,} Detecting quantum emission from an individual nanoscale emitter accomplished using a Hanbury-Brown-Twiss (HBT) measurement~\\cite{lounis2000photon}. \\textbf{g},} The absence of coincidence detections, {analyzed} through the second-order correlation function $G^{(2)}(\\tau)$, {indicated} photon antibunching {experimentally}.\\textbf{ h,} Image scanning microscopy (ISM) and Quantum-ISM images obtained from a scan of microtubules in a fixed cell labeled with\nfluorescent quantum dots~\\cite{tenne2019super}. Following a confocal scan, $G^{(2)}(\\tau)$ is measured between pairs of detectors for every scan step. The zero-delay dip at $G^{(2)}(\\tau=0)$ serves as the contrast of Q-ISM. Scale bar is 0.5 $\\mu$m.",
+        "caption_text": "Microscope s based on imaging with undetected photons (a-e) and single photon emitters (f-h) . a, Reflected light microscope based using a `folded' imaging with undetected photon configuration [CITATION:kviatkovsky2022mid]. The sample is illuminated with mid-IR light while the image is formed onto the camera using near-IR. b, Image of a mouse heart sample acquired using conventional bright-field microscopy with visible light. c, d and e, Mid-IR microscopy of the identical sample using undetected photons for absorption imaging. f, Detecting quantum emission from an individual nanoscale emitter accomplished using a Hanbury-Brown-Twiss (HBT) measurement [CITATION:lounis2000photon]. g, The absence of coincidence detections, analyzed through the second-order correlation function G^ (2) ( ) , indicated photon antibunching experimentally . h, Image scanning microscopy (ISM) and Quantum-ISM images obtained from a scan of microtubules in a fixed cell labeled with fluorescent quantum dots [CITATION:tenne2019super]. Following a confocal scan, G^ (2) ( ) is measured between pairs of detectors for every scan step. The zero-delay dip at G^ (2) ( =0) serves as the contrast of Q-ISM. Scale bar is 0.5 m.",
+        "content_sha256": "2d2d23330d3c9cb39be76805bd7ab47657d58828262b399f2e52f71e4b4b7f3c"
+      }
+    ],
+    "tables": [
+      {
+        "index": 1,
+        "label": "table",
+        "caption_latex": null,
+        "caption_text": "",
+        "content_sha256": "80f4709c1a75a4f399994d5bb7fd2b9070f65d3be5385ff06fde1062a54418da"
+      }
+    ],
+    "citation_keys_all": [
+      "lupo2016ultimate",
+      "giovannetti2011advances",
+      "casacio2021quantum",
+      "tenne2019super",
+      "kviatkovsky2020microscopy",
+      "lloyd2008enhanced",
+      "boto2000quantum",
+      "crawford2023towards",
+      "kolobov2007quantum",
+      "genovese2016real",
+      "moreau2019imaging",
+      "gatti2008quantum",
+      "gilaberte2019perspectives",
+      "magana2019quantum",
+      "shih2007quantum",
+      "lubin2022photon",
+      "moodley2024advances",
+      "kocher1967",
+      "burnham1970observation",
+      "kimble1977",
+      "slusher1985",
+      "xiao1987precision",
+      "kolobov1991",
+      "treps2002surpassing",
+      "schwartz2013superresolution",
+      "monticone2014beating",
+      "pittman1995optical",
+      "bennink2002",
+      "valencia2005",
+      "d2001two",
+      "klyshko1977",
+      "hong1986",
+      "rarity1987",
+      "laurat2003",
+      "iskhakov2016",
+      "brambilla2008",
+      "brida2010experimental",
+      "wang1991",
+      "lemos2014quantum",
+      "cramer1999mathematical",
+      "rao1947minimum",
+      "caves1981quantum",
+      "helstrom1969quantum",
+      "braunstein1994statistical",
+      "pezze2018quantum",
+      "fabre2020modes",
+      "gessner2023estimation",
+      "gessner2020superresolution",
+      "pinel2012ultimate",
+      "treps2003quantum",
+      "tsang2016quantum",
+      "boucher2020spatial",
+      "santamaria2023spatial",
+      "rouviere2023ultra",
+      "Silberhorn21",
+      "Tan:23",
+      "bowen2002recovery",
+      "mccormick2007strong",
+      "harry2010advanced",
+      "dwyer2022squeezing",
+      "taylor2016quantum",
+      "vahlbruch2016detection",
+      "lawrie2019quantum",
+      "taylor2013biological",
+      "taylor2014subdiffraction",
+      "pooser2020truncated",
+      "dowran2018quantum",
+      "pooser2016plasmonic",
+      "de2020quantum",
+      "xu2022stimulated",
+      "xu2022quantum",
+      "xu2023dual",
+      "li2022quantum",
+      "cheng2015vibrational",
+      "camp2015chemically",
+      "fu2006characterization",
+      "samantaray2017realization",
+      "ortolano2023quantum",
+      "madonini2021single",
+      "vidyapin2023characterisation",
+      "giovannetti2009sub",
+      "reichert2018massively",
+      "toninelli2019resolution",
+      "he2023quantum",
+      "unternahrer2018super",
+      "ono2013entanglement",
+      "israel2014supersensitive",
+      "camphausen2021quantum",
+      "defienne2022pixel",
+      "devaux2020imaging",
+      "ndagano2022quantum",
+      "lyons_nm",
+      "lopaeva2013experimental",
+      "defienne2019quantum",
+      "gregory2020imaging",
+      "zhao2022light",
+      "england2019quantum",
+      "liu2023compact",
+      "zhang2023quantum",
+      "devaux2019quantum",
+      "defienne2021polarization",
+      "zhang2023snapshot",
+      "hodgson2023reconfigurable",
+      "cameron2023quantum",
+      "aspden2015photon",
+      "bornman2019ghost",
+      "somaschi2016near",
+      "wang1991observation",
+      "Cardoso2017",
+      "lemos2022quantum",
+      "lahiri2019nonclassicality",
+      "shapiro2015",
+      "kolobov2017",
+      "viswanathan2021position",
+      "fuenzalida2020resolution",
+      "basset2023experimental",
+      "santos2022subdiffraction",
+      "kviatkovsky2022mid",
+      "kutas2020terahertz",
+      "paterova2020hyperspectral",
+      "paterova2020quantum",
+      "gilaberte2021video",
+      "pearce2023practical",
+      "topfer2022quantum",
+      "valles2018optical",
+      "paterova2018tunable",
+      "vanselow2020frequency",
+      "machado2020optical",
+      "kalashnikov2016infrared",
+      "kaufmann2022mid",
+      "placke2023fourier",
+      "hashimoto2023broadband",
+      "lindner2023high",
+      "thiel2007quantum",
+      "oppel2012",
+      "dertinger2009fast",
+      "israel2017quantum",
+      "lubin2019quantum",
+      "Sroda20",
+      "classen2017superresolution",
+      "liu2022resolution",
+      "field2016superresolved",
+      "weston2002measuring",
+      "wayne2022500",
+      "resta2023gigahertz",
+      "rossman2019rapid",
+      "kudyshev2023machine",
+      "courme2023quantifying",
+      "lounis2000photon"
+    ],
+    "equation_environment_count_total": 0
+  },
+  "stats": {
+    "section_count": 30,
+    "figure_count": 5,
+    "table_count": 1,
+    "word_count_abstract": 120,
+    "word_count_body_text": 7530
+  },
+  "warnings": []
+}

@@ -1,0 +1,514 @@
+{
+  "document_id": "19_2411.11210",
+  "kind": "empirical_paper",
+  "priority_class": "empirical_examples",
+  "source_files": {
+    "paper_dir": "data/targets/nature_family_optics/raw_sources/19_2411.11210",
+    "source_dir": "data/targets/nature_family_optics/raw_sources/19_2411.11210/source",
+    "main_tex": "data/targets/nature_family_optics/raw_sources/19_2411.11210/source/arxiv.tex",
+    "resolved_includes": [],
+    "skipped_supplementary_includes": []
+  },
+  "paper_metadata": {
+    "rank": 19,
+    "title": "Continuously tunable coherent pulse generation in a semiconductor laser",
+    "doi": "https://doi.org/10.1038/s41586-026-10387-w",
+    "journal": {
+      "name": "Nature",
+      "openalex_source_id": "https://openalex.org/S137773608",
+      "publication_date": "2024-11-17"
+    },
+    "openalex": {
+      "id": "https://openalex.org/W4404570690"
+    },
+    "topic_filter": {
+      "label": "laser",
+      "reason": "title-match: laser"
+    },
+    "arxiv": {
+      "id": "2411.11210",
+      "versioned_id": "2411.11210v1",
+      "title": "Continuously tunable coherent pulse generation in semiconductor lasers",
+      "published": "2024-11-18T00:13:58Z",
+      "updated": "2024-11-18T00:13:58Z",
+      "doi": "10.1038/s41586-026-10387-w",
+      "categories": [
+        "physics.optics"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2411.11210",
+      "source_url": "https://arxiv.org/e-print/2411.11210",
+      "source_mime_type": "application/gzip",
+      "source_verified": true
+    },
+    "matching": {
+      "title_match_score": 0.9787
+    }
+  },
+  "download_metadata": {
+    "downloaded_at_utc": "2026-05-01T08:33:05+00:00",
+    "archive_path": "data/targets/nature_family_optics/raw_sources/19_2411.11210/source_archive.tar.gz",
+    "archive_kind": "tar.gz",
+    "observed_content_type": "application/gzip",
+    "sha256": "8907cdd9f3adbd9f8e2b2ff832d0580ab314b0bd7c6e0f50bb6f60af2d3c6fae",
+    "extracted_dir": "data/targets/nature_family_optics/raw_sources/19_2411.11210/source",
+    "extracted_file_count": 8,
+    "reused_existing": true
+  },
+  "main_file_detection": {
+    "selected_main_tex": "data/targets/nature_family_optics/raw_sources/19_2411.11210/source/arxiv.tex",
+    "selected_score": 217.0,
+    "selected_score_breakdown": {
+      "title_present": 80.0,
+      "abstract_present": 50.0,
+      "section_count": 30.0,
+      "uses_input_bonus": 0.0,
+      "main_name_bonus": 15.0,
+      "supplement_penalty": 0.0,
+      "title_similarity": 42.0
+    },
+    "candidates": [
+      {
+        "path": "data/targets/nature_family_optics/raw_sources/19_2411.11210/source/arxiv.tex",
+        "title": "Continuously tunable coherent pulse generation in semiconductor lasers",
+        "has_abstract": true,
+        "uses_input": false,
+        "section_count": 10,
+        "score": 217.0
+      }
+    ]
+  },
+  "latex_metadata": {
+    "documentclass": {
+      "class_name": "revtex4-1",
+      "options": [
+        "aip",
+        "reprint",
+        "10pt"
+      ],
+      "raw_options": "aip,reprint, 10pt"
+    },
+    "packages": [
+      {
+        "packages": [
+          "graphicx"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "siunitx"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "lineno"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "amsmath"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "amssymb"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "mathtools"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "enumitem"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "xr-hyper"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "hyperref"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "fontenc"
+        ],
+        "options": [
+          "T1"
+        ]
+      },
+      {
+        "packages": [
+          "inputenc"
+        ],
+        "options": [
+          "utf8"
+        ]
+      }
+    ],
+    "comment_directives": [
+      "\\usepackage{times}",
+      "etc.",
+      "\\makeatletter",
+      "\\let\\@fnsymbol\\@fnsymbol@latex",
+      "\\@booleanfalse\\altaffilletter@sw",
+      "\\makeatother",
+      "\\usepackage{dblfloatfix}",
+      "equations from TUM",
+      "mention also less sensitive to mechanical vibrations? Since mode spacing is fully determined by the RF source.",
+      "add citations from the Supplementary"
+    ],
+    "keywords_latex": null,
+    "keywords_text": "",
+    "uses_input_or_include": false
+  },
+  "content": {
+    "title_latex": "Continuously tunable coherent pulse generation in semiconductor lasers",
+    "title_text": "Continuously tunable coherent pulse generation in semiconductor lasers",
+    "abstract_latex": "In a laser, the control of its spectral emission depends on the physical dimensions of the optical resonator, limiting it to a set of discrete cavity modes at specific frequencies. Here, we overcome this fundamental limit by demonstrating a monolithic semiconductor laser with a continuously tunable repetition rate from 4 up to 16 GHz, by employing a microwave driving signal that induces a spatiotemporal gain modulation along the entire laser cavity, generating intracavity mode-locked pulses with a continuously tunable group velocity. At the output, frequency combs with continuously tunable mode spacings are generated in the frequency domain, and coherent pulse trains with continuously tunable repetition rates are generated in the time domain. Our results pave the way for fully tunable chip-scale lasers and frequency combs, advantageous for use in a diverse variety of fields, from fundamental studies to applications such as high-resolution and dual-comb spectroscopy.",
+    "abstract_text": "In a laser, the control of its spectral emission depends on the physical dimensions of the optical resonator, limiting it to a set of discrete cavity modes at specific frequencies. Here, we overcome this fundamental limit by demonstrating a monolithic semiconductor laser with a continuously tunable repetition rate from 4 up to 16 GHz, by employing a microwave driving signal that induces a spatiotemporal gain modulation along the entire laser cavity, generating intracavity mode-locked pulses with a continuously tunable group velocity. At the output, frequency combs with continuously tunable mode spacings are generated in the frequency domain, and coherent pulse trains with continuously tunable repetition rates are generated in the time domain. Our results pave the way for fully tunable chip-scale lasers and frequency combs, advantageous for use in a diverse variety of fields, from fundamental studies to applications such as high-resolution and dual-comb spectroscopy.",
+    "abstract_source": "abstract_environment",
+    "front_matter": {
+      "pre_section_latex": "",
+      "pre_section_text": "",
+      "pre_section_word_count": 0,
+      "lead_paragraph_latex": "",
+      "lead_paragraph_text": "",
+      "lead_paragraph_word_count": 0,
+      "lead_paragraph_is_bold": false
+    },
+    "sections": [
+      {
+        "level": "section",
+        "starred": true,
+        "heading_latex": "Introduction",
+        "heading_text": "Introduction",
+        "label": null,
+        "content_latex": "Ever since the first demonstrations of the maser by Schawlow and Townes \\cite{SchawlowTownesMasers_PR1958} and of the optical laser by Maiman in 1960 \\cite{Maiman_Nature1960}, a resonant optical cavity has been a crucial component of a given laser system, providing a set of cavity resonances which can be excited and amplified in combination with a gain medium. The possibility to excite one or many cavity modes is intrinsically related to the laser gain medium bandwidth, the physical dimensions of the cavity and the reflection coefficients of its output couplers, which have a fundamental role in the equations governing the laser dynamics \\cite{siegman1986lasers}. In the simplest configuration of a Fabry-Pérot laser cavity with two partially reflective mirrors \\cite{ismail2016fabry}, the frequency spacing between neighboring laser modes, or \\textit{repetition rate} ($f_{\\mathrm{rep}}$), is determined by the cavity resonances and is inversely proportional to the cavity length $L$ through the relation $f_{\\mathrm{rep}}=\\frac{c}{2n_{\\mathrm{g}}L}$, where $c$ is the speed of light in vacuum and $n_{\\mathrm{g}}$ is the group refractive index of the optical mode propagating within the laser medium \\cite{siegman1986lasers}. \n\nEspecially interesting is the case when the laser modes are locked through a nonlinear optical process, e.g., four-wave mixing, generating a spectrum with equidistant modes. These can be described by the relation $f_n=f_{\\mathrm{ceo}}+n\\times f_{\\mathrm{rep}}$, where the carrier-envelope offset frequency $f_{\\mathrm{ceo}}$ is related to the chromatic dispersion of the optical cavity. In the case where both $f_{\\mathrm{ceo}}$ and $f_{\\mathrm{rep}}$ are stabilized and locked to a referenced standard, a frequency comb is generated\\cite{udem2002optical, diddams2020optical}, which can be described as a set of perfectly equidistant and phase-locked lasing modes in the frequency domain, corresponding to a perfectly periodic output waveform envelope in the time domain. Depending on the phases of the individual modes, the laser output in the time domain will consist of a train of (ultrashort) optical pulses (AM combs)\\cite{keller2021ultrafast} or of a more complex periodic waveform (FM combs) \\cite{hugi2012mid, burghoff2020unraveling,opavcak2019theory, senica2023frequency}. \n\nThe repetition rate $f_{\\mathrm{rep}}$ of a laser can be tuned by modifying the cavity resonances, either by changing the cavity length $L$ or the material permittivity $\\varepsilon$.  With harmonic mode-locking, integer harmonics of the fundamental repetition rate can be excited as well using passive \\cite{komarov2006passive} and active techniques\\cite{becker1972harmonic}, or by generating multi-soliton states (Turing rolls)\\cite{herr2014temporal}. However, these methods provide only a discrete change of the repetition rate. In a monolithic configuration, where the cavity dimensions are constant, $f_{\\mathrm{rep}}$ can be continuously changed by a few percent at most \\cite{Guo_MArandi_Science_2024}.",
+        "content_text": "Ever since the first demonstrations of the maser by Schawlow and Townes [CITATION:SchawlowTownesMasers_PR1958] and of the optical laser by Maiman in 1960 [CITATION:Maiman_Nature1960], a resonant optical cavity has been a crucial component of a given laser system, providing a set of cavity resonances which can be excited and amplified in combination with a gain medium. The possibility to excite one or many cavity modes is intrinsically related to the laser gain medium bandwidth, the physical dimensions of the cavity and the reflection coefficients of its output couplers, which have a fundamental role in the equations governing the laser dynamics [CITATION:siegman1986lasers]. In the simplest configuration of a Fabry-Pérot laser cavity with two partially reflective mirrors [CITATION:ismail2016fabry], the frequency spacing between neighboring laser modes, or repetition rate ( f_ rep ), is determined by the cavity resonances and is inversely proportional to the cavity length L through the relation f_ rep =c 2n_ g L , where c is the speed of light in vacuum and n_ g is the group refractive index of the optical mode propagating within the laser medium [CITATION:siegman1986lasers]. Especially interesting is the case when the laser modes are locked through a nonlinear optical process, e.g., four-wave mixing, generating a spectrum with equidistant modes. These can be described by the relation f_n=f_ ceo +n f_ rep , where the carrier-envelope offset frequency f_ ceo is related to the chromatic dispersion of the optical cavity. In the case where both f_ ceo and f_ rep are stabilized and locked to a referenced standard, a frequency comb is generated[CITATION:udem2002optical, diddams2020optical], which can be described as a set of perfectly equidistant and phase-locked lasing modes in the frequency domain, corresponding to a perfectly periodic output waveform envelope in the time domain. Depending on the phases of the individual modes, the laser output in the time domain will consist of a train of (ultrashort) optical pulses (AM combs)[CITATION:keller2021ultrafast] or of a more complex periodic waveform (FM combs) [CITATION:hugi2012mid, burghoff2020unraveling,opavcak2019theory, senica2023frequency]. The repetition rate f_ rep of a laser can be tuned by modifying the cavity resonances, either by changing the cavity length L or the material permittivity . With harmonic mode-locking, integer harmonics of the fundamental repetition rate can be excited as well using passive [CITATION:komarov2006passive] and active techniques[CITATION:becker1972harmonic], or by generating multi-soliton states (Turing rolls)[CITATION:herr2014temporal]. However, these methods provide only a discrete change of the repetition rate. In a monolithic configuration, where the cavity dimensions are constant, f_ rep can be continuously changed by a few percent at most [CITATION:Guo_MArandi_Science_2024].",
+        "citation_keys": [
+          "SchawlowTownesMasers_PR1958",
+          "Maiman_Nature1960",
+          "siegman1986lasers",
+          "ismail2016fabry",
+          "udem2002optical",
+          "diddams2020optical",
+          "keller2021ultrafast",
+          "hugi2012mid",
+          "burghoff2020unraveling",
+          "opavcak2019theory",
+          "senica2023frequency",
+          "komarov2006passive",
+          "becker1972harmonic",
+          "herr2014temporal",
+          "Guo_MArandi_Science_2024"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 419,
+        "section_origin": "latex_command",
+        "section_id": "01"
+      },
+      {
+        "level": "subsection",
+        "starred": true,
+        "heading_latex": "Frequency-tunable active mode-locking",
+        "heading_text": "Frequency-tunable active mode-locking",
+        "label": null,
+        "content_latex": "In standard active mode-locking, a modulator element is placed within the laser cavity, as illustrated in Fig. \\ref{fig:Concept}(a). Its role is to modulate the optical gain (or losses), such that a short net gain time window opens, allowing for the generation of short pulses. The modulator element is typically separated from the gain element and is spatially confined to a small fraction of the laser cavity. In this case, the modulator frequency needs to be resonant with the cavity repetition rate, as a spatially stationary net gain window is generated. Detuning the modulator frequency by a significant fraction of the repetition rate hinders the formation of short pulses, as the modulator element cannot affect the light propagation throughout most of the laser cavity, which would fall out of sync with the detuned net gain window.\n\n\\begin{figure*}[tb]\n\\centering\n\\includegraphics[width=0.6\\linewidth]{fig/Figure_Concept.pdf}\n\\caption{\\textbf{Overview of the general operating principle}. \\textbf{(a)} In standard active mode-locking, the spatially confined modulator is synchronized to the cavity repetition rate, opening a stationary net gain window. \\textbf{(b)} In our work, tunable active mode-locking is enabled by a spatiotemporal gain modulation along the entire lasing cavity. The resulting standing modulation wave (white dashed line) has a phase velocity that is proportional to the modulation frequency, generating a tunable traveling net gain window. \\textbf{(c)} Results of our numerical model in three different regimes in a co-propagating frame (averaged over the forward propagation cycle). Any shift between the peak of the optical pulse and the modulation wave results in a gain/loss gradient throughout the optical pulse, effectively speeding it up or slowing it down, such that the new repetition rate is synchronized to the external modulation frequency.}\n\\label{fig:Concept}\n\\end{figure*}\n\nIn this work, we propose a novel regime, where the repetition rate of a mode-locked semiconductor laser can be tuned continuously and significantly both above and below the fundamental frequency defined by the cavity length. As sketched in Fig. \\ref{fig:Concept}(b), this is enabled by a spatiotemporal gain modulation along the entire laser device via an external microwave signal that modulates the laser bias. In this configuration, the modulator can induce a spatially extended gain/loss wave, resulting in a traveling net gain window that affects the optical pulse propagation along the entire device length. It is important to note that the distributed modulator element should generate a standing gain/loss modulation wave. This way, its phase velocity, i.e., the propagation velocity of the traveling net gain window, is proportional to the modulation frequency, which is crucial for generating tunable optical pulses. In a real device, this can be implemented by injecting microwaves at one end of the low-loss waveguide and imposing reflective boundary conditions, such that the interference between counterpropagating microwaves generates a (quasi-) standing wave.\n\nTo understand the basic properties and stability of such a system, we developed an analytical model by expanding the Haus-type master equation framework presented in Refs. \\cite{haus1975theoryC,KaertnerPhysRevLett1999}. These models describe the optical pulse by its roundtrip-averaged envelope, giving Gaussian pulse solutions for arbitrary values of detuning from the roundtrip frequency. While the detailed derivation of our model is in the Supplementary Material, we present here the main expression describing the evolution of the electric field $E^{\\pm}$ in a co-propagating frame, neglecting chromatic dispersion:\n\n\n\\begin{equation}\n\\pm\\partial_{x}E^{\\pm}=\\delta^{\\pm}\\partial_{\\tau}E^{\\pm}+\\frac{1}\n{2}\\left(  g^{\\pm}+g_{\\omega\n}\\partial_{\\tau}^{2}-a\\right)  E^{\\pm},\n\\label{eq:analytical_eq}\n\\end{equation}\nwith the detuning parameter $\\delta^{\\pm}=\\left(  v_{\\mathrm{m}}^{\\pm}\\right)\n^{-1}-v_{\\mathrm{g,0}}^{-1}$ (defined as the difference between the inverse optical group velocities in the modulated and unmodulated cavity), the saturated time-modulated gain $g^{\\pm}$, the spectral gain bandwidth in parabolic approximation $g_{\\omega\n}$ and the loss coefficient $a$. By assuming a Gaussian pulse shape, a stationary analytical solution can be obtained, which relates the detuning $\\delta^{\\pm}$ with the gain slope $g_{1}^{\\pm}$ and the FWHM pulse duration $T^{\\pm}$:\n\n\\begin{equation}\n\\delta^{\\pm}=g_{1}^{\\pm}\\left(  T^{\\pm}\\right)  ^{2}/\\left(  8\\ln2\\right).\n\\label{eq:analytical_pulse}\n\\end{equation}\n\n\nWe can now develop an intuitive understanding of the tunable mode-locking mechanism. In Fig. \\ref{fig:Concept}(c), we plot the numerical model solutions, averaged over the forward propagation cycle, for three different typical regimes in the co-propagating frame. These have been obtained with a semiclassical Maxwell-density matrix formalism which features a generalized multilevel Hamiltonian, containing light-matter interaction as well as tunneling across thick barriers (see Supplementary Material, equations 1-3). In order to reduce the numerical load, we invoke the rotating wave approximation. The RF modulation is modeled by solving the transmission line equations across the waveguide and considering the bias dependence of the active region Hamiltonian and Lindbladian \\cite{jirauschek2023theory}. \n\nSince the period of the modulation wave is determined by the external modulation frequency $f_{\\mathrm{mod}}$, the traveling net gain window completes a full roundtrip in time $1/f_{\\mathrm{mod}}$. When the modulation frequency matches the natural repetition rate ($f_{\\mathrm{mod}}=f_{\\mathrm{rep,0}}$), the group velocity of the optical pulse and the phase velocity of the modulation wave are also matched naturally. The peaks of the optical pulse and the gain/loss modulation wave are aligned (synchronized), converging to the standard active-mode locking case. However, when the modulation frequency is positively detuned ($f_{\\mathrm{mod}}>f_{\\mathrm{rep,0}}$), an optical pulse initially propagating with the natural group velocity will be slower than the traveling gain/loss window, thus experiencing a gain/loss gradient, i.e., more gain at its leading than its trailing edge, which will experience loss. For sufficiently large modulation amplitudes, this will continuously deform the propagating pulse, effectively increasing its group velocity and matching it to the increased velocity of the traveling net gain window. The opposite effect will happen for modulation frequencies below the natural repetition rate ($f_{\\mathrm{mod}}<f_{\\mathrm{rep,0}}$), i.e., the pulse will be initially faster than the gain/loss wave and effectively slowed down. These different regimes are clearly visible in Fig. \\ref{fig:Concept}(c), where the optical pulse is either aligned with, ahead of, or lagging behind the peak of the modulation wave. In all the cases, the average group velocity of the intracavity optical waveform envelope will be adjusted such that the roundtrip time is perfectly synchronized to the modulation frequency. \n\n\\begin{figure*}[tbp]\n\\centering\n\\includegraphics[width=0.9\\linewidth]{fig/Figure_Overview.pdf}\n\\caption{\\textbf{Device geometry and basic properties.} \\textbf{(a)} Illustration of the experimental platform, where microwaves are injected into a planarized waveguide with a semiconductor laser core (THz QCL). A radio-frequency (RF) wave (blue) is formed along the entire lasing cavity, generating intracavity mode-locked pulses (green) with a tunable group velocity. \\textbf{(b)} Simulated 2D waveguide cross-section electric field intensity profiles for the propagating electromagnetic mode at the lasing frequency (3 THz, confined to the active core) and at microwave frequencies (10 GHz, spread across the planarized waveguide). \\textbf{(c)} 3D simulation results of the RF field distribution along the center of a 4 mm long active waveguide, when injected from the back facet (left side), forming a frequency-dependent wave pattern. The amplitude and phase are shown in blue and red, respectively.}\n\\label{fig:Overview}\n\\end{figure*}\n\nBy comparing the simulation results to equation~\\ref{eq:analytical_pulse} obtained by the analytical model, it can be shown that the pulse pulling due to the gain slope explains the continuous tunability (see Supplementary material, Table S1). This way, a coherent pulse train with an arbitrary repetition rate can be synthesized by simply tuning the microwave driving signal over a wide range of frequencies, regardless of the amount of detuning to the natural cavity repetition rate. In the frequency domain, this generates frequency combs with a continuously tunable mode spacing. The crucial aspect is that the tunable mode-locked laser is no longer limited to lase on the usual longitudinal cavity modes imposed by the device dimensions. Instead, virtually any discrete lasing frequency within the gain bandwidth can be excited, as the frequencies of the lasing lines are simply a Fourier transform of the continuously tunable periodic pulse train at the output.",
+        "content_text": "In standard active mode-locking, a modulator element is placed within the laser cavity, as illustrated in Fig. [REF:fig:Concept](a). Its role is to modulate the optical gain (or losses), such that a short net gain time window opens, allowing for the generation of short pulses. The modulator element is typically separated from the gain element and is spatially confined to a small fraction of the laser cavity. In this case, the modulator frequency needs to be resonant with the cavity repetition rate, as a spatially stationary net gain window is generated. Detuning the modulator frequency by a significant fraction of the repetition rate hinders the formation of short pulses, as the modulator element cannot affect the light propagation throughout most of the laser cavity, which would fall out of sync with the detuned net gain window. [tb] fig/Figure_Concept.pdf Overview of the general operating principle. (a) In standard active mode-locking, the spatially confined modulator is synchronized to the cavity repetition rate, opening a stationary net gain window. (b) In our work, tunable active mode-locking is enabled by a spatiotemporal gain modulation along the entire lasing cavity. The resulting standing modulation wave (white dashed line) has a phase velocity that is proportional to the modulation frequency, generating a tunable traveling net gain window. (c) Results of our numerical model in three different regimes in a co-propagating frame (averaged over the forward propagation cycle). Any shift between the peak of the optical pulse and the modulation wave results in a gain/loss gradient throughout the optical pulse, effectively speeding it up or slowing it down, such that the new repetition rate is synchronized to the external modulation frequency. fig:Concept In this work, we propose a novel regime, where the repetition rate of a mode-locked semiconductor laser can be tuned continuously and significantly both above and below the fundamental frequency defined by the cavity length. As sketched in Fig. [REF:fig:Concept](b), this is enabled by a spatiotemporal gain modulation along the entire laser device via an external microwave signal that modulates the laser bias. In this configuration, the modulator can induce a spatially extended gain/loss wave, resulting in a traveling net gain window that affects the optical pulse propagation along the entire device length. It is important to note that the distributed modulator element should generate a standing gain/loss modulation wave. This way, its phase velocity, i.e., the propagation velocity of the traveling net gain window, is proportional to the modulation frequency, which is crucial for generating tunable optical pulses. In a real device, this can be implemented by injecting microwaves at one end of the low-loss waveguide and imposing reflective boundary conditions, such that the interference between counterpropagating microwaves generates a (quasi-) standing wave. To understand the basic properties and stability of such a system, we developed an analytical model by expanding the Haus-type master equation framework presented in Refs. [CITATION:haus1975theoryC,KaertnerPhysRevLett1999]. These models describe the optical pulse by its roundtrip-averaged envelope, giving Gaussian pulse solutions for arbitrary values of detuning from the roundtrip frequency. While the detailed derivation of our model is in the Supplementary Material, we present here the main expression describing the evolution of the electric field E^ in a co-propagating frame, neglecting chromatic dispersion: _ x E^ = ^ _ E^ +1 2 ( g^ +g_ _ ^ 2 -a ) E^ , eq:analytical_eq with the detuning parameter ^ = ( v_ m ^ ) ^ -1 -v_ g,0 ^ -1 (defined as the difference between the inverse optical group velocities in the modulated and unmodulated cavity), the saturated time-modulated gain g^ , the spectral gain bandwidth in parabolic approximation g_ and the loss coefficient a . By assuming a Gaussian pulse shape, a stationary analytical solution can be obtained, which relates the detuning ^ with the gain slope g_ 1 ^ and the FWHM pulse duration T^ : ^ =g_ 1 ^ ( T^ ) ^ 2 / ( 8 2 ). eq:analytical_pulse We can now develop an intuitive understanding of the tunable mode-locking mechanism. In Fig. [REF:fig:Concept](c), we plot the numerical model solutions, averaged over the forward propagation cycle, for three different typical regimes in the co-propagating frame. These have been obtained with a semiclassical Maxwell-density matrix formalism which features a generalized multilevel Hamiltonian, containing light-matter interaction as well as tunneling across thick barriers (see Supplementary Material, equations 1-3). In order to reduce the numerical load, we invoke the rotating wave approximation. The RF modulation is modeled by solving the transmission line equations across the waveguide and considering the bias dependence of the active region Hamiltonian and Lindbladian [CITATION:jirauschek2023theory]. Since the period of the modulation wave is determined by the external modulation frequency f_ mod , the traveling net gain window completes a full roundtrip in time 1/f_ mod . When the modulation frequency matches the natural repetition rate ( f_ mod =f_ rep,0 ), the group velocity of the optical pulse and the phase velocity of the modulation wave are also matched naturally. The peaks of the optical pulse and the gain/loss modulation wave are aligned (synchronized), converging to the standard active-mode locking case. However, when the modulation frequency is positively detuned ( f_ mod >f_ rep,0 ), an optical pulse initially propagating with the natural group velocity will be slower than the traveling gain/loss window, thus experiencing a gain/loss gradient, i.e., more gain at its leading than its trailing edge, which will experience loss. For sufficiently large modulation amplitudes, this will continuously deform the propagating pulse, effectively increasing its group velocity and matching it to the increased velocity of the traveling net gain window. The opposite effect will happen for modulation frequencies below the natural repetition rate ( f_ mod <f_ rep,0 ), i.e., the pulse will be initially faster than the gain/loss wave and effectively slowed down. These different regimes are clearly visible in Fig. [REF:fig:Concept](c), where the optical pulse is either aligned with, ahead of, or lagging behind the peak of the modulation wave. In all the cases, the average group velocity of the intracavity optical waveform envelope will be adjusted such that the roundtrip time is perfectly synchronized to the modulation frequency. [tbp] fig/Figure_Overview.pdf Device geometry and basic properties. (a) Illustration of the experimental platform, where microwaves are injected into a planarized waveguide with a semiconductor laser core (THz QCL). A radio-frequency (RF) wave (blue) is formed along the entire lasing cavity, generating intracavity mode-locked pulses (green) with a tunable group velocity. (b) Simulated 2D waveguide cross-section electric field intensity profiles for the propagating electromagnetic mode at the lasing frequency (3 THz, confined to the active core) and at microwave frequencies (10 GHz, spread across the planarized waveguide). (c) 3D simulation results of the RF field distribution along the center of a 4 mm long active waveguide, when injected from the back facet (left side), forming a frequency-dependent wave pattern. The amplitude and phase are shown in blue and red, respectively. fig:Overview By comparing the simulation results to equation [REF:eq:analytical_pulse] obtained by the analytical model, it can be shown that the pulse pulling due to the gain slope explains the continuous tunability (see Supplementary material, Table S1). This way, a coherent pulse train with an arbitrary repetition rate can be synthesized by simply tuning the microwave driving signal over a wide range of frequencies, regardless of the amount of detuning to the natural cavity repetition rate. In the frequency domain, this generates frequency combs with a continuously tunable mode spacing. The crucial aspect is that the tunable mode-locked laser is no longer limited to lase on the usual longitudinal cavity modes imposed by the device dimensions. Instead, virtually any discrete lasing frequency within the gain bandwidth can be excited, as the frequencies of the lasing lines are simply a Fourier transform of the continuously tunable periodic pulse train at the output.",
+        "citation_keys": [
+          "haus1975theoryC",
+          "KaertnerPhysRevLett1999",
+          "jirauschek2023theory"
+        ],
+        "equation_environment_count": 2,
+        "figure_refs": [
+          "fig:Concept"
+        ],
+        "table_refs": [],
+        "word_count_text": 1295,
+        "section_origin": "latex_command",
+        "section_id": "02"
+      },
+      {
+        "level": "subsection",
+        "starred": true,
+        "heading_latex": "Experimental platform",
+        "heading_text": "Experimental platform",
+        "label": null,
+        "content_latex": "For the experimental demonstration, we use a broadband planarized terahertz quantum cascade laser (THz QCL) \\cite{senica2022planarized}. In general, QCLs are electrically pumped semiconductor lasers based on intersubband transitions \\cite{faist1994quantum}, allowing for narrow- and broadband emission at relatively long wavelengths in the mid-infrared (mid-IR) \\cite{yao2012mid}  and terahertz (THz) \\cite{kohler2002terahertz} regions of the electromagnetic spectrum. This gain medium features ultrafast dynamics and large optical nonlinearities that enable the locking of broadband emission spectra into coherent frequency combs \\cite{hugi2012mid, BurghoffNatPhot2014, faist2016quantum}, useful for applications in spectroscopy and sensing \\cite{picque2019frequency}. In our case, we employ a homogeneous broadband active region centered around 3 THz \\cite{forrer2020photon} that allows for broadband and frequency comb operation with bandwidths larger than 1 THz. \n\nAs illustrated in Fig. \\ref{fig:Overview}(a), the planarized THz QCL device consists of an active material waveguide embedded in the low-loss polymer Benzocyclobutene (BCB) and sandwiched between a top and bottom metallic layer, vertically confining the optical and microwave modes and acting as electrical contacts. This configuration is advantageous in several aspects, such as low waveguide losses, efficient heat dissipation, and excellent microwave properties. In particular, as shown in the waveguide 2D cross-section mode simulations in Fig. \\ref{fig:Overview}(b), while the optical mode is confined within the central active material waveguide, the microwave mode spreads across the entire extended top and bottom metallization. With a reduced spatial overlap with the lossy central active waveguide (arising from its finite vertical conductivity), the planarized waveguide acts as a low-loss, low-impedance microstrip transmission line for microwaves (these aspects were explained in greater detail in Ref. \\cite{senica2022planarized}). As microwaves are injected via a set of short, straight bonding wires at the back waveguide facet, they propagate and reflect at the front waveguide facet, forming a frequency-dependent wave pattern along the entire laser cavity. As shown in 3D numerical simulation results in Fig. \\ref{fig:Overview}(c), the radio-frequency (RF) field distribution within the waveguide displays a maximum at the front waveguide facet. For low frequencies ($f_{\\mathrm{mod}}\\ll f_{\\mathrm{rep,0}}$), the modulation is in a quasi-static regime with a nearly uniform field intensity oscillating in phase.  With increasing frequency, an increasing number of minima and maxima form along the cavity, and the wave distributions resemble an oscillating cosine function in a time-domain field animation. These properties are crucial, as they allow for an efficient spatiotemporal gain modulation for an arbitrary microwave modulation frequency, regardless of any mismatch between the waveguiding properties at microwave and terahertz frequencies, such as their effective mode indices and propagation velocities. This differs from many other integrated microwave photonics devices, where more elaborate phase-matching schemes are required for an efficient co-propagation of optical and microwave modes at specific frequencies \\cite{marpaung2019integrated}.",
+        "content_text": "For the experimental demonstration, we use a broadband planarized terahertz quantum cascade laser (THz QCL) [CITATION:senica2022planarized]. In general, QCLs are electrically pumped semiconductor lasers based on intersubband transitions [CITATION:faist1994quantum], allowing for narrow- and broadband emission at relatively long wavelengths in the mid-infrared (mid-IR) [CITATION:yao2012mid] and terahertz (THz) [CITATION:kohler2002terahertz] regions of the electromagnetic spectrum. This gain medium features ultrafast dynamics and large optical nonlinearities that enable the locking of broadband emission spectra into coherent frequency combs [CITATION:hugi2012mid, BurghoffNatPhot2014, faist2016quantum], useful for applications in spectroscopy and sensing [CITATION:picque2019frequency]. In our case, we employ a homogeneous broadband active region centered around 3 THz [CITATION:forrer2020photon] that allows for broadband and frequency comb operation with bandwidths larger than 1 THz. As illustrated in Fig. [REF:fig:Overview](a), the planarized THz QCL device consists of an active material waveguide embedded in the low-loss polymer Benzocyclobutene (BCB) and sandwiched between a top and bottom metallic layer, vertically confining the optical and microwave modes and acting as electrical contacts. This configuration is advantageous in several aspects, such as low waveguide losses, efficient heat dissipation, and excellent microwave properties. In particular, as shown in the waveguide 2D cross-section mode simulations in Fig. [REF:fig:Overview](b), while the optical mode is confined within the central active material waveguide, the microwave mode spreads across the entire extended top and bottom metallization. With a reduced spatial overlap with the lossy central active waveguide (arising from its finite vertical conductivity), the planarized waveguide acts as a low-loss, low-impedance microstrip transmission line for microwaves (these aspects were explained in greater detail in Ref. [CITATION:senica2022planarized]). As microwaves are injected via a set of short, straight bonding wires at the back waveguide facet, they propagate and reflect at the front waveguide facet, forming a frequency-dependent wave pattern along the entire laser cavity. As shown in 3D numerical simulation results in Fig. [REF:fig:Overview](c), the radio-frequency (RF) field distribution within the waveguide displays a maximum at the front waveguide facet. For low frequencies ( f_ mod f_ rep,0 ), the modulation is in a quasi-static regime with a nearly uniform field intensity oscillating in phase. With increasing frequency, an increasing number of minima and maxima form along the cavity, and the wave distributions resemble an oscillating cosine function in a time-domain field animation. These properties are crucial, as they allow for an efficient spatiotemporal gain modulation for an arbitrary microwave modulation frequency, regardless of any mismatch between the waveguiding properties at microwave and terahertz frequencies, such as their effective mode indices and propagation velocities. This differs from many other integrated microwave photonics devices, where more elaborate phase-matching schemes are required for an efficient co-propagation of optical and microwave modes at specific frequencies [CITATION:marpaung2019integrated].",
+        "citation_keys": [
+          "senica2022planarized",
+          "faist1994quantum",
+          "yao2012mid",
+          "kohler2002terahertz",
+          "hugi2012mid",
+          "BurghoffNatPhot2014",
+          "faist2016quantum",
+          "picque2019frequency",
+          "forrer2020photon",
+          "marpaung2019integrated"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [
+          "fig:Overview"
+        ],
+        "table_refs": [],
+        "word_count_text": 441,
+        "section_origin": "latex_command",
+        "section_id": "03"
+      },
+      {
+        "level": "section",
+        "starred": true,
+        "heading_latex": "Results",
+        "heading_text": "Results",
+        "label": null,
+        "content_latex": "",
+        "content_text": "",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 0,
+        "section_origin": "latex_command",
+        "section_id": "04"
+      },
+      {
+        "level": "subsection",
+        "starred": true,
+        "heading_latex": "Coherent measurements and simulations",
+        "heading_text": "Coherent measurements and simulations",
+        "label": null,
+        "content_latex": "Experimentally, we investigated a 6 mm long planarized ridge waveguide, where the central active waveguide is 40 \\SI{}{\\micro\\metre} wide, and the extended top metallization has a width of 300 \\SI{}{\\micro\\metre}.  The device is measured at a heat sink temperature of 40 K, and the natural repetition rate is $f_{\\mathrm{rep,0}}=6.61$ GHz.\n\n\n\nWe performed a modulation frequency sweep study, where the DC laser bias is kept close to the laser threshold and a strong microwave signal (typically +30 dBm at the source) is injected at the back laser facet. To assess the coherence of the measured emission spectra and to reconstruct the time-domain output intensity, we performed Shifted Wave Interference Fourier Transform (SWIFT) spectroscopy \\cite{BurghoffNatPhot2014, han2020sensitivity}. Using this method, the optical beatnote generated between adjacent lasing modes is measured with a fast detector (bandwidth $>$ 30 GHz) after passing through a Fourier Transform Interferometer (FTIR) \\cite{berthomieu2009fourier}, which acts as a tunable frequency-selective filter.\nUnder standard (resonant) driving conditions, the microwave injection frequency is close (to within a few MHz) to the natural repetition rate, and resonant modulation sidebands are generated which can injection-lock the longitudinal cavity modes, stabilizing the periodic laser output and broadening the emission spectrum \\cite{hillbrand2019coherent, schneider2021controlling}. These experimental results are shown in Fig. \\ref{fig:SWIFTS_resonant} for the case of fundamental and second harmonic mode-locking, where the spectrum product measured directly with a slow detector (DTGS) and the SWIFT spectrum obtained via the optical beatnote using a fast detector (Schottky diode) have an excellent agreement. The latter allows us to obtain the intermodal phase differences and reconstruct the time-domain output profile, producing spectral bandwidths up to 500 GHz and short pulses down to 5.6 ps under resonant modulation conditions. The exact resonant frequency was found experimentally by biasing the laser at the threshold and performing a fine sweep of the modulation frequency within $\\pm$10 MHz around the measured free-running repetition rate.\n\n\\begin{figure*}[tbp]\n\\centering\n\\includegraphics[width=0.8\\linewidth]{fig/Figure_SWIFTS_resonant.pdf}\n\\caption{\\textbf{Experimental SWIFT spectroscopy measurement results under resonant conditions.} Microwave modulation at a frequency of \\textbf{(a)} $f_{\\mathrm{rep,0}}$ and \\textbf{(b)} $2f_{\\mathrm{rep,0}}$ results in the broadest spectral bandwidths and the shortest pulses, as the system operates in the standard active mode-locking regime, i.e., without any significant detuning between the modulation and natural repetition frequencies.}\n\\label{fig:SWIFTS_resonant}\n\\end{figure*}\n\n\\begin{figure*}[tbp]\n\\centering\n\\includegraphics[width=0.9\\linewidth]{fig/Figure_SIM_spectrum_time.pdf}\n\\caption{\\textbf{Spectral and time-domain measurement and numerical simulation results}.  \\textbf{(a)} Measured emission spectra for modulation frequencies between 4 and 16 GHz, where the spectra are aligned and zoomed around 200 GHz of the strongest central mode. \\textbf{(b)} The reconstructed time-domain intensity profiles reveal that a set of coherent pulse trains is generated, where the tunable repetition rate matches the microwave modulation frequency. The simulated emission spectra \\textbf{(c)} and time-domain intensity profiles \\textbf{(d)} show excellent agreement with experimental results, displaying continuously tunable mode spacings and repetition rates, synchronized to the microwave modulation frequency between 4 and 16 GHz.}\n\\label{fig:Simulation}\n\\end{figure*}\n\nIn our experimental configuration, we can drive the laser system beyond the conventional regime of exciting longitudinal cavity modes and instead generate tunable emission spectra where the mode spacing matches the microwave modulation frequency. This novel regime is accessible regardless of the amount of detuning to the natural repetition rate of the laser cavity, generating entirely new lasing modes at different frequencies. Remarkably, such tunable spectra were obtained even for extreme values of frequency detuning, ranging from nearly $f_{\\mathrm{rep,0}}/2$ to well above $2f_{\\mathrm{rep,0}}$. The measurements were performed across a relatively large modulation frequency range between 4 and 16 GHz with a step of 1 GHz, corresponding to a relative repetition frequency tuning range of 400\\%. In Fig. \\ref{fig:Simulation}(a), we show a 2D colormap of the measured spectra as a function of modulation frequency, aligned and zoomed within 200 GHz of the strongest central mode (the full SWIFTS results for each individual measurement are in the Supplementary Material, Fig. S2).  The tunable mode spacing is clearly visible as opening lines on the spectral map. As shown in Fig. \\ref{fig:Simulation}(b), a set of coherent pulse trains with a tunable repetition time is generated in the time domain. The individual pulse durations of these coherent frequency comb states are shorter for smaller frequency detunings from the natural repetition rate (or its integer multiples) due to a resonant effect, and also for higher modulation frequencies due to shorter modulation period times. The slight asymmetry and its orientation in some of the pulse shapes ($f_{\\mathrm{mod}} = 5,9,11$ GHz) is a signature of the pulse formation mechanism envisioned in Ref.\\cite{KaertnerPhysRevLett1999}.\n\n\nSuch detailed features of the detuned pulse solutions can be recovered in numerical simulations of the modulated laser cavity. Our dynamic model is based on the semiclassical Maxwell-density matrix formalism which features a generalized multilevel Hamiltonian (see above and Supplementary Material, equations 1-3). The resulting emission spectra and time-domain intensity output are displayed in Fig. \\ref{fig:Simulation}(c, d), showing excellent agreement with experimental data and reproducing both the tunable mode spacing and repetition rate of the coherent pulse train. The linewidth of the resulting comb lines is far below the numerical resolution limit, which is 1 MHz for our Fourier transformation of almost 7000 round trips. \n\nTo prove that the simulated optical fields are mode-locked, we evaluate the power and phase noise quantifiers $M_\\mathrm{\\Delta P}$ and $M_\\mathrm{\\Delta \\Phi}$ from Ref.~\\cite{silvestri2020coherent}. This analysis shows, that all injection frequencies in Fig.~\\ref{fig:Simulation} fulfill the mode-locking conditions, i.e. $M_\\mathrm{\\Delta P} < 0.005\\,P_\\mathrm{av}$ and $M_\\mathrm{\\Delta \\Phi} < 0.02$, where $P_\\mathrm{av}$ denotes the roundtrip-averaged optical power.\n\n\n\\begin{figure*}[tbp]\n\\centering\n\\includegraphics[width=0.9\\linewidth]{fig/Figure_IntracavityDynamics.pdf}\n\\caption{\\textbf{Simulated intracavity waveform dynamics.} \nComparison of the intracavity optical field intensities for different modulation frequencies of \\textbf{(a)} 7 GHz $\\approx f_{\\mathrm{rep,0}}$, \\textbf{(b)} 6 GHz $< f_{\\mathrm{rep,0}}$, \\textbf{(c)} 9 GHz $> f_{\\mathrm{rep,0}}$, and \\textbf{(d)} 15 GHz $> 2f_{\\mathrm{rep,0}}$, showing three roundtrip times of each periodic waveform in the unfolded cavity representation in the co-propagating reference frame. Microwaves are injected at the cavity coordinate of 0~mm. While the dashed red lines show the reference optical group velocity under free-running or resonant modulation conditions ($f_{\\mathrm{mod}}=f_{\\mathrm{rep,0}}$), the white arrows indicate the delay (phase shift) between the maxima of the modulation RF wave and the optical pulse, showing the direction of the resulting pulse pulling effect (see also Fig. \\ref{fig:Concept}(c)). Any deviation from the straight vertical direction in the individual panels indicates a local variation of the optical pulse group velocity. At the central horizontal line (cavity coordinate of 6 mm), the optical field intensity is reduced due to the finite reflectivity at the waveguide facet. The time-domain intensity profiles from Fig.~\\ref{fig:Simulation}~(d) are taken at this point.\n}\n\\label{fig:IntracavityDynamics}\n\\end{figure*}",
+        "content_text": "Experimentally, we investigated a 6 mm long planarized ridge waveguide, where the central active waveguide is 40 wide, and the extended top metallization has a width of 300 . The device is measured at a heat sink temperature of 40 K, and the natural repetition rate is f_ rep,0 =6.61 GHz. We performed a modulation frequency sweep study, where the DC laser bias is kept close to the laser threshold and a strong microwave signal (typically +30 dBm at the source) is injected at the back laser facet. To assess the coherence of the measured emission spectra and to reconstruct the time-domain output intensity, we performed Shifted Wave Interference Fourier Transform (SWIFT) spectroscopy [CITATION:BurghoffNatPhot2014, han2020sensitivity]. Using this method, the optical beatnote generated between adjacent lasing modes is measured with a fast detector (bandwidth > 30 GHz) after passing through a Fourier Transform Interferometer (FTIR) [CITATION:berthomieu2009fourier], which acts as a tunable frequency-selective filter. Under standard (resonant) driving conditions, the microwave injection frequency is close (to within a few MHz) to the natural repetition rate, and resonant modulation sidebands are generated which can injection-lock the longitudinal cavity modes, stabilizing the periodic laser output and broadening the emission spectrum [CITATION:hillbrand2019coherent, schneider2021controlling]. These experimental results are shown in Fig. [REF:fig:SWIFTS_resonant] for the case of fundamental and second harmonic mode-locking, where the spectrum product measured directly with a slow detector (DTGS) and the SWIFT spectrum obtained via the optical beatnote using a fast detector (Schottky diode) have an excellent agreement. The latter allows us to obtain the intermodal phase differences and reconstruct the time-domain output profile, producing spectral bandwidths up to 500 GHz and short pulses down to 5.6 ps under resonant modulation conditions. The exact resonant frequency was found experimentally by biasing the laser at the threshold and performing a fine sweep of the modulation frequency within 10 MHz around the measured free-running repetition rate. [tbp] fig/Figure_SWIFTS_resonant.pdf Experimental SWIFT spectroscopy measurement results under resonant conditions. Microwave modulation at a frequency of (a) f_ rep,0 and (b) 2f_ rep,0 results in the broadest spectral bandwidths and the shortest pulses, as the system operates in the standard active mode-locking regime, i.e., without any significant detuning between the modulation and natural repetition frequencies. fig:SWIFTS_resonant [tbp] fig/Figure_SIM_spectrum_time.pdf Spectral and time-domain measurement and numerical simulation results. (a) Measured emission spectra for modulation frequencies between 4 and 16 GHz, where the spectra are aligned and zoomed around 200 GHz of the strongest central mode. (b) The reconstructed time-domain intensity profiles reveal that a set of coherent pulse trains is generated, where the tunable repetition rate matches the microwave modulation frequency. The simulated emission spectra (c) and time-domain intensity profiles (d) show excellent agreement with experimental results, displaying continuously tunable mode spacings and repetition rates, synchronized to the microwave modulation frequency between 4 and 16 GHz. fig:Simulation In our experimental configuration, we can drive the laser system beyond the conventional regime of exciting longitudinal cavity modes and instead generate tunable emission spectra where the mode spacing matches the microwave modulation frequency. This novel regime is accessible regardless of the amount of detuning to the natural repetition rate of the laser cavity, generating entirely new lasing modes at different frequencies. Remarkably, such tunable spectra were obtained even for extreme values of frequency detuning, ranging from nearly f_ rep,0 /2 to well above 2f_ rep,0 . The measurements were performed across a relatively large modulation frequency range between 4 and 16 GHz with a step of 1 GHz, corresponding to a relative repetition frequency tuning range of 400\\%. In Fig. [REF:fig:Simulation](a), we show a 2D colormap of the measured spectra as a function of modulation frequency, aligned and zoomed within 200 GHz of the strongest central mode (the full SWIFTS results for each individual measurement are in the Supplementary Material, Fig. S2). The tunable mode spacing is clearly visible as opening lines on the spectral map. As shown in Fig. [REF:fig:Simulation](b), a set of coherent pulse trains with a tunable repetition time is generated in the time domain. The individual pulse durations of these coherent frequency comb states are shorter for smaller frequency detunings from the natural repetition rate (or its integer multiples) due to a resonant effect, and also for higher modulation frequencies due to shorter modulation period times. The slight asymmetry and its orientation in some of the pulse shapes ( f_ mod = 5,9,11 GHz) is a signature of the pulse formation mechanism envisioned in Ref.[CITATION:KaertnerPhysRevLett1999]. Such detailed features of the detuned pulse solutions can be recovered in numerical simulations of the modulated laser cavity. Our dynamic model is based on the semiclassical Maxwell-density matrix formalism which features a generalized multilevel Hamiltonian (see above and Supplementary Material, equations 1-3). The resulting emission spectra and time-domain intensity output are displayed in Fig. [REF:fig:Simulation](c, d), showing excellent agreement with experimental data and reproducing both the tunable mode spacing and repetition rate of the coherent pulse train. The linewidth of the resulting comb lines is far below the numerical resolution limit, which is 1 MHz for our Fourier transformation of almost 7000 round trips. To prove that the simulated optical fields are mode-locked, we evaluate the power and phase noise quantifiers M_ P and M_ from Ref. [CITATION:silvestri2020coherent]. This analysis shows, that all injection frequencies in Fig. [REF:fig:Simulation] fulfill the mode-locking conditions, i.e. M_ P < 0.005\\,P_av and M_ < 0.02 , where P_av denotes the roundtrip-averaged optical power. [tbp] fig/Figure_IntracavityDynamics.pdf Simulated intracavity waveform dynamics. Comparison of the intracavity optical field intensities for different modulation frequencies of (a) 7 GHz f_ rep,0 , (b) 6 GHz < f_ rep,0 , (c) 9 GHz > f_ rep,0 , and (d) 15 GHz > 2f_ rep,0 , showing three roundtrip times of each periodic waveform in the unfolded cavity representation in the co-propagating reference frame. Microwaves are injected at the cavity coordinate of 0 mm. While the dashed red lines show the reference optical group velocity under free-running or resonant modulation conditions ( f_ mod =f_ rep,0 ), the white arrows indicate the delay (phase shift) between the maxima of the modulation RF wave and the optical pulse, showing the direction of the resulting pulse pulling effect (see also Fig. [REF:fig:Concept](c)). Any deviation from the straight vertical direction in the individual panels indicates a local variation of the optical pulse group velocity. At the central horizontal line (cavity coordinate of 6 mm), the optical field intensity is reduced due to the finite reflectivity at the waveguide facet. The time-domain intensity profiles from Fig. [REF:fig:Simulation] (d) are taken at this point. fig:IntracavityDynamics",
+        "citation_keys": [
+          "BurghoffNatPhot2014",
+          "han2020sensitivity",
+          "berthomieu2009fourier",
+          "hillbrand2019coherent",
+          "schneider2021controlling",
+          "KaertnerPhysRevLett1999",
+          "silvestri2020coherent"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [
+          "fig:SWIFTS_resonant",
+          "fig:Simulation",
+          "fig:Concept"
+        ],
+        "table_refs": [],
+        "word_count_text": 1086,
+        "section_origin": "latex_command",
+        "section_id": "05"
+      },
+      {
+        "level": "subsection",
+        "starred": true,
+        "heading_latex": "Intracavity waveform dynamics",
+        "heading_text": "Intracavity waveform dynamics",
+        "label": null,
+        "content_latex": "In contrast to the analytical model, which only gives roundtrip averaged solutions, we can employ numerical simulations of the driven laser cavity to study the intracavity waveform dynamics. In Fig. \\ref{fig:IntracavityDynamics}, we plot the intracavity optical field intensities in a 2D colormap using a co-propagating reference frame determined by the modulation frequency $f_{\\mathrm{mod}}$.  The data are shown in logarithmic scale, as the waveform amplitudes can change significantly within a single roundtrip time. For each case, three roundtrip times are displayed in the unfolded cavity representation, i.e., the time range is set between (-1.5/$f_{\\mathrm{mod}}$, 1.5/$f_{\\mathrm{mod}}$), and we plot the counter-propagating waves separately in a stitched/mirrored fashion. In this view, a vertical line connecting the bottom and top edge of the plot represents propagation at the new roundtrip-averaged group velocity of $v_{\\mathrm{g}}=2Lf_{\\mathrm{mod}}$, and a pulse completes a single roundtrip along the unfolded cavity by traversing the entire plot range in the vertical direction. The red dashed line marks the reference group velocity, representing the pulse propagation in the resonant case ($f_{\\mathrm{mod}}=f_{\\mathrm{rep,0}}$). The white arrows indicate the roundtrip-averaged delay between the peak of the RF modulation wave and the optical pulse, shown already in Fig. \\ref{fig:Concept}(c), marking the direction of the pulse pulling effect. In Fig. \\ref{fig:IntracavityDynamics}(a), we first display the standard (resonant) active mode-locking case, where the optical pulse propagates at the natural group velocity without any significant perturbations, and there is no delay between the RF modulation wave and the optical pulse.\n\n\n\nWe now study the intracavity wave dynamics for three distinct regimes of detuning observed within our experimental range between 4-16 GHz. In panel (b), the modulation frequency of 6 GHz is below $f_{\\mathrm{rep,0}}$, and the intracavity waveform features a significant change in its shape, amplitude, and local group velocity throughout the roundtrip while remaining on the right side of the reference red line, displaying a slowed-down pulse propagation. The white arrows indicate that the optical pulse is ahead of the RF modulation wave, experiencing a negative gain/loss slope, which slows down the pulse propagation. In panel (c), where $f_{\\mathrm{mod}} = 9$ GHz $> f_{\\mathrm{rep,0}}$, the average group velocity of the optical waveform is faster than the natural one, with visible changes (oscillations) of the local group velocity throughout the roundtrip time. In this case, the optical pulse lags behind the peak of the RF wave, experiencing a positive gain/loss slope, resulting in a speed-up of the optical pulse propagation. \n\nAnother interesting regime is observed for modulation frequencies above $2f_{\\mathrm{rep,0}}$, as shown in panel (d) for $f_{\\mathrm{mod}}=15$ GHz, where the optical pulses seem to propagate along a diagonal instead of a vertical direction in the co-propagating reference frame. This indicates the formation of a double counter-propagating pulse structure, meaning that a single pulse only needs to travel half of the usual path for the waveform to complete a full signal period. This way, the propagation of each optical pulse itself is not much faster than the natural one (reference red line). The fact that several intracavity pulses form when the modulation frequency is above integer multiples of the natural repetition rate, akin to resonant harmonic mode-locking\\cite{becker1972harmonic}, is an indicator that very high modulation frequencies should be possible without the requirement of extreme (superluminal) group velocities, as the waveform is instead split into several pulses. \n\nThe diverse landscape of intracavity waveform dynamics showcased in the selected frequency examples is related to the specific spatiotemporal distribution of the modulation microwaves, which depends on the electrode/microwave waveguide geometry and its frequency-dependent properties, such as impedance, losses, reflectivity, and the resulting interference between counter-propagating microwaves, as shown already in Fig. \\ref{fig:Overview}(c). This also influences the resulting output pulses in terms of their duration, shape, and asymmetry, as observed in experiments and simulations. In the Supplementary Material, we also added another version of the figure using real space-time coordinates (the lab reference frame) along with animated movies of the RF and optical fields, which can be used to study their dynamics as a function of space and time, see Figs. S3 and S4.",
+        "content_text": "In contrast to the analytical model, which only gives roundtrip averaged solutions, we can employ numerical simulations of the driven laser cavity to study the intracavity waveform dynamics. In Fig. [REF:fig:IntracavityDynamics], we plot the intracavity optical field intensities in a 2D colormap using a co-propagating reference frame determined by the modulation frequency f_ mod . The data are shown in logarithmic scale, as the waveform amplitudes can change significantly within a single roundtrip time. For each case, three roundtrip times are displayed in the unfolded cavity representation, i.e., the time range is set between (-1.5/ f_ mod , 1.5/ f_ mod ), and we plot the counter-propagating waves separately in a stitched/mirrored fashion. In this view, a vertical line connecting the bottom and top edge of the plot represents propagation at the new roundtrip-averaged group velocity of v_ g =2Lf_ mod , and a pulse completes a single roundtrip along the unfolded cavity by traversing the entire plot range in the vertical direction. The red dashed line marks the reference group velocity, representing the pulse propagation in the resonant case ( f_ mod =f_ rep,0 ). The white arrows indicate the roundtrip-averaged delay between the peak of the RF modulation wave and the optical pulse, shown already in Fig. [REF:fig:Concept](c), marking the direction of the pulse pulling effect. In Fig. [REF:fig:IntracavityDynamics](a), we first display the standard (resonant) active mode-locking case, where the optical pulse propagates at the natural group velocity without any significant perturbations, and there is no delay between the RF modulation wave and the optical pulse. We now study the intracavity wave dynamics for three distinct regimes of detuning observed within our experimental range between 4-16 GHz. In panel (b), the modulation frequency of 6 GHz is below f_ rep,0 , and the intracavity waveform features a significant change in its shape, amplitude, and local group velocity throughout the roundtrip while remaining on the right side of the reference red line, displaying a slowed-down pulse propagation. The white arrows indicate that the optical pulse is ahead of the RF modulation wave, experiencing a negative gain/loss slope, which slows down the pulse propagation. In panel (c), where f_ mod = 9 GHz > f_ rep,0 , the average group velocity of the optical waveform is faster than the natural one, with visible changes (oscillations) of the local group velocity throughout the roundtrip time. In this case, the optical pulse lags behind the peak of the RF wave, experiencing a positive gain/loss slope, resulting in a speed-up of the optical pulse propagation. Another interesting regime is observed for modulation frequencies above 2f_ rep,0 , as shown in panel (d) for f_ mod =15 GHz, where the optical pulses seem to propagate along a diagonal instead of a vertical direction in the co-propagating reference frame. This indicates the formation of a double counter-propagating pulse structure, meaning that a single pulse only needs to travel half of the usual path for the waveform to complete a full signal period. This way, the propagation of each optical pulse itself is not much faster than the natural one (reference red line). The fact that several intracavity pulses form when the modulation frequency is above integer multiples of the natural repetition rate, akin to resonant harmonic mode-locking[CITATION:becker1972harmonic], is an indicator that very high modulation frequencies should be possible without the requirement of extreme (superluminal) group velocities, as the waveform is instead split into several pulses. The diverse landscape of intracavity waveform dynamics showcased in the selected frequency examples is related to the specific spatiotemporal distribution of the modulation microwaves, which depends on the electrode/microwave waveguide geometry and its frequency-dependent properties, such as impedance, losses, reflectivity, and the resulting interference between counter-propagating microwaves, as shown already in Fig. [REF:fig:Overview](c). This also influences the resulting output pulses in terms of their duration, shape, and asymmetry, as observed in experiments and simulations. In the Supplementary Material, we also added another version of the figure using real space-time coordinates (the lab reference frame) along with animated movies of the RF and optical fields, which can be used to study their dynamics as a function of space and time, see Figs. S3 and S4.",
+        "citation_keys": [
+          "becker1972harmonic"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [
+          "fig:IntracavityDynamics",
+          "fig:Concept",
+          "fig:Overview"
+        ],
+        "table_refs": [],
+        "word_count_text": 694,
+        "section_origin": "latex_command",
+        "section_id": "06"
+      },
+      {
+        "level": "subsection",
+        "starred": true,
+        "heading_latex": "Comb properties and generalizations",
+        "heading_text": "Comb properties and generalizations",
+        "label": null,
+        "content_latex": "In our experiments, the highest obtainable modulation frequency of 19 GHz was limited by the upper-frequency cut-off of the microwave generator and amplifier equipment. Numerical simulation results suggest that the modulation frequency can in principle be very high, with a fundamental upper limit imposed by the laser gain bandwidth (Fig. S7). On the other hand, the lowest modulation frequency where coherent mode-locked pulses were still observed experimentally was at $f_{\\mathrm{mod}}$ = 3.5 GHz, which is slightly above $f_{\\mathrm{rep,0}}/2$ = 3.3 GHz. Our measurements indicate that with such a slow modulation, the laser operation shifts towards a gain-switched regime \\cite{taschler2023short}, producing broadband, low-coherence emission \\cite{CargioliAPLPhot2024}. Both the coherent and the gain-switched spectra obtained at the low-frequency modulation limit are shown in Fig. S8 of the Supplementary Material.\n\n\nAdditionally, we can evaluate several of the tunable comb properties with numerical simulations. As shown in Fig. S10, the comb is typically stabilized within around 1 \\SI{}{\\micro\\second}, amounting to $\\sim$$10^4$ completed cavity roundtrip times. \nA necessary condition for the formation of these coherent states is a sufficient modulation amplitude across the entire laser cavity. The tunable coherent pulse train does not form with low modulation amplitudes, or with large microwave propagation attenuation, where the microwaves are absorbed before reaching the front laser facet. Another requirement is that the laser is biased close to the lasing threshold, as this generates dynamic regions of both gain and loss. With an increasing DC laser bias, the laser regime first transitions to broader emission spectra, where individual sub-combs still feature the mode spacing following the microwave modulation frequency but are separated into several spectral portions with different $f_{\\mathrm{ceo}}$ offset frequencies (see also Fig. S9). A further increase of the laser bias results in emission spectra with the natural mode spacing imposed by the cavity boundary conditions. This occurs due to an increasing gain saturation, which decreases the effective modulation amplitude, eventually hindering the formation of tunable spectra. A more detailed study of these aspects can be found in the Supplementary Material.",
+        "content_text": "In our experiments, the highest obtainable modulation frequency of 19 GHz was limited by the upper-frequency cut-off of the microwave generator and amplifier equipment. Numerical simulation results suggest that the modulation frequency can in principle be very high, with a fundamental upper limit imposed by the laser gain bandwidth (Fig. S7). On the other hand, the lowest modulation frequency where coherent mode-locked pulses were still observed experimentally was at f_ mod = 3.5 GHz, which is slightly above f_ rep,0 /2 = 3.3 GHz. Our measurements indicate that with such a slow modulation, the laser operation shifts towards a gain-switched regime [CITATION:taschler2023short], producing broadband, low-coherence emission [CITATION:CargioliAPLPhot2024]. Both the coherent and the gain-switched spectra obtained at the low-frequency modulation limit are shown in Fig. S8 of the Supplementary Material. Additionally, we can evaluate several of the tunable comb properties with numerical simulations. As shown in Fig. S10, the comb is typically stabilized within around 1 , amounting to 10^4 completed cavity roundtrip times. A necessary condition for the formation of these coherent states is a sufficient modulation amplitude across the entire laser cavity. The tunable coherent pulse train does not form with low modulation amplitudes, or with large microwave propagation attenuation, where the microwaves are absorbed before reaching the front laser facet. Another requirement is that the laser is biased close to the lasing threshold, as this generates dynamic regions of both gain and loss. With an increasing DC laser bias, the laser regime first transitions to broader emission spectra, where individual sub-combs still feature the mode spacing following the microwave modulation frequency but are separated into several spectral portions with different f_ ceo offset frequencies (see also Fig. S9). A further increase of the laser bias results in emission spectra with the natural mode spacing imposed by the cavity boundary conditions. This occurs due to an increasing gain saturation, which decreases the effective modulation amplitude, eventually hindering the formation of tunable spectra. A more detailed study of these aspects can be found in the Supplementary Material.",
+        "citation_keys": [
+          "taschler2023short",
+          "CargioliAPLPhot2024"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 337,
+        "section_origin": "latex_command",
+        "section_id": "07"
+      },
+      {
+        "level": "section",
+        "starred": true,
+        "heading_latex": "Conclusion",
+        "heading_text": "Conclusion",
+        "label": null,
+        "content_latex": "We have demonstrated, both in experiments and simulations, how a strong spatiotemporal gain modulation along the entire semiconductor laser cavity can sculpt the intracavity waveforms into coherent pulse trains with continuously tunable repetition rates in the time domain, and frequency combs with continuously tunable mode spacings in the frequency domain. Within the cavity, both slow and fast light \\cite{boyd2009slow, thevenaz2008slow} with a continuously tunable group velocity and broad spectral coverage can be generated via a pulse pulling effect. Besides discovering a novel regime that transcends the conventional concept of static cavity modes, this also paves the way for many interesting applications. In the frequency domain, the tunable mode spacing could be used for high-resolution and dual-comb spectroscopy to scan across absorption features without any spectral gaps. We explored this possibility by using a tapered waveguide device \\cite{senica2023frequency} that generates tunable spectra with a stable central frequency, resulting in continuous gapless spectral scans (Fig. S15), as explained in more detail in the Supplementary Material. In the time domain, the coherent pulse train can be synchronized to an arbitrary external microwave frequency reference, acting as an electronically tunable delay line without any movable parts. \n\nThese tunable states are robust, stable, reproducible, and fully determined by the microwave driving field and the laser bias. We have essentially demonstrated a functionality similar to tunable external cavity lasers \\cite{mroziewicz2008external}, where the repetition rate is changed by modifying the cavity dimensions, but on a compact chip-scale device with no movable parts (more robust to mechanical vibrations) and with fully electronic control. This also enables a much faster frequency tuning, limited by the comb stabilization time on the order of 1 \\SI{}{\\micro\\second}.\n\nCompared to non-resonant electro-optic (EO) frequency combs \\cite{parriaux2020electro} that also display wide repetition rate tunability, our device features a monolithic configuration and relatively wide spectral coverage that can be achieved without recurring to cascaded phase modulators and/or non-linear optical elements (fibers, waveguides) frequently employed to broaden the EO comb bandwidth.  \n\nIn conclusion, the crucial building blocks for such a widely tunable coherent pulse generation are an efficient spatiotemporal gain modulation across the entire laser cavity and fast gain that enables sculpting the intracavity waveform to be synchronized to the external microwave drive. \nWhile we demonstrated this concept with THz QCLs, this could in principle be expanded to other wavelength regions, by employing suitable modulation-optimized geometries and exploiting fast gain components also in interband laser devices \\cite{MarzbanQwalktelecom2024} across the entire infrared and visible spectral region with a vast range of applications in sensing and telecommunications.",
+        "content_text": "We have demonstrated, both in experiments and simulations, how a strong spatiotemporal gain modulation along the entire semiconductor laser cavity can sculpt the intracavity waveforms into coherent pulse trains with continuously tunable repetition rates in the time domain, and frequency combs with continuously tunable mode spacings in the frequency domain. Within the cavity, both slow and fast light [CITATION:boyd2009slow, thevenaz2008slow] with a continuously tunable group velocity and broad spectral coverage can be generated via a pulse pulling effect. Besides discovering a novel regime that transcends the conventional concept of static cavity modes, this also paves the way for many interesting applications. In the frequency domain, the tunable mode spacing could be used for high-resolution and dual-comb spectroscopy to scan across absorption features without any spectral gaps. We explored this possibility by using a tapered waveguide device [CITATION:senica2023frequency] that generates tunable spectra with a stable central frequency, resulting in continuous gapless spectral scans (Fig. S15), as explained in more detail in the Supplementary Material. In the time domain, the coherent pulse train can be synchronized to an arbitrary external microwave frequency reference, acting as an electronically tunable delay line without any movable parts. These tunable states are robust, stable, reproducible, and fully determined by the microwave driving field and the laser bias. We have essentially demonstrated a functionality similar to tunable external cavity lasers [CITATION:mroziewicz2008external], where the repetition rate is changed by modifying the cavity dimensions, but on a compact chip-scale device with no movable parts (more robust to mechanical vibrations) and with fully electronic control. This also enables a much faster frequency tuning, limited by the comb stabilization time on the order of 1 . Compared to non-resonant electro-optic (EO) frequency combs [CITATION:parriaux2020electro] that also display wide repetition rate tunability, our device features a monolithic configuration and relatively wide spectral coverage that can be achieved without recurring to cascaded phase modulators and/or non-linear optical elements (fibers, waveguides) frequently employed to broaden the EO comb bandwidth. In conclusion, the crucial building blocks for such a widely tunable coherent pulse generation are an efficient spatiotemporal gain modulation across the entire laser cavity and fast gain that enables sculpting the intracavity waveform to be synchronized to the external microwave drive. While we demonstrated this concept with THz QCLs, this could in principle be expanded to other wavelength regions, by employing suitable modulation-optimized geometries and exploiting fast gain components also in interband laser devices [CITATION:MarzbanQwalktelecom2024] across the entire infrared and visible spectral region with a vast range of applications in sensing and telecommunications.",
+        "citation_keys": [
+          "boyd2009slow",
+          "thevenaz2008slow",
+          "senica2023frequency",
+          "mroziewicz2008external",
+          "parriaux2020electro",
+          "MarzbanQwalktelecom2024"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 419,
+        "section_origin": "latex_command",
+        "section_id": "08"
+      },
+      {
+        "level": "section",
+        "starred": true,
+        "heading_latex": "Acknowledgments",
+        "heading_text": "Acknowledgments",
+        "label": null,
+        "content_latex": "U.S. and P.M. thank A. Forrer for his earlier work on the SWIFTS setup and analysis code. G.S. would like to acknowledge discussions with A. Dikopoltsev and A. Eichler. Funding from H2020 European Research Council Consolidator Grant (724344) (CHIC) and SNF project 200021-212735 are gratefully acknowledged. \n\n\n\n\\phantom{\\cite{bozhkov2003semiconductor, jirauschek2019optoelectronic, risken1968self}}",
+        "content_text": "U.S. and P.M. thank A. Forrer for his earlier work on the SWIFTS setup and analysis code. G.S. would like to acknowledge discussions with A. Dikopoltsev and A. Eichler. Funding from H2020 European Research Council Consolidator Grant (724344) (CHIC) and SNF project 200021-212735 are gratefully acknowledged. [CITATION:bozhkov2003semiconductor, jirauschek2019optoelectronic, risken1968self]",
+        "citation_keys": [
+          "bozhkov2003semiconductor",
+          "jirauschek2019optoelectronic",
+          "risken1968self"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 49,
+        "section_origin": "latex_command",
+        "section_id": "09"
+      },
+      {
+        "level": "section",
+        "starred": true,
+        "heading_latex": "References",
+        "heading_text": "References",
+        "label": "References",
+        "content_latex": "\\label{References}",
+        "content_text": "References",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 1,
+        "section_origin": "latex_command",
+        "section_id": "10"
+      }
+    ],
+    "figures": [
+      {
+        "index": 1,
+        "label": "fig:Concept",
+        "caption_latex": "\\textbf{Overview of the general operating principle}. \\textbf{(a)} In standard active mode-locking, the spatially confined modulator is synchronized to the cavity repetition rate, opening a stationary net gain window. \\textbf{(b)} In our work, tunable active mode-locking is enabled by a spatiotemporal gain modulation along the entire lasing cavity. The resulting standing modulation wave (white dashed line) has a phase velocity that is proportional to the modulation frequency, generating a tunable traveling net gain window. \\textbf{(c)} Results of our numerical model in three different regimes in a co-propagating frame (averaged over the forward propagation cycle). Any shift between the peak of the optical pulse and the modulation wave results in a gain/loss gradient throughout the optical pulse, effectively speeding it up or slowing it down, such that the new repetition rate is synchronized to the external modulation frequency.",
+        "caption_text": "Overview of the general operating principle. (a) In standard active mode-locking, the spatially confined modulator is synchronized to the cavity repetition rate, opening a stationary net gain window. (b) In our work, tunable active mode-locking is enabled by a spatiotemporal gain modulation along the entire lasing cavity. The resulting standing modulation wave (white dashed line) has a phase velocity that is proportional to the modulation frequency, generating a tunable traveling net gain window. (c) Results of our numerical model in three different regimes in a co-propagating frame (averaged over the forward propagation cycle). Any shift between the peak of the optical pulse and the modulation wave results in a gain/loss gradient throughout the optical pulse, effectively speeding it up or slowing it down, such that the new repetition rate is synchronized to the external modulation frequency.",
+        "content_sha256": "1507f43ca0372ff93072d1522edb8d03483e9a40c9f2c228cc31801f39866505"
+      },
+      {
+        "index": 2,
+        "label": "fig:Overview",
+        "caption_latex": "\\textbf{Device geometry and basic properties.} \\textbf{(a)} Illustration of the experimental platform, where microwaves are injected into a planarized waveguide with a semiconductor laser core (THz QCL). A radio-frequency (RF) wave (blue) is formed along the entire lasing cavity, generating intracavity mode-locked pulses (green) with a tunable group velocity. \\textbf{(b)} Simulated 2D waveguide cross-section electric field intensity profiles for the propagating electromagnetic mode at the lasing frequency (3 THz, confined to the active core) and at microwave frequencies (10 GHz, spread across the planarized waveguide). \\textbf{(c)} 3D simulation results of the RF field distribution along the center of a 4 mm long active waveguide, when injected from the back facet (left side), forming a frequency-dependent wave pattern. The amplitude and phase are shown in blue and red, respectively.",
+        "caption_text": "Device geometry and basic properties. (a) Illustration of the experimental platform, where microwaves are injected into a planarized waveguide with a semiconductor laser core (THz QCL). A radio-frequency (RF) wave (blue) is formed along the entire lasing cavity, generating intracavity mode-locked pulses (green) with a tunable group velocity. (b) Simulated 2D waveguide cross-section electric field intensity profiles for the propagating electromagnetic mode at the lasing frequency (3 THz, confined to the active core) and at microwave frequencies (10 GHz, spread across the planarized waveguide). (c) 3D simulation results of the RF field distribution along the center of a 4 mm long active waveguide, when injected from the back facet (left side), forming a frequency-dependent wave pattern. The amplitude and phase are shown in blue and red, respectively.",
+        "content_sha256": "ef84db40c7a0f54b4080b371f324c9ebf5f87eaaeb3c37f19c2f7f480cb95a9e"
+      },
+      {
+        "index": 3,
+        "label": "fig:SWIFTS_resonant",
+        "caption_latex": "\\textbf{Experimental SWIFT spectroscopy measurement results under resonant conditions.} Microwave modulation at a frequency of \\textbf{(a)} $f_{\\mathrm{rep,0}}$ and \\textbf{(b)} $2f_{\\mathrm{rep,0}}$ results in the broadest spectral bandwidths and the shortest pulses, as the system operates in the standard active mode-locking regime, i.e., without any significant detuning between the modulation and natural repetition frequencies.",
+        "caption_text": "Experimental SWIFT spectroscopy measurement results under resonant conditions. Microwave modulation at a frequency of (a) f_ rep,0 and (b) 2f_ rep,0 results in the broadest spectral bandwidths and the shortest pulses, as the system operates in the standard active mode-locking regime, i.e., without any significant detuning between the modulation and natural repetition frequencies.",
+        "content_sha256": "39dddfa692e952b1bab744574477d1bf41fd6f894ce4f563cf19cc7cd4b7c8aa"
+      },
+      {
+        "index": 4,
+        "label": "fig:Simulation",
+        "caption_latex": "\\textbf{Spectral and time-domain measurement and numerical simulation results}.  \\textbf{(a)} Measured emission spectra for modulation frequencies between 4 and 16 GHz, where the spectra are aligned and zoomed around 200 GHz of the strongest central mode. \\textbf{(b)} The reconstructed time-domain intensity profiles reveal that a set of coherent pulse trains is generated, where the tunable repetition rate matches the microwave modulation frequency. The simulated emission spectra \\textbf{(c)} and time-domain intensity profiles \\textbf{(d)} show excellent agreement with experimental results, displaying continuously tunable mode spacings and repetition rates, synchronized to the microwave modulation frequency between 4 and 16 GHz.",
+        "caption_text": "Spectral and time-domain measurement and numerical simulation results. (a) Measured emission spectra for modulation frequencies between 4 and 16 GHz, where the spectra are aligned and zoomed around 200 GHz of the strongest central mode. (b) The reconstructed time-domain intensity profiles reveal that a set of coherent pulse trains is generated, where the tunable repetition rate matches the microwave modulation frequency. The simulated emission spectra (c) and time-domain intensity profiles (d) show excellent agreement with experimental results, displaying continuously tunable mode spacings and repetition rates, synchronized to the microwave modulation frequency between 4 and 16 GHz.",
+        "content_sha256": "a9126636b9178d9b6c308de5bd82bc31e02743338f847e9998fd81d2d474f16c"
+      },
+      {
+        "index": 5,
+        "label": "fig:IntracavityDynamics",
+        "caption_latex": "\\textbf{Simulated intracavity waveform dynamics.} \nComparison of the intracavity optical field intensities for different modulation frequencies of \\textbf{(a)} 7 GHz $\\approx f_{\\mathrm{rep,0}}$, \\textbf{(b)} 6 GHz $< f_{\\mathrm{rep,0}}$, \\textbf{(c)} 9 GHz $> f_{\\mathrm{rep,0}}$, and \\textbf{(d)} 15 GHz $> 2f_{\\mathrm{rep,0}}$, showing three roundtrip times of each periodic waveform in the unfolded cavity representation in the co-propagating reference frame. Microwaves are injected at the cavity coordinate of 0~mm. While the dashed red lines show the reference optical group velocity under free-running or resonant modulation conditions ($f_{\\mathrm{mod}}=f_{\\mathrm{rep,0}}$), the white arrows indicate the delay (phase shift) between the maxima of the modulation RF wave and the optical pulse, showing the direction of the resulting pulse pulling effect (see also Fig. \\ref{fig:Concept}(c)). Any deviation from the straight vertical direction in the individual panels indicates a local variation of the optical pulse group velocity. At the central horizontal line (cavity coordinate of 6 mm), the optical field intensity is reduced due to the finite reflectivity at the waveguide facet. The time-domain intensity profiles from Fig.~\\ref{fig:Simulation}~(d) are taken at this point.",
+        "caption_text": "Simulated intracavity waveform dynamics. Comparison of the intracavity optical field intensities for different modulation frequencies of (a) 7 GHz f_ rep,0 , (b) 6 GHz < f_ rep,0 , (c) 9 GHz > f_ rep,0 , and (d) 15 GHz > 2f_ rep,0 , showing three roundtrip times of each periodic waveform in the unfolded cavity representation in the co-propagating reference frame. Microwaves are injected at the cavity coordinate of 0 mm. While the dashed red lines show the reference optical group velocity under free-running or resonant modulation conditions ( f_ mod =f_ rep,0 ), the white arrows indicate the delay (phase shift) between the maxima of the modulation RF wave and the optical pulse, showing the direction of the resulting pulse pulling effect (see also Fig. [REF:fig:Concept](c)). Any deviation from the straight vertical direction in the individual panels indicates a local variation of the optical pulse group velocity. At the central horizontal line (cavity coordinate of 6 mm), the optical field intensity is reduced due to the finite reflectivity at the waveguide facet. The time-domain intensity profiles from Fig. [REF:fig:Simulation] (d) are taken at this point.",
+        "content_sha256": "c9bdb2671067f925b4f5638b17ae11a153f2f96c1eaf245ac522c5ec80fbebce"
+      }
+    ],
+    "tables": [],
+    "citation_keys_all": [
+      "SchawlowTownesMasers_PR1958",
+      "Maiman_Nature1960",
+      "siegman1986lasers",
+      "ismail2016fabry",
+      "udem2002optical",
+      "diddams2020optical",
+      "keller2021ultrafast",
+      "hugi2012mid",
+      "burghoff2020unraveling",
+      "opavcak2019theory",
+      "senica2023frequency",
+      "komarov2006passive",
+      "becker1972harmonic",
+      "herr2014temporal",
+      "Guo_MArandi_Science_2024",
+      "haus1975theoryC",
+      "KaertnerPhysRevLett1999",
+      "jirauschek2023theory",
+      "senica2022planarized",
+      "faist1994quantum",
+      "yao2012mid",
+      "kohler2002terahertz",
+      "BurghoffNatPhot2014",
+      "faist2016quantum",
+      "picque2019frequency",
+      "forrer2020photon",
+      "marpaung2019integrated",
+      "han2020sensitivity",
+      "berthomieu2009fourier",
+      "hillbrand2019coherent",
+      "schneider2021controlling",
+      "silvestri2020coherent",
+      "taschler2023short",
+      "CargioliAPLPhot2024",
+      "boyd2009slow",
+      "thevenaz2008slow",
+      "mroziewicz2008external",
+      "parriaux2020electro",
+      "MarzbanQwalktelecom2024",
+      "bozhkov2003semiconductor",
+      "jirauschek2019optoelectronic",
+      "risken1968self"
+    ],
+    "equation_environment_count_total": 2
+  },
+  "stats": {
+    "section_count": 10,
+    "figure_count": 5,
+    "table_count": 0,
+    "word_count_abstract": 145,
+    "word_count_body_text": 4741
+  },
+  "warnings": []
+}

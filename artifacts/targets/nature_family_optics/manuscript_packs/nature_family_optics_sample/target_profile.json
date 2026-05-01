@@ -1,0 +1,32 @@
+{
+  "pack_name": "nature_family_optics_sample",
+  "pack_role": "sample_room_reference",
+  "input_contract_version": "manuscript_pack_v1",
+  "target_spec_id": "nature_family_optics",
+  "style_profile_name": "nature_family_optics",
+  "style_profile_path": "configs/style_profiles/nature_family_optics.json",
+  "active_scope": {
+    "publishers": [
+      "Springer Nature"
+    ],
+    "journal_family": "Nature family",
+    "journals": [
+      "Nature",
+      "Nature Photonics",
+      "Nature Physics",
+      "Nature Materials",
+      "Nature Nanotechnology",
+      "Nature Electronics"
+    ],
+    "topics": [
+      "optics",
+      "photonics"
+    ]
+  },
+  "source_document_id": "01_2602.17540",
+  "source_journal": "Nature",
+  "source_topic_filter": {
+    "label": "optical",
+    "reason": "title-match: optical"
+  }
+}

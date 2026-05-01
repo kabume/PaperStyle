@@ -1,0 +1,866 @@
+{
+  "document_id": "16_2412.17986",
+  "kind": "empirical_paper",
+  "priority_class": "empirical_examples",
+  "source_files": {
+    "paper_dir": "data/targets/nature_family_optics/raw_sources/16_2412.17986",
+    "source_dir": "data/targets/nature_family_optics/raw_sources/16_2412.17986/source",
+    "main_tex": "data/targets/nature_family_optics/raw_sources/16_2412.17986/source/sn-article.tex",
+    "resolved_includes": [
+      "sn-article-sn"
+    ],
+    "skipped_supplementary_includes": [
+      "sn-article-sn"
+    ]
+  },
+  "paper_metadata": {
+    "rank": 16,
+    "title": "Ultrafast coherent dynamics of microring modulators",
+    "doi": "https://doi.org/10.1038/s41566-025-01686-1",
+    "journal": {
+      "name": "Nature Photonics",
+      "openalex_source_id": "https://openalex.org/S120392215",
+      "publication_date": "2025-06-03"
+    },
+    "openalex": {
+      "id": "https://openalex.org/W4405783599"
+    },
+    "topic_filter": {
+      "label": "journal-scope",
+      "reason": "journal-scope: Nature Photonics"
+    },
+    "arxiv": {
+      "id": "2412.17986",
+      "versioned_id": "2412.17986v1",
+      "title": "Ultrafast Coherent Dynamics of Microring Modulators",
+      "published": "2024-12-23T21:12:52Z",
+      "updated": "2024-12-23T21:12:52Z",
+      "doi": "10.1038/s41566-025-01686-1",
+      "categories": [
+        "physics.optics",
+        "physics.app-ph"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2412.17986",
+      "source_url": "https://arxiv.org/e-print/2412.17986",
+      "source_mime_type": "application/gzip",
+      "source_verified": true
+    },
+    "matching": {
+      "title_match_score": 1.0
+    }
+  },
+  "download_metadata": {
+    "downloaded_at_utc": "2026-05-01T08:32:45+00:00",
+    "archive_path": "data/targets/nature_family_optics/raw_sources/16_2412.17986/source_archive.tar.gz",
+    "archive_kind": "tar.gz",
+    "observed_content_type": "application/gzip",
+    "sha256": "5059d3211e6b22c5daee3774926bbdad17629f19b7438f873a832d3173a1dbf8",
+    "extracted_dir": "data/targets/nature_family_optics/raw_sources/16_2412.17986/source",
+    "extracted_file_count": 29,
+    "reused_existing": true
+  },
+  "main_file_detection": {
+    "selected_main_tex": "data/targets/nature_family_optics/raw_sources/16_2412.17986/source/sn-article.tex",
+    "selected_score": 251.0,
+    "selected_score_breakdown": {
+      "title_present": 80.0,
+      "abstract_present": 50.0,
+      "section_count": 36.0,
+      "uses_input_bonus": 10.0,
+      "main_name_bonus": 15.0,
+      "supplement_penalty": 0.0,
+      "title_similarity": 60.0
+    },
+    "candidates": [
+      {
+        "path": "data/targets/nature_family_optics/raw_sources/16_2412.17986/source/sn-article-sn.tex",
+        "title": null,
+        "has_abstract": false,
+        "uses_input": false,
+        "section_count": 8,
+        "score": -1.0
+      },
+      {
+        "path": "data/targets/nature_family_optics/raw_sources/16_2412.17986/source/sn-article.tex",
+        "title": "Ultrafast Coherent Dynamics of Microring Modulators",
+        "has_abstract": true,
+        "uses_input": true,
+        "section_count": 15,
+        "score": 251.0
+      }
+    ]
+  },
+  "latex_metadata": {
+    "documentclass": {
+      "class_name": "sn-jnl",
+      "options": [
+        "sn-mathphys",
+        "Numbered"
+      ],
+      "raw_options": "sn-mathphys,Numbered"
+    },
+    "packages": [
+      {
+        "packages": [
+          "graphicx"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "multirow"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "amsmath",
+          "amssymb",
+          "amsfonts"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "amsthm"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "mathrsfs"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "appendix"
+        ],
+        "options": [
+          "title"
+        ]
+      },
+      {
+        "packages": [
+          "xcolor"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "textcomp"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "manyfoot"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "booktabs"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "algorithm"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "algorithmicx"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "algpseudocode"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "listings"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "titletoc"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "soul"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "textcomp"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "textgreek"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "pifont"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "geometry"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "multibib"
+        ],
+        "options": [
+          "resetlabels"
+        ]
+      },
+      {
+        "packages": [
+          "lineno"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "acronym"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "newfloat"
+        ],
+        "options": []
+      }
+    ],
+    "comment_directives": [
+      "Version 2.1 April 2023",
+      "See section 11 of the User Manual for version history",
+      "Please do not use \\input{...} to include other tex files.       %%",
+      "Submit your LaTeX manuscript as one .tex document.              %%",
+      "All additional figures and files should be attached             %%",
+      "separately and not embedded in the \\TeX\\ document itself.       %%",
+      "\\documentclass[referee,sn-basic]{sn-jnl}% referee option is meant for double line spacing",
+      "to print line numbers in the margin use lineno option %%",
+      "\\documentclass[lineno,sn-basic]{sn-jnl}% Basic Springer Nature Reference Style/Chemistry Reference Style",
+      "to compile with pdflatex/xelatex use pdflatex option %%",
+      "\\documentclass[pdflatex,sn-basic]{sn-jnl}% Basic Springer Nature Reference Style/Chemistry Reference Style",
+      "Note: the following reference styles support Namedate and Numbered referencing. By default the style follows the most common style. To switch between the options you can add or remove Numbered in the optional parenthesis.",
+      "The option is available for: sn-basic.bst, sn-vancouver.bst, sn-chicago.bst, sn-mathphys.bst. %",
+      "\\documentclass[sn-nature]{sn-jnl}% Style for submissions to Nature Portfolio journals",
+      "\\documentclass[sn-basic]{sn-jnl}% Basic Springer Nature Reference Style/Chemistry Reference Style",
+      "\\documentclass[sn-aps]{sn-jnl}% American Physical Society (APS) Reference Style",
+      "\\documentclass[sn-vancouver,Numbered]{sn-jnl}% Vancouver Reference Style",
+      "\\documentclass[sn-apa]{sn-jnl}% APA Reference Style",
+      "\\documentclass[sn-chicago]{sn-jnl}% Chicago-based Humanities Reference Style",
+      "\\documentclass[default]{sn-jnl}% Default",
+      "\\documentclass[default,iicol]{sn-jnl}% Default with double column layout",
+      "Standard Packages",
+      "<additional latex packages if required can be included here>",
+      "\\newcommand {\\ifHilight} {\\underline}",
+      "\\newcommand {\\ifHilight} {}",
+      "\\newcommand {\\ifHilight} {\\textcolor{red}}",
+      "\\newcommand {\\ifHilightt} {\\textcolor{blue}}",
+      "\\linenumbers",
+      "\\acrodef{ADC}{analog-to-digital}",
+      "\\acrodef{B2B}{back-to-back}",
+      "\\acrodef{MMSE}{minimum mean square error}",
+      "\\acrodef{MSE}{mean square error}",
+      "\\acrodef{RF}{radio frequency}",
+      "Remarks: This template is provided to aid authors with the preparation",
+      "of original research articles intended for submission to journals published",
+      "by Springer Nature. The guidance has been prepared in partnership with",
+      "production teams to conform to Springer Nature technical requirements.",
+      "Editorial and presentation requirements differ among journal portfolios and",
+      "research disciplines. You may find sections in this template are irrelevant",
+      "to your work and are empowered to omit any such section if allowed by the",
+      "journal you intend to submit to. The submission guidelines and policies",
+      "of the journal take precedence. A detailed User Manual is available in the",
+      "template package for technical guidance.",
+      "\\jyear{2021}%",
+      "%% as per the requirement new theorem styles can be included as shown below",
+      "\\theoremstyle{thmstyleone}%",
+      "\\newtheorem{theorem}{Theorem}%  meant for continuous numbers",
+      "%%\\newtheorem{theorem}{Theorem}[section]% meant for sectionwise numbers",
+      "%% optional argument [theorem] produces theorem numbering sequence instead of independent numbers for Proposition",
+      "\\newtheorem{proposition}[theorem]{Proposition}%",
+      "%%\\newtheorem{proposition}{Proposition}% to get separate numbers for theorem and proposition etc.",
+      "\\theoremstyle{thmstyletwo}%",
+      "\\newtheorem{example}{Example}%",
+      "\\newtheorem{remark}{Remark}%",
+      "\\theoremstyle{thmstylethree}%",
+      "\\newtheorem{definition}{Definition}%",
+      "\\unnumbered% uncomment this for unnumbered level heads",
+      "Prefix\t-> \\pfx{Dr}",
+      "GivenName\t-> \\fnm{Joergen W.}",
+      "Particle\t-> \\spfx{van der} -> surname prefix",
+      "FamilyName\t-> \\sur{Ploeg}",
+      "Suffix\t-> \\sfx{IV}",
+      "NatureName\t-> \\tanm{Poet Laureate} -> Title after name",
+      "Degrees\t-> \\dgr{MSc, PhD}",
+      "\\author*[1,2]{\\pfx{Dr} \\fnm{Joergen W.} \\spfx{van der} \\sur{Ploeg} \\sfx{IV} \\tanm{Poet Laureate}",
+      "\\dgr{MSc, PhD}}\\email{iauthor@gmail.com}",
+      "\\equalcont{These authors contributed equally to this work.}",
+      "\\equalcont{These authors contributed equally to this work.}",
+      "\\affil[2]{\\orgdiv{Department}, \\orgname{Organization}, \\orgaddress{\\street{Street}, \\city{City}, \\postcode{10587}, \\state{State}, \\country{Country}}}",
+      "\\affil[3]{\\orgdiv{Department}, \\orgname{Organization}, \\orgaddress{\\street{Street}, \\city{City}, \\postcode{610101}, \\state{State}, \\country{Country}}}",
+      "sample for unstructured abstract %%",
+      "Sample for structured abstract %%",
+      "\\abstract{\\textbf{Purpose:} The abstract serves both as a general introduction to the topic and as a brief, non-technical summary of the main results and their implications. The abstract must not include subheadings (unless expressly permitted in the journal's Instructions to Authors), equations or citations. As a guide the abstract should not exceed 200 words. Most journals do not set a hard limit however authors are advised to check the author instructions for the journal they are submitting to.",
+      "\\textbf{Methods:} The abstract serves both as a general introduction to the topic and as a brief, non-technical summary of the main results and their implications. The abstract must not include subheadings (unless expressly permitted in the journal's Instructions to Authors), equations or citations. As a guide the abstract should not exceed 200 words. Most journals do not set a hard limit however authors are advised to check the author instructions for the journal they are submitting to.",
+      "\\textbf{Results:} The abstract serves both as a general introduction to the topic and as a brief, non-technical summary of the main results and their implications. The abstract must not include subheadings (unless expressly permitted in the journal's Instructions to Authors), equations or citations. As a guide the abstract should not exceed 200 words. Most journals do not set a hard limit however authors are advised to check the author instructions for the journal they are submitting to.",
+      "\\textbf{Conclusion:} The abstract serves both as a general introduction to the topic and as a brief, non-technical summary of the main results and their implications. The abstract must not include subheadings (unless expressly permitted in the journal's Instructions to Authors), equations or citations. As a guide the abstract should not exceed 200 words. Most journals do not set a hard limit however authors are advised to check the author instructions for the journal they are submitting to.}",
+      "\\keywords{keyword1, Keyword2, Keyword3, Keyword4}",
+      "\\pacs[JEL Classification]{D8, H51}",
+      "\\pacs[MSC Classification]{35A01, 65L10, 65L12, 65L20, 65L70}",
+      "E_{out}(t) = A_m(t) \\ cos",
+      "\\left( \\phi_m(t) + \\frac{\\pi}{2} \\right)\\cdot e^{j\\frac{\\pi}{2}},",
+      "E_{out}(t) = \\underbrace{A_m(t) \\ cos \\left( \\phi_m(t) + \\frac{\\pi}{2} \\right)}_{\\operatorname{Re}\\{E_\\text{MRM}\\}}\\cdot e^{j\\frac{\\pi}{2}},",
+      "E_{out}(t) = \\frac{\\sqrt{2}}{2} (E_\\text{MRM}^+ \\cdot e^{j\\pi} + E_\\text{MRM}^-) = \\sqrt{2}\\underbrace{A_m(t) \\ cos \\left( \\phi_m(t) \\right)}_{\\operatorname{Re}\\{E_\\text{MRM}^+\\}}",
+      "We deploy a two-stage \\ac{EDFA} after the chip. We place a \\ac{OPF} with 2~nm bandwidth between stages to remove out-band noise.",
+      "The data that support the findings of this study are available in the Supplementary Notes.",
+      "All authors helped analyze the data, and A.G. prepared the manuscript with input from all authors.",
+      "\\section*{Declarations}",
+      "Some journals require declarations to be submitted in a standardised format. Please check the Instructions for Authors of the journal to which you are submitting to see if you need to complete this section. If yes, your manuscript must contain the following sections under the heading `Declarations':",
+      "\\begin{itemize}",
+      "\\item Funding",
+      "\\item Conflict of interest/Competing interests (check journal-specific guidelines for which heading to use)",
+      "\\item Ethics approval",
+      "\\item Consent to participate",
+      "\\item Consent for publication",
+      "\\item Availability of data and materials",
+      "\\item Code availability",
+      "\\item Authors' contributions",
+      "\\end{itemize}",
+      "\\noindent",
+      "If any of the sections are not relevant to your manuscript, please include the heading and write `Not applicable' for that section.",
+      "%% For presentation purpose, we have included        %%",
+      "%% \\bigskip command. please ignore this.             %%",
+      "\\bigskip",
+      "\\begin{flushleft}%",
+      "Editorial Policies for:",
+      "\\bigskip\\noindent",
+      "Springer journals and proceedings: \\url{https://www.springer.com/gp/editorial-policies}",
+      "\\bigskip\\noindent",
+      "Nature Portfolio journals: \\url{https://www.nature.com/nature-research/editorial-policies}",
+      "\\bigskip\\noindent",
+      "\\textit{Scientific Reports}: \\url{https://www.nature.com/srep/journal-policies/editorial-policies}",
+      "\\bigskip\\noindent",
+      "BMC journals: \\url{https://www.biomedcentral.com/getpublished/editorial-policies}",
+      "\\end{flushleft}",
+      "For submissions to Nature Portfolio Journals %%",
+      "please use the heading ``Extended Data''.   %%",
+      "Sample for another appendix section\t\t\t       %%",
+      "\\section{Example of another appendix section}\\label{secA2}%",
+      "Appendices may be used for helpful, supporting or essential material that would otherwise",
+      "clutter, break up or be distracting to the text. Appendices can consist of sections, figures,",
+      "tables and equations etc.",
+      "If you are submitting to one of the Nature Portfolio journals, using the eJP submission   %%",
+      "system, please include the references within the manuscript file itself. You may do this  %%",
+      "by copying the reference list from your .bbl file, paste it into the main manuscript .tex %%",
+      "file, and delete the associated \\verb+\\bibliography+ commands.                            %%",
+      "\\bibliography{sn-bibliography}% common bib file",
+      "if required, the content of .bbl file can be included here once bbl is generated",
+      "\\input sn-article.bbl",
+      "BioMed_Central_Bib_Style_v1.01",
+      "BibTex style file: bmc-mathphys.bst (version 2.1), 2014-07-24",
+      "\\captionsetup[ExtendedDataFig]{name={Fig.}}",
+      "\\otoprule{}",
+      "\\captionsetup[ExtendedDataFig]{name={Fig.}}",
+      "\\captionsetup[ExtendedDataFig]{name={Fig.}}",
+      "\\bibliographystyleSN{apsr}",
+      "\\input{S.bbl}",
+      "\\input S.bbl",
+      "\\bibliographyS{sn-bibliography}",
+      "\\bibliographyS"
+    ],
+    "keywords_latex": null,
+    "keywords_text": "",
+    "uses_input_or_include": true
+  },
+  "content": {
+    "title_latex": "Ultrafast Coherent Dynamics of Microring Modulators",
+    "title_text": "Ultrafast Coherent Dynamics of Microring Modulators",
+    "abstract_latex": "Next-generation computing clusters require ultra-high-bandwidth optical interconnects to support large-scale artificial-intelligence applications. These electronic-photonic co-integrated systems necessitate densely integrated high-speed electro-optical converters. In this context, microring modulators (MRMs) emerge as a promising solution, prized for their exceptional compactness and energy efficiency. Nevertheless, their potential is curtailed by inherent challenges, such as pronounced frequency chirp and dynamic non-linearity. Moreover, a comprehensive understanding of their coherent dynamics is still lacking, which further constrains their applicability and efficiency.  Consequently, these constraints have confined their use to spectrally inefficient intensity-modulation direct-detection links.\nIn this work, we present a thorough study of MRM coherent dynamics, unlocking phase as a new dimension for MRM-based high-speed data transmission in advanced modulation formats.\n\\ifHilightt{We demonstrate that the phase and intensity modulations of MRMs exhibit distinct yet coupled dynamics, limiting their direct application in higher-order modulation formats. This challenge can be addressed by embedding a pair of MRMs within a Mach–Zehnder interferometer in a push-pull configuration, enabling a bistable phase response and unchirped amplitude modulation. Furthermore, we show that its amplitude frequency response exhibits a distinct dependency on frequency detuning compared to phase and intensity modulations of MRMs, without strong peaking near resonance.}\nHarnessing the ultra-fast coherent dynamics, we designed and experimentally demonstrated an ultra-compact, ultra-wide-bandwidth in-phase/quadrature (I/Q) modulator on a silicon chip fabricated using a CMOS-compatible photonic process. Achieving a record on-chip shoreline bandwidth density exceeding 5~Tb/s/mm, our device enabled coherent transmission for symbol rates up to 180~Gbaud and a net bit rate surpassing 1~Tb/s over an 80~km span, with modulation energy consumption as low as 10.4~fJ/bit.",
+    "abstract_text": "Next-generation computing clusters require ultra-high-bandwidth optical interconnects to support large-scale artificial-intelligence applications. These electronic-photonic co-integrated systems necessitate densely integrated high-speed electro-optical converters. In this context, microring modulators (MRMs) emerge as a promising solution, prized for their exceptional compactness and energy efficiency. Nevertheless, their potential is curtailed by inherent challenges, such as pronounced frequency chirp and dynamic non-linearity. Moreover, a comprehensive understanding of their coherent dynamics is still lacking, which further constrains their applicability and efficiency. Consequently, these constraints have confined their use to spectrally inefficient intensity-modulation direct-detection links. In this work, we present a thorough study of MRM coherent dynamics, unlocking phase as a new dimension for MRM-based high-speed data transmission in advanced modulation formats. We demonstrate that the phase and intensity modulations of MRMs exhibit distinct yet coupled dynamics, limiting their direct application in higher-order modulation formats. This challenge can be addressed by embedding a pair of MRMs within a Mach–Zehnder interferometer in a push-pull configuration, enabling a bistable phase response and unchirped amplitude modulation. Furthermore, we show that its amplitude frequency response exhibits a distinct dependency on frequency detuning compared to phase and intensity modulations of MRMs, without strong peaking near resonance. Harnessing the ultra-fast coherent dynamics, we designed and experimentally demonstrated an ultra-compact, ultra-wide-bandwidth in-phase/quadrature (I/Q) modulator on a silicon chip fabricated using a CMOS-compatible photonic process. Achieving a record on-chip shoreline bandwidth density exceeding 5 Tb/s/mm, our device enabled coherent transmission for symbol rates up to 180 Gbaud and a net bit rate surpassing 1 Tb/s over an 80 km span, with modulation energy consumption as low as 10.4 fJ/bit.",
+    "abstract_source": "abstract_command",
+    "front_matter": {
+      "pre_section_latex": "\\newpage",
+      "pre_section_text": "",
+      "pre_section_word_count": 0,
+      "lead_paragraph_latex": "\\newpage",
+      "lead_paragraph_text": "",
+      "lead_paragraph_word_count": 0,
+      "lead_paragraph_is_bold": false
+    },
+    "sections": [
+      {
+        "level": "section",
+        "starred": true,
+        "heading_latex": "Introduction",
+        "heading_text": "Introduction",
+        "label": "secIntro",
+        "content_latex": "\\label{secIntro}\n\n\n\nRecent years have witnessed exponential growth in computational demands for \\ac{AI} and \\ac{ML}, driven by ever more complex algorithms and larger datasets \\cite{Rajbhandari2021}. \nGrowth governed by Moore's Law \\cite{goldstein2023generative, Sevilla2022} was insufficient to provide the required compute capacity in graphics processing unit (GPUs) and central processing unit (CPUs).\nMassively parallel processing in computer clusters and data centers \\cite{Narayanan2021} was called upon to bridge the gap in capacity.\nDisaggregated resources are key  to keep up with complex \\ac{AI}/\\ac{ML} tasks, including distributed compute nodes and expanded memory. As illustrated in Fig.~\\ref{fig:Arch_intro}a, we need a photonic fabric, i.e.,  novel optical interconnect solutions, that is scalable in both bandwidth and distance \\cite{Cheng2018,Khani2021}.\n\n\n\nBy carrying information in both the amplitude and phase of light, as well as orthogonal polarization states, coherent optics has enabled extreme transmission capacity in modern communication systems.\nCoherent detection has been widely deployed for inter-data center links, and holds great promise for campus-scale data-center networks \\cite{Shi2020, kobayashi2022coherent, zhou2023state}.\nFor short reach interconnects, low-cost, low-complexity \\ac{IM-DD} remains dominant within the data center. However, there is increasing interest in coherent optics for intra-data-center interconnects as they substantially enhance receiver sensitivity. This allows a remarkable improvement in link budget margin, crucial for next-generation optical transceivers targeting 1.6~Tbps and 200~Gbps per lane  and beyond \\cite{Hirokawa2021,Zhou2020}. Coherent detection can also enable networks using optical switching for large-scale ML systems and data centers \\cite{poutievski2022jupiter}. \n\nTraditional long-haul coherent transmission systems use complex, costly \\ac{DSP}. Recent progress has shown that low-power and low-latency coherent optical links can be realized by offloading the conventional \\ac{DSP} into the optical domain, such as carrier recovery, polarization recovery, and bandwidth equalization \\cite{Maharry2023}. This power-efficient approach to coherent detection can be leverage for fast optical switches \\cite{Saleh2021} via a re-configurable interconnect network such as that in Fig.~\\ref{fig:Arch_intro}b.\nOther advantages of coherent optics over \\ac{IM-DD} include  greater spectral efficiency and tolerance to optical impairments, which together translate to better scaling for larger switch fabrics. \n\nCoherent optics are poised to appear in the most sophisticated microelectronic chips, such as  application-specific integrated circuits (ASICs) for data center switches \\cite{minkenberg2021co} and tensor processing units (TPUs). \nNovel technologies such as \\ac{CPO} integrate heterogeneous optics (i.e., optical transceivers) and silicon (i.e., digital electronics) on a single packaged substrate to substantially increase the bandwidth and energy efficiency of high-speed signal inputs/output interfaces \\cite{Atabaki2018,Mahajan2022,margalit2021perspective}. \nFor these co-packaged electronic-photonic systems, bandwidth density (measured in bits per second per unit length) and energy efficiency (measured in bits per unit energy consumption) are the among most critical \\acp{FOM}. \n\n \nIn these \\acp{FOM}, integrated coherent optical transceivers lag far behind  their \\ac{IM-DD} counterparts \\cite{Hsu2024,Fathololoumi2020}. This is mainly due to the challenges associated with achieving compactness in coherent modulators. Almost all the high-speed  \\ac{I/Q} coherent transmitters demonstrated to date use \\acp{MZM} \\cite{Shi2020, kobayashi2022coherent}. These modulators have low chirp, and relatively high bandwidth and linearity. However, at several millimeters of length, they also have a large footprint \\cite{Reed2010}. The traveling-wave electrodes often used with MZMs \\cite{Li2023}  are sensitive to RF crosstalk \\cite{Jiang2018},  severely limiting the minimum distance between adjacent devices. This, combined with large footprint, severely hobbles bandwidth density.\n\nSilicon \\acp{MRM} are known for their remarkable compactness and ultra-low energy consumption \\cite{Zhang2023,Tossoun2024} thanks to their resonance-enhanced modulation efficiency \\cite{xu2005micrometre, Dube-Demers2016}.\nThey have been widely studied for \\ac{IM-DD} short-reach interconnects  \\cite{Hu2023, Chan2023, sun2019} and are regarded as critical building blocks for high-bandwidth-density \\ac{WDM} photonic links \\cite{Xu2006,Yuan2024}.\n\nHowever, their strong frequency chirp, low \\ac{ER}, and the lack of in-depth understanding of the dynamics of \\ac{I/Q} \\acp{MRM} have discouraged research into coherent transmission  \\cite{Chang2017}. \\ifHilight{Only a few MRM-based modulators for coherent optics have been demonstrated to date for relatively low data rates (up to 28 Gbaud) \\cite{Dong2013, DeValicourt2018, Jo2024} (see Extended Data Table~\\ref{tab:comparison} for detailed comparison).}\n\nWe provide a thorough study on ultrafast coherent dynamics of \\acp{MRM}, unlocking phase as a new dimension for \\ac{MRM}-based high-speed data transmission in advanced modulation formats. \n\n\\ifHilightt{We show that the \\ac{PM} of an \\ac{MRM} exhibits a distinct frequency response than its \\ac{IM}. Embedding a pair of \\acp{MRM} within a Mach–Zehnder interferometer in a push-pull configuration can effectively overcome the well-known challenge of frequency chirp. We demonstrate this approach simplifies the \\ac{AM}, aligning it with the real part of the complex amplitude of the \\ac{MRM}, making it well suited for higher-order advanced modulation formats.}\n \n\nHarnessing the ultra-fast coherent dynamics of this \\ac{MRA-MZM}, we designed and experimentally demonstrated an ultra-compact all-silicon \\ac{I/Q} modulator with a \\ifHilightt{6-dB bandwidth greater than 60~GHz}. \nOur transmission experiment achieved a net rate greater than 1~Tb/s with dual-polarization coherent transmission for up to 80~km. With a footprint on the order of 100~$\\mu$m in width, our device shows a record on-chip shoreline bandwidth density greater than 5~Tb/s/mm. \nBecause of the wavelength-selectivity of the \\ac{MRM}, a chip-scale integrated \\ac{WDM} transceiver system can be realized by simply cascading the proposed coherent modulators, as illustrated in Fig.~{\\ref{fig:Arch_intro}}c. \nOur results summarized in Fig.~{\\ref{fig:Arch_intro}}d and Extended Data Table~\\ref{tab:comparison} are among the best demonstrated to date.\n\n\n\\begin{figure}[t]\n\\centering\n\\includegraphics[width=0.95\\textwidth]{Arch_intro_v9.png}\n\\caption{\\textbf{Conceptualization of ultra-compact coherent silicon photonic links enabling a future disaggregated data center} \\textbf{a,} A disaggregated data center scales AI/ML workloads by joining resources via high-performance coherent photonic links. \\textbf{b,} Resources  packaged on silicon photonic interposers are connected through optical fibers and wavelength selective switches, exploiting the reconfigurability and scalability of optical links. \\textbf{c,} Co-integration of electrical and photonic integrated circuits (PIC) exploits resonator-based, highly-compact transceivers with wavelength and polarization multiplexing; a multi-\\textit{$\\lambda$} laser source can be shared by the transmitter and receiver through an on-chip power splitter and scale  modulation of many channels. \nElectrical integrated circuits  including GPUs, CPUs, high-bandwidth memory (HBM), or other accelerators can be interconnected through silicon photonic links. \n\\textbf{d,} Performance comparison of our device and other state-of-the-art highly compact transmitters \\cite{Fathololoumi2022,Sun2020,Daudlin2023,Rizzo2023,Wang2023} in terms of shoreline bandwidth density, reach, and energy consumption per bit.\n}\\label{fig:Arch_intro}\n\\end{figure}",
+        "content_text": "secIntro Recent years have witnessed exponential growth in computational demands for AI and ML, driven by ever more complex algorithms and larger datasets [CITATION:Rajbhandari2021]. Growth governed by Moore's Law [CITATION:goldstein2023generative, Sevilla2022] was insufficient to provide the required compute capacity in graphics processing unit (GPUs) and central processing unit (CPUs). Massively parallel processing in computer clusters and data centers [CITATION:Narayanan2021] was called upon to bridge the gap in capacity. Disaggregated resources are key to keep up with complex AI/ML tasks, including distributed compute nodes and expanded memory. As illustrated in Fig. [REF:fig:Arch_intro]a, we need a photonic fabric, i.e., novel optical interconnect solutions, that is scalable in both bandwidth and distance [CITATION:Cheng2018,Khani2021]. By carrying information in both the amplitude and phase of light, as well as orthogonal polarization states, coherent optics has enabled extreme transmission capacity in modern communication systems. Coherent detection has been widely deployed for inter-data center links, and holds great promise for campus-scale data-center networks [CITATION:Shi2020, kobayashi2022coherent, zhou2023state]. For short reach interconnects, low-cost, low-complexity IM-DD remains dominant within the data center. However, there is increasing interest in coherent optics for intra-data-center interconnects as they substantially enhance receiver sensitivity. This allows a remarkable improvement in link budget margin, crucial for next-generation optical transceivers targeting 1.6 Tbps and 200 Gbps per lane and beyond [CITATION:Hirokawa2021,Zhou2020]. Coherent detection can also enable networks using optical switching for large-scale ML systems and data centers [CITATION:poutievski2022jupiter]. Traditional long-haul coherent transmission systems use complex, costly DSP. Recent progress has shown that low-power and low-latency coherent optical links can be realized by offloading the conventional DSP into the optical domain, such as carrier recovery, polarization recovery, and bandwidth equalization [CITATION:Maharry2023]. This power-efficient approach to coherent detection can be leverage for fast optical switches [CITATION:Saleh2021] via a re-configurable interconnect network such as that in Fig. [REF:fig:Arch_intro]b. Other advantages of coherent optics over IM-DD include greater spectral efficiency and tolerance to optical impairments, which together translate to better scaling for larger switch fabrics. Coherent optics are poised to appear in the most sophisticated microelectronic chips, such as application-specific integrated circuits (ASICs) for data center switches [CITATION:minkenberg2021co] and tensor processing units (TPUs). Novel technologies such as CPO integrate heterogeneous optics (i.e., optical transceivers) and silicon (i.e., digital electronics) on a single packaged substrate to substantially increase the bandwidth and energy efficiency of high-speed signal inputs/output interfaces [CITATION:Atabaki2018,Mahajan2022,margalit2021perspective]. For these co-packaged electronic-photonic systems, bandwidth density (measured in bits per second per unit length) and energy efficiency (measured in bits per unit energy consumption) are the among most critical FOM. In these FOM, integrated coherent optical transceivers lag far behind their IM-DD counterparts [CITATION:Hsu2024,Fathololoumi2020]. This is mainly due to the challenges associated with achieving compactness in coherent modulators. Almost all the high-speed I/Q coherent transmitters demonstrated to date use MZM [CITATION:Shi2020, kobayashi2022coherent]. These modulators have low chirp, and relatively high bandwidth and linearity. However, at several millimeters of length, they also have a large footprint [CITATION:Reed2010]. The traveling-wave electrodes often used with MZMs [CITATION:Li2023] are sensitive to RF crosstalk [CITATION:Jiang2018], severely limiting the minimum distance between adjacent devices. This, combined with large footprint, severely hobbles bandwidth density. Silicon MRM are known for their remarkable compactness and ultra-low energy consumption [CITATION:Zhang2023,Tossoun2024] thanks to their resonance-enhanced modulation efficiency [CITATION:xu2005micrometre, Dube-Demers2016]. They have been widely studied for IM-DD short-reach interconnects [CITATION:Hu2023, Chan2023, sun2019] and are regarded as critical building blocks for high-bandwidth-density WDM photonic links [CITATION:Xu2006,Yuan2024]. However, their strong frequency chirp, low ER, and the lack of in-depth understanding of the dynamics of I/Q MRM have discouraged research into coherent transmission [CITATION:Chang2017]. Only a few MRM-based modulators for coherent optics have been demonstrated to date for relatively low data rates (up to 28 Gbaud) [CITATION:Dong2013, DeValicourt2018, Jo2024] (see Extended Data Table [REF:tab:comparison] for detailed comparison). We provide a thorough study on ultrafast coherent dynamics of MRM, unlocking phase as a new dimension for MRM-based high-speed data transmission in advanced modulation formats. We show that the PM of an MRM exhibits a distinct frequency response than its IM. Embedding a pair of MRM within a Mach–Zehnder interferometer in a push-pull configuration can effectively overcome the well-known challenge of frequency chirp. We demonstrate this approach simplifies the AM, aligning it with the real part of the complex amplitude of the MRM, making it well suited for higher-order advanced modulation formats. Harnessing the ultra-fast coherent dynamics of this MRA-MZM, we designed and experimentally demonstrated an ultra-compact all-silicon I/Q modulator with a 6-dB bandwidth greater than 60 GHz. Our transmission experiment achieved a net rate greater than 1 Tb/s with dual-polarization coherent transmission for up to 80 km. With a footprint on the order of 100 m in width, our device shows a record on-chip shoreline bandwidth density greater than 5 Tb/s/mm. Because of the wavelength-selectivity of the MRM, a chip-scale integrated WDM transceiver system can be realized by simply cascading the proposed coherent modulators, as illustrated in Fig. [REF:fig:Arch_intro] c. Our results summarized in Fig. [REF:fig:Arch_intro] d and Extended Data Table [REF:tab:comparison] are among the best demonstrated to date. [t] Arch_intro_v9.png Conceptualization of ultra-compact coherent silicon photonic links enabling a future disaggregated data center a, A disaggregated data center scales AI/ML workloads by joining resources via high-performance coherent photonic links. b, Resources packaged on silicon photonic interposers are connected through optical fibers and wavelength selective switches, exploiting the reconfigurability and scalability of optical links. c, Co-integration of electrical and photonic integrated circuits (PIC) exploits resonator-based, highly-compact transceivers with wavelength and polarization multiplexing; a multi- \\lambda laser source can be shared by the transmitter and receiver through an on-chip power splitter and scale modulation of many channels. Electrical integrated circuits including GPUs, CPUs, high-bandwidth memory (HBM), or other accelerators can be interconnected through silicon photonic links. d, Performance comparison of our device and other state-of-the-art highly compact transmitters [CITATION:Fathololoumi2022,Sun2020,Daudlin2023,Rizzo2023,Wang2023] in terms of shoreline bandwidth density, reach, and energy consumption per bit. fig:Arch_intro",
+        "citation_keys": [
+          "Rajbhandari2021",
+          "goldstein2023generative",
+          "Sevilla2022",
+          "Narayanan2021",
+          "Cheng2018",
+          "Khani2021",
+          "Shi2020",
+          "kobayashi2022coherent",
+          "zhou2023state",
+          "Hirokawa2021",
+          "Zhou2020",
+          "poutievski2022jupiter",
+          "Maharry2023",
+          "Saleh2021",
+          "minkenberg2021co",
+          "Atabaki2018",
+          "Mahajan2022",
+          "margalit2021perspective",
+          "Hsu2024",
+          "Fathololoumi2020",
+          "Reed2010",
+          "Li2023",
+          "Jiang2018",
+          "Zhang2023",
+          "Tossoun2024",
+          "xu2005micrometre",
+          "Dube-Demers2016",
+          "Hu2023",
+          "Chan2023",
+          "sun2019",
+          "Xu2006",
+          "Yuan2024",
+          "Chang2017",
+          "Dong2013",
+          "DeValicourt2018",
+          "Jo2024",
+          "Fathololoumi2022",
+          "Sun2020",
+          "Daudlin2023",
+          "Rizzo2023",
+          "Wang2023"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [
+          "fig:Arch_intro"
+        ],
+        "table_refs": [
+          "tab:comparison"
+        ],
+        "word_count_text": 973,
+        "section_origin": "latex_command",
+        "section_id": "01"
+      },
+      {
+        "level": "section",
+        "starred": true,
+        "heading_latex": "Results",
+        "heading_text": "Results",
+        "label": null,
+        "content_latex": "",
+        "content_text": "",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 0,
+        "section_origin": "latex_command",
+        "section_id": "02"
+      },
+      {
+        "level": "subsection",
+        "starred": true,
+        "heading_latex": "Complex-amplitude modulation with MRM and MRA-MZM",
+        "heading_text": "Complex-amplitude modulation with MRM and MRA-MZM",
+        "label": null,
+        "content_latex": "Coherent optics involves the modulation and detection of the complex amplitude of light, encompassing both its amplitude and phase. We first delve into the complex-amplitude modulation with solitary MRMs, focusing on the add-drop configuration in single-mode operation, as depicted in Fig.~\\ref{fig:mrm_intro}a, where the through-port of the bus waveguide outputs the modulated signal while the drop-port is used for monitoring and stabilization of resonance. \nThe coupling status of the bus waveguide to the resonator, in comparison to the resonator round-trip loss, is classified into three specific conditions: under-coupled, critically-coupled, and over-coupled.\nWe shall see that the phase response of an MRM strongly depends on the coupling condition.\n\nPhasor diagrams of the normalized electric field transfer function are intuitive representations of both the amplitude and phase of a resonator. Figure~\\ref{fig:mrm_intro}b presents the phasor diagram of the MRM through-port output for three bus-resonator coupling coefficients resulting in under-coupled, critically-coupled, and over-coupled conditions. The amplitude response measures the distance from the origin, while the phase is represented as the angle determined by the wavelength offset defined by $\\Delta\\lambda = \\lambda - \\lambda_r$, where $\\lambda$  and $\\lambda_r$ are wavelength and resonant wavelength, respectively. \nNote that for small detunings, the phasor in each case passes through resonance (dashed line) rapidly, and the output amplitude reaches zero at resonance only in critical coupling. In under-coupled and critically-coupled cases, the maximum range of achievable phase variation is below and equal to \\textpi, respectively. On the other hand, in an over-coupled MRM, the output signal undergoes a 2\\textpi\\ phase shift across the resonance wavelength, forming a circle around the origin. \nAt the same time, the optical signal undergoes amplitude filtering at the resonance wavelength, which is clearly observable as the point on the circle nearest to the origin.\nThe extent of the amplitude filtering and the gradient of the phase response are dependent on the level of over-coupling.\nAs the resonator moves away from critical coupling towards more pronounced over-coupling, there is a noticeable reduction in amplitude filtering, accompanied by a decrease in the steepness of the phase response. This change is illustrated by the broadening of the circle and its closer alignment with the unit circle on the complex plane. \\ifHilightt{Further details on complex plane representation of \\ac{MRM} response for different coupling regimes are given in Supplementary Note~\\ref{SN:sec_MRM_coupling}.} \nThe capability to encompass all quadrants of the complex plane is a beneficial attribute, rendering over-coupled MRMs a preferred option for various applications \\cite{Liang2021}. Therefore, \\ifHilight{our attention for the remainder of this study pivots towards the over-coupled condition, where substantial phase and amplitude modulation can be achieved. In all cases studied in the remainder of this work, we consider devices with identical MRM designs, each with a Q-factor of 3,200 for both the solitary MRM and the MRA-MZM. Note that the device parameters are chosen to represent the fabricated devices under test in the following sections.}\n\n\nFigure~\\ref{fig:mrm_intro}~d and f illustrate the variation in the phasor response of \\ac{MRM} for three different applied voltages: $V_b - V_p$, $V_b$, and $V_b + V_p$, where $V_b$ and $V_p$ are bias and peak swing voltages, respectively. All under the premise that the p-n junction within the MRM is reverse biased.\nThe MRM being analyzed shares identical parameters with the one utilized in the prototype, which will be elaborated on in the following section. \nApplying a spectrum of reverse bias voltages modulates the intracavity loss and effective index, therefore causing a subtle shift of the phasor transfer function, as shown in Fig.~\\ref{fig:mrm_intro}d and further detailed in Fig.~\\ref{fig:mrm_intro}f. While the reduced loss from applying a higher voltage ($V_{in}: V_b - V_p \\rightarrow V_b + V_p$) manifests as an increase in the circle radius, the modulated effective index is presented as a rotation of the circle around its center. \n\\ifHilightt{This effectively shifts the resonance wavelength of the MRM, which is indicated with a circle in Fig.~\\ref{fig:mrm_intro}~d and f.}\n\n\n\\begin{figure}[]\n\\centering\n\\includegraphics[width=0.99\\textwidth]{MRM_MRAMRM_intro_v28.png}\n\\caption{\\textbf{Operating principle of the microring modulators (MRMs).} \\textbf{a,c,} Schematic diagram of an MRM \\textbf{(a)} and a microring assisted MZM (MRA-MZM) \\ifHilightt{operating at null}\\textbf{(c)} driven in push-pull mode. \\textbf{b,} Normalized static electric field spectra of MRM on the complex plane for three ring-bus coupling strengths creating under-coupled (UC), critically-coupled (CC), and over-coupled (OC) conditions. \\textbf{d,e,f,} Normalized spectra of MRM \\textbf{(d,f)} and MRA-MZM \\textbf{(e)} on the complex plane for different voltages. \n\\ifHilightt{Color bar shows the wavelength offset where \\textit{$\\Delta \\lambda=0$} means the resonance wavelength at bias voltage.} Arrows indicate the trajectory of the modulated signal and the achievable amplitude and \\ac{PM}. \\textbf{g,h,} Oversampled constellation diagram of a 40~Gbps modulated 8-ASK signal operating at \\textit{$\\Delta\\lambda=0$}, biased at \\textit{$V_b$} and a \\ifHilight{peak-to-peak swing equal to \\textit{$2V_p$}} using MRM \\textbf{(g)} and MRA-MZM \\textbf{(h)}.\n}\\label{fig:mrm_intro}\n\\end{figure}\n\n\nThe strong interplay between phase and amplitude in the MRM results in a significant frequency chirp, manifesting as a curved trajectory of the electric field transfer function on the phasor plane.\n\nThis curved trajectory is shown with a curved solid arrow in Fig.~\\ref{fig:mrm_intro}d and f, indicating the existence of frequency chirp. In this case, the MRM is biased at $V_b$ with a signal swing of $V_{pp} = 2V_p$ while operating at resonance wavelength (zero laser-resonance detuning, $\\lambda_l= \\lambda_r(V_b)$). The insufficient voltage swing causes the below full-\\textpi\\ modulation of the signal. Interestingly, the slope of the transmission spectra is opposite on two sides of the resonance wavelength, leading to opposite chirp signs depending on the detuning sign, which will be useful depending on the application. The finite modulator DC \\ac{ER} of the \\acp{MRM} also known as resonance depth is also evident since the trajectory does not intersect the origin of the graph, which indicates that the output electric field never reaches zero. \n\n\nThe \\ac{MRA-MZM} is composed of a balanced \\ac{MZI} with a pair of identical \\acp{MRM}, each coupled to one \\ac{MZI} arm, plus a \\ac{TOPS} that establishes the phase difference between the two arms, as depicted in Fig.~\\ref{fig:mrm_intro}c. \n\\ifHilightt{Assuming a differential driving signal and a $\\phi_b$ phase shift introduced by the TOPS, the complex amplitude of the output electric field can be found to be}: \n\\begin{equation}\n\n\n\n\nE_{out}(t) = \\frac{1}{\\sqrt{2}} (E_\\text{MRM1} + E_\\text{MRM2}\\cdot e^{j\\phi_b} ) = \\sqrt{2}\\underbrace{A_m(t) \\ cos \\left( \\phi_m(t)+\\frac{\\phi_b}{2} \\right)}_{\\operatorname{Re}\\{-i\\cdot E_\\text{MRM2}\\}} \\cdot \\ e^{j\\frac{\\phi_b}{2}}\n\\label{eq:MZM_out_simp}\n\\end{equation}\n\\noindent \n\\ifHilightt{where $E_{\\text{MRM1}} = A_m(t) \\cdot e^{-j\\phi_m(t)}$ and $E_{\\text{MRM2}} = A_m(t) \\cdot e^{j\\phi_m(t)}$, with $A_m(t)$, $\\phi_m(t)$ being the amplitude and the phase of the modulated optical signal by MRMs, respectively. Assuming operation at null point $\\phi_b$ is set to $\\pi$.} In Eq.~\\ref{eq:MZM_out_simp} the output phase is not a temporal function of input signal.\nTherefore, in contrast to the case of solitary MRM, a \\ac{MRA-MZM} can have an \\ifHilight{infinite \\ac{ER}} and zero frequency chirp. This is evident by the straight displacement line in Fig.~\\ref{fig:mrm_intro}e, as the differential electrical signal shifts the responses of the \\acp{MRM} in opposite directions, minimizing the residual \\ac{PM}. The transmission remains constant for $V_b \\pm V_p$ but with a $\\pi$ phase difference as the driving voltage switches its direction. This explains the substantially suppressed frequency chirp \\cite{Chang2017} and nonlinearity \\cite{Shawon2023} observed in the experiment, which eventually enables high-speed \\ac{ASK} modulation \\cite{Geravand2023SiPh}.  The reduction of the modulation chirp can be visually confirmed by comparing the time-domain simulated high-speed modulated signal trajectory in the complex plane for two cases. Here, we have simulated both configurations with an 8-\\ac{PAM} signal; the output is plotted on the complex plane in Fig.~\\ref{fig:mrm_intro}g and h, confirming the near chirp-free operation of the \\ac{MRA-MZM} configuration.",
+        "content_text": "Coherent optics involves the modulation and detection of the complex amplitude of light, encompassing both its amplitude and phase. We first delve into the complex-amplitude modulation with solitary MRMs, focusing on the add-drop configuration in single-mode operation, as depicted in Fig. [REF:fig:mrm_intro]a, where the through-port of the bus waveguide outputs the modulated signal while the drop-port is used for monitoring and stabilization of resonance. The coupling status of the bus waveguide to the resonator, in comparison to the resonator round-trip loss, is classified into three specific conditions: under-coupled, critically-coupled, and over-coupled. We shall see that the phase response of an MRM strongly depends on the coupling condition. Phasor diagrams of the normalized electric field transfer function are intuitive representations of both the amplitude and phase of a resonator. Figure [REF:fig:mrm_intro]b presents the phasor diagram of the MRM through-port output for three bus-resonator coupling coefficients resulting in under-coupled, critically-coupled, and over-coupled conditions. The amplitude response measures the distance from the origin, while the phase is represented as the angle determined by the wavelength offset defined by = - _r , where and _r are wavelength and resonant wavelength, respectively. Note that for small detunings, the phasor in each case passes through resonance (dashed line) rapidly, and the output amplitude reaches zero at resonance only in critical coupling. In under-coupled and critically-coupled cases, the maximum range of achievable phase variation is below and equal to , respectively. On the other hand, in an over-coupled MRM, the output signal undergoes a 2 \\ phase shift across the resonance wavelength, forming a circle around the origin. At the same time, the optical signal undergoes amplitude filtering at the resonance wavelength, which is clearly observable as the point on the circle nearest to the origin. The extent of the amplitude filtering and the gradient of the phase response are dependent on the level of over-coupling. As the resonator moves away from critical coupling towards more pronounced over-coupling, there is a noticeable reduction in amplitude filtering, accompanied by a decrease in the steepness of the phase response. This change is illustrated by the broadening of the circle and its closer alignment with the unit circle on the complex plane. Further details on complex plane representation of MRM response for different coupling regimes are given in Supplementary Note [REF:SN:sec_MRM_coupling]. The capability to encompass all quadrants of the complex plane is a beneficial attribute, rendering over-coupled MRMs a preferred option for various applications [CITATION:Liang2021]. Therefore, our attention for the remainder of this study pivots towards the over-coupled condition, where substantial phase and amplitude modulation can be achieved. In all cases studied in the remainder of this work, we consider devices with identical MRM designs, each with a Q-factor of 3,200 for both the solitary MRM and the MRA-MZM. Note that the device parameters are chosen to represent the fabricated devices under test in the following sections. Figure [REF:fig:mrm_intro] d and f illustrate the variation in the phasor response of MRM for three different applied voltages: V_b - V_p , V_b , and V_b + V_p , where V_b and V_p are bias and peak swing voltages, respectively. All under the premise that the p-n junction within the MRM is reverse biased. The MRM being analyzed shares identical parameters with the one utilized in the prototype, which will be elaborated on in the following section. Applying a spectrum of reverse bias voltages modulates the intracavity loss and effective index, therefore causing a subtle shift of the phasor transfer function, as shown in Fig. [REF:fig:mrm_intro]d and further detailed in Fig. [REF:fig:mrm_intro]f. While the reduced loss from applying a higher voltage ( V_ in : V_b - V_p V_b + V_p ) manifests as an increase in the circle radius, the modulated effective index is presented as a rotation of the circle around its center. This effectively shifts the resonance wavelength of the MRM, which is indicated with a circle in Fig. [REF:fig:mrm_intro] d and f. [] MRM_MRAMRM_intro_v28.png Operating principle of the microring modulators (MRMs). a,c, Schematic diagram of an MRM (a) and a microring assisted MZM (MRA-MZM) operating at null(c) driven in push-pull mode. b, Normalized static electric field spectra of MRM on the complex plane for three ring-bus coupling strengths creating under-coupled (UC), critically-coupled (CC), and over-coupled (OC) conditions. d,e,f, Normalized spectra of MRM (d,f) and MRA-MZM (e) on the complex plane for different voltages. Color bar shows the wavelength offset where =0 means the resonance wavelength at bias voltage. Arrows indicate the trajectory of the modulated signal and the achievable amplitude and PM. g,h, Oversampled constellation diagram of a 40 Gbps modulated 8-ASK signal operating at =0 , biased at V_b and a peak-to-peak swing equal to 2V_p using MRM (g) and MRA-MZM (h). fig:mrm_intro The strong interplay between phase and amplitude in the MRM results in a significant frequency chirp, manifesting as a curved trajectory of the electric field transfer function on the phasor plane. This curved trajectory is shown with a curved solid arrow in Fig. [REF:fig:mrm_intro]d and f, indicating the existence of frequency chirp. In this case, the MRM is biased at V_b with a signal swing of V_ pp = 2V_p while operating at resonance wavelength (zero laser-resonance detuning, _l= _r(V_b) ). The insufficient voltage swing causes the below full- \\ modulation of the signal. Interestingly, the slope of the transmission spectra is opposite on two sides of the resonance wavelength, leading to opposite chirp signs depending on the detuning sign, which will be useful depending on the application. The finite modulator DC ER of the MRM also known as resonance depth is also evident since the trajectory does not intersect the origin of the graph, which indicates that the output electric field never reaches zero. The MRA-MZM is composed of a balanced MZI with a pair of identical MRM, each coupled to one MZI arm, plus a TOPS that establishes the phase difference between the two arms, as depicted in Fig. [REF:fig:mrm_intro]c. Assuming a differential driving signal and a _b phase shift introduced by the TOPS, the complex amplitude of the output electric field can be found to be: E_ out (t) = 1 2 (E_MRM1 + E_MRM2 e^ j _b ) = 2 A_m(t) \\ cos ( _m(t)+\\phi_b 2 ) _ Re\\ -i E_MRM2\\ \\ e^ j\\phi_b 2 eq:MZM_out_simp where E_ MRM1 = A_m(t) e^ -j _m(t) and E_ MRM2 = A_m(t) e^ j _m(t) , with A_m(t) , _m(t) being the amplitude and the phase of the modulated optical signal by MRMs, respectively. Assuming operation at null point _b is set to . In Eq. [REF:eq:MZM_out_simp] the output phase is not a temporal function of input signal. Therefore, in contrast to the case of solitary MRM, a MRA-MZM can have an infinite ER and zero frequency chirp. This is evident by the straight displacement line in Fig. [REF:fig:mrm_intro]e, as the differential electrical signal shifts the responses of the MRM in opposite directions, minimizing the residual PM. The transmission remains constant for V_b V_p but with a phase difference as the driving voltage switches its direction. This explains the substantially suppressed frequency chirp [CITATION:Chang2017] and nonlinearity [CITATION:Shawon2023] observed in the experiment, which eventually enables high-speed ASK modulation [CITATION:Geravand2023SiPh]. The reduction of the modulation chirp can be visually confirmed by comparing the time-domain simulated high-speed modulated signal trajectory in the complex plane for two cases. Here, we have simulated both configurations with an 8-PAM signal; the output is plotted on the complex plane in Fig. [REF:fig:mrm_intro]g and h, confirming the near chirp-free operation of the MRA-MZM configuration.",
+        "citation_keys": [
+          "Liang2021",
+          "Chang2017",
+          "Shawon2023",
+          "Geravand2023SiPh"
+        ],
+        "equation_environment_count": 1,
+        "figure_refs": [
+          "fig:mrm_intro"
+        ],
+        "table_refs": [],
+        "word_count_text": 1254,
+        "section_origin": "latex_command",
+        "section_id": "03"
+      },
+      {
+        "level": "subsection",
+        "starred": true,
+        "heading_latex": "Frequency responses of MRM and MRA-MZM",
+        "heading_text": "Frequency responses of MRM and MRA-MZM",
+        "label": null,
+        "content_latex": "High-speed optical modulators are typically evaluated based on \\ac{OMA} and electro-optic bandwidth. In conventional designs, MRMs for \\ac{IM} are operated at a frequency detuning where the intensity transmission demonstrates the most pronounced slope, a feature graphically illustrated in Fig.~\\ref{fig:mrm_dynamics}a.  \n\\ifHilightt{Conversely, \\ac{PM} is more efficient near the resonance and diminishes as the detuning widens, which can be explained by examining the slope of phase spectral response of \\ac{MRM}. The \\ac{AM} also achieves its maximum OMA at resonance, highlighting the utilization of the phase response of the optical field.}\n\n\n\n\\ifHilightt{Our study extends to the simulation of small-signal \\ac{EO} responses of MRM and MRA-MZM. Figure~\\ref{fig:mrm_dynamics}c presents the simulated 3-dB bandwidths for \\ac{IM}, \\ac{PM}, and \\ac{AM} as functions of the frequency detuning.  \nSensitive to the frequency detuning, \\ac{IM} may exhibit strong peaking, resulting in abrupt variations in the \\ac{EO} bandwidth near resonance, with more details shown in Extended Data Fig~\\ref{fig:mrm_SSEO_num}. \nIn contrast, the \\ac{AM} does not exhibit peaking and shows a much lower dependency on frequency detuning near resonance. This behavior has also been confirmed in our subsequent experiments.}\n\n\\ifHilightt{The \\ac{AM} shows near identical OMA and bandwidth for \\ac{MRM} and \\ac{MRA-MZM} within a wide range of frequency detunings, as expected based on Eq.~\\ref{eq:MZM_out_simp}.}\nOne can use the following equation derived for a two-pole system to estimate the EO bandwidth of the MRA-MZM: \n\n\\begin{equation}\n\\left( \\frac{1}{f_{EO}} \\right)^2 = \\left( \\frac{1}{f_{E}} \\right)^2 + \\left( \\frac{1}{f_{O}} \\right)^2 = \\left(2\\pi R_sC_j\\right)^2 + \\left(2\\pi\\tau\\right)^2,\n\\label{eq:EOBW}\n\\end{equation}\n\n\\noindent \\ifHilightt{where $C_j$, $R_s$, and $\\tau$ are junction capacitance, series resistance, and optical field lifetime \\cite{Gheorma2002} of the resonator}. Note that, although widely used, Eq.~\\ref{eq:EOBW} does not provide an accurate estimation of EO bandwidth of a solitary MRM, and is often misleading due to the oversimplification of the MRM to a two-pole system without considering the impact of detuning, as illustrated in Fig.~\\ref{fig:mrm_dynamics}c. Further details on MRM modeling are provided in Supplementary Note~\\ref{SN:sec_MRM_model2}. \\ifHilightt{The complete results and details of the numerical study are provided in Methods and Extended Data Fig.~\\ref{fig:mrm_SSEO_num}}.\n\n\n\\ifHilightt{To understand their performance for coherent optics, we operate both modulator configurations at zero detuning (See Fig.~\\ref{fig:mrm_dynamics}a) and observe their time domain responses with a \\ac{BPSK} signal, which represents a large-signal condition. Complex plane representation of the modulated signal in Fig.~\\ref{fig:mrm_dynamics}d reveals the zero crossing point displacement in MRM and curved transition of the electric field requiring both real and imaginary parts. The near identical similarity of transitions in time domain amplitude response of \\ac{MRM} and \\ac{MRA-MZM} in Fig.~\\ref{fig:mrm_dynamics}e confirms the observations from Fig.~\\ref{fig:mrm_dynamics}b and c. As shown in Fig.~\\ref{fig:mrm_dynamics}f and g, the MRA-MZM evidently demonstrates an enhanced \\ac{ER} and a superior, near instantaneous phase response.} The frequency modulation chirp is then calculated using the instantaneous phase of the signal. As shown in Fig.~\\ref{fig:mrm_dynamics}h, the MRM shows a significant divergence from the carrier frequency over a considerable period of time, while the MRA-MZM shows a discontinuity in chirp at modulation edges due to a sharp transition in phase response.\n\n\\ifHilightt{Further details of the time-domain comparison of the two structures in large-signal domain, including the effect of the frequency detuning, are provided in Extended Data Fig.~\\ref{fig:mrm_operate} where simulation is conducted across a spectrum of detunings.} \nMore information on MRM modeling is also provided in Supplementary Note~\\ref{SN:sec_MRM_model2}.\n\n\n\n\n\\begin{figure}[]\n\\centering\n\\includegraphics[width=0.99\\textwidth]{MRM_MRAMRM_dynamics_v13.png}\n\\caption{\\ifHilightt{\\textbf{Coherent dynamics of the microring modulators (MRMs).}  \\textbf{a,} Transmission spectra of MRM and MRA-MZM. \\textbf{b,c,} For MRM and MRA-MZM \\textbf{(b)} is normalized small-signal optical modulation amplitude, and \\textbf{(c)} is small-signal linear electro-optic bandwidth. Zero detuning is indicated with a dashed line. \n\\textbf{d,e,f,g,h,} Large-signal trajectory on the complex plane, amplitude (Real(E)), power, relative phase, and chirp of the modulated BPSK signal for MRM and MRA-MZM for zero detuning indicated in \\textbf{(a)}. Displacement of the zero crossing on the complex plane is indicated with circles in \\textbf{(d)}.}\n}\\label{fig:mrm_dynamics}\n\\end{figure}",
+        "content_text": "High-speed optical modulators are typically evaluated based on OMA and electro-optic bandwidth. In conventional designs, MRMs for IM are operated at a frequency detuning where the intensity transmission demonstrates the most pronounced slope, a feature graphically illustrated in Fig. [REF:fig:mrm_dynamics]a. Conversely, PM is more efficient near the resonance and diminishes as the detuning widens, which can be explained by examining the slope of phase spectral response of MRM. The AM also achieves its maximum OMA at resonance, highlighting the utilization of the phase response of the optical field. Our study extends to the simulation of small-signal EO responses of MRM and MRA-MZM. Figure [REF:fig:mrm_dynamics]c presents the simulated 3-dB bandwidths for IM, PM, and AM as functions of the frequency detuning. Sensitive to the frequency detuning, IM may exhibit strong peaking, resulting in abrupt variations in the EO bandwidth near resonance, with more details shown in Extended Data Fig [REF:fig:mrm_SSEO_num]. In contrast, the AM does not exhibit peaking and shows a much lower dependency on frequency detuning near resonance. This behavior has also been confirmed in our subsequent experiments. The AM shows near identical OMA and bandwidth for MRM and MRA-MZM within a wide range of frequency detunings, as expected based on Eq. [REF:eq:MZM_out_simp]. One can use the following equation derived for a two-pole system to estimate the EO bandwidth of the MRA-MZM: ( 1 f_ EO )^2 = ( 1 f_ E )^2 + ( 1 f_ O )^2 = (2 R_sC_j )^2 + (2 )^2, eq:EOBW where C_j , R_s , and are junction capacitance, series resistance, and optical field lifetime [CITATION:Gheorma2002] of the resonator. Note that, although widely used, Eq. [REF:eq:EOBW] does not provide an accurate estimation of EO bandwidth of a solitary MRM, and is often misleading due to the oversimplification of the MRM to a two-pole system without considering the impact of detuning, as illustrated in Fig. [REF:fig:mrm_dynamics]c. Further details on MRM modeling are provided in Supplementary Note [REF:SN:sec_MRM_model2]. The complete results and details of the numerical study are provided in Methods and Extended Data Fig. [REF:fig:mrm_SSEO_num]. To understand their performance for coherent optics, we operate both modulator configurations at zero detuning (See Fig. [REF:fig:mrm_dynamics]a) and observe their time domain responses with a BPSK signal, which represents a large-signal condition. Complex plane representation of the modulated signal in Fig. [REF:fig:mrm_dynamics]d reveals the zero crossing point displacement in MRM and curved transition of the electric field requiring both real and imaginary parts. The near identical similarity of transitions in time domain amplitude response of MRM and MRA-MZM in Fig. [REF:fig:mrm_dynamics]e confirms the observations from Fig. [REF:fig:mrm_dynamics]b and c. As shown in Fig. [REF:fig:mrm_dynamics]f and g, the MRA-MZM evidently demonstrates an enhanced ER and a superior, near instantaneous phase response. The frequency modulation chirp is then calculated using the instantaneous phase of the signal. As shown in Fig. [REF:fig:mrm_dynamics]h, the MRM shows a significant divergence from the carrier frequency over a considerable period of time, while the MRA-MZM shows a discontinuity in chirp at modulation edges due to a sharp transition in phase response. Further details of the time-domain comparison of the two structures in large-signal domain, including the effect of the frequency detuning, are provided in Extended Data Fig. [REF:fig:mrm_operate] where simulation is conducted across a spectrum of detunings. More information on MRM modeling is also provided in Supplementary Note [REF:SN:sec_MRM_model2]. [] MRM_MRAMRM_dynamics_v13.png Coherent dynamics of the microring modulators (MRMs). a, Transmission spectra of MRM and MRA-MZM. b,c, For MRM and MRA-MZM (b) is normalized small-signal optical modulation amplitude, and (c) is small-signal linear electro-optic bandwidth. Zero detuning is indicated with a dashed line. d,e,f,g,h, Large-signal trajectory on the complex plane, amplitude (Real(E)), power, relative phase, and chirp of the modulated BPSK signal for MRM and MRA-MZM for zero detuning indicated in (a). Displacement of the zero crossing on the complex plane is indicated with circles in (d). fig:mrm_dynamics",
+        "citation_keys": [
+          "Gheorma2002"
+        ],
+        "equation_environment_count": 1,
+        "figure_refs": [
+          "fig:mrm_dynamics",
+          "fig:mrm_SSEO_num",
+          "fig:mrm_operate"
+        ],
+        "table_refs": [],
+        "word_count_text": 642,
+        "section_origin": "latex_command",
+        "section_id": "04"
+      },
+      {
+        "level": "subsection",
+        "starred": true,
+        "heading_latex": "Experimental demonstration of chirp-free I/Q modulator",
+        "heading_text": "Experimental demonstration of chirp-free I/Q modulator",
+        "label": "subsec2",
+        "content_latex": "\\label{subsec2}\n\nHarnessing the enhanced coherent dynamics of the \\ac{MRA-MZM}, we designed an ultra-compact \\ac{I/Q} modulator for coherent optical links. \nThe device was fabricated using a \\ac{CMOS} compatible silicon photonics foundry process (Fig.~\\ref{fig:prototype_intro}). This modulator consists of two \\acp{MRA-MZM} nested in an \\ac{MZI} structure (see Methods). Each \\ac{MRA-MZM} is \\ac{ASK} modulated to jointly generate  a \\ac{QAM} signal (Fig.~\\ref{fig:prototype_intro}a). The area occupied by the active components on the chip, including the \\acp{MRM}, photodetectors, and \\acs{TOPS}, has merely 100~\\textmu m in width. This dimension does not account for the routing waveguides (Fig.~\\ref{fig:prototype_intro}b-c). While the current demonstration covers only one wavelength channel, all essential functionalities required for \\ac{WDM} transmission, such as resonance tuning and monitoring, are integrated. Thanks to their ultra-compact footprints, \\ac{DWDM} can be realized by cascading multiple \\acs{MRM} along the \\ac{MZI} arms, with each modulator column selectively targeting a specific wavelength, as illustrated in Fig.~\\ref{fig:Arch_intro}c.\n\n\\begin{figure}[]\n\\centering\n\\includegraphics[width=0.99\\textwidth]{prototype_intro_v6.png}\n\\caption{\\textbf{Overview of prototype for the scalable system architecture and fabricated coherent transmitter chip.} \\textbf{a,} 3D visualization of the prototype schematic used in this work with insets of the constellation diagrams of each branch to show the operation principle. \\textbf{b,} Micrograph of the die before packaging with annotations and highlights indicating different parts of the circuit, including the active area with a width of 100~\\textmu m. \\textbf{c,} Microscope images of the microring modulator, Germanium photodetector, and tunable coupler with annotations of their building blocks.\n}\\label{fig:prototype_intro}\n\\end{figure}",
+        "content_text": "subsec2 Harnessing the enhanced coherent dynamics of the MRA-MZM, we designed an ultra-compact I/Q modulator for coherent optical links. The device was fabricated using a CMOS compatible silicon photonics foundry process (Fig. [REF:fig:prototype_intro]). This modulator consists of two MRA-MZM nested in an MZI structure (see Methods). Each MRA-MZM is ASK modulated to jointly generate a QAM signal (Fig. [REF:fig:prototype_intro]a). The area occupied by the active components on the chip, including the MRM, photodetectors, and TOPS, has merely 100 m in width. This dimension does not account for the routing waveguides (Fig. [REF:fig:prototype_intro]b-c). While the current demonstration covers only one wavelength channel, all essential functionalities required for WDM transmission, such as resonance tuning and monitoring, are integrated. Thanks to their ultra-compact footprints, DWDM can be realized by cascading multiple MRM along the MZI arms, with each modulator column selectively targeting a specific wavelength, as illustrated in Fig. [REF:fig:Arch_intro]c. [] prototype_intro_v6.png Overview of prototype for the scalable system architecture and fabricated coherent transmitter chip. a, 3D visualization of the prototype schematic used in this work with insets of the constellation diagrams of each branch to show the operation principle. b, Micrograph of the die before packaging with annotations and highlights indicating different parts of the circuit, including the active area with a width of 100 \\textmu m. c, Microscope images of the microring modulator, Germanium photodetector, and tunable coupler with annotations of their building blocks. fig:prototype_intro",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [
+          "fig:prototype_intro",
+          "fig:Arch_intro"
+        ],
+        "table_refs": [],
+        "word_count_text": 234,
+        "section_origin": "latex_command",
+        "section_id": "05"
+      },
+      {
+        "level": "subsubsection",
+        "starred": true,
+        "heading_latex": "Direct-current (DC) and Electro-optic (EO) characteristics",
+        "heading_text": "Direct-current (DC) and Electro-optic (EO) characteristics",
+        "label": "DCEOsubsection",
+        "content_latex": "\\label{DCEOsubsection}\n\nTo evaluate and assess the performance of the proposed design, initial measurements were conducted on an individually placed \\ac{MRM} that shares identical parameters with the ones used in the \\ac{MRA-MZM}. \\ifHilight{The transmission and phase responses of the modulator under low power conditions (below $-10$~dBm) at various reverse bias voltages are presented in Fig.~\\ref{fig:exp_res}a,b along with the simulation results of the modeled device (dashed line). The $V_\\pi$ of the MRM as a phase shifter is measured to be around 6.28~V near the resonance, as shown in Extended Data Fig.~\\ref{fig:exp_res_2}a}. Note that the same model was used in the simulations of the previous section. The MRM exhibits a DC \\ac{ER} of $\\sim$17~dB, a \\ac{FWHM} of 60~GHz, and a \\ac{FSR} of 9.73~nm. The 2\\textpi\\ phase change across the resonance indicates overcoupling condition. The loss for the PN-junction-loaded waveguide phase shifter is $\\sim$85~dB/cm. The power coupling ratio between the resonator and the bus waveguide is estimated to be $\\sim$15\\%. A Q-factor of 3,200 is extracted from the DC response of the MRM. The relatively high loss of the PN-junction-loaded waveguide phase shifter is not detrimental, as a short photon lifetime are essential for high-bandwidth modulation according to Eq.~\\ref{eq:EOBW}. A modulation efficiency of 0.96~V.cm at 0.5~V reverse bias is measured based on $V_{\\pi}L=\\frac{FSR\\cdot\\pi R}{\\Delta\\lambda/\\Delta V}$, resulting in a resonance shift efficiency of $\\sim$4~GHz/V. The MRM shows a resonator finesse of 20.2 ($F=\\tfrac{FSR}{FWHM}$), which can support seven WDM channels with one FWHM spacing between channels as the guard band or twenty zero-guard-band channels.\n\n\n\n\\begin{figure}[]\n\\centering\n\\includegraphics[width=0.99\\textwidth]{Exp_res_v11.png}\n\\caption{\\textbf{Experimental characterization results.} \\textbf{a,b,} Measured (solid) and simulated (dashed) normalized transmission and phase spectra of the \\ac{MRM} with different bias voltages. \\textbf{c,} Measured oversampled constellation diagram showing a curved transition trajectory for the \\ac{MRM}. \\textbf{d,e,} Measured (solid) and simulated (dashed) normalized transmission and phase spectra of the \\ac{MRA-MZM} with different bias voltages. \\textbf{f,} Measured oversampled constellation diagram showing a straight transition trajectory for the \\ac{MRA-MZM}. \\textbf{g,} Packaged chip under high-speed RF probing. \\textbf{h, }S\\textsubscript{11} measurement results and fitted equivalent circuit.\\ifHilightt{ \\textbf{i, }Measured normalized small-signal linear electro-optic (EO) S\\textsubscript{21} responses of the \\ac{MRM} at resonance, the slightly detuned \\ac{MRM}, and the \\ac{MRA-MZM} at zero laser-resonance detuning operating at quadrature point, with dots representing measured data and the solid line representing the smoothed curve. See Supplementary Note~\\ref{SN:subsec_linear_SS} for more detail.}\n}\\label{fig:exp_res}\n\\end{figure}\n\n \n \\ifHilight{Figures~\\ref{fig:exp_res}d and \\ref{fig:exp_res}e present the measured and simulated transmission and phase spectra of the MRA-MZM for a range of driving voltages, showing an extinction ratio greater than 30~dB. We can observe that the spectral response of the phase remains centered at the same wavelength with the varied voltage, confirming its chirp-free operation. The modulation loss of the MRA-MZM is dependent on the swing of the driving signal. This can be seen in Fig.~\\ref{fig:mrm_dynamics}a, where the transmission of the MRA-MZM at zero detuning is equal to the transmission of the two oppositely detuned MRMs.}\n\nEach MRM uses an on-chip TiN micro-heater to control its resonance wavelength. The MRM heater exhibits a half-wave power (P\\textsubscript{\\textpi}) of $\\sim$60~mW \\ifHilight{(Extended Data Fig.~\\ref{fig:exp_res_2}b)}, which can be significantly improved by thermally isolating MRMs from the surrounding area using a silicon undercut process \\cite{Coenen2022}. \nLaser-resonance alignment was maintained automatically throughout the experiment by monitoring the drop port with on-chip Ge-on-silicon photodetectors (Fig.~\\ref{fig:prototype_intro}c) in a feedback control loop using the perturb-and-observe control algorithm. Details about the control mechanism are provided in Supplementary Note~\\ref{SN:sec_stab}.\n\n\n\nThe relatively high third-order nonlinearity of silicon, coupled with the buildup of optical intensity within the MRM cavity (around 7.3 times in this case), may cause considerable alterations in its spectral responses at high input optical power levels.\nModeling of the MRM in presence of high optical power thus involves the complex interplay between the optical nonlinear and self-heating effects \\cite{DeCea2019}. \nThe simulated and measured spectral responses, both in amplitude and phase at various optical power levels, are presented in \\ifHilight{Extended Data Fig.~\\ref{fig:exp_res_2}c and d}. The coupling condition remains over-coupled as the input optical power increases, which is evidenced by the $2\\pi$ phase shift across the resonance in the spectrum.\n\\ifHilight{Notably, under high input optical powers, the phase response exhibits a steeper transition across the resonance. However, this steeper transition is caused by nonlinear phenomena that have a slower time response than the modulation interval, hence it does not necessarily enhance the modulation efficiency in high-speed operation.} Further details on our model are provided in Supplementary Note~\\ref{SN:subsec_power_sen}.\n\n\n\nThe resistance and capacitance of the PN-junction are extracted by fitting an equivalent circuit model to the measured S-parameter ($S_{11}$ in \\ifHilight{Fig.~\\ref{fig:exp_res}h)}. We estimate the junction series resistance and capacitance to be 40~\\textOmega\\ and 18~fF, respectively. The RC-limited 3-dB bandwidth of the PN junction is estimated to be 222~GHz. The details of the S-parameter measurements are presented in Supplementary Note~\\ref{SN:sec_EO_char}. \n\n\\ifHilightt{The measured normalized small-signal \\ac{EO} responses of the \\ac{MRM} and \\ac{MRA-MZM} are presented in Fig.~\\ref{fig:exp_res}~i. The \\ac{MRM} exhibits a pronounced peak exceeding 10 dB near 35 GHz, while the \\ac{MRA-MZM} demonstrates a smooth roll-off with a 3-dB bandwidth around 35~GHz and a 6-dB bandwidth exceeding 60~GHz. Nonlinear responses, such as second harmonic generation, are not considered in this analysis, as only linear S-parameters can be measured using the linear \\ac{VNA}. Further details on the numerical simulations and experiments of the \\ac{EO} responses are presented in Supplementary Note~\\ref{SN:subsec_linear_SS}.}\n\nThe experimental validation of the chirp-free performance of the \\ac{MRA-MZM} in comparison to the \\ac{MRM} was conducted by applying a differential \\ac{QAM} signal and reconstructing the complex optical waveform detected using a coherent receiver \\cite{Geravand2023SiPh}. Measurement results, depicted in \\ifHilight{Figs.~\\ref{fig:exp_res}c and \\ref{fig:exp_res}f}, reveal a linear transition trajectory for \\ac{MRA-MZM}, in stark contrast to the curved trajectory for the \\ac{MRM}. This demonstrates the near-zero chirp characteristic of the \\ac{MRA-MZM}. The device tested in our experiments is shown in \\ifHilight{Fig.~\\ref{fig:exp_res}g} (see Methods for further details).",
+        "content_text": "DCEOsubsection To evaluate and assess the performance of the proposed design, initial measurements were conducted on an individually placed MRM that shares identical parameters with the ones used in the MRA-MZM. The transmission and phase responses of the modulator under low power conditions (below -10 dBm) at various reverse bias voltages are presented in Fig. [REF:fig:exp_res]a,b along with the simulation results of the modeled device (dashed line). The V_ of the MRM as a phase shifter is measured to be around 6.28 V near the resonance, as shown in Extended Data Fig. [REF:fig:exp_res_2]a. Note that the same model was used in the simulations of the previous section. The MRM exhibits a DC ER of 17 dB, a FWHM of 60 GHz, and a FSR of 9.73 nm. The 2 \\ phase change across the resonance indicates overcoupling condition. The loss for the PN-junction-loaded waveguide phase shifter is 85 dB/cm. The power coupling ratio between the resonator and the bus waveguide is estimated to be 15\\%. A Q-factor of 3,200 is extracted from the DC response of the MRM. The relatively high loss of the PN-junction-loaded waveguide phase shifter is not detrimental, as a short photon lifetime are essential for high-bandwidth modulation according to Eq. [REF:eq:EOBW]. A modulation efficiency of 0.96 V.cm at 0.5 V reverse bias is measured based on V_ L=FSR\\cdot\\pi R / V , resulting in a resonance shift efficiency of 4 GHz/V. The MRM shows a resonator finesse of 20.2 ( F=FSR FWHM ), which can support seven WDM channels with one FWHM spacing between channels as the guard band or twenty zero-guard-band channels. [] Exp_res_v11.png Experimental characterization results. a,b, Measured (solid) and simulated (dashed) normalized transmission and phase spectra of the MRM with different bias voltages. c, Measured oversampled constellation diagram showing a curved transition trajectory for the MRM. d,e, Measured (solid) and simulated (dashed) normalized transmission and phase spectra of the MRA-MZM with different bias voltages. f, Measured oversampled constellation diagram showing a straight transition trajectory for the MRA-MZM. g, Packaged chip under high-speed RF probing. h, S11 measurement results and fitted equivalent circuit. i, Measured normalized small-signal linear electro-optic (EO) S21 responses of the MRM at resonance, the slightly detuned MRM, and the MRA-MZM at zero laser-resonance detuning operating at quadrature point, with dots representing measured data and the solid line representing the smoothed curve. See Supplementary Note [REF:SN:subsec_linear_SS] for more detail. fig:exp_res Figures [REF:fig:exp_res]d and [REF:fig:exp_res]e present the measured and simulated transmission and phase spectra of the MRA-MZM for a range of driving voltages, showing an extinction ratio greater than 30 dB. We can observe that the spectral response of the phase remains centered at the same wavelength with the varied voltage, confirming its chirp-free operation. The modulation loss of the MRA-MZM is dependent on the swing of the driving signal. This can be seen in Fig. [REF:fig:mrm_dynamics]a, where the transmission of the MRA-MZM at zero detuning is equal to the transmission of the two oppositely detuned MRMs. Each MRM uses an on-chip TiN micro-heater to control its resonance wavelength. The MRM heater exhibits a half-wave power (P\\textpi) of 60 mW (Extended Data Fig. [REF:fig:exp_res_2]b), which can be significantly improved by thermally isolating MRMs from the surrounding area using a silicon undercut process [CITATION:Coenen2022]. Laser-resonance alignment was maintained automatically throughout the experiment by monitoring the drop port with on-chip Ge-on-silicon photodetectors (Fig. [REF:fig:prototype_intro]c) in a feedback control loop using the perturb-and-observe control algorithm. Details about the control mechanism are provided in Supplementary Note [REF:SN:sec_stab]. The relatively high third-order nonlinearity of silicon, coupled with the buildup of optical intensity within the MRM cavity (around 7.3 times in this case), may cause considerable alterations in its spectral responses at high input optical power levels. Modeling of the MRM in presence of high optical power thus involves the complex interplay between the optical nonlinear and self-heating effects [CITATION:DeCea2019]. The simulated and measured spectral responses, both in amplitude and phase at various optical power levels, are presented in Extended Data Fig. [REF:fig:exp_res_2]c and d. The coupling condition remains over-coupled as the input optical power increases, which is evidenced by the 2 phase shift across the resonance in the spectrum. Notably, under high input optical powers, the phase response exhibits a steeper transition across the resonance. However, this steeper transition is caused by nonlinear phenomena that have a slower time response than the modulation interval, hence it does not necessarily enhance the modulation efficiency in high-speed operation. Further details on our model are provided in Supplementary Note [REF:SN:subsec_power_sen]. The resistance and capacitance of the PN-junction are extracted by fitting an equivalent circuit model to the measured S-parameter ( S_ 11 in Fig. [REF:fig:exp_res]h). We estimate the junction series resistance and capacitance to be 40 \\ and 18 fF, respectively. The RC-limited 3-dB bandwidth of the PN junction is estimated to be 222 GHz. The details of the S-parameter measurements are presented in Supplementary Note [REF:SN:sec_EO_char]. The measured normalized small-signal EO responses of the MRM and MRA-MZM are presented in Fig. [REF:fig:exp_res] i. The MRM exhibits a pronounced peak exceeding 10 dB near 35 GHz, while the MRA-MZM demonstrates a smooth roll-off with a 3-dB bandwidth around 35 GHz and a 6-dB bandwidth exceeding 60 GHz. Nonlinear responses, such as second harmonic generation, are not considered in this analysis, as only linear S-parameters can be measured using the linear VNA. Further details on the numerical simulations and experiments of the EO responses are presented in Supplementary Note [REF:SN:subsec_linear_SS]. The experimental validation of the chirp-free performance of the MRA-MZM in comparison to the MRM was conducted by applying a differential QAM signal and reconstructing the complex optical waveform detected using a coherent receiver [CITATION:Geravand2023SiPh]. Measurement results, depicted in Figs. [REF:fig:exp_res]c and [REF:fig:exp_res]f, reveal a linear transition trajectory for MRA-MZM, in stark contrast to the curved trajectory for the MRM. This demonstrates the near-zero chirp characteristic of the MRA-MZM. The device tested in our experiments is shown in Fig. [REF:fig:exp_res]g (see Methods for further details).",
+        "citation_keys": [
+          "Coenen2022",
+          "DeCea2019",
+          "Geravand2023SiPh"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [
+          "fig:exp_res",
+          "fig:exp_res_2",
+          "fig:mrm_dynamics",
+          "fig:prototype_intro"
+        ],
+        "table_refs": [],
+        "word_count_text": 994,
+        "section_origin": "latex_command",
+        "section_id": "06"
+      },
+      {
+        "level": "subsubsection",
+        "starred": true,
+        "heading_latex": "Coherent transmission performance",
+        "heading_text": "Coherent transmission performance",
+        "label": "DataTranssubsection",
+        "content_latex": "\\label{DataTranssubsection}\n\nUsing the proposed chirp-free \\ac{MRA-MZM}-based \\ac{I/Q} modulator, we performed coherent transmission in advanced modulation formats, including \\ac{QPSK}, 16\\ac{QAM}, and 32\\ac{QAM}. Details of the experimental setup and offline \\ac{DSP}  can be found in Methods and Extended Data Fig.~\\ref{fig:trans_exp_setup}.\n\nThe single-polarization, back-to-back results are presented in Fig.~\\ref{fig:exp_trans_res}a, b, and c. In Fig.~\\ref{fig:exp_trans_res}a, we sweep symbol rate and report estimated \\ac{BER} results. The highest  symbol rate examined was  180~GB, demonstrating the wide bandwidth of the \\ac{MRM} under test. At this baud rate the transmitter respected the 24\\% soft decision \\ac{FEC} threshold for \\ac{QPSK}. Similarly, 150~GB 16QAM and 130~GB 32QAM respected the same \\ac{FEC} threshold. We translate symbol rate into net bit rate, and present results in Fig.~\\ref{fig:exp_trans_res}b. The recorded highest net bit rate is 524.19~Gb/s/pol, given by 130~GB 32QAM with a 24\\% \\ac{FEC}. To the best of our knowledge, this is the highest single-lane net rate using silicon \\acp{MRM}. We have established the potential for over 1~Tb/s with \\ac{DP}, which will be verified in a dual-polarization transmission. We select three (symbol rate, modulation order) pairs for the \\ac{BER} vs. \\ac{OSNR} curves in Fig.~\\ref{fig:exp_trans_res}c.  Maximum achievable \\ac{OSNR} for 140~GB 16QAM and 120~GB 32QAM are 30.3~dB and 31~dB, respectively, which are found in measurement with lowest \\ac{BER}. The \\ac{OSNR}-\\ac{BER} curves can be interpolated to find the required \\ac{OSNR}  to achieve a given \\ac{FEC} threshold.\n\n\n\\begin{figure}[]\n\\centering\n\\includegraphics[width=0.99\\textwidth]{Trans_res_v4.png}\n\\caption{\\textbf{Coherent data transmission results.} \\textbf{a,b,c,} Single polarization (SP) back-to-back \\textbf{(a)} BER vs. symbol rate with typical constellations, \\textbf{(b),} net bit rate vs. symbol rate,\n\\textbf{(c)} BER vs. OSNR curves for 160GB-QPSK, 140GB-16QAM and 120GB-32QAM; and  \\textbf{d,} dual polarization (DP) results and typical constellations in B2B and over 40~km; shaded markers indicate 1~Tb/s net transmission in B2B and over 80~km.\n}\\label{fig:exp_trans_res}\n\\end{figure}\n\n\nThe \\ac{DP} results are presented in Fig.~\\ref{fig:exp_trans_res}d. The 32QAM BER remains below the 24\\% \\ac{FEC} threshold up to 125~GB with  B2B, 40~km and 80~km scenarios. We achieve 1~Tb/s or greater on net data rate at shaded markers of 32QAM. For 16QAM, all B2B measurements have \\ac{BER} below the 7\\% \\ac{FEC} threshold. Constellations of 120~Gb 32QAM with B2B and 40~km are also shown. By employing only linear \\ac{DSP}, we obtain a symmetric, square constellation with circular symbol clusters. That, again, demonstrates the high linearity of \\ac{DUT}. \nThe dual-polarization results with back-to-back (B2B) configuration align well with expectations based on the single-polarization measurements illustrated in Fig.~\\ref{fig:exp_trans_res}a, suggesting dual-polarization can indeed effectively double the net data rate, as demonstrated in Figure 6c. \n\nOur transmission results do not reveal the full capability of the \\ac{MRA-MZM}. The bandwidth of our test equipment becomes one of the main limiting factors after 140~GB, namely, beyond 70~GHz, rising from uncalibrated RF probes and PDs (see Methods). Noise enhancement by deep digital pre-compensation also is another significant limitation. Besides, power-dependent nonlinearity prevents us from utilizing higher optical laser power to further enhance \\ac{OSNR}, which is required from a higher order modulation format. \n\nBased on the data rate reported in Fig.~\\ref{fig:exp_trans_res}d and considering ultra-compact size of the MRMs, our device achieves an exceptional bandwidth shoreline density exceeding 5~Tb/s/mm. This performance is compared with other reported studies in Fig.~{\\ref{fig:Arch_intro}}d, where we highlight our achievement of the highest bandwidth density recorded, not only for B2B but also over an 80~km span, indicating that capacity of the MRA-MRM supporting various application scenarios ranging from inter-chip to intra-data-center interconnects. Additionally, using the extracted junction capacitance and the voltage swing employed in the data transmission experiment, we calculated the effective power consumption for modulation to be 10.4 fJ/bit for 32QAM and 18.2 fJ/bit for 16QAM, as detailed in the Methods section. The energy efficiency of our modulator per bit is among the best reported for silicon modulators in the literature.",
+        "content_text": "DataTranssubsection Using the proposed chirp-free MRA-MZM-based I/Q modulator, we performed coherent transmission in advanced modulation formats, including QPSK, 16QAM, and 32QAM. Details of the experimental setup and offline DSP can be found in Methods and Extended Data Fig. [REF:fig:trans_exp_setup]. The single-polarization, back-to-back results are presented in Fig. [REF:fig:exp_trans_res]a, b, and c. In Fig. [REF:fig:exp_trans_res]a, we sweep symbol rate and report estimated BER results. The highest symbol rate examined was 180 GB, demonstrating the wide bandwidth of the MRM under test. At this baud rate the transmitter respected the 24\\% soft decision FEC threshold for QPSK. Similarly, 150 GB 16QAM and 130 GB 32QAM respected the same FEC threshold. We translate symbol rate into net bit rate, and present results in Fig. [REF:fig:exp_trans_res]b. The recorded highest net bit rate is 524.19 Gb/s/pol, given by 130 GB 32QAM with a 24\\% FEC. To the best of our knowledge, this is the highest single-lane net rate using silicon MRM. We have established the potential for over 1 Tb/s with DP, which will be verified in a dual-polarization transmission. We select three (symbol rate, modulation order) pairs for the BER vs. OSNR curves in Fig. [REF:fig:exp_trans_res]c. Maximum achievable OSNR for 140 GB 16QAM and 120 GB 32QAM are 30.3 dB and 31 dB, respectively, which are found in measurement with lowest BER. The OSNR-BER curves can be interpolated to find the required OSNR to achieve a given FEC threshold. [] Trans_res_v4.png Coherent data transmission results. a,b,c, Single polarization (SP) back-to-back (a) BER vs. symbol rate with typical constellations, (b), net bit rate vs. symbol rate, (c) BER vs. OSNR curves for 160GB-QPSK, 140GB-16QAM and 120GB-32QAM; and d, dual polarization (DP) results and typical constellations in B2B and over 40 km; shaded markers indicate 1 Tb/s net transmission in B2B and over 80 km. fig:exp_trans_res The DP results are presented in Fig. [REF:fig:exp_trans_res]d. The 32QAM BER remains below the 24\\% FEC threshold up to 125 GB with B2B, 40 km and 80 km scenarios. We achieve 1 Tb/s or greater on net data rate at shaded markers of 32QAM. For 16QAM, all B2B measurements have BER below the 7\\% FEC threshold. Constellations of 120 Gb 32QAM with B2B and 40 km are also shown. By employing only linear DSP, we obtain a symmetric, square constellation with circular symbol clusters. That, again, demonstrates the high linearity of DUT. The dual-polarization results with back-to-back (B2B) configuration align well with expectations based on the single-polarization measurements illustrated in Fig. [REF:fig:exp_trans_res]a, suggesting dual-polarization can indeed effectively double the net data rate, as demonstrated in Figure 6c. Our transmission results do not reveal the full capability of the MRA-MZM. The bandwidth of our test equipment becomes one of the main limiting factors after 140 GB, namely, beyond 70 GHz, rising from uncalibrated RF probes and PDs (see Methods). Noise enhancement by deep digital pre-compensation also is another significant limitation. Besides, power-dependent nonlinearity prevents us from utilizing higher optical laser power to further enhance OSNR, which is required from a higher order modulation format. Based on the data rate reported in Fig. [REF:fig:exp_trans_res]d and considering ultra-compact size of the MRMs, our device achieves an exceptional bandwidth shoreline density exceeding 5 Tb/s/mm. This performance is compared with other reported studies in Fig. [REF:fig:Arch_intro] d, where we highlight our achievement of the highest bandwidth density recorded, not only for B2B but also over an 80 km span, indicating that capacity of the MRA-MRM supporting various application scenarios ranging from inter-chip to intra-data-center interconnects. Additionally, using the extracted junction capacitance and the voltage swing employed in the data transmission experiment, we calculated the effective power consumption for modulation to be 10.4 fJ/bit for 32QAM and 18.2 fJ/bit for 16QAM, as detailed in the Methods section. The energy efficiency of our modulator per bit is among the best reported for silicon modulators in the literature.",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [
+          "fig:trans_exp_setup",
+          "fig:exp_trans_res",
+          "fig:Arch_intro"
+        ],
+        "table_refs": [],
+        "word_count_text": 640,
+        "section_origin": "latex_command",
+        "section_id": "07"
+      },
+      {
+        "level": "section",
+        "starred": true,
+        "heading_latex": "Summary and Outlook",
+        "heading_text": "Summary and Outlook",
+        "label": "secDisc",
+        "content_latex": "\\label{secDisc}\n\n\nWe have investigated the coherent dynamics of MRMs and MRA-MZMs, highlighting the potential to exploit phase (the under-exploited dimension of MRM-based devices) for advanced coherent transmission systems. \nOur \\ac{MRA-MZM}-based \\ac{I/Q} modulator has successfully achieved the first demonstration of Tb/s coherent transmission using a micro-meter-scale, all-silicon modulator. Functioning at the forefront of transmission rate with a remarkable compact footprint, our device has set a new record for bandwidth density per shoreline length, while simultaneously showcasing one of the best modulator energy efficiencies  reported in the literature.\n\n\nLooking ahead, the potential for scaling up bandwidth density can be significantly enhanced by integrating a wavelength division multiplexing (WDM) system based on the \\acp{MRA-MZM}. We proposed a chip-scale coherent \\ac{WDM} transceiver, as depicted in Fig.~\\ref{fig:Arch_intro}c, which consists of an array of \\ac{MRA-MZM}-based \\ac{I/Q} modulators alongside an array of coherent receivers, each equipped with an on-chip microring filter. The multi-wavelength laser source could serve both the \\ac{I/Q} modulator array and the coherent receiver array through an on-chip power splitter. This source could take the form of either a laser array or an optical frequency comb \\cite{Hu2021, Chang2022,Xiang2023}.\nUsing the proposed design, seven to twenty channels can fit in the FSR (depending on the channel spacing exploited), leading to an aggregated transmission rate of 7-20~Tbps per fiber.\nTo transcend the limitations imposed by the \\ac{FSR} and thus boost the total capacity of the proposed \\ac{WDM} architecture, strategies such as leveraging multi-FSR arrangements and interleaved configurations can be employed  \\cite{Rizzo2023, Rizzo2021}. The high spectral efficiency afforded by coherent detection allows for a denser packing of channels to maximize the utilization of the optical spectrum.\n\nLeveraging advanced multi-dimensional modulation techniques across a broad spectrum, ultra-high-density coherent optical links can be realized. By using the proposed coherent \\ac{WDM} transceivers we facilitate efficient, reconfigurable wavelength selective switches, as envisioned in Fig.~\\ref{fig:Arch_intro}b. This advancement not only has the potential to greatly extend the communication reach, it also can support the growth of large-scale disaggregated data centers for AI/ML applications. This approach represents a substantial leap forward in optical communication technology, promising enhanced performance and scalability for future networking infrastructures.\n\n\\backmatter",
+        "content_text": "secDisc We have investigated the coherent dynamics of MRMs and MRA-MZMs, highlighting the potential to exploit phase (the under-exploited dimension of MRM-based devices) for advanced coherent transmission systems. Our MRA-MZM-based I/Q modulator has successfully achieved the first demonstration of Tb/s coherent transmission using a micro-meter-scale, all-silicon modulator. Functioning at the forefront of transmission rate with a remarkable compact footprint, our device has set a new record for bandwidth density per shoreline length, while simultaneously showcasing one of the best modulator energy efficiencies reported in the literature. Looking ahead, the potential for scaling up bandwidth density can be significantly enhanced by integrating a wavelength division multiplexing (WDM) system based on the MRA-MZM. We proposed a chip-scale coherent WDM transceiver, as depicted in Fig. [REF:fig:Arch_intro]c, which consists of an array of MRA-MZM-based I/Q modulators alongside an array of coherent receivers, each equipped with an on-chip microring filter. The multi-wavelength laser source could serve both the I/Q modulator array and the coherent receiver array through an on-chip power splitter. This source could take the form of either a laser array or an optical frequency comb [CITATION:Hu2021, Chang2022,Xiang2023]. Using the proposed design, seven to twenty channels can fit in the FSR (depending on the channel spacing exploited), leading to an aggregated transmission rate of 7-20 Tbps per fiber. To transcend the limitations imposed by the FSR and thus boost the total capacity of the proposed WDM architecture, strategies such as leveraging multi-FSR arrangements and interleaved configurations can be employed [CITATION:Rizzo2023, Rizzo2021]. The high spectral efficiency afforded by coherent detection allows for a denser packing of channels to maximize the utilization of the optical spectrum. Leveraging advanced multi-dimensional modulation techniques across a broad spectrum, ultra-high-density coherent optical links can be realized. By using the proposed coherent WDM transceivers we facilitate efficient, reconfigurable wavelength selective switches, as envisioned in Fig. [REF:fig:Arch_intro]b. This advancement not only has the potential to greatly extend the communication reach, it also can support the growth of large-scale disaggregated data centers for AI/ML applications. This approach represents a substantial leap forward in optical communication technology, promising enhanced performance and scalability for future networking infrastructures.",
+        "citation_keys": [
+          "Hu2021",
+          "Chang2022",
+          "Xiang2023",
+          "Rizzo2023",
+          "Rizzo2021"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [
+          "fig:Arch_intro"
+        ],
+        "table_refs": [],
+        "word_count_text": 352,
+        "section_origin": "latex_command",
+        "section_id": "08"
+      },
+      {
+        "level": "section",
+        "starred": true,
+        "heading_latex": "Methods",
+        "heading_text": "Methods",
+        "label": null,
+        "content_latex": "\\bmhead{Device design and simulations}\n\nAnsys Lumerical finite difference eigenmode solver is used in designing waveguiding structures. A finite difference time domain solver is used to extract the devices' S-parameters. The extracted parameters are then used to create time-domain compact models in Lumerical INTERCONNECT. Measurement data obtained from DC, RF, and EO characterization are used to match the time-domain circuit model parameters to that of the fabricated device. \\ifHilightt{Simulation method to extract the small signal frequency domain characteristics of the devices, including optical modulation amplitude and bandwidth are described in detail in Supplementary Note~\\ref{SN:subsec_linear_SS}}\n\n\n\\bmhead{Silicon photonic chip fabrication and design}\n\nThe \\ac{MRA-MZM} \\ac{I/Q} modulator utilizes four identical microrings in an add-drop configuration coupled to two nested \\acp{MZI}, which are fed with two-stage tunable couplers, enabling full splitting ratio control to compensate for fabrication errors and to maximize the \\ac{ER}. Two micro-heaters control the phase difference and set the operating point of the \\acp{MRA-MZM} (see Fig.~\\ref{fig:prototype_intro}). A micro-heater controls the phase difference between the I and Q arms. Each MRM has an add-drop racetrack shape with a radius of 10~\\textmu m, a coupler length of 600~nm, and a coupler gap of 200~nm. \nThe MRMs are designed in the over-coupling regime for a smooth 2\\textpi\\ phase shift across the resonance. A TiN heater is placed atop the MRM to tune the resonance of each MRM to accommodate fabrication errors.\n\nThe designed silicon chip was fabricated using a standard foundry process on a 220~nm-thick \\ac{SOI} wafer at Advanced Micro Foundry (AMF) through the MPW service provided by CMC Microsystems. \nThe lateral PN junction is formed with six doping layers with doping levels $\\sim 2-7\\times 10^{18}cm^{-3}$ for the waveguide core to boost the optical bandwidth.\nThermal crosstalk between the rings is minimized by adding on-chip deep trenches: limiting the horizontal heat transfer in the chip.\n\n\\bmhead{Device packaging and probing}\n\nThe silicon photonic chip was first die-bonded to a custom-designed \\ac{PCB}. The DC pads of the photonic chip were wire-bonded to the PCB, while the RF pads were left exposed for RF probing. We exploit edge coupling for optical coupling to and from the chip. A glass interposer is attached to the chip, and the fiber array converts the mode field diameter and pitch of the standard SMF-28 fiber array to inverse taper edge couplers designed on the chip. \\ifHilight{The packaged chip (see Fig.~\\ref{fig:exp_res}g) exhibits approximately 6~dB of optical passive loss due to fiber-to-chip coupling ($\\sim$5~dB) and on-chip waveguide routing ($\\sim$1~dB).} \nThe transmission and phase response of the device was measured with an optical vector analyzer (LUNA OVA5000).\n\n\\bmhead{Transmission setup}\n\nThe transmission experiment setup can be found in Extended Data Fig.~\\ref{fig:trans_exp_setup}. We demonstrate both \\ac{SP} and \\ac{DP} with the same transmitter. We explore the highest achievable symbol rate with a \\ac{SP}, and we demonstrate terabit capacity with \\ac{DP}. \n\nWe use a \\ac{DAC} with two differential channels (Keysight M8199B, 80~GHz) to drive two push-pull microring pairs on the chip. We have a phase shifter (Spectrum Elektrotechnik GmbH, 67~GHz) and a bias-T on each RF data path. The phase shifter is used to fine-tune the phase delay between differential channels and bias-T (Anritsu, 65~GHz) provides reverse bias on MRM. RF signals are applied to the chip via a 50~GHz (2.4~mm connector) four-channel GSG probe with 50~\\text{$\\Omega$} termination.\n\n\\ifHilight{The driver in our experiment outputs a swing of 2.7~V per channel before the pre-compensation of the responses of the RF components. The strength of the pre-compensation varies with symbol rate, leading to the voltage swing applied to each MRM ranging from 1 to 2.3~V (See Extended Data Fig.~\\ref{fig:exp_res_2}e and f). \\ifHilight{Considering a driving swing of 2.2~V$_{pp}$ after the pre-compensation per MRM, the modulation loss is estimated to be $\\sim$12~dB at 100~GB, excluding the passive insertion loss of the chip.}}\n\nFor the optical transmitter, we use a laser (IDPhotonics CoBrite DX1, line width $<$ 25~kHz) with a center wavelength of 1550.5~nm and boost its power to $\\sim$21~dBm by a high-power \\ac{EDFA}. A polarization controller and a polarization beam splitter are used to maintain and align the polarization of the beam. \n\n\nIn the \\ac{SP} configuration, we have a 2-stage \\ac{EDFA} to amplify the signal power after the silicon chip. \\Ac{ASE} noise loading and an \\ac{OBPF} (Waveshaper) are placed in between two-stage amplification. The \\Ac{ASE} noise loading simulates environments with variable \\ac{OSNR}; it consisting of an \\ac{EDFA} and a 50:50 coupler. The optical filter is programmed to have a flat response with a 1.8~nm bandwidth centered at the laser wavelength. A 98:2 coupler splits off 2\\% power to an optical spectrum analyzer (OSA) to monitor the spectrum. A polarization controller minimizes signal power leakage to another polarization. A variable optical attenuator limits 2~dB maximum power to the optical hybrid. The local laser (IDPhotonics CoBrite DX1) is set to 15~dBm. After coherent detection, we have two \\ac{BPD}s (Finisar, 70~GHz) for optoelectronic conversion. We use a two-channel \\ac{RTO} (Keysight UXR, 256~GSa/s, 113~GHz BW) to capture the received signal. \n\nIn the \\ac{DP} configuration, we use a \\ac{PDME} (Kylia) to emulate a \\ac{DP} signal. We keep the same two-stage \\ac{EDFA} with a \\ac{OBPF} at mid-stage. The \\ac{VOA} limits \\ac{SMF} launch power   to 6~dBm; in the back-to-back case the \\ac{VOA} limits the power to the hybrid to 4~dBm. The \\acp{BPD} are the same as those for \\ac{SP}. We capture the signal with a four-channel \\ac{RTO} (Keysight DSOZ634A, 63~GHz) after the coherent detection.\n\n\\bmhead{Digital signal processing}\n\nThe DSP stacks at TX/RX are also illustrated in Extended Data Fig.~\\ref{fig:trans_exp_setup}.\nWe employ only linear \\ac{DSP} techniques at both TX/RX. \n\nIn TX \\ac{DSP}, we transmit \\ac{PRBS} (PRBS25) pattern and map it to QAM by gray coding. We shape the \\ac{QAM} signal with \\ac{RRC} pulse of 0.01 roll-off factor. The waveform then is resampled to the \\ac{DAC} sampling rate. Waveform correction is applied by Keysight open source software IQ tools. The correction response is depicted in Extended Data Fig.~\\ref{fig:trans_exp_setup}, which is estimated from the electrical back-to-back test with phase shifter and bias-T embedded. \n\nIn RX \\ac{DSP}, to filter out-band noise we have a $10^{th}$-order low-pass Gaussian filter with a bandwidth of 1.01 times the symbol rate. The \\ac{CDE} is applied only when  fiber is present; it is implemented in the frequency domain to invert the dispersion transfer function. Pattern synchronization is done by correlation between the reference signal and captured data. The \\ac{MIMO} filter consists of a 4-by-4 real-valued butterfly filter bank found via blind adaptation by the multi-modulus algorithm. The MIMO filters have 133 taps with T/4-spacing. The initial tap coefficients are pre-trained over 8192 symbols before starting the multi-modulus blind equalization. We implement the \\ac{FOC} with a fourth power algorithm; we implement a \\ac{CPR} via a blind phase search algorithm. A post-\\ac{MIMO} filter with seven taps mitigates distortion between \\ac{I/Q} coordinates. \n\n\n\\bmhead{Optical spectrum and OSNR measurement}\nWe monitor the optical signal spectrum via an \\ac{OSA} to ensure null-point operation and for \\ac{OSNR} measurement. We also  observe bandwidth roll-off from silicon MRM and probes. We present the signal spectrum of 120~GB, 140~GB, and 170~GB in Extended Data Fig.~\\ref{fig:trans_exp_setup}.\n\nWe estimate \\ac{OSNR} from the spectrum,  defined as the ratio of signal power and noise power (noise power within a 0.1~nm resolution). Within the \\ac{OBPF} passband, we measure the noise floor power, $P_{n}$,  on the OSA at 0.1~nm resolution. We measure the total in-band signal power at 2~nm resolution, denoted as $P_{total}$. In-band signal power is estimated by $P_{sig} = P_{total} - \\frac{2}{0.01}\\times P_n$. The OSNR is calculated as $10\\log_{10}(P_{sig}/P_{n})$. Note that OSNR could vary with frequency due to the channel response. Estimates from this method indicate average OSNR performance over signal bandwidth.\n\n\\bmhead{Modulator energy consumption}\nElectrical power inside the proposed device is dissipated by charging junction capacitors $C_j$ of the four \\acp{MRM} on rising transitions. Assuming that the voltage levels in a given QAM signal are equidistant, the total consumed energy is given by \n\n\\begin{equation}\nE_T = 4C_jV^2_{pp} \\sum_{i=1}^{\\sqrt{N}-1}(\\sqrt{N}-i) \\left( \\frac{i}{\\sqrt{N}-1}\\right)^2,\n\\label{eq:Et}\n\\end{equation}\nwhere, $N$ is the QAM order and $V_{pp}$ is the peak-to-peak voltage swing. Here, the rising transition for a resonator is the falling for the other resonator in the MRA-MZM structure; hence, the total consumed power is multiplied by the number of the \\acp{MRM}. Having N total possible transitions and $\\log_2(N)$ bit(s) per symbol, the energy consumed per bit is given by \n\\begin{equation}\nE_b = \\frac{E_T}{N\\log_2(N)}.\n\\label{eq:Eb}\n\\end{equation}\n\nThe junction capacitance $C_j$ is estimated to be 18~fF under the operating condition \\ifHilight{(see Fig. \\ref{fig:exp_res}h)}. Therefore, the effective power consumed for modulation is calculated to be 10.4~fJ/bit for 32QAM and 18.2~fJ/bit for 16QAM. \\ifHilight{Figure~\\ref{fig:Arch_intro}d compares our work to the state-of-the-art high-bandwidth-density silicon photonic transmitters. Note that only the energy efficiency of modulators is considered; the power consumption of other optical and electronic components should also be considered in system design. As system implementations can vary widely, we confine ourselves to modulators, which are the focus of this study.}",
+        "content_text": "Device design and simulations Ansys Lumerical finite difference eigenmode solver is used in designing waveguiding structures. A finite difference time domain solver is used to extract the devices' S-parameters. The extracted parameters are then used to create time-domain compact models in Lumerical INTERCONNECT. Measurement data obtained from DC, RF, and EO characterization are used to match the time-domain circuit model parameters to that of the fabricated device. Simulation method to extract the small signal frequency domain characteristics of the devices, including optical modulation amplitude and bandwidth are described in detail in Supplementary Note [REF:SN:subsec_linear_SS] Silicon photonic chip fabrication and design The MRA-MZM I/Q modulator utilizes four identical microrings in an add-drop configuration coupled to two nested MZI, which are fed with two-stage tunable couplers, enabling full splitting ratio control to compensate for fabrication errors and to maximize the ER. Two micro-heaters control the phase difference and set the operating point of the MRA-MZM (see Fig. [REF:fig:prototype_intro]). A micro-heater controls the phase difference between the I and Q arms. Each MRM has an add-drop racetrack shape with a radius of 10 m, a coupler length of 600 nm, and a coupler gap of 200 nm. The MRMs are designed in the over-coupling regime for a smooth 2 \\ phase shift across the resonance. A TiN heater is placed atop the MRM to tune the resonance of each MRM to accommodate fabrication errors. The designed silicon chip was fabricated using a standard foundry process on a 220 nm-thick SOI wafer at Advanced Micro Foundry (AMF) through the MPW service provided by CMC Microsystems. The lateral PN junction is formed with six doping layers with doping levels 2-7 10^ 18 cm^ -3 for the waveguide core to boost the optical bandwidth. Thermal crosstalk between the rings is minimized by adding on-chip deep trenches: limiting the horizontal heat transfer in the chip. Device packaging and probing The silicon photonic chip was first die-bonded to a custom-designed PCB. The DC pads of the photonic chip were wire-bonded to the PCB, while the RF pads were left exposed for RF probing. We exploit edge coupling for optical coupling to and from the chip. A glass interposer is attached to the chip, and the fiber array converts the mode field diameter and pitch of the standard SMF-28 fiber array to inverse taper edge couplers designed on the chip. The packaged chip (see Fig. [REF:fig:exp_res]g) exhibits approximately 6 dB of optical passive loss due to fiber-to-chip coupling ( 5 dB) and on-chip waveguide routing ( 1 dB). The transmission and phase response of the device was measured with an optical vector analyzer (LUNA OVA5000). Transmission setup The transmission experiment setup can be found in Extended Data Fig. [REF:fig:trans_exp_setup]. We demonstrate both SP and DP with the same transmitter. We explore the highest achievable symbol rate with a SP, and we demonstrate terabit capacity with DP. We use a DAC with two differential channels (Keysight M8199B, 80 GHz) to drive two push-pull microring pairs on the chip. We have a phase shifter (Spectrum Elektrotechnik GmbH, 67 GHz) and a bias-T on each RF data path. The phase shifter is used to fine-tune the phase delay between differential channels and bias-T (Anritsu, 65 GHz) provides reverse bias on MRM. RF signals are applied to the chip via a 50 GHz (2.4 mm connector) four-channel GSG probe with 50 \\Omega termination. The driver in our experiment outputs a swing of 2.7 V per channel before the pre-compensation of the responses of the RF components. The strength of the pre-compensation varies with symbol rate, leading to the voltage swing applied to each MRM ranging from 1 to 2.3 V (See Extended Data Fig. [REF:fig:exp_res_2]e and f). Considering a driving swing of 2.2 V _ pp after the pre-compensation per MRM, the modulation loss is estimated to be 12 dB at 100 GB, excluding the passive insertion loss of the chip. For the optical transmitter, we use a laser (IDPhotonics CoBrite DX1, line width < 25 kHz) with a center wavelength of 1550.5 nm and boost its power to 21 dBm by a high-power EDFA. A polarization controller and a polarization beam splitter are used to maintain and align the polarization of the beam. In the SP configuration, we have a 2-stage EDFA to amplify the signal power after the silicon chip. ASE noise loading and an OBPF (Waveshaper) are placed in between two-stage amplification. The ASE noise loading simulates environments with variable OSNR; it consisting of an EDFA and a 50:50 coupler. The optical filter is programmed to have a flat response with a 1.8 nm bandwidth centered at the laser wavelength. A 98:2 coupler splits off 2\\% power to an optical spectrum analyzer (OSA) to monitor the spectrum. A polarization controller minimizes signal power leakage to another polarization. A variable optical attenuator limits 2 dB maximum power to the optical hybrid. The local laser (IDPhotonics CoBrite DX1) is set to 15 dBm. After coherent detection, we have two BPDs (Finisar, 70 GHz) for optoelectronic conversion. We use a two-channel RTO (Keysight UXR, 256 GSa/s, 113 GHz BW) to capture the received signal. In the DP configuration, we use a PDME (Kylia) to emulate a DP signal. We keep the same two-stage EDFA with a OBPF at mid-stage. The VOA limits SMF launch power to 6 dBm; in the back-to-back case the VOA limits the power to the hybrid to 4 dBm. The BPD are the same as those for SP. We capture the signal with a four-channel RTO (Keysight DSOZ634A, 63 GHz) after the coherent detection. Digital signal processing The DSP stacks at TX/RX are also illustrated in Extended Data Fig. [REF:fig:trans_exp_setup]. We employ only linear DSP techniques at both TX/RX. In TX DSP, we transmit PRBS (PRBS25) pattern and map it to QAM by gray coding. We shape the QAM signal with RRC pulse of 0.01 roll-off factor. The waveform then is resampled to the DAC sampling rate. Waveform correction is applied by Keysight open source software IQ tools. The correction response is depicted in Extended Data Fig. [REF:fig:trans_exp_setup], which is estimated from the electrical back-to-back test with phase shifter and bias-T embedded. In RX DSP, to filter out-band noise we have a 10^ th -order low-pass Gaussian filter with a bandwidth of 1.01 times the symbol rate. The CDE is applied only when fiber is present; it is implemented in the frequency domain to invert the dispersion transfer function. Pattern synchronization is done by correlation between the reference signal and captured data. The MIMO filter consists of a 4-by-4 real-valued butterfly filter bank found via blind adaptation by the multi-modulus algorithm. The MIMO filters have 133 taps with T/4-spacing. The initial tap coefficients are pre-trained over 8192 symbols before starting the multi-modulus blind equalization. We implement the FOC with a fourth power algorithm; we implement a CPR via a blind phase search algorithm. A post-MIMO filter with seven taps mitigates distortion between I/Q coordinates. Optical spectrum and OSNR measurement We monitor the optical signal spectrum via an OSA to ensure null-point operation and for OSNR measurement. We also observe bandwidth roll-off from silicon MRM and probes. We present the signal spectrum of 120 GB, 140 GB, and 170 GB in Extended Data Fig. [REF:fig:trans_exp_setup]. We estimate OSNR from the spectrum, defined as the ratio of signal power and noise power (noise power within a 0.1 nm resolution). Within the OBPF passband, we measure the noise floor power, P_ n , on the OSA at 0.1 nm resolution. We measure the total in-band signal power at 2 nm resolution, denoted as P_ total . In-band signal power is estimated by P_ sig = P_ total - 2 0.01 P_n . The OSNR is calculated as 10 _ 10 (P_ sig /P_ n ) . Note that OSNR could vary with frequency due to the channel response. Estimates from this method indicate average OSNR performance over signal bandwidth. Modulator energy consumption Electrical power inside the proposed device is dissipated by charging junction capacitors C_j of the four MRM on rising transitions. Assuming that the voltage levels in a given QAM signal are equidistant, the total consumed energy is given by E_T = 4C_jV^2_ pp _ i=1 ^ N-1 (N-i) ( i N-1 )^2, eq:Et where, N is the QAM order and V_ pp is the peak-to-peak voltage swing. Here, the rising transition for a resonator is the falling for the other resonator in the MRA-MZM structure; hence, the total consumed power is multiplied by the number of the MRM. Having N total possible transitions and _2(N) bit(s) per symbol, the energy consumed per bit is given by E_b = E_T N _2(N) . eq:Eb The junction capacitance C_j is estimated to be 18 fF under the operating condition (see Fig. [REF:fig:exp_res]h). Therefore, the effective power consumed for modulation is calculated to be 10.4 fJ/bit for 32QAM and 18.2 fJ/bit for 16QAM. Figure [REF:fig:Arch_intro]d compares our work to the state-of-the-art high-bandwidth-density silicon photonic transmitters. Note that only the energy efficiency of modulators is considered; the power consumption of other optical and electronic components should also be considered in system design. As system implementations can vary widely, we confine ourselves to modulators, which are the focus of this study.",
+        "citation_keys": [],
+        "equation_environment_count": 2,
+        "figure_refs": [
+          "fig:prototype_intro",
+          "fig:exp_res",
+          "fig:trans_exp_setup",
+          "fig:exp_res_2",
+          "fig:Arch_intro"
+        ],
+        "table_refs": [],
+        "word_count_text": 1536,
+        "section_origin": "latex_command",
+        "section_id": "09"
+      },
+      {
+        "level": "section",
+        "starred": true,
+        "heading_latex": "Data availability",
+        "heading_text": "Data availability",
+        "label": null,
+        "content_latex": "The data that supports the findings of this study are available from the corresponding authors upon reasonable request.",
+        "content_text": "The data that supports the findings of this study are available from the corresponding authors upon reasonable request.",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 18,
+        "section_origin": "latex_command",
+        "section_id": "10"
+      },
+      {
+        "level": "section",
+        "starred": true,
+        "heading_latex": "Code availability",
+        "heading_text": "Code availability",
+        "label": null,
+        "content_latex": "The code used in this study is available from the corresponding authors upon reasonable request.",
+        "content_text": "The code used in this study is available from the corresponding authors upon reasonable request.",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 15,
+        "section_origin": "latex_command",
+        "section_id": "11"
+      },
+      {
+        "level": "section",
+        "starred": true,
+        "heading_latex": "Acknowledgments",
+        "heading_text": "Acknowledgments",
+        "label": null,
+        "content_latex": "This work is funded by NSERC (CRDPJ538381-18). We thank Keysight for the loan of an 80~GHz M8199B \\ac{DAC} and 110~GHz UXR RTO.\nWe thank Nathalie Bacon and Éloi Blouin for their technical support and CMC Microsystems for access to MPW services.",
+        "content_text": "This work is funded by NSERC (CRDPJ538381-18). We thank Keysight for the loan of an 80 GHz M8199B DAC and 110 GHz UXR RTO. We thank Nathalie Bacon and Éloi Blouin for their technical support and CMC Microsystems for access to MPW services.",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 43,
+        "section_origin": "latex_command",
+        "section_id": "12"
+      },
+      {
+        "level": "section",
+        "starred": true,
+        "heading_latex": "Author contributions",
+        "heading_text": "Author contributions",
+        "label": null,
+        "content_latex": "W.S. proposed the initial concept and led the project. A.G. and W.S. conceived the chip design. A.G. performed the simulations, designed the mask layout, conducted the optical and d.c. characterization, and designed the stabilization mechanism. S.L. designed the PCB, helped with the stabilization mechanism design, and did the electrical packaging. A.G. performed electro-optic characterization with assistance from Z.Z. F.S. modeled the power-dependent nonlinear behavior of the resonator. Z.Z. and L.A.R designed the transmission experiment. Z.Z. led the data-transmission experiments with assistance from A.G. \n\nW.S. and L.A.R. supervised the project.",
+        "content_text": "W.S. proposed the initial concept and led the project. A.G. and W.S. conceived the chip design. A.G. performed the simulations, designed the mask layout, conducted the optical and d.c. characterization, and designed the stabilization mechanism. S.L. designed the PCB, helped with the stabilization mechanism design, and did the electrical packaging. A.G. performed electro-optic characterization with assistance from Z.Z. F.S. modeled the power-dependent nonlinear behavior of the resonator. Z.Z. and L.A.R designed the transmission experiment. Z.Z. led the data-transmission experiments with assistance from A.G. W.S. and L.A.R. supervised the project.",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 89,
+        "section_origin": "latex_command",
+        "section_id": "13"
+      },
+      {
+        "level": "section",
+        "starred": true,
+        "heading_latex": "Competing interests",
+        "heading_text": "Competing interests",
+        "label": null,
+        "content_latex": "The authors declare no competing interests.",
+        "content_text": "The authors declare no competing interests.",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 6,
+        "section_origin": "latex_command",
+        "section_id": "14"
+      },
+      {
+        "level": "section",
+        "starred": true,
+        "heading_latex": "Additional information",
+        "heading_text": "Additional information",
+        "label": null,
+        "content_latex": "Additional modeling and experimental results are provided in the Supplementary Notes.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\\begin{appendices}\n \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\\bigskip\n\\newpage\n\\bigskip\n\n\\begin{Extended Data Table}[h]\n    \n\\centering\n    \\caption{\\ifHilightt{Configurations and performance of silicon modulators based on phase modulation in MRMs}}\n    \\begin{tabular}{lcclllll}\n        \\toprule[0.1em]\n         \\multirow{2}*{\\textbf{Ref}}&  \\multicolumn{2}{c}{\\textbf{Configuration}}& \\multirow{2}*{\\textbf{\\shortstack{Detection\\\\scheme}}}&  \\multirow{2}*{\\textbf{\\shortstack{Modulation\\\\scheme}}}&  \\multirow{2}*{\\textbf{\\shortstack{Highest \\\\symbol rate}}}& \\multirow{2}*{\\textbf{\\shortstack{Transmission\\\\distance}}}\\\\\n         {}& {\\textbf{if chirp-free}}& {\\textbf{if IQ}}& {}& {}&{} & {}\\\\\n         \n         \\midrule[0.1em]\n         \\cite{Dong2012}& \\ding{55} & \\ding{51}&  Coherent&  QPSK&  10~GB&  B2B\\\\\n         \\midrule[0.05em]\n         \\cite{Dong2013}& \\ding{55}& \\ding{51}& Coherent&  QPSK&  28~GB&  B2B\\\\\n         \\midrule[0.05em]\n         \\cite{Romero-Garcia2017}&  \\ding{51}& \\ding{55} &Direct&  OOK&  30~GB&  B2B\\\\\n         \\midrule[0.05em]\n         \\cite{Li2017hi}&  \\ding{51}& \\ding{55} &Direct&  PAM4&  46~GB&  Up to 20~km\\\\\n         \\midrule[0.05em]\n         \\cite{Chang2017}&  \\ding{51}& \\ding{55} & Coherent&  BPSK&  10~GB&  B2B\\\\\n         \\midrule[0.05em]\n         \\cite{DeValicourt2018}&  \\ding{55} &\\ding{51} & Coherent & QPSK&  20~GB&  Up to 100~km\\\\\n         \\midrule[0.05em]         \n         \\cite{DeValicourt2018}&  \\ding{51} &\\ding{55} & Direct & OOK&  16~GB&  Up to 20~km\\\\\n         \\midrule[0.05em]\n         \\cite{Jo2024}&  \\ding{55} &\\ding{51} & Coherent & QPSK&  28~GB&  B2B\\\\\n         \\midrule[0.05em]\n         \\cite{Wu2024}&  \\ding{51} &\\ding{55} & Direct & PAM4&  112~GB&  Up to 1~km\\\\\n         \\midrule[0.05em]\n         This work& \\ding{51} & \\ding{51} &Coherent&  Up to 32QAM&  180~GB&  Up to 80~km\\\\\n         \\bottomrule[0.1em]\n    \\end{tabular}\n    \\label{tab:comparison}\n\\end{Extended Data Table}\n\n\\bigskip\n\\newpage\n\\bigskip\n\n\\begin{Extended Data Fig.}[h]\n    \n    \\centering\n    \\includegraphics[width=0.97\\textwidth]{SSEOmodel_num_v7.png}\n    \\caption{\\ifHilightt{\\textbf{Small signal electro-optic (EO) response of the modulators under study.} \\textbf{a,b,c,d,} Small signal EO intensity modulation (IM) response \\textbf{(a)} and phase modulation (PM) responses of MRM\\textbf{(b)}, real part of complex amplitude modulation (AM) response of MRM\\textbf{(c)}, and real part of complex amplitude modulation \\ac{AM} of MRA-MZM \\textbf{(d)} normalized to the peak of the graph as a function of the modulation frequency and laser-resonance detuning. \\textbf{e,f,g,h,} The EO \\ac{IM} \\textbf{(e)}, \\ac{PM} \\textbf{(f)}, real part of \\ac{AM} \\textbf{(g)}, responses of MRM and real part of \\ac{AM} response of MRA-MZM\\textbf{(h)} normalized to the low-frequency part for each detuning. Dashed lines indicate 3~dB EO cut-off frequency. \n    Discussions on calculation method are presented in Supplementary Note~\\ref{SN:subsec_linear_SS}.}\n    }\\label{fig:mrm_SSEO_num}\n\\end{Extended Data Fig.}\n\n\n\\bigskip\n\\newpage\n\\bigskip\n\n\\begin{Extended Data Fig.}[h]\n\n\\centering\n\\includegraphics[width=0.9\\textwidth]{mrm_operate_v5.png}\n\\caption{\\ifHilightt{\\textbf{Detuned operation of the modulators.} \\textbf{a,b} Transmission spectra of detuned MRMs\\textbf{(a)} and MRA-MZMs\\textbf{(b)} with zero wavelength offset indicated with dashed lines. The color bar shows the modulation wavelength detuning ($\\Delta \\lambda_m=\\lambda_l - \\lambda_r$). \\textbf{c,d,} Simulated received data modulated by MRM\\textbf{(c)} and MRA-MZM\\textbf{(d)} with a \\ac{PAM}-2 signal across a spectrum of detunings, collectively presented on the complex plane.  \nThe MRM trajectories do not intersect the origin, in contrast to the MRA-MZM, indicating a limited \\ac{ER}. \nPower and relative phase of MRM \\textbf{(e,f)} and MRA-MZM \\textbf{(g,h)} of the received signal over time for different laser-resonance detunings with an evident enhancement of \\ac{ER} in MRA-MZM.\n} \n\\ifHilightt{Observations reveal that the received signal from MRM adheres to the anticipated trend, distancing itself from the origin. Intriguingly, the transition between the two states becomes more intricate, resulting in a circular trajectory. In contrast, the MRA-MZM trajectory remains straight. This behavior aligns with expectations derived from the spectral response.}  \n}\\label{fig:mrm_operate}\n\\end{Extended Data Fig.}\n\n\\bigskip\n\\newpage\n\\bigskip\n\n\\begin{Extended Data Fig.}[h]\n\\centering\n\\includegraphics[width=0.99\\textwidth]{Trans_setup_v1.png}\n\\caption{\\textbf{Data transmission experiment setup.} Experimental setup of single polarization (SP) and dual polarization (DP) transmission with coherent detection. At top, from left to right and top to bottom, are: (1) waveform correction; (2) optical spectrum at various symbol rates; and (3) DSP stacks for transmitter and receiver. DAC: digital-to-analog converter, EDFA:erbium-doped fibre amplifier, PC: polarization controller, PBS: polarization beam splitter, TIA: trans-impedance amplifier, ASE: amplified spontaneous emission, OBPF: optical bandpass filter, VOA: variable optical attenuator, BPD: balanced photodetector, RTO: real time oscilloscope, PDME: polarization division multiplexing emulator, SMF: single mode fiber, DSP: digital signal processing, PSD: power spectral density, B2B: back-to-back, Tx: transmitter, Rx: receiver.\n}\\label{fig:trans_exp_setup}\n\\end{Extended Data Fig.}\n\n\\bigskip\n\\newpage\n\\bigskip\n\n\\begin{Extended Data Fig.}[h]\n\\centering\n\\includegraphics[width=0.69\\textwidth]{Exp_res2_v3.png}\n\\caption{\\ifHilight{\\textbf{Extended experimental characterization results.} \\textbf{a,} Phase shift of the MRM output as a function of applied voltage, showing a $V_\\pi$ of 6.28~V. \\textbf{b,} MRM heater characterization result showing a half-wave power (P\\textsubscript{\\textpi}) of $\\sim 60~mW$. Note that the transmission is normalized to the maximum. \\textbf{c,d,} Power-dependent measurement (solid) and simulated (dashed) transmission and phase spectra of \\ac{MRM}. \\textbf{e, }Electrical signal swing versus symbol rate, estimated from a PAM4 signal with 2.7~V swing setting on Keysight M8199B. The swing decreases with stronger compensation. \\textbf{f, }SNR estimated from recovered constellations after optical transmission (single polarization, B2B case). At a symbol rate of 100 Gbaud, we observe the same SNR across QPSK to 32QAM formats, indicating a very similar driving swing from the AWG with varied formats. We attribute the SNR penalty of 32QAM at higher rates to its higher sensitivity to channel bandwidth limitations.\n}\n}\\label{fig:exp_res_2}\n\\end{Extended Data Fig.}\n\n\\bigskip\n\\newpage\n\\bigskip\n\n\n\n\\bibliographystyleS{plain}\n\n\n\n\n\n\n\n\n\\end{appendices}",
+        "content_text": "Additional modeling and experimental results are provided in the Supplementary Notes. [h] Configurations and performance of silicon modulators based on phase modulation in MRMs lcclllll 2* Ref & 2 c Configuration & 2* Detection scheme & 2* Modulation scheme & 2* Highest symbol rate & 2* Transmission distance & if chirp-free & if IQ & & & & [CITATION:Dong2012]& 55 & 51& Coherent& QPSK& 10 GB& B2B [CITATION:Dong2013]& 55& 51& Coherent& QPSK& 28 GB& B2B [CITATION:Romero-Garcia2017]& 51& 55 &Direct& OOK& 30 GB& B2B [CITATION:Li2017hi]& 51& 55 &Direct& PAM4& 46 GB& Up to 20 km [CITATION:Chang2017]& 51& 55 & Coherent& BPSK& 10 GB& B2B [CITATION:DeValicourt2018]& 55 &51 & Coherent & QPSK& 20 GB& Up to 100 km [CITATION:DeValicourt2018]& 51 &55 & Direct & OOK& 16 GB& Up to 20 km [CITATION:Jo2024]& 55 &51 & Coherent & QPSK& 28 GB& B2B [CITATION:Wu2024]& 51 &55 & Direct & PAM4& 112 GB& Up to 1 km This work& 51 & 51 &Coherent& Up to 32QAM& 180 GB& Up to 80 km tab:comparison [h] SSEOmodel_num_v7.png Small signal electro-optic (EO) response of the modulators under study. a,b,c,d, Small signal EO intensity modulation (IM) response (a) and phase modulation (PM) responses of MRM(b), real part of complex amplitude modulation (AM) response of MRM(c), and real part of complex amplitude modulation AM of MRA-MZM (d) normalized to the peak of the graph as a function of the modulation frequency and laser-resonance detuning. e,f,g,h, The EO IM (e), PM (f), real part of AM (g), responses of MRM and real part of AM response of MRA-MZM(h) normalized to the low-frequency part for each detuning. Dashed lines indicate 3 dB EO cut-off frequency. Discussions on calculation method are presented in Supplementary Note [REF:SN:subsec_linear_SS]. fig:mrm_SSEO_num [h] mrm_operate_v5.png Detuned operation of the modulators. a,b Transmission spectra of detuned MRMs(a) and MRA-MZMs(b) with zero wavelength offset indicated with dashed lines. The color bar shows the modulation wavelength detuning ( _m= _l - _r ). c,d, Simulated received data modulated by MRM(c) and MRA-MZM(d) with a PAM-2 signal across a spectrum of detunings, collectively presented on the complex plane. The MRM trajectories do not intersect the origin, in contrast to the MRA-MZM, indicating a limited ER. Power and relative phase of MRM (e,f) and MRA-MZM (g,h) of the received signal over time for different laser-resonance detunings with an evident enhancement of ER in MRA-MZM. Observations reveal that the received signal from MRM adheres to the anticipated trend, distancing itself from the origin. Intriguingly, the transition between the two states becomes more intricate, resulting in a circular trajectory. In contrast, the MRA-MZM trajectory remains straight. This behavior aligns with expectations derived from the spectral response. fig:mrm_operate [h] Trans_setup_v1.png Data transmission experiment setup. Experimental setup of single polarization (SP) and dual polarization (DP) transmission with coherent detection. At top, from left to right and top to bottom, are: (1) waveform correction; (2) optical spectrum at various symbol rates; and (3) DSP stacks for transmitter and receiver. DAC: digital-to-analog converter, EDFA:erbium-doped fibre amplifier, PC: polarization controller, PBS: polarization beam splitter, TIA: trans-impedance amplifier, ASE: amplified spontaneous emission, OBPF: optical bandpass filter, VOA: variable optical attenuator, BPD: balanced photodetector, RTO: real time oscilloscope, PDME: polarization division multiplexing emulator, SMF: single mode fiber, DSP: digital signal processing, PSD: power spectral density, B2B: back-to-back, Tx: transmitter, Rx: receiver. fig:trans_exp_setup [h] Exp_res2_v3.png Extended experimental characterization results. a, Phase shift of the MRM output as a function of applied voltage, showing a V_ of 6.28 V. b, MRM heater characterization result showing a half-wave power (P\\textpi) of 60 mW . Note that the transmission is normalized to the maximum. c,d, Power-dependent measurement (solid) and simulated (dashed) transmission and phase spectra of MRM. e, Electrical signal swing versus symbol rate, estimated from a PAM4 signal with 2.7 V swing setting on Keysight M8199B. The swing decreases with stronger compensation. f, SNR estimated from recovered constellations after optical transmission (single polarization, B2B case). At a symbol rate of 100 Gbaud, we observe the same SNR across QPSK to 32QAM formats, indicating a very similar driving swing from the AWG with varied formats. We attribute the SNR penalty of 32QAM at higher rates to its higher sensitivity to channel bandwidth limitations. fig:exp_res_2 plain",
+        "citation_keys": [
+          "Dong2012",
+          "Dong2013",
+          "Romero-Garcia2017",
+          "Li2017hi",
+          "Chang2017",
+          "DeValicourt2018",
+          "Jo2024",
+          "Wu2024"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 698,
+        "section_origin": "latex_command",
+        "section_id": "15"
+      }
+    ],
+    "figures": [
+      {
+        "index": 1,
+        "label": "fig:Arch_intro",
+        "caption_latex": "\\textbf{Conceptualization of ultra-compact coherent silicon photonic links enabling a future disaggregated data center} \\textbf{a,} A disaggregated data center scales AI/ML workloads by joining resources via high-performance coherent photonic links. \\textbf{b,} Resources  packaged on silicon photonic interposers are connected through optical fibers and wavelength selective switches, exploiting the reconfigurability and scalability of optical links. \\textbf{c,} Co-integration of electrical and photonic integrated circuits (PIC) exploits resonator-based, highly-compact transceivers with wavelength and polarization multiplexing; a multi-\\textit{$\\lambda$} laser source can be shared by the transmitter and receiver through an on-chip power splitter and scale  modulation of many channels. \nElectrical integrated circuits  including GPUs, CPUs, high-bandwidth memory (HBM), or other accelerators can be interconnected through silicon photonic links. \n\\textbf{d,} Performance comparison of our device and other state-of-the-art highly compact transmitters \\cite{Fathololoumi2022,Sun2020,Daudlin2023,Rizzo2023,Wang2023} in terms of shoreline bandwidth density, reach, and energy consumption per bit.",
+        "caption_text": "Conceptualization of ultra-compact coherent silicon photonic links enabling a future disaggregated data center a, A disaggregated data center scales AI/ML workloads by joining resources via high-performance coherent photonic links. b, Resources packaged on silicon photonic interposers are connected through optical fibers and wavelength selective switches, exploiting the reconfigurability and scalability of optical links. c, Co-integration of electrical and photonic integrated circuits (PIC) exploits resonator-based, highly-compact transceivers with wavelength and polarization multiplexing; a multi- laser source can be shared by the transmitter and receiver through an on-chip power splitter and scale modulation of many channels. Electrical integrated circuits including GPUs, CPUs, high-bandwidth memory (HBM), or other accelerators can be interconnected through silicon photonic links. d, Performance comparison of our device and other state-of-the-art highly compact transmitters [CITATION:Fathololoumi2022,Sun2020,Daudlin2023,Rizzo2023,Wang2023] in terms of shoreline bandwidth density, reach, and energy consumption per bit.",
+        "content_sha256": "6945a907a56ed14b904b67362e5693b417dbf410db2d43507e6a8241c947ca05"
+      },
+      {
+        "index": 2,
+        "label": "fig:mrm_intro",
+        "caption_latex": "\\textbf{Operating principle of the microring modulators (MRMs).} \\textbf{a,c,} Schematic diagram of an MRM \\textbf{(a)} and a microring assisted MZM (MRA-MZM) \\ifHilightt{operating at null}\\textbf{(c)} driven in push-pull mode. \\textbf{b,} Normalized static electric field spectra of MRM on the complex plane for three ring-bus coupling strengths creating under-coupled (UC), critically-coupled (CC), and over-coupled (OC) conditions. \\textbf{d,e,f,} Normalized spectra of MRM \\textbf{(d,f)} and MRA-MZM \\textbf{(e)} on the complex plane for different voltages. \n\\ifHilightt{Color bar shows the wavelength offset where \\textit{$\\Delta \\lambda=0$} means the resonance wavelength at bias voltage.} Arrows indicate the trajectory of the modulated signal and the achievable amplitude and \\ac{PM}. \\textbf{g,h,} Oversampled constellation diagram of a 40~Gbps modulated 8-ASK signal operating at \\textit{$\\Delta\\lambda=0$}, biased at \\textit{$V_b$} and a \\ifHilight{peak-to-peak swing equal to \\textit{$2V_p$}} using MRM \\textbf{(g)} and MRA-MZM \\textbf{(h)}.",
+        "caption_text": "Operating principle of the microring modulators (MRMs). a,c, Schematic diagram of an MRM (a) and a microring assisted MZM (MRA-MZM) operating at null(c) driven in push-pull mode. b, Normalized static electric field spectra of MRM on the complex plane for three ring-bus coupling strengths creating under-coupled (UC), critically-coupled (CC), and over-coupled (OC) conditions. d,e,f, Normalized spectra of MRM (d,f) and MRA-MZM (e) on the complex plane for different voltages. Color bar shows the wavelength offset where =0 means the resonance wavelength at bias voltage. Arrows indicate the trajectory of the modulated signal and the achievable amplitude and PM. g,h, Oversampled constellation diagram of a 40 Gbps modulated 8-ASK signal operating at =0 , biased at V_b and a peak-to-peak swing equal to 2V_p using MRM (g) and MRA-MZM (h).",
+        "content_sha256": "e3c420a21aae4368b6fdba595e70ea117f365125a9e2221631c1ff0da96eeda5"
+      },
+      {
+        "index": 3,
+        "label": "fig:mrm_dynamics",
+        "caption_latex": "\\ifHilightt{\\textbf{Coherent dynamics of the microring modulators (MRMs).}  \\textbf{a,} Transmission spectra of MRM and MRA-MZM. \\textbf{b,c,} For MRM and MRA-MZM \\textbf{(b)} is normalized small-signal optical modulation amplitude, and \\textbf{(c)} is small-signal linear electro-optic bandwidth. Zero detuning is indicated with a dashed line. \n\\textbf{d,e,f,g,h,} Large-signal trajectory on the complex plane, amplitude (Real(E)), power, relative phase, and chirp of the modulated BPSK signal for MRM and MRA-MZM for zero detuning indicated in \\textbf{(a)}. Displacement of the zero crossing on the complex plane is indicated with circles in \\textbf{(d)}.}",
+        "caption_text": "Coherent dynamics of the microring modulators (MRMs). a, Transmission spectra of MRM and MRA-MZM. b,c, For MRM and MRA-MZM (b) is normalized small-signal optical modulation amplitude, and (c) is small-signal linear electro-optic bandwidth. Zero detuning is indicated with a dashed line. d,e,f,g,h, Large-signal trajectory on the complex plane, amplitude (Real(E)), power, relative phase, and chirp of the modulated BPSK signal for MRM and MRA-MZM for zero detuning indicated in (a). Displacement of the zero crossing on the complex plane is indicated with circles in (d).",
+        "content_sha256": "b831c07d3e49d0abab1b92d7c326f8b969db3ca12592f101c3c273fa9ee7f85a"
+      },
+      {
+        "index": 4,
+        "label": "fig:prototype_intro",
+        "caption_latex": "\\textbf{Overview of prototype for the scalable system architecture and fabricated coherent transmitter chip.} \\textbf{a,} 3D visualization of the prototype schematic used in this work with insets of the constellation diagrams of each branch to show the operation principle. \\textbf{b,} Micrograph of the die before packaging with annotations and highlights indicating different parts of the circuit, including the active area with a width of 100~\\textmu m. \\textbf{c,} Microscope images of the microring modulator, Germanium photodetector, and tunable coupler with annotations of their building blocks.",
+        "caption_text": "Overview of prototype for the scalable system architecture and fabricated coherent transmitter chip. a, 3D visualization of the prototype schematic used in this work with insets of the constellation diagrams of each branch to show the operation principle. b, Micrograph of the die before packaging with annotations and highlights indicating different parts of the circuit, including the active area with a width of 100 m. c, Microscope images of the microring modulator, Germanium photodetector, and tunable coupler with annotations of their building blocks.",
+        "content_sha256": "ccecb1bedb98f0655f9ed9999892a55bcfbeeb60a7e350754e6d22d10e58b4b4"
+      },
+      {
+        "index": 5,
+        "label": "fig:exp_res",
+        "caption_latex": "\\textbf{Experimental characterization results.} \\textbf{a,b,} Measured (solid) and simulated (dashed) normalized transmission and phase spectra of the \\ac{MRM} with different bias voltages. \\textbf{c,} Measured oversampled constellation diagram showing a curved transition trajectory for the \\ac{MRM}. \\textbf{d,e,} Measured (solid) and simulated (dashed) normalized transmission and phase spectra of the \\ac{MRA-MZM} with different bias voltages. \\textbf{f,} Measured oversampled constellation diagram showing a straight transition trajectory for the \\ac{MRA-MZM}. \\textbf{g,} Packaged chip under high-speed RF probing. \\textbf{h, }S\\textsubscript{11} measurement results and fitted equivalent circuit.\\ifHilightt{ \\textbf{i, }Measured normalized small-signal linear electro-optic (EO) S\\textsubscript{21} responses of the \\ac{MRM} at resonance, the slightly detuned \\ac{MRM}, and the \\ac{MRA-MZM} at zero laser-resonance detuning operating at quadrature point, with dots representing measured data and the solid line representing the smoothed curve. See Supplementary Note~\\ref{SN:subsec_linear_SS} for more detail.}",
+        "caption_text": "Experimental characterization results. a,b, Measured (solid) and simulated (dashed) normalized transmission and phase spectra of the MRM with different bias voltages. c, Measured oversampled constellation diagram showing a curved transition trajectory for the MRM. d,e, Measured (solid) and simulated (dashed) normalized transmission and phase spectra of the MRA-MZM with different bias voltages. f, Measured oversampled constellation diagram showing a straight transition trajectory for the MRA-MZM. g, Packaged chip under high-speed RF probing. h, S11 measurement results and fitted equivalent circuit. i, Measured normalized small-signal linear electro-optic (EO) S21 responses of the MRM at resonance, the slightly detuned MRM, and the MRA-MZM at zero laser-resonance detuning operating at quadrature point, with dots representing measured data and the solid line representing the smoothed curve. See Supplementary Note [REF:SN:subsec_linear_SS] for more detail.",
+        "content_sha256": "2569a8f17d3497cf45481f91478ae14b71eaff0bd170c211a567f5b0cfa51ca1"
+      },
+      {
+        "index": 6,
+        "label": "fig:exp_trans_res",
+        "caption_latex": "\\textbf{Coherent data transmission results.} \\textbf{a,b,c,} Single polarization (SP) back-to-back \\textbf{(a)} BER vs. symbol rate with typical constellations, \\textbf{(b),} net bit rate vs. symbol rate,\n\\textbf{(c)} BER vs. OSNR curves for 160GB-QPSK, 140GB-16QAM and 120GB-32QAM; and  \\textbf{d,} dual polarization (DP) results and typical constellations in B2B and over 40~km; shaded markers indicate 1~Tb/s net transmission in B2B and over 80~km.",
+        "caption_text": "Coherent data transmission results. a,b,c, Single polarization (SP) back-to-back (a) BER vs. symbol rate with typical constellations, (b), net bit rate vs. symbol rate, (c) BER vs. OSNR curves for 160GB-QPSK, 140GB-16QAM and 120GB-32QAM; and d, dual polarization (DP) results and typical constellations in B2B and over 40 km; shaded markers indicate 1 Tb/s net transmission in B2B and over 80 km.",
+        "content_sha256": "7ef2551453a79a8557eee312a5d40bfc6ab5d2adda7cedcff618ef3d0c1bd789"
+      }
+    ],
+    "tables": [],
+    "citation_keys_all": [
+      "Rajbhandari2021",
+      "goldstein2023generative",
+      "Sevilla2022",
+      "Narayanan2021",
+      "Cheng2018",
+      "Khani2021",
+      "Shi2020",
+      "kobayashi2022coherent",
+      "zhou2023state",
+      "Hirokawa2021",
+      "Zhou2020",
+      "poutievski2022jupiter",
+      "Maharry2023",
+      "Saleh2021",
+      "minkenberg2021co",
+      "Atabaki2018",
+      "Mahajan2022",
+      "margalit2021perspective",
+      "Hsu2024",
+      "Fathololoumi2020",
+      "Reed2010",
+      "Li2023",
+      "Jiang2018",
+      "Zhang2023",
+      "Tossoun2024",
+      "xu2005micrometre",
+      "Dube-Demers2016",
+      "Hu2023",
+      "Chan2023",
+      "sun2019",
+      "Xu2006",
+      "Yuan2024",
+      "Chang2017",
+      "Dong2013",
+      "DeValicourt2018",
+      "Jo2024",
+      "Fathololoumi2022",
+      "Sun2020",
+      "Daudlin2023",
+      "Rizzo2023",
+      "Wang2023",
+      "Liang2021",
+      "Shawon2023",
+      "Geravand2023SiPh",
+      "Gheorma2002",
+      "Coenen2022",
+      "DeCea2019",
+      "Hu2021",
+      "Chang2022",
+      "Xiang2023",
+      "Rizzo2021",
+      "Dong2012",
+      "Romero-Garcia2017",
+      "Li2017hi",
+      "Wu2024"
+    ],
+    "equation_environment_count_total": 4
+  },
+  "stats": {
+    "section_count": 15,
+    "figure_count": 6,
+    "table_count": 0,
+    "word_count_abstract": 264,
+    "word_count_body_text": 7494
+  },
+  "warnings": []
+}

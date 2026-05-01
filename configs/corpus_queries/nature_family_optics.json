@@ -1,0 +1,171 @@
+{
+  "target_spec_id": "nature_family_optics",
+  "query_role": "sample_room_corpus_query",
+  "query_name": "nature_family_optics_recent_corpus20",
+  "top_n": 20,
+  "publication": {
+    "from_date": "2024-01-01"
+  },
+  "sorting": {
+    "field": "arxiv_first_submission_date",
+    "order": "desc"
+  },
+  "constraints": {
+    "require_arxiv_source": true
+  },
+  "journals": [
+    {
+      "name": "Nature",
+      "openalex_source_id": "https://openalex.org/S137773608"
+    },
+    {
+      "name": "Nature Photonics",
+      "openalex_source_id": "https://openalex.org/S120392215"
+    },
+    {
+      "name": "Nature Physics",
+      "openalex_source_id": "https://openalex.org/S156274416"
+    },
+    {
+      "name": "Nature Materials",
+      "openalex_source_id": "https://openalex.org/S103895331"
+    },
+    {
+      "name": "Nature Nanotechnology",
+      "openalex_source_id": "https://openalex.org/S7822423"
+    },
+    {
+      "name": "Nature Electronics",
+      "openalex_source_id": "https://openalex.org/S4210239724"
+    }
+  ],
+  "topic_filter": {
+    "enabled": true,
+    "accept_journals_by_scope": [
+      "Nature Photonics"
+    ],
+    "rejected_title_prefixes": [
+      "author correction",
+      "publisher correction",
+      "correction:",
+      "editorial",
+      "news & views",
+      "research briefing",
+      "comment:",
+      "reply to:"
+    ],
+    "title_patterns": [
+      {
+        "label": "optical",
+        "pattern": "\\boptic(?:s|al|ally)?\\b"
+      },
+      {
+        "label": "photonics",
+        "pattern": "\\bphoton(?:ic|ics)?\\b"
+      },
+      {
+        "label": "single-photon",
+        "pattern": "\\bsingle-?photon\\b"
+      },
+      {
+        "label": "laser",
+        "pattern": "\\blaser\\b"
+      },
+      {
+        "label": "spectroscopy",
+        "pattern": "\\bspectros\\w*\\b"
+      },
+      {
+        "label": "spectrometer",
+        "pattern": "\\bspectrometer\\b"
+      },
+      {
+        "label": "waveguide",
+        "pattern": "\\bwaveguide\\b"
+      },
+      {
+        "label": "polariton",
+        "pattern": "\\bpolariton\\w*\\b"
+      },
+      {
+        "label": "plasmon",
+        "pattern": "\\bplasmon\\w*\\b"
+      },
+      {
+        "label": "metasurface",
+        "pattern": "\\bmetasurface\\w*\\b"
+      },
+      {
+        "label": "holography",
+        "pattern": "\\bholograph\\w*\\b"
+      },
+      {
+        "label": "nanophotonics",
+        "pattern": "\\bnanophoton\\w*\\b"
+      },
+      {
+        "label": "microcomb",
+        "pattern": "\\bmicrocomb\\w*\\b"
+      },
+      {
+        "label": "photoluminescence",
+        "pattern": "\\bphotoluminescence\\b"
+      },
+      {
+        "label": "electro-optic",
+        "pattern": "\\belectro-?optic\\b"
+      },
+      {
+        "label": "interferometry",
+        "pattern": "\\binterferometr\\w*\\b"
+      },
+      {
+        "label": "ultraviolet",
+        "pattern": "\\b(?:extreme\\s+)?ultraviolet\\b"
+      },
+      {
+        "label": "attosecond",
+        "pattern": "\\battosecond\\b"
+      },
+      {
+        "label": "light scattering",
+        "pattern": "\\blight scattering\\b"
+      },
+      {
+        "label": "quantum imaging",
+        "pattern": "\\bquantum imaging\\b"
+      },
+      {
+        "label": "optical tweezer",
+        "pattern": "\\boptical tweezer\\w*\\b"
+      }
+    ],
+    "allowed_arxiv_categories_for_borderline": [
+      "physics.optics",
+      "physics.atom-ph",
+      "physics.class-ph",
+      "physics.app-ph",
+      "quant-ph"
+    ],
+    "high_confidence_labels": [
+      "photonics",
+      "single-photon",
+      "laser",
+      "spectroscopy",
+      "spectrometer",
+      "waveguide",
+      "polariton",
+      "plasmon",
+      "metasurface",
+      "holography",
+      "nanophotonics",
+      "microcomb",
+      "photoluminescence",
+      "electro-optic",
+      "interferometry",
+      "light scattering",
+      "quantum imaging",
+      "optical tweezer"
+    ]
+  }
+}

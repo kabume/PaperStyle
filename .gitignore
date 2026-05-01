@@ -1,0 +1,65 @@
+__pycache__/
+*.pyc
+.DS_Store
+.codex
+
+# Local development notes stay on the workstation and are not part of the public release.
+notes/
+
+# Target-local third-party assets are provisioned by users or agents and are
+# intentionally kept out of the public repository. Track only lightweight
+# placeholder READMEs plus the mirrored Nature formatting guide.
+data/targets/*/raw_sources/**
+!data/targets/*/raw_sources/
+!data/targets/*/raw_sources/README.md
+data/targets/*/normative/**
+!data/targets/*/normative/
+!data/targets/*/normative/README.md
+!data/targets/*/normative/*/
+!data/targets/*/normative/*/README.md
+!data/targets/nature_family_optics/normative/sn-article-template/Formatting guide.md
+
+# Environment and virtualenvs
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+env/
+
+# Python caches and test artifacts
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Build and packaging output
+build/
+dist/
+*.egg-info/
+
+# LaTeX intermediate files
+.latex-build/
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.log
+*.lot
+*.nav
+*.out
+*.run.xml
+*.snm
+*.synctex.gz
+*.toc
+*.vrb
+
+# Generated local normalization output
+artifacts/targets/*/normalized_manuscripts/

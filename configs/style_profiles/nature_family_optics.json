@@ -1,0 +1,544 @@
+{
+  "profile_name": "nature_family_optics",
+  "display_name": "Nature Family Optics",
+  "status": "bootstrap_distilled_v1",
+  "project_role": "sample_room",
+  "target_spec_id": "nature_family_optics",
+  "config_links": {
+    "target_spec": "configs/target_specs/nature_family_optics.json",
+    "corpus_query": "configs/corpus_queries/nature_family_optics.json",
+    "corpus_recipe": "configs/corpus_recipes/nature_family_optics.json",
+    "section_corpus_manifest": "artifacts/targets/nature_family_optics/section_corpus/manifest.json",
+    "bootstrap_report": "artifacts/targets/nature_family_optics/style_profile_artifacts/nature_family_optics_bootstrap_report.json",
+    "codex_skill_dir": "skills/nature-family-optics",
+    "codex_skill": "skills/nature-family-optics/SKILL.md",
+    "codex_skill_agents_yaml": "skills/nature-family-optics/agents/openai.yaml",
+    "codex_skill_profile_reference": "skills/nature-family-optics/references/profile.md",
+    "codex_skill_actions_reference": "skills/nature-family-optics/references/actions.md",
+    "codex_skill_corpus_patterns_reference": "skills/nature-family-optics/references/corpus_patterns.md",
+    "codex_skill_examples_reference": "skills/nature-family-optics/references/examples.md",
+    "codex_skill_input_normalization_reference": "skills/nature-family-optics/references/input_normalization.md",
+    "codex_skill_workflow_runner": "skills/nature-family-optics/scripts/run_skill_pipeline.py",
+    "codex_skill_brief_renderer": "skills/nature-family-optics/scripts/render_writing_brief.py",
+    "codex_skill_corpus_pattern_distiller": "skills/nature-family-optics/scripts/distill_corpus_writing_patterns.py",
+    "manuscript_converter_script": "skills/nature-family-optics/scripts/normalize_manuscript.py",
+    "validator_script": "skills/nature-family-optics/scripts/validate_manuscript.py",
+    "latex_compile_script": "skills/nature-family-optics/scripts/compile_latex_manuscript.py",
+    "latexmkrc": ".latexmkrc",
+    "manuscript_pack_builder": "skills/nature-family-optics/scripts/build_manuscript_pack.py",
+    "manuscript_pack_validator": "skills/nature-family-optics/scripts/validate_manuscript_pack.py",
+    "sample_manuscript_pack": "artifacts/targets/nature_family_optics/manuscript_packs/nature_family_optics_sample",
+    "writing_pattern_artifact": "artifacts/targets/nature_family_optics/style_profile_artifacts/nature_family_optics_writing_patterns.json",
+    "adapter_renderer_script": "skills/nature-family-optics/scripts/render_adapters.py",
+    "cursor_adapter": ".cursor/rules/nature-family-optics.mdc",
+    "section_rewrite_adapter_artifact": "artifacts/targets/nature_family_optics/style_profile_artifacts/nature_family_optics_section_rewrite_adapters.json",
+    "section_rewrite_adapter_reference": "skills/nature-family-optics/references/section_rewrite_adapters.md"
+  },
+  "scope": {
+    "publishers": [
+      "Springer Nature"
+    ],
+    "journal_family": "Nature family",
+    "journals": [
+      "Nature",
+      "Nature Photonics",
+      "Nature Physics",
+      "Nature Materials",
+      "Nature Nanotechnology",
+      "Nature Electronics"
+    ],
+    "topics": [
+      "optics",
+      "photonics"
+    ]
+  },
+  "rule_sources": {
+    "precedence": [
+      "formatting_guide",
+      "latex_template",
+      "empirical_examples"
+    ],
+    "expected_empirical_examples": 20,
+    "template_sources": [
+      "data/targets/nature_family_optics/normative/sn-article-template/sn-article.tex"
+    ],
+    "guide_sources": [
+      "data/targets/nature_family_optics/normative/sn-article-template/Formatting guide.md"
+    ]
+  },
+  "distillation_state": {
+    "section_corpus_ready": true,
+    "teacher_distilled": true,
+    "skill_authored": true,
+    "adapters_generated": true,
+    "validators_complete": true,
+    "profile_bootstrapped": true,
+    "validator_smoke_tested": true
+  },
+  "abstract_rules": {
+    "document_role": "summary_paragraph",
+    "normative": {
+      "ideal_word_ceiling": 200,
+      "audience": "broad_scientific_readership",
+      "must_be_separate_from_main_text": true,
+      "avoid_numbers_unless_essential": true,
+      "avoid_abbreviations_unless_essential": true,
+      "avoid_acronyms_unless_essential": true,
+      "avoid_measurements_unless_essential": true,
+      "must_not_include_citations": true,
+      "recommended_move_phrase": "Here we show",
+      "recommended_structure": [
+        "2-3 sentences of basic-level field introduction",
+        "brief background and rationale",
+        "single-sentence statement of main conclusion",
+        "2-3 sentences of broader field context"
+      ]
+    },
+    "empirical_reference": {
+      "median_word_count": 160.0,
+      "p75_word_count": 233.0,
+      "max_word_count_in_corpus": 356.0
+    },
+    "generation_policy": {
+      "prefer_normative_over_empirical": true,
+      "target_word_range": [
+        150,
+        200
+      ],
+      "compression_priority": [
+        "remove implementation detail before removing main claim",
+        "explain significance in plain language before adding technical qualifiers"
+      ]
+    }
+  },
+  "title_rules": {
+    "normative": {
+      "soft_character_ceiling": 75,
+      "should_not_include_numbers": true,
+      "should_not_include_acronyms": true,
+      "should_not_include_abbreviations": true,
+      "should_not_include_punctuation": true,
+      "should_balance_indexability_and_broad_readability": true
+    },
+    "empirical_reference": {
+      "median_word_count": 8.0,
+      "max_word_count_in_corpus": 14.0,
+      "median_character_count": 70.0
+    },
+    "generation_policy": {
+      "prefer_plain_english_for_cross-disciplinary_readers": true,
+      "prefer_short_high-density noun phrases": true
+    }
+  },
+  "section_order_rules": {
+    "normative_sequence": [
+      "title",
+      "authors",
+      "affiliations",
+      "bold_first_paragraph",
+      "main_text",
+      "main_references",
+      "tables",
+      "figure_legends",
+      "methods",
+      "methods_references",
+      "acknowledgements",
+      "funding_statement",
+      "author_contributions",
+      "competing_interests",
+      "additional_information",
+      "extended_data_legends"
+    ],
+    "subheading_max_characters": 40,
+    "empirical_reference": {
+      "most_common_headings": [
+        "Acknowledgements",
+        "Unheaded main text",
+        "Methods",
+        "Author contributions",
+        "Competing interests",
+        "Discussion / Outlook",
+        "Results",
+        "Introduction",
+        "Data availability",
+        "Challenges And Applications"
+      ]
+    },
+    "generation_policy": {
+      "allow_journal_specific_overrides": true,
+      "keep_methods_after_figure_legends": true
+    }
+  },
+  "figure_rules": {
+    "normative": {
+      "prefer_small_simple_figures": true,
+      "avoid_unnecessary_panels": true,
+      "standard_sizes_mm": {
+        "single_column_width": 90,
+        "double_column_width": 180,
+        "page_depth": 170
+      },
+      "axis_label_style": "lower_case_with_first_letter_capitalized_no_full_stop",
+      "units_require_space_after_number": true,
+      "define_unusual_units_in_legend": true
+    },
+    "generation_policy": {
+      "prefer_text_over_micro-panels_when_claim_is_simple": true,
+      "prefer_extended_data_for_supporting_complexity": true
+    }
+  },
+  "figure_legend_rules": {
+    "normative": {
+      "word_ceiling": 300,
+      "must_start_with_brief_whole_figure_title": true,
+      "must_describe_each_panel_and_symbols": true,
+      "must_define_error_bars_and_statistics": true,
+      "must_avoid_methods_detail_if_methods_section_exists": true
+    },
+    "empirical_reference": {
+      "median_word_count": 89.5,
+      "p90_word_count": 194.0,
+      "max_word_count_in_corpus": 322.0
+    },
+    "generation_policy": {
+      "prefer_claim_first_then_panel_walkthrough": true,
+      "keep_legend_self-contained_without_becoming_methodology_dump": true
+    }
+  },
+  "table_rules": {
+    "normative": {
+      "require_short_one_line_bold_title": true,
+      "keep_tables_as_small_as_possible": true
+    },
+    "empirical_reference": {
+      "median_caption_word_count": 41.0,
+      "max_caption_word_count_in_corpus": 260.0
+    }
+  },
+  "equation_rules": {
+    "normative": {
+      "use_display_equations_only_when_they_carry_argumentative_weight": true,
+      "move_heavy_derivations_to_methods_or_supplementary_material": true,
+      "prefer_standard_latex_environments": [
+        "equation",
+        "align"
+      ],
+      "label_only_equations_that_will_be_referenced": true
+    },
+    "empirical_reference": {
+      "median_equation_environment_count": 7.0,
+      "max_equation_environment_count_in_corpus": 87.0
+    }
+  },
+  "reference_rules": {
+    "normative": {
+      "main_text_reference_soft_max": 50,
+      "numbering_is_sequential": true,
+      "citation_style": "superscript_not_bracketed",
+      "article_titles_required_in_reference_list": true,
+      "article_titles_upright": true,
+      "journal_titles_italic_and_abbreviated": true,
+      "volume_numbers_bold": true,
+      "recognized_preprints_allowed": true
+    },
+    "empirical_reference": {
+      "median_reference_key_count": 55.0,
+      "max_reference_key_count_in_corpus": 149.0
+    },
+    "generation_policy": {
+      "prefer_bibtex_keys_over_manually_written_numbers": true,
+      "continue_numbering_through_methods_and_extended_data": true
+    }
+  },
+  "methods_rules": {
+    "normative": {
+      "must_follow_figure_legends": true,
+      "soft_word_ceiling": 3000,
+      "must_use_short_bold_subheadings": true,
+      "methods_references_continue_main_numbering": true,
+      "cannot_contain_figures": true,
+      "cannot_contain_tables": true,
+      "include_separate_data_and_code_availability_statements": true
+    },
+    "empirical_reference": {
+      "methods_heading_document_frequency": 12
+    }
+  },
+  "submission_rules": {
+    "normative": {
+      "single_tex_file_required_for_final_textual_material": true,
+      "avoid_input_or_include_in_final_submission": true,
+      "figure_legends_listed_after_main_reference_list": true,
+      "figure_files_submitted_separately": true,
+      "include_line_numbers_for_review_text": true
+    },
+    "template_evidence": [
+      {
+        "source_type": "latex_template",
+        "evidence": "Please do not use \\input{...} to include other tex files.       %%"
+      },
+      {
+        "source_type": "latex_template",
+        "evidence": "separately and not embedded in the \\TeX\\ document itself.       %%"
+      }
+    ]
+  },
+  "caption_rules": {
+    "figure_captions_follow_figure_legend_rules": true,
+    "table_captions_require_short_title": true,
+    "prefer_claim_first_structure": true
+  },
+  "latex_conventions": {
+    "template_family": "Springer Nature sn-article / sn-jnl",
+    "submission_packaging": {
+      "single_tex_file_required": true,
+      "avoid_input_include_in_final_submission": true,
+      "figures_attached_separately": true
+    },
+    "recommended_environment_set": [
+      "abstract",
+      "section",
+      "subsection",
+      "figure",
+      "table",
+      "equation",
+      "align"
+    ],
+    "template_directive_evidence": [
+      {
+        "source_type": "latex_template",
+        "evidence": "Please do not use \\input{...} to include other tex files.       %%"
+      },
+      {
+        "source_type": "latex_template",
+        "evidence": "separately and not embedded in the \\TeX\\ document itself.       %%"
+      }
+    ]
+  },
+  "manuscript_pack": {
+    "contract_version": "manuscript_pack_v1",
+    "pack_role": "end_to_end_writing_input",
+    "required_root_files": [
+      "manifest.json",
+      "outline.md",
+      "claims.json",
+      "target_profile.json"
+    ],
+    "required_root_directories": [
+      "figures",
+      "refs"
+    ],
+    "bibliography_file": "refs/library.bib",
+    "figure_file_pattern": "figures/figure_*.json",
+    "claim_roles": [
+      "abstract_main_claim",
+      "closing_claim"
+    ],
+    "target_profile_fields": [
+      "pack_name",
+      "pack_role",
+      "input_contract_version",
+      "target_spec_id",
+      "style_profile_name",
+      "style_profile_path",
+      "active_scope"
+    ],
+    "generation_policy": {
+      "generic_not_journal_specific": true,
+      "one_pack_per_source_document": true,
+      "allow_target_override": true
+    }
+  },
+  "banned_lexicon": [
+    "open a new avenue",
+    "shed light",
+    "gain a comprehensive understanding",
+    "crucial role",
+    "pivotal",
+    "profound",
+    "unprecedented",
+    "cornerstone",
+    "journey",
+    "heartfelt",
+    "empower",
+    "ignite"
+  ],
+  "preferred_verbs": [
+    "show",
+    "demonstrate",
+    "report",
+    "find",
+    "identify",
+    "observe",
+    "measure",
+    "reveal",
+    "enable",
+    "support",
+    "indicate"
+  ],
+  "validation_checks": [
+    {
+      "id": "title_length",
+      "severity": "error",
+      "description": "Flag titles above the Nature-family soft 75-character ceiling."
+    },
+    {
+      "id": "title_token_hygiene",
+      "severity": "warning",
+      "description": "Flag titles with numbers, acronyms, abbreviations, or punctuation unless explicitly justified."
+    },
+    {
+      "id": "summary_word_budget",
+      "severity": "error",
+      "description": "Flag summary paragraphs that exceed 200 words."
+    },
+    {
+      "id": "summary_structure",
+      "severity": "warning",
+      "description": "Check that the summary follows intro, rationale, main conclusion, and broader context structure."
+    },
+    {
+      "id": "summary_token_hygiene",
+      "severity": "warning",
+      "description": "Check that the summary avoids nonessential numbers, acronyms, abbreviations, and measurements."
+    },
+    {
+      "id": "subheading_length",
+      "severity": "warning",
+      "description": "Flag subheadings longer than 40 characters."
+    },
+    {
+      "id": "methods_position",
+      "severity": "error",
+      "description": "Ensure Methods appears after figure legends."
+    },
+    {
+      "id": "methods_no_display_items",
+      "severity": "error",
+      "description": "Ensure Methods contains no figures or tables."
+    },
+    {
+      "id": "data_availability_statement",
+      "severity": "warning",
+      "description": "Check that the manuscript includes a Data availability statement when required by the target profile."
+    },
+    {
+      "id": "code_availability_statement",
+      "severity": "warning",
+      "description": "Check that the manuscript includes a Code availability statement when required by the target profile."
+    },
+    {
+      "id": "figure_legend_word_budget",
+      "severity": "error",
+      "description": "Flag figure legends above 300 words."
+    },
+    {
+      "id": "figure_legend_statistics_defined",
+      "severity": "warning",
+      "description": "Check that error bars and statistics are defined in figure legends."
+    },
+    {
+      "id": "reference_sequential_numbering",
+      "severity": "error",
+      "description": "Ensure references are numbered in first-appearance order and continue through Methods if needed."
+    },
+    {
+      "id": "reference_superscript_style",
+      "severity": "warning",
+      "description": "Check that in-text references use superscript style rather than bracketed numbering."
+    },
+    {
+      "id": "single_tex_submission",
+      "severity": "error",
+      "description": "Flag multi-file text submissions that violate the single-.tex packaging rule."
+    },
+    {
+      "id": "no_input_include_in_final_submission",
+      "severity": "error",
+      "description": "Flag use of \\input or \\include in final text submissions."
+    },
+    {
+      "id": "figure_files_separate",
+      "severity": "warning",
+      "description": "Check that final accepted figure files are not treated as embedded-only assets."
+    },
+    {
+      "id": "figure_axis_label_style",
+      "severity": "warning",
+      "description": "Check figure axis labels for Nature-style capitalization and punctuation."
+    },
+    {
+      "id": "units_with_space",
+      "severity": "warning",
+      "description": "Check that numbers and units are separated by a space."
+    },
+    {
+      "id": "banned_lexicon_scan",
+      "severity": "warning",
+      "description": "Scan for AI-ish or inflated phrases that violate the distilled tone."
+    }
+  ],
+  "planned_capabilities": [
+    "section_writing",
+    "abstract_compression",
+    "caption_editing",
+    "style_validation",
+    "figure_formatting_awareness",
+    "equation_formatting_awareness",
+    "reference_style_enforcement",
+    "methods_and_submission_validation",
+    "manuscript_pack_ingestion"
+  ],
+  "notes": [
+    "Bootstrapped from the Nature family optics section corpus plus official template and formatting guide.",
+    "This is a first executable profile. Future iterations can add journal-specific overrides or stronger teacher-model synthesis."
+  ],
+  "validation_defaults": {
+    "compile_check_enabled": true,
+    "compile_check_can_be_disabled_per_target": true
+  },
+  "distillation_artifacts": {
+    "bootstrap_generated_at_utc": "2026-05-01T08:55:17+00:00",
+    "bootstrap_report": "artifacts/targets/nature_family_optics/style_profile_artifacts/nature_family_optics_bootstrap_report.json",
+    "empirical_document_count": 20,
+    "distillation_method": {
+      "mode": "deterministic_bootstrap",
+      "description": "Bootstrapped from normative Nature guide/template constraints plus empirical corpus statistics."
+    },
+    "journal_coverage": {
+      "targeted": [
+        "Nature",
+        "Nature Photonics",
+        "Nature Physics",
+        "Nature Materials",
+        "Nature Nanotechnology",
+        "Nature Electronics"
+      ],
+      "observed_in_empirical_corpus": [
+        "Nature",
+        "Nature Nanotechnology",
+        "Nature Photonics",
+        "Nature Physics"
+      ],
+      "missing_from_empirical_corpus": [
+        "Nature Electronics",
+        "Nature Materials"
+      ]
+    }
+  },
+  "prose_rules": {
+    "source_priority": "formatting_guide",
+    "normative_constraints": {
+      "audience": "Scientists outside the immediate sub-discipline.",
+      "clarity_policy": "Write clearly and simply for broad scientific readership.",
+      "jargon_policy": "Avoid technical jargon where possible; explain essential specialized terms concisely.",
+      "abbreviation_policy": "Keep abbreviations to a minimum, especially in titles and summary paragraphs.",
+      "nomenclature_policy": "Prefer internationally agreed nomenclature when such standards exist."
+    },
+    "generation_policy": {
+      "prefer_direct_evidence_linked_sentences": true,
+      "avoid_marketing_or_hype_tone": true
+    }
+  },
+  "schema_version": "0.2"
+}

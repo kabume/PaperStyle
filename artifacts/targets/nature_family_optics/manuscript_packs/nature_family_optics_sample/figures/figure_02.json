@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "figure_id": "figure_02",
+  "index": 2,
+  "label": "fig:2",
+  "caption_text": "a. Coherence time of parity-doublet states in N=1 . In the Ramsey measurement, two /2 RF pulses are separated by a variable hold duration. We detune the RF frequency by 1 kHz, which allows us to measure over a period of 1 ms to extract the contrast of a full precession around the Bloch sphere. Decay of the contrast is fit to an exponential decoherence model to determine the coherence time, which we find to be T_2^* = 0.8(2) s . With spin echo, the coherence time is determined to be > 2.9 s at the 95\\% confidence level. The error reported comes from bootstrapped samples of the data. b. Three examples of the Ramsey measurement are shown below the coherence decay plot for free precessions of 1 ms, 300 ms, and 600 ms, normalized to the measured fringe contrast at 1 ms. Error bars represent 68\\% confidence intervals.",
+  "caption_word_count": 149,
+  "source_sha256": "eba143ead6f8a5e58cfae6f803129592e336158e4b36b203d336eae8e608c30c",
+  "source_document_id": "01_2602.17540",
+  "source_journal": "Nature",
+  "guardrails": [
+    "Treat the caption as the minimum usable metadata for downstream writing and validation.",
+    "Do not widen the caption scope beyond the content already present in the source figure legend."
+  ]
+}

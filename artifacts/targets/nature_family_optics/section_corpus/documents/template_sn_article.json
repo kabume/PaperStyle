@@ -1,0 +1,613 @@
+{
+  "document_id": "template_sn_article",
+  "kind": "latex_template",
+  "priority_class": "latex_template",
+  "source_files": {
+    "template_tex": "data/targets/nature_family_optics/normative/sn-article-template/sn-article.tex",
+    "template_dir": "data/targets/nature_family_optics/normative/sn-article-template"
+  },
+  "latex_metadata": {
+    "documentclass": {
+      "class_name": "sn-jnl",
+      "options": [
+        "pdflatex",
+        "sn-mathphys-num"
+      ],
+      "raw_options": "pdflatex,sn-mathphys-num"
+    },
+    "packages": [
+      {
+        "packages": [
+          "graphicx"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "multirow"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "amsmath",
+          "amssymb",
+          "amsfonts"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "amsthm"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "mathrsfs"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "appendix"
+        ],
+        "options": [
+          "title"
+        ]
+      },
+      {
+        "packages": [
+          "xcolor"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "textcomp"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "manyfoot"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "booktabs"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "algorithm"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "algorithmicx"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "algpseudocode"
+        ],
+        "options": []
+      },
+      {
+        "packages": [
+          "listings"
+        ],
+        "options": []
+      }
+    ],
+    "comment_directives": [
+      "Version 3.1 December 2024",
+      "See section 11 of the User Manual for version history",
+      "Please do not use \\input{...} to include other tex files.       %%",
+      "Submit your LaTeX manuscript as one .tex document.              %%",
+      "All additional figures and files should be attached             %%",
+      "separately and not embedded in the \\TeX\\ document itself.       %%",
+      "\\documentclass[referee,sn-basic]{sn-jnl}% referee option is meant for double line spacing",
+      "to print line numbers in the margin use lineno option %%",
+      "\\documentclass[lineno,pdflatex,sn-basic]{sn-jnl}% Basic Springer Nature Reference Style/Chemistry Reference Style",
+      "the documentclass is set to pdflatex as default. You can delete it if not appropriate.  %%",
+      "\\documentclass[sn-basic]{sn-jnl}% Basic Springer Nature Reference Style/Chemistry Reference Style",
+      "Note: the following reference styles support Namedate and Numbered referencing. By default the style follows the most common style. To switch between the options you can add or remove Numbered in the optional parenthesis.",
+      "The option is available for: sn-basic.bst, sn-chicago.bst%",
+      "\\documentclass[pdflatex,sn-nature]{sn-jnl}% Style for submissions to Nature Portfolio journals",
+      "\\documentclass[pdflatex,sn-basic]{sn-jnl}% Basic Springer Nature Reference Style/Chemistry Reference Style",
+      "\\documentclass[pdflatex,sn-mathphys-ay]{sn-jnl}% Math and Physical Sciences Author Year Reference Style",
+      "\\documentclass[pdflatex,sn-aps]{sn-jnl}% American Physical Society (APS) Reference Style",
+      "\\documentclass[pdflatex,sn-vancouver-num]{sn-jnl}% Vancouver Numbered Reference Style",
+      "\\documentclass[pdflatex,sn-vancouver-ay]{sn-jnl}% Vancouver Author Year Reference Style",
+      "\\documentclass[pdflatex,sn-apa]{sn-jnl}% APA Reference Style",
+      "\\documentclass[pdflatex,sn-chicago]{sn-jnl}% Chicago-based Humanities Reference Style",
+      "Standard Packages",
+      "<additional latex packages if required can be included here>",
+      "Remarks: This template is provided to aid authors with the preparation",
+      "of original research articles intended for submission to journals published",
+      "by Springer Nature. The guidance has been prepared in partnership with",
+      "production teams to conform to Springer Nature technical requirements.",
+      "Editorial and presentation requirements differ among journal portfolios and",
+      "research disciplines. You may find sections in this template are irrelevant",
+      "to your work and are empowered to omit any such section if allowed by the",
+      "journal you intend to submit to. The submission guidelines and policies",
+      "of the journal take precedence. A detailed User Manual is available in the",
+      "template package for technical guidance.",
+      "as per the requirement new theorem styles can be included as shown below",
+      "\\newtheorem{theorem}{Theorem}[section]% meant for sectionwise numbers",
+      "optional argument [theorem] produces theorem numbering sequence instead of independent numbers for Proposition",
+      "\\newtheorem{proposition}{Proposition}% to get separate numbers for theorem and proposition etc.",
+      "\\unnumbered% uncomment this for unnumbered level heads",
+      "GivenName\t-> \\fnm{Joergen W.}",
+      "Particle\t-> \\spfx{van der} -> surname prefix",
+      "FamilyName\t-> \\sur{Ploeg}",
+      "Suffix\t-> \\sfx{IV}",
+      "\\author*[1,2]{\\fnm{Joergen W.} \\spfx{van der} \\sur{Ploeg}",
+      "\\sfx{IV}}\\email{iauthor@gmail.com}",
+      "Sample for unstructured abstract %%",
+      "Sample for structured abstract %%",
+      "\\abstract{\\textbf{Purpose:} The abstract serves both as a general introduction to the topic and as a brief, non-technical summary of the main results and their implications. The abstract must not include subheadings (unless expressly permitted in the journal's Instructions to Authors), equations or citations. As a guide the abstract should not exceed 200 words. Most journals do not set a hard limit however authors are advised to check the author instructions for the journal they are submitting to.",
+      "\\textbf{Methods:} The abstract serves both as a general introduction to the topic and as a brief, non-technical summary of the main results and their implications. The abstract must not include subheadings (unless expressly permitted in the journal's Instructions to Authors), equations or citations. As a guide the abstract should not exceed 200 words. Most journals do not set a hard limit however authors are advised to check the author instructions for the journal they are submitting to.",
+      "\\textbf{Results:} The abstract serves both as a general introduction to the topic and as a brief, non-technical summary of the main results and their implications. The abstract must not include subheadings (unless expressly permitted in the journal's Instructions to Authors), equations or citations. As a guide the abstract should not exceed 200 words. Most journals do not set a hard limit however authors are advised to check the author instructions for the journal they are submitting to.",
+      "\\textbf{Conclusion:} The abstract serves both as a general introduction to the topic and as a brief, non-technical summary of the main results and their implications. The abstract must not include subheadings (unless expressly permitted in the journal's Instructions to Authors), equations or citations. As a guide the abstract should not exceed 200 words. Most journals do not set a hard limit however authors are advised to check the author instructions for the journal they are submitting to.}",
+      "\\pacs[JEL Classification]{D8, H51}",
+      "\\pacs[MSC Classification]{35A01, 65L10, 65L12, 65L20, 65L70}",
+      "For presentation purpose, we have included  %%",
+      "\\bigskip command. Please ignore this.       %%",
+      "For presentation purpose, we have included  %%",
+      "\\bigskip command. Please ignore this.       %%",
+      "For presentation purpose, we have included  %%",
+      "\\bigskip command. Please ignore this.       %%",
+      "For presentation purpose, we have included  %%",
+      "\\bigskip command. Please ignore this.       %%",
+      "For presentation purpose, we have included  %%",
+      "\\bigskip command. Please ignore this.       %%",
+      "For presentation purpose, we have included  %%",
+      "\\bigskip command. Please ignore this.       %%",
+      "For presentation purpose, we have included  %%",
+      "\\bigskip command. Please ignore this.       %%",
+      "Start your code-block",
+      "For presentation purpose, we have included  %%",
+      "\\bigskip command. Please ignore this.       %%",
+      "For presentation purpose, we have included  %%",
+      "\\bigskip command. Please ignore this.       %%",
+      "For presentation purpose, we have included        %%",
+      "\\bigskip command. Please ignore this.             %%",
+      "For submissions to Nature Portfolio Journals %%",
+      "please use the heading ``Extended Data''.   %%",
+      "Sample for another appendix section\t\t\t       %%",
+      "\\section{Example of another appendix section}\\label{secA2}%",
+      "Appendices may be used for helpful, supporting or essential material that would otherwise",
+      "clutter, break up or be distracting to the text. Appendices can consist of sections, figures,",
+      "tables and equations etc.",
+      "If you are submitting to one of the Nature Portfolio journals, using the eJP submission   %%",
+      "system, please include the references within the manuscript file itself. You may do this  %%",
+      "by copying the reference list from your .bbl file, paste it into the main manuscript .tex %%",
+      "file, and delete the associated \\verb+\\bibliography+ commands.                            %%",
+      "if required, the content of .bbl file can be included here once bbl is generated",
+      "\\input sn-article.bbl"
+    ],
+    "keywords_latex": "keyword1, Keyword2, Keyword3, Keyword4",
+    "keywords_text": "keyword1, Keyword2, Keyword3, Keyword4",
+    "uses_input_or_include": false,
+    "include_directives": []
+  },
+  "content": {
+    "title_latex": "Article Title",
+    "title_text": "Springer Nature LaTeX Template",
+    "abstract_latex": "The abstract serves both as a general introduction to the topic and as a brief, non-technical summary of the main results and their implications. Authors are advised to check the author instructions for the journal they are submitting to for word limits and if structural elements like subheadings, citations, or equations are permitted.",
+    "abstract_text": "The abstract serves both as a general introduction to the topic and as a brief, non-technical summary of the main results and their implications. Authors are advised to check the author instructions for the journal they are submitting to for word limits and if structural elements like subheadings, citations, or equations are permitted.",
+    "abstract_source": "abstract_command",
+    "front_matter": {
+      "pre_section_latex": "",
+      "pre_section_text": "",
+      "pre_section_word_count": 0,
+      "lead_paragraph_latex": "",
+      "lead_paragraph_text": "",
+      "lead_paragraph_word_count": 0,
+      "lead_paragraph_is_bold": false
+    },
+    "sections": [
+      {
+        "level": "section",
+        "starred": false,
+        "heading_latex": "Introduction",
+        "heading_text": "Introduction",
+        "label": "sec1",
+        "content_latex": "\\label{sec1}\n\nThe Introduction section, of referenced text \\cite{bib1} expands on the background of the work (some overlap with the Abstract is acceptable). The introduction should not include subheadings.\n\nSpringer Nature does not impose a strict layout as standard however authors are advised to check the individual requirements for the journal they are planning to submit to as there may be journal-level preferences. When preparing your text please also be aware that some stylistic choices are not supported in full text XML (publication version), including coloured font. These will not be replicated in the typeset article if it is accepted.",
+        "content_text": "sec1 The Introduction section, of referenced text [CITATION:bib1] expands on the background of the work (some overlap with the Abstract is acceptable). The introduction should not include subheadings. Springer Nature does not impose a strict layout as standard however authors are advised to check the individual requirements for the journal they are planning to submit to as there may be journal-level preferences. When preparing your text please also be aware that some stylistic choices are not supported in full text XML (publication version), including coloured font. These will not be replicated in the typeset article if it is accepted.",
+        "citation_keys": [
+          "bib1"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 99,
+        "section_origin": "latex_command",
+        "section_id": "01"
+      },
+      {
+        "level": "section",
+        "starred": false,
+        "heading_latex": "Results",
+        "heading_text": "Results",
+        "label": "sec2",
+        "content_latex": "\\label{sec2}\n\nSample body text. Sample body text. Sample body text. Sample body text. Sample body text. Sample body text. Sample body text. Sample body text.",
+        "content_text": "sec2 Sample body text. Sample body text. Sample body text. Sample body text. Sample body text. Sample body text. Sample body text. Sample body text.",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 25,
+        "section_origin": "latex_command",
+        "section_id": "02"
+      },
+      {
+        "level": "section",
+        "starred": false,
+        "heading_latex": "This is an example for first level head---section head",
+        "heading_text": "This is an example for first level head---section head",
+        "label": "sec3",
+        "content_latex": "\\label{sec3}",
+        "content_text": "sec3",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 1,
+        "section_origin": "latex_command",
+        "section_id": "03"
+      },
+      {
+        "level": "subsection",
+        "starred": false,
+        "heading_latex": "This is an example for second level head---subsection head",
+        "heading_text": "This is an example for second level head---subsection head",
+        "label": "subsec2",
+        "content_latex": "\\label{subsec2}",
+        "content_text": "subsec2",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 1,
+        "section_origin": "latex_command",
+        "section_id": "04"
+      },
+      {
+        "level": "subsubsection",
+        "starred": false,
+        "heading_latex": "This is an example for third level head---subsubsection head",
+        "heading_text": "This is an example for third level head---subsubsection head",
+        "label": "subsubsec2",
+        "content_latex": "\\label{subsubsec2}\n\nSample body text. Sample body text. Sample body text. Sample body text. Sample body text. Sample body text. Sample body text. Sample body text.",
+        "content_text": "subsubsec2 Sample body text. Sample body text. Sample body text. Sample body text. Sample body text. Sample body text. Sample body text. Sample body text.",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 25,
+        "section_origin": "latex_command",
+        "section_id": "05"
+      },
+      {
+        "level": "section",
+        "starred": false,
+        "heading_latex": "Equations",
+        "heading_text": "Equations",
+        "label": "sec4",
+        "content_latex": "\\label{sec4}\n\nEquations in \\LaTeX\\ can either be inline or on-a-line by itself (``display equations''). For\ninline equations use the \\verb+$...$+ commands. E.g.: The equation\n$H\\psi = E \\psi$ is written via the command \\verb+$H \\psi = E \\psi$+.\n\nFor display equations (with auto generated equation numbers)\none can use the equation or align environments:\n\\begin{equation}\n\\|\\tilde{X}(k)\\|^2 \\leq\\frac{\\sum\\limits_{i=1}^{p}\\left\\|\\tilde{Y}_i(k)\\right\\|^2+\\sum\\limits_{j=1}^{q}\\left\\|\\tilde{Z}_j(k)\\right\\|^2 }{p+q}.\\label{eq1}\n\\end{equation}\nwhere,\n\\begin{align}\nD_\\mu &=  \\partial_\\mu - ig \\frac{\\lambda^a}{2} A^a_\\mu \\nonumber \\\\\nF^a_{\\mu\\nu} &= \\partial_\\mu A^a_\\nu - \\partial_\\nu A^a_\\mu + g f^{abc} A^b_\\mu A^a_\\nu \\label{eq2}\n\\end{align}\nNotice the use of \\verb+\\nonumber+ in the align environment at the end\nof each line, except the last, so as not to produce equation numbers on\nlines where no equation numbers are required. The \\verb+\\label{}+ command\nshould only be used at the last line of an align environment where\n\\verb+\\nonumber+ is not used.\n\\begin{equation}\nY_\\infty = \\left( \\frac{m}{\\textrm{GeV}} \\right)^{-3}\n    \\left[ 1 + \\frac{3 \\ln(m/\\textrm{GeV})}{15}\n    + \\frac{\\ln(c_2/5)}{15} \\right]\n\\end{equation}\nThe class file also supports the use of \\verb+\\mathbb{}+, \\verb+\\mathscr{}+ and\n\\verb+\\mathcal{}+ commands. As such \\verb+\\mathbb{R}+, \\verb+\\mathscr{R}+\nand \\verb+\\mathcal{R}+ produces $\\mathbb{R}$, $\\mathscr{R}$ and $\\mathcal{R}$\nrespectively (refer Subsubsection~\\ref{subsubsec2}).",
+        "content_text": "sec4 Equations in \\ can either be inline or on-a-line by itself (``display equations''). For inline equations use the + ... + commands. E.g.: The equation H = E is written via the command + H = E +. For display equations (with auto generated equation numbers) one can use the equation or align environments: \\|X(k)\\|^2 _ i=1 ^ p \\|Y_i(k) \\|^2+ _ j=1 ^ q \\|Z_j(k) \\|^2 p+q .eq1 where, D_ &= _ - ig \\lambda^a 2 A^a_ F^a_ &= _ A^a_ - _ A^a_ + g f^ abc A^b_ A^a_ eq2 Notice the use of + + in the align environment at the end of each line, except the last, so as not to produce equation numbers on lines where no equation numbers are required. The + + command should only be used at the last line of an align environment where + + is not used. Y_ = ( m GeV )^ -3 The class file also supports the use of + +, + + and + + commands. As such +R+, +R+ and +R+ produces R , R and R respectively (refer Subsubsection [REF:subsubsec2]).",
+        "citation_keys": [],
+        "equation_environment_count": 3,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 188,
+        "section_origin": "latex_command",
+        "section_id": "06"
+      },
+      {
+        "level": "section",
+        "starred": false,
+        "heading_latex": "Tables",
+        "heading_text": "Tables",
+        "label": "sec5",
+        "content_latex": "\\label{sec5}\n\nTables can be inserted via the normal table and tabular environment. To put\nfootnotes inside tables you should use \\verb+\\footnotetext[]{...}+ tag.\nThe footnote appears just below the table itself (refer Tables~\\ref{tab1} and \\ref{tab2}). \nFor the corresponding footnotemark use \\verb+\\footnotemark[...]+\n\n\\begin{table}[h]\n\\caption{Caption text}\\label{tab1}\n\\begin{tabular}{@{}llll@{}}\n\\toprule\nColumn 1 & Column 2  & Column 3 & Column 4\\\\\n\\midrule\nrow 1    & data 1   & data 2  & data 3  \\\\\nrow 2    & data 4   & data 5\\footnotemark[1]  & data 6  \\\\\nrow 3    & data 7   & data 8  & data 9\\footnotemark[2]  \\\\\n\\botrule\n\\end{tabular}\n\\footnotetext{Source: This is an example of table footnote. This is an example of table footnote.}\n\\footnotetext[1]{Example for a first table footnote. This is an example of table footnote.}\n\\footnotetext[2]{Example for a second table footnote. This is an example of table footnote.}\n\\end{table}\n\n\\noindent\nThe input format for the above table is as follows:\n\n\n\n\n\n\\bigskip\n\\begin{verbatim}\n\\begin{table}[<placement-specifier>]\n\\caption{<table-caption>}\\label{<table-label>}\n\\begin{tabular}{@{}llll@{}}\n\\toprule\nColumn 1 & Column 2 & Column 3 & Column 4\\\\\n\\midrule\nrow 1 & data 1 & data 2\t & data 3 \\\\\nrow 2 & data 4 & data 5\\footnotemark[1] & data 6 \\\\\nrow 3 & data 7 & data 8\t & data 9\\footnotemark[2]\\\\\n\\botrule\n\\end{tabular}\n\\footnotetext{Source: This is an example of table footnote. \nThis is an example of table footnote.}\n\\footnotetext[1]{Example for a first table footnote.\nThis is an example of table footnote.}\n\\footnotetext[2]{Example for a second table footnote. \nThis is an example of table footnote.}\n\\end{table}\n\\end{verbatim}\n\\bigskip\n\n\n\n\n\n\\begin{table}[h]\n\\caption{Example of a lengthy table which is set to full textwidth}\\label{tab2}\n\\begin{tabular*}{\\textwidth}{@{\\extracolsep\\fill}lcccccc}\n\\toprule\n& \\multicolumn{3}{@{}c@{}}{Element 1\\footnotemark[1]} & \\multicolumn{3}{@{}c@{}}{Element 2\\footnotemark[2]} \\\\\\cmidrule{2-4}\\cmidrule{5-7}\nProject & Energy & $\\sigma_{calc}$ & $\\sigma_{expt}$ & Energy & $\\sigma_{calc}$ & $\\sigma_{expt}$ \\\\\n\\midrule\nElement 3  & 990 A & 1168 & $1547\\pm12$ & 780 A & 1166 & $1239\\pm100$\\\\\nElement 4  & 500 A & 961  & $922\\pm10$  & 900 A & 1268 & $1092\\pm40$\\\\\n\\botrule\n\\end{tabular*}\n\\footnotetext{Note: This is an example of table footnote. This is an example of table footnote this is an example of table footnote this is an example of~table footnote this is an example of table footnote.}\n\\footnotetext[1]{Example for a first table footnote.}\n\\footnotetext[2]{Example for a second table footnote.}\n\\end{table}\n\nIn case of double column layout, tables which do not fit in single column width should be set to full text width. For this, you need to use \\verb+\\begin{table*}+ \\verb+...+ \\verb+\\end{table*}+ instead of \\verb+\\begin{table}+ \\verb+...+ \\verb+\\end{table}+ environment. Lengthy tables which do not fit in textwidth should be set as rotated table. For this, you need to use \\verb+\\begin{sidewaystable}+ \\verb+...+ \\verb+\\end{sidewaystable}+ instead of \\verb+\\begin{table*}+ \\verb+...+ \\verb+\\end{table*}+ environment. This environment puts tables rotated to single column width. For tables rotated to double column width, use \\verb+\\begin{sidewaystable*}+ \\verb+...+ \\verb+\\end{sidewaystable*}+.\n\n\\begin{sidewaystable}\n\\caption{Tables which are too long to fit, should be written using the ``sidewaystable'' environment as shown here}\\label{tab3}\n\\begin{tabular*}{\\textheight}{@{\\extracolsep\\fill}lcccccc}\n\\toprule\n& \\multicolumn{3}{@{}c@{}}{Element 1\\footnotemark[1]}& \\multicolumn{3}{@{}c@{}}{Element\\footnotemark[2]} \\\\\\cmidrule{2-4}\\cmidrule{5-7}\nProjectile & Energy\t& $\\sigma_{calc}$ & $\\sigma_{expt}$ & Energy & $\\sigma_{calc}$ & $\\sigma_{expt}$ \\\\\n\\midrule\nElement 3 & 990 A & 1168 & $1547\\pm12$ & 780 A & 1166 & $1239\\pm100$ \\\\\nElement 4 & 500 A & 961  & $922\\pm10$  & 900 A & 1268 & $1092\\pm40$ \\\\\nElement 5 & 990 A & 1168 & $1547\\pm12$ & 780 A & 1166 & $1239\\pm100$ \\\\\nElement 6 & 500 A & 961  & $922\\pm10$  & 900 A & 1268 & $1092\\pm40$ \\\\\n\\botrule\n\\end{tabular*}\n\\footnotetext{Note: This is an example of table footnote this is an example of table footnote this is an example of table footnote this is an example of~table footnote this is an example of table footnote.}\n\\footnotetext[1]{This is an example of table footnote.}\n\\end{sidewaystable}",
+        "content_text": "sec5 Tables can be inserted via the normal table and tabular environment. To put footnotes inside tables you should use +...+ tag. The footnote appears just below the table itself (refer Tables [REF:tab1] and [REF:tab2]). For the corresponding footnotemark use + + [h] Caption texttab1 @ llll@ Column 1 & Column 2 & Column 3 & Column 4 row 1 & data 1 & data 2 & data 3 row 2 & data 4 & data 5 & data 6 row 3 & data 7 & data 8 & data 9 Source: This is an example of table footnote. This is an example of table footnote. Example for a first table footnote. This is an example of table footnote. Example for a second table footnote. This is an example of table footnote. The input format for the above table is as follows: [<placement-specifier>] <table-caption><table-label> @ llll@ Column 1 & Column 2 & Column 3 & Column 4 row 1 & data 1 & data 2 & data 3 row 2 & data 4 & data 5 & data 6 row 3 & data 7 & data 8 & data 9 Source: This is an example of table footnote. This is an example of table footnote. Example for a first table footnote. This is an example of table footnote. Example for a second table footnote. This is an example of table footnote. [h] Example of a lengthy table which is set to full textwidthtab2 @ lcccccc & 3 @ c@ Element 1 & 3 @ c@ Element 2 2-45-7 Project & Energy & _ calc & _ expt & Energy & _ calc & _ expt Element 3 & 990 A & 1168 & 1547 12 & 780 A & 1166 & 1239 100 Element 4 & 500 A & 961 & 922 10 & 900 A & 1268 & 1092 40 Note: This is an example of table footnote. This is an example of table footnote this is an example of table footnote this is an example of table footnote this is an example of table footnote. Example for a first table footnote. Example for a second table footnote. In case of double column layout, tables which do not fit in single column width should be set to full text width. For this, you need to use + + +...+ + + instead of + + +...+ + + environment. Lengthy tables which do not fit in textwidth should be set as rotated table. For this, you need to use + + +...+ + + instead of + + +...+ + + environment. This environment puts tables rotated to single column width. For tables rotated to double column width, use + + +...+ + +. Tables which are too long to fit, should be written using the ``sidewaystable'' environment as shown heretab3 @ lcccccc & 3 @ c@ Element 1 & 3 @ c@ Element 2-45-7 Projectile & Energy & _ calc & _ expt & Energy & _ calc & _ expt Element 3 & 990 A & 1168 & 1547 12 & 780 A & 1166 & 1239 100 Element 4 & 500 A & 961 & 922 10 & 900 A & 1268 & 1092 40 Element 5 & 990 A & 1168 & 1547 12 & 780 A & 1166 & 1239 100 Element 6 & 500 A & 961 & 922 10 & 900 A & 1268 & 1092 40 Note: This is an example of table footnote this is an example of table footnote this is an example of table footnote this is an example of table footnote this is an example of table footnote. This is an example of table footnote.",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [
+          "tab1",
+          "tab2"
+        ],
+        "word_count_text": 618,
+        "section_origin": "latex_command",
+        "section_id": "07"
+      },
+      {
+        "level": "section",
+        "starred": false,
+        "heading_latex": "Figures",
+        "heading_text": "Figures",
+        "label": "sec6",
+        "content_latex": "\\label{sec6}\n\nAs per the \\LaTeX\\ standards you need to use eps images for \\LaTeX\\ compilation and \\verb+pdf/jpg/png+ images for \\verb+PDFLaTeX+ compilation. This is one of the major difference between \\LaTeX\\ and \\verb+PDFLaTeX+. Each image should be from a single input .eps/vector image file. Avoid using subfigures. The command for inserting images for \\LaTeX\\ and \\verb+PDFLaTeX+ can be generalized. The package used to insert images in \\verb+LaTeX/PDFLaTeX+ is the graphicx package. Figures can be inserted via the normal figure environment as shown in the below example:\n\n\n\n\n\n\\bigskip\n\\begin{verbatim}\n\\begin{figure}[<placement-specifier>]\n\\centering\n\\includegraphics{<eps-file>}\n\\caption{<figure-caption>}\\label{<figure-label>}\n\\end{figure}\n\\end{verbatim}\n\\bigskip\n\n\n\n\n\n\\begin{figure}[h]\n\\centering\n\\includegraphics[width=0.9\\textwidth]{fig.eps}\n\\caption{This is a widefig. This is an example of long caption this is an example of long caption  this is an example of long caption this is an example of long caption}\\label{fig1}\n\\end{figure}\n\nIn case of double column layout, the above format puts figure captions/images to single column width. To get spanned images, we need to provide \\verb+\\begin{figure*}+ \\verb+...+ \\verb+\\end{figure*}+.\n\nFor sample purpose, we have included the width of images in the optional argument of \\verb+\\includegraphics+ tag. Please ignore this.",
+        "content_text": "sec6 As per the \\ standards you need to use eps images for \\ compilation and +pdf/jpg/png+ images for +PDFLaTeX+ compilation. This is one of the major difference between \\ and +PDFLaTeX+. Each image should be from a single input .eps/vector image file. Avoid using subfigures. The command for inserting images for \\ and +PDFLaTeX+ can be generalized. The package used to insert images in +LaTeX/PDFLaTeX+ is the graphicx package. Figures can be inserted via the normal figure environment as shown in the below example: [<placement-specifier>] <eps-file> <figure-caption><figure-label> [h] fig.eps This is a widefig. This is an example of long caption this is an example of long caption this is an example of long caption this is an example of long captionfig1 In case of double column layout, the above format puts figure captions/images to single column width. To get spanned images, we need to provide + + +...+ + +. For sample purpose, we have included the width of images in the optional argument of + + tag. Please ignore this.",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 172,
+        "section_origin": "latex_command",
+        "section_id": "08"
+      },
+      {
+        "level": "section",
+        "starred": false,
+        "heading_latex": "Algorithms, Program codes and Listings",
+        "heading_text": "Algorithms, Program codes and Listings",
+        "label": "sec7",
+        "content_latex": "\\label{sec7}\n\nPackages \\verb+algorithm+, \\verb+algorithmicx+ and \\verb+algpseudocode+ are used for setting algorithms in \\LaTeX\\ using the format:\n\n\n\n\n\n\\bigskip\n\\begin{verbatim}\n\\begin{algorithm}\n\\caption{<alg-caption>}\\label{<alg-label>}\n\\begin{algorithmic}[1]\n. . .\n\\end{algorithmic}\n\\end{algorithm}\n\\end{verbatim}\n\\bigskip\n\n\n\n\n\nYou may refer above listed package documentations for more details before setting \\verb+algorithm+ environment. For program codes, the ``verbatim'' package is required and the command to be used is \\verb+\\begin{verbatim}+ \\verb+...+ \\verb+\\end{verbatim}+. \n\nSimilarly, for \\verb+listings+, use the \\verb+listings+ package. \\verb+\\begin{lstlisting}+ \\verb+...+ \\verb+\\end{lstlisting}+ is used to set environments similar to \\verb+verbatim+ environment. Refer to the \\verb+lstlisting+ package documentation for more details.\n\nA fast exponentiation procedure:\n\n\\lstset{texcl=true,basicstyle=\\small\\sf,commentstyle=\\small\\rm,mathescape=true,escapeinside={(*}{*)}}\n\\begin{lstlisting}\nbegin\n  for $i:=1$ to $10$ step $1$ do\n      expt($2,i$);  \n      newline() od                (*\\textrm{Comments will be set flush to the right margin}*)\nwhere\nproc expt($x,n$) $\\equiv$\n  $z:=1$;\n  do if $n=0$ then exit fi;\n     do if odd($n$) then exit fi;                 \n        comment: (*\\textrm{This is a comment statement;}*)\n        $n:=n/2$; $x:=x*x$ od;\n     { $n>0$ };\n     $n:=n-1$; $z:=z*x$ od;\n  print($z$). \nend\n\\end{lstlisting}\n\n\\begin{algorithm}\n\\caption{Calculate $y = x^n$}\\label{algo1}\n\\begin{algorithmic}[1]\n\\Require $n \\geq 0 \\vee x \\neq 0$\n\\Ensure $y = x^n$ \n\\State $y \\Leftarrow 1$\n\\If{$n < 0$}\\label{algln2}\n        \\State $X \\Leftarrow 1 / x$\n        \\State $N \\Leftarrow -n$\n\\Else\n        \\State $X \\Leftarrow x$\n        \\State $N \\Leftarrow n$\n\\EndIf\n\\While{$N \\neq 0$}\n        \\If{$N$ is even}\n            \\State $X \\Leftarrow X \\times X$\n            \\State $N \\Leftarrow N / 2$\n        \\Else[$N$ is odd]\n            \\State $y \\Leftarrow y \\times X$\n            \\State $N \\Leftarrow N - 1$\n        \\EndIf\n\\EndWhile\n\\end{algorithmic}\n\\end{algorithm}\n\n\n\n\n\n\\bigskip\n\\begin{minipage}{\\hsize}\n\\lstset{frame=single,framexleftmargin=-1pt,framexrightmargin=-17pt,framesep=12pt,linewidth=0.98\\textwidth,language=pascal}\n\n\\begin{lstlisting}\nfor i:=maxint to 0 do\nbegin\n{ do nothing }\nend;\nWrite('Case insensitive ');\nWrite('Pascal keywords.');\n\\end{lstlisting}\n\\end{minipage}",
+        "content_text": "sec7 Packages +algorithm+, +algorithmicx+ and +algpseudocode+ are used for setting algorithms in \\ using the format: <alg-caption><alg-label> [1] . . . You may refer above listed package documentations for more details before setting +algorithm+ environment. For program codes, the ``verbatim'' package is required and the command to be used is + + +...+ + +. Similarly, for +listings+, use the +listings+ package. + + +...+ + + is used to set environments similar to +verbatim+ environment. Refer to the +lstlisting+ package documentation for more details. A fast exponentiation procedure: texcl=true,basicstyle= ,commentstyle= ,mathescape=true,escapeinside= (* *) begin for i:=1 to 10 step 1 do expt( 2,i ); newline() od (*Comments will be set flush to the right margin*) where proc expt( x,n ) z:=1 ; do if n=0 then exit fi; do if odd( n ) then exit fi; comment: (*This is a comment statement;*) n:=n/2 ; x:=x*x od; n>0 ; n:=n-1 ; z:=z*x od; print( z ). end Calculate y = x^n algo1 [1] n 0 x 0 y = x^n y 1 n < 0 algln2 X 1 / x N -n X x N n N \\neq 0 N is even X X X N N / 2 y y X N N - 1 frame=single,framexleftmargin=-1pt,framexrightmargin=-17pt,framesep=12pt,linewidth=0.98\\textwidth,language=pascal for i:=maxint to 0 do begin do nothing end; Write('Case insensitive '); Write('Pascal keywords.');",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 221,
+        "section_origin": "latex_command",
+        "section_id": "09"
+      },
+      {
+        "level": "section",
+        "starred": false,
+        "heading_latex": "Cross referencing",
+        "heading_text": "Cross referencing",
+        "label": "sec8",
+        "content_latex": "\\label{sec8}\n\nEnvironments such as figure, table, equation and align can have a label\ndeclared via the \\verb+\\label{#label}+ command. For figures and table\nenvironments use the \\verb+\\label{}+ command inside or just\nbelow the \\verb+\\caption{}+ command. You can then use the\n\\verb+\\ref{#label}+ command to cross-reference them. As an example, consider\nthe label declared for Figure~\\ref{fig1} which is\n\\verb+\\label{fig1}+. To cross-reference it, use the command \n\\verb+Figure \\ref{fig1}+, for which it comes up as\n``Figure~\\ref{fig1}''. \n\nTo reference line numbers in an algorithm, consider the label declared for the line number 2 of Algorithm~\\ref{algo1} is \\verb+\\label{algln2}+. To cross-reference it, use the command \\verb+\\ref{algln2}+ for which it comes up as line~\\ref{algln2} of Algorithm~\\ref{algo1}.",
+        "content_text": "sec8 Environments such as figure, table, equation and align can have a label declared via the +#label+ command. For figures and table environments use the + + command inside or just below the + + command. You can then use the +[REF:#label]+ command to cross-reference them. As an example, consider the label declared for Figure [REF:fig1] which is +fig1+. To cross-reference it, use the command +Figure [REF:fig1]+, for which it comes up as ``Figure [REF:fig1]''. To reference line numbers in an algorithm, consider the label declared for the line number 2 of Algorithm [REF:algo1] is +algln2+. To cross-reference it, use the command +[REF:algln2]+ for which it comes up as line [REF:algln2] of Algorithm [REF:algo1].",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [
+          "fig1"
+        ],
+        "table_refs": [],
+        "word_count_text": 114,
+        "section_origin": "latex_command",
+        "section_id": "10"
+      },
+      {
+        "level": "subsection",
+        "starred": false,
+        "heading_latex": "Details on reference citations",
+        "heading_text": "Details on reference citations",
+        "label": "subsec7",
+        "content_latex": "\\label{subsec7}\n\nStandard \\LaTeX\\ permits only numerical citations. To support both numerical and author-year citations this template uses \\verb+natbib+ \\LaTeX\\ package. For style guidance please refer to the template user manual.\n\nHere is an example for \\verb+\\cite{...}+: \\cite{bib1}. Another example for \\verb+\\citep{...}+: \\citep{bib2}. For author-year citation mode, \\verb+\\cite{...}+ prints Jones et al. (1990) and \\verb+\\citep{...}+ prints (Jones et al., 1990).\n\nAll cited bib entries are printed at the end of this article: \\cite{bib3}, \\cite{bib4}, \\cite{bib5}, \\cite{bib6}, \\cite{bib7}, \\cite{bib8}, \\cite{bib9}, \\cite{bib10}, \\cite{bib11}, \\cite{bib12} and \\cite{bib13}.",
+        "content_text": "subsec7 Standard \\ permits only numerical citations. To support both numerical and author-year citations this template uses +natbib+ \\ package. For style guidance please refer to the template user manual. Here is an example for +[CITATION:...]+: [CITATION:bib1]. Another example for +[CITATION:...]+: [CITATION:bib2]. For author-year citation mode, +[CITATION:...]+ prints Jones et al. (1990) and +[CITATION:...]+ prints (Jones et al., 1990). All cited bib entries are printed at the end of this article: [CITATION:bib3], [CITATION:bib4], [CITATION:bib5], [CITATION:bib6], [CITATION:bib7], [CITATION:bib8], [CITATION:bib9], [CITATION:bib10], [CITATION:bib11], [CITATION:bib12] and [CITATION:bib13].",
+        "citation_keys": [
+          "...",
+          "bib1",
+          "bib2",
+          "bib3",
+          "bib4",
+          "bib5",
+          "bib6",
+          "bib7",
+          "bib8",
+          "bib9",
+          "bib10",
+          "bib11",
+          "bib12",
+          "bib13"
+        ],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 83,
+        "section_origin": "latex_command",
+        "section_id": "11"
+      },
+      {
+        "level": "section",
+        "starred": false,
+        "heading_latex": "Examples for theorem like environments",
+        "heading_text": "Examples for theorem like environments",
+        "label": "sec10",
+        "content_latex": "\\label{sec10}\n\nFor theorem like environments, we require \\verb+amsthm+ package. There are three types of predefined theorem styles exists---\\verb+thmstyleone+, \\verb+thmstyletwo+ and \\verb+thmstylethree+ \n\n\n\n\n\n\\bigskip\n\\begin{tabular}{|l|p{19pc}|}\n\\hline\n\\verb+thmstyleone+ & Numbered, theorem head in bold font and theorem text in italic style \\\\\\hline\n\\verb+thmstyletwo+ & Numbered, theorem head in roman font and theorem text in italic style \\\\\\hline\n\\verb+thmstylethree+ & Numbered, theorem head in bold font and theorem text in roman style \\\\\\hline\n\\end{tabular}\n\\bigskip\n\n\n\n\n\nFor mathematics journals, theorem styles can be included as shown in the following examples:\n\n\\begin{theorem}[Theorem subhead]\\label{thm1}\nExample theorem text. Example theorem text. Example theorem text. Example theorem text. Example theorem text. \nExample theorem text. Example theorem text. Example theorem text. Example theorem text. Example theorem text. \nExample theorem text. \n\\end{theorem}\n\nSample body text. Sample body text. Sample body text. Sample body text. Sample body text. Sample body text. Sample body text. Sample body text.\n\n\\begin{proposition}\nExample proposition text. Example proposition text. Example proposition text. Example proposition text. Example proposition text. \nExample proposition text. Example proposition text. Example proposition text. Example proposition text. Example proposition text. \n\\end{proposition}\n\nSample body text. Sample body text. Sample body text. Sample body text. Sample body text. Sample body text. Sample body text. Sample body text.\n\n\\begin{example}\nPhasellus adipiscing semper elit. Proin fermentum massa\nac quam. Sed diam turpis, molestie vitae, placerat a, molestie nec, leo. Maecenas lacinia. Nam ipsum ligula, eleifend\nat, accumsan nec, suscipit a, ipsum. Morbi blandit ligula feugiat magna. Nunc eleifend consequat lorem. \n\\end{example}\n\nSample body text. Sample body text. Sample body text. Sample body text. Sample body text. Sample body text. Sample body text. Sample body text.\n\n\\begin{remark}\nPhasellus adipiscing semper elit. Proin fermentum massa\nac quam. Sed diam turpis, molestie vitae, placerat a, molestie nec, leo. Maecenas lacinia. Nam ipsum ligula, eleifend\nat, accumsan nec, suscipit a, ipsum. Morbi blandit ligula feugiat magna. Nunc eleifend consequat lorem. \n\\end{remark}\n\nSample body text. Sample body text. Sample body text. Sample body text. Sample body text. Sample body text. Sample body text. Sample body text.\n\n\\begin{definition}[Definition sub head]\nExample definition text. Example definition text. Example definition text. Example definition text. Example definition text. Example definition text. Example definition text. Example definition text. \n\\end{definition}\n\nAdditionally a predefined ``proof'' environment is available: \\verb+\\begin{proof}+ \\verb+...+ \\verb+\\end{proof}+. This prints a ``Proof'' head in italic font style and the ``body text'' in roman font style with an open square at the end of each proof environment. \n\n\\begin{proof}\nExample for proof text. Example for proof text. Example for proof text. Example for proof text. Example for proof text. Example for proof text. Example for proof text. Example for proof text. Example for proof text. Example for proof text. \n\\end{proof}\n\nSample body text. Sample body text. Sample body text. Sample body text. Sample body text. Sample body text. Sample body text. Sample body text.\n\n\\begin{proof}[Proof of Theorem~{\\upshape\\ref{thm1}}]\nExample for proof text. Example for proof text. Example for proof text. Example for proof text. Example for proof text. Example for proof text. Example for proof text. Example for proof text. Example for proof text. Example for proof text. \n\\end{proof}\n\n\\noindent\nFor a quote environment, use \\verb+\\begin{quote}...\\end{quote}+\n\\begin{quote}\nQuoted text example. Aliquam porttitor quam a lacus. Praesent vel arcu ut tortor cursus volutpat. In vitae pede quis diam bibendum placerat. Fusce elementum\nconvallis neque. Sed dolor orci, scelerisque ac, dapibus nec, ultricies ut, mi. Duis nec dui quis leo sagittis commodo.\n\\end{quote}\n\nSample body text. Sample body text. Sample body text. Sample body text. Sample body text (refer Figure~\\ref{fig1}). Sample body text. Sample body text. Sample body text (refer Table~\\ref{tab3}).",
+        "content_text": "sec10 For theorem like environments, we require +amsthm+ package. There are three types of predefined theorem styles exists--- +thmstyleone+, +thmstyletwo+ and +thmstylethree+ |l|p 19pc | +thmstyleone+ & Numbered, theorem head in bold font and theorem text in italic style +thmstyletwo+ & Numbered, theorem head in roman font and theorem text in italic style +thmstylethree+ & Numbered, theorem head in bold font and theorem text in roman style For mathematics journals, theorem styles can be included as shown in the following examples: [Theorem subhead]thm1 Example theorem text. Example theorem text. Example theorem text. Example theorem text. Example theorem text. Example theorem text. Example theorem text. Example theorem text. Example theorem text. Example theorem text. Example theorem text. Sample body text. Sample body text. Sample body text. Sample body text. Sample body text. Sample body text. Sample body text. Sample body text. Example proposition text. Example proposition text. Example proposition text. Example proposition text. Example proposition text. Example proposition text. Example proposition text. Example proposition text. Example proposition text. Example proposition text. Sample body text. Sample body text. Sample body text. Sample body text. Sample body text. Sample body text. Sample body text. Sample body text. Phasellus adipiscing semper elit. Proin fermentum massa ac quam. Sed diam turpis, molestie vitae, placerat a, molestie nec, leo. Maecenas lacinia. Nam ipsum ligula, eleifend at, accumsan nec, suscipit a, ipsum. Morbi blandit ligula feugiat magna. Nunc eleifend consequat lorem. Sample body text. Sample body text. Sample body text. Sample body text. Sample body text. Sample body text. Sample body text. Sample body text. Phasellus adipiscing semper elit. Proin fermentum massa ac quam. Sed diam turpis, molestie vitae, placerat a, molestie nec, leo. Maecenas lacinia. Nam ipsum ligula, eleifend at, accumsan nec, suscipit a, ipsum. Morbi blandit ligula feugiat magna. Nunc eleifend consequat lorem. Sample body text. Sample body text. Sample body text. Sample body text. Sample body text. Sample body text. Sample body text. Sample body text. [Definition sub head] Example definition text. Example definition text. Example definition text. Example definition text. Example definition text. Example definition text. Example definition text. Example definition text. Additionally a predefined ``proof'' environment is available: + + +...+ + +. This prints a ``Proof'' head in italic font style and the ``body text'' in roman font style with an open square at the end of each proof environment. Example for proof text. Example for proof text. Example for proof text. Example for proof text. Example for proof text. Example for proof text. Example for proof text. Example for proof text. Example for proof text. Example for proof text. Sample body text. Sample body text. Sample body text. Sample body text. Sample body text. Sample body text. Sample body text. Sample body text. [Proof of Theorem ] Example for proof text. Example for proof text. Example for proof text. Example for proof text. Example for proof text. Example for proof text. Example for proof text. Example for proof text. Example for proof text. Example for proof text. For a quote environment, use + ... + Quoted text example. Aliquam porttitor quam a lacus. Praesent vel arcu ut tortor cursus volutpat. In vitae pede quis diam bibendum placerat. Fusce elementum convallis neque. Sed dolor orci, scelerisque ac, dapibus nec, ultricies ut, mi. Duis nec dui quis leo sagittis commodo. Sample body text. Sample body text. Sample body text. Sample body text. Sample body text (refer Figure [REF:fig1]). Sample body text. Sample body text. Sample body text (refer Table [REF:tab3]).",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [
+          "fig1"
+        ],
+        "table_refs": [
+          "tab3"
+        ],
+        "word_count_text": 578,
+        "section_origin": "latex_command",
+        "section_id": "12"
+      },
+      {
+        "level": "section",
+        "starred": false,
+        "heading_latex": "Methods",
+        "heading_text": "Methods",
+        "label": "sec11",
+        "content_latex": "\\label{sec11}\n\nTopical subheadings are allowed. Authors must ensure that their Methods section includes adequate experimental and characterization data necessary for others in the field to reproduce their work. Authors are encouraged to include RIIDs where appropriate. \n\n\\textbf{Ethical approval declarations} (only required where applicable) Any article reporting experiment/s carried out on (i)~live vertebrate (or higher invertebrates), (ii)~humans or (iii)~human samples must include an unambiguous statement within the methods section that meets the following requirements: \n\n\\begin{enumerate}[1.]\n\\item Approval: a statement which confirms that all experimental protocols were approved by a named institutional and/or licensing committee. Please identify the approving body in the methods section\n\n\\item Accordance: a statement explicitly saying that the methods were carried out in accordance with the relevant guidelines and regulations\n\n\\item Informed consent (for experiments involving humans or human tissue samples): include a statement confirming that informed consent was obtained from all participants and/or their legal guardian/s\n\\end{enumerate}\n\nIf your manuscript includes potentially identifying patient/participant information, or if it describes human transplantation research, or if it reports results of a clinical trial then  additional information will be required. Please visit (\\url{https://www.nature.com/nature-research/editorial-policies}) for Nature Portfolio journals, (\\url{https://www.springer.com/gp/authors-editors/journal-author/journal-author-helpdesk/publishing-ethics/14214}) for Springer Nature journals, or (\\url{https://www.biomedcentral.com/getpublished/editorial-policies\\#ethics+and+consent}) for BMC.",
+        "content_text": "sec11 Topical subheadings are allowed. Authors must ensure that their Methods section includes adequate experimental and characterization data necessary for others in the field to reproduce their work. Authors are encouraged to include RIIDs where appropriate. Ethical approval declarations (only required where applicable) Any article reporting experiment/s carried out on (i) live vertebrate (or higher invertebrates), (ii) humans or (iii) human samples must include an unambiguous statement within the methods section that meets the following requirements: [1.] Approval: a statement which confirms that all experimental protocols were approved by a named institutional and/or licensing committee. Please identify the approving body in the methods section Accordance: a statement explicitly saying that the methods were carried out in accordance with the relevant guidelines and regulations Informed consent (for experiments involving humans or human tissue samples): include a statement confirming that informed consent was obtained from all participants and/or their legal guardian/s If your manuscript includes potentially identifying patient/participant information, or if it describes human transplantation research, or if it reports results of a clinical trial then additional information will be required. Please visit (https://www.nature.com/nature-research/editorial-policies) for Nature Portfolio journals, (https://www.springer.com/gp/authors-editors/journal-author/journal-author-helpdesk/publishing-ethics/14214) for Springer Nature journals, or (https://www.biomedcentral.com/getpublished/editorial-policies\\#ethics+and+consent) for BMC.",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 195,
+        "section_origin": "latex_command",
+        "section_id": "13"
+      },
+      {
+        "level": "section",
+        "starred": false,
+        "heading_latex": "Discussion",
+        "heading_text": "Discussion",
+        "label": "sec12",
+        "content_latex": "\\label{sec12}\n\nDiscussions should be brief and focused. In some disciplines use of Discussion or `Conclusion' is interchangeable. It is not mandatory to use both. Some journals prefer a section `Results and Discussion' followed by a section `Conclusion'. Please refer to Journal-level guidance for any specific requirements.",
+        "content_text": "sec12 Discussions should be brief and focused. In some disciplines use of Discussion or `Conclusion' is interchangeable. It is not mandatory to use both. Some journals prefer a section `Results and Discussion' followed by a section `Conclusion'. Please refer to Journal-level guidance for any specific requirements.",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 46,
+        "section_origin": "latex_command",
+        "section_id": "14"
+      },
+      {
+        "level": "section",
+        "starred": false,
+        "heading_latex": "Conclusion",
+        "heading_text": "Conclusion",
+        "label": "sec13",
+        "content_latex": "\\label{sec13}\n\nConclusions may be used to restate your hypothesis or research question, restate your major findings, explain the relevance and the added value of your work, highlight any limitations of your study, describe future directions for research and recommendations. \n\nIn some disciplines use of Discussion or 'Conclusion' is interchangeable. It is not mandatory to use both. Please refer to Journal-level guidance for any specific requirements. \n\n\\backmatter\n\n\\bmhead{Supplementary information}\n\nIf your article has accompanying supplementary file/s please state so here. \n\nAuthors reporting data from electrophoretic gels and blots should supply the full unprocessed scans for key as part of their Supplementary information. This may be requested by the editorial team/s if it is missing.\n\nPlease refer to Journal-level guidance for any specific requirements.\n\n\\bmhead{Acknowledgements}\n\nAcknowledgements are not compulsory. Where included they should be brief. Grant or contribution numbers may be acknowledged.\n\nPlease refer to Journal-level guidance for any specific requirements.",
+        "content_text": "sec13 Conclusions may be used to restate your hypothesis or research question, restate your major findings, explain the relevance and the added value of your work, highlight any limitations of your study, describe future directions for research and recommendations. In some disciplines use of Discussion or 'Conclusion' is interchangeable. It is not mandatory to use both. Please refer to Journal-level guidance for any specific requirements. Supplementary information If your article has accompanying supplementary file/s please state so here. Authors reporting data from electrophoretic gels and blots should supply the full unprocessed scans for key as part of their Supplementary information. This may be requested by the editorial team/s if it is missing. Please refer to Journal-level guidance for any specific requirements. Acknowledgements Acknowledgements are not compulsory. Where included they should be brief. Grant or contribution numbers may be acknowledged. Please refer to Journal-level guidance for any specific requirements.",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 148,
+        "section_origin": "latex_command",
+        "section_id": "15"
+      },
+      {
+        "level": "section",
+        "starred": true,
+        "heading_latex": "Declarations",
+        "heading_text": "Declarations",
+        "label": null,
+        "content_latex": "Some journals require declarations to be submitted in a standardised format. Please check the Instructions for Authors of the journal to which you are submitting to see if you need to complete this section. If yes, your manuscript must contain the following sections under the heading `Declarations':\n\n\\begin{itemize}\n\\item Funding\n\\item Conflict of interest/Competing interests (check journal-specific guidelines for which heading to use)\n\\item Ethics approval and consent to participate\n\\item Consent for publication\n\\item Data availability \n\\item Materials availability\n\\item Code availability \n\\item Author contribution\n\\end{itemize}\n\n\\noindent\nIf any of the sections are not relevant to your manuscript, please include the heading and write `Not applicable' for that section. \n\n\n\n\n\n\\bigskip\n\\begin{flushleft}\nEditorial Policies for:\n\n\\bigskip\\noindent\nSpringer journals and proceedings: \\url{https://www.springer.com/gp/editorial-policies}\n\n\\bigskip\\noindent\nNature Portfolio journals: \\url{https://www.nature.com/nature-research/editorial-policies}\n\n\\bigskip\\noindent\n\\textit{Scientific Reports}: \\url{https://www.nature.com/srep/journal-policies/editorial-policies}\n\n\\bigskip\\noindent\nBMC journals: \\url{https://www.biomedcentral.com/getpublished/editorial-policies}\n\\end{flushleft}\n\n\\begin{appendices}",
+        "content_text": "Some journals require declarations to be submitted in a standardised format. Please check the Instructions for Authors of the journal to which you are submitting to see if you need to complete this section. If yes, your manuscript must contain the following sections under the heading `Declarations': Funding Conflict of interest/Competing interests (check journal-specific guidelines for which heading to use) Ethics approval and consent to participate Consent for publication Data availability Materials availability Code availability Author contribution If any of the sections are not relevant to your manuscript, please include the heading and write `Not applicable' for that section. Editorial Policies for: Springer journals and proceedings: https://www.springer.com/gp/editorial-policies Nature Portfolio journals: https://www.nature.com/nature-research/editorial-policies Scientific Reports: https://www.nature.com/srep/journal-policies/editorial-policies BMC journals: https://www.biomedcentral.com/getpublished/editorial-policies",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 117,
+        "section_origin": "latex_command",
+        "section_id": "16"
+      },
+      {
+        "level": "section",
+        "starred": false,
+        "heading_latex": "Section title of first appendix",
+        "heading_text": "Section title of first appendix",
+        "label": "secA1",
+        "content_latex": "\\label{secA1}\n\nAn appendix contains supplementary information that is not an essential part of the text itself but which may be helpful in providing a more comprehensive understanding of the research problem or it is information that is too cumbersome to be included in the body of the paper.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\\end{appendices}",
+        "content_text": "secA1 An appendix contains supplementary information that is not an essential part of the text itself but which may be helpful in providing a more comprehensive understanding of the research problem or it is information that is too cumbersome to be included in the body of the paper.",
+        "citation_keys": [],
+        "equation_environment_count": 0,
+        "figure_refs": [],
+        "table_refs": [],
+        "word_count_text": 48,
+        "section_origin": "latex_command",
+        "section_id": "17"
+      }
+    ],
+    "figures": [
+      {
+        "index": 1,
+        "label": "<figure-label>",
+        "caption_latex": "<figure-caption>",
+        "caption_text": "<figure-caption>",
+        "content_sha256": "daed9586edce66ff6b516ad64d403c827110f0f0cf56655b86e4609809c7b689"
+      },
+      {
+        "index": 2,
+        "label": "fig1",
+        "caption_latex": "This is a widefig. This is an example of long caption this is an example of long caption  this is an example of long caption this is an example of long caption",
+        "caption_text": "This is a widefig. This is an example of long caption this is an example of long caption this is an example of long caption this is an example of long caption",
+        "content_sha256": "55c9a99556b7a09aceae1f0331e41c5ad77241cf614d67b384c02abb1fbb992f"
+      },
+      {
+        "index": 3,
+        "label": null,
+        "caption_latex": null,
+        "caption_text": "",
+        "content_sha256": "1fed32c3d500344c0c3e0648306626f28884b5cf4aab9e8d6f623d2946c08c96"
+      }
+    ],
+    "tables": [
+      {
+        "index": 1,
+        "label": "tab1",
+        "caption_latex": "Caption text",
+        "caption_text": "Caption text",
+        "content_sha256": "7dcf7b88aabd2193bf12b6fcb0d9ffcb4d0565c9fbb1e2c6270e91c171d599e6"
+      },
+      {
+        "index": 2,
+        "label": "<table-label>",
+        "caption_latex": "<table-caption>",
+        "caption_text": "<table-caption>",
+        "content_sha256": "4a117931ee51ebeffb4b5871907c1630d2ebef8e4c8c08ed7b98cfa911affdde"
+      },
+      {
+        "index": 3,
+        "label": "tab2",
+        "caption_latex": "Example of a lengthy table which is set to full textwidth",
+        "caption_text": "Example of a lengthy table which is set to full textwidth",
+        "content_sha256": "47478088d147739050dcc1eb297d979a0b3bda4d0652a66f845ae8dff7f428c8"
+      },
+      {
+        "index": 4,
+        "label": null,
+        "caption_latex": null,
+        "caption_text": "",
+        "content_sha256": "1fed32c3d500344c0c3e0648306626f28884b5cf4aab9e8d6f623d2946c08c96"
+      },
+      {
+        "index": 5,
+        "label": null,
+        "caption_latex": null,
+        "caption_text": "",
+        "content_sha256": "1fed32c3d500344c0c3e0648306626f28884b5cf4aab9e8d6f623d2946c08c96"
+      },
+      {
+        "index": 6,
+        "label": null,
+        "caption_latex": null,
+        "caption_text": "",
+        "content_sha256": "1fed32c3d500344c0c3e0648306626f28884b5cf4aab9e8d6f623d2946c08c96"
+      }
+    ],
+    "citation_keys_all": [
+      "bib1",
+      "...",
+      "bib2",
+      "bib3",
+      "bib4",
+      "bib5",
+      "bib6",
+      "bib7",
+      "bib8",
+      "bib9",
+      "bib10",
+      "bib11",
+      "bib12",
+      "bib13"
+    ],
+    "equation_environment_count_total": 3
+  },
+  "stats": {
+    "section_count": 17,
+    "figure_count": 3,
+    "table_count": 6,
+    "word_count_abstract": 53,
+    "word_count_body_text": 2679
+  },
+  "warnings": [],
+  "recipe_source": {
+    "parser": "latex_template",
+    "source_path": "data/targets/nature_family_optics/normative/sn-article-template/sn-article.tex"
+  }
+}

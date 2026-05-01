@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nature Family Optics"
+  short_description: "Nature optics drafting and normalization"
+  default_prompt: "Use the Nature Family Optics skill to normalize external manuscripts into Nature-style LaTeX, build or validate a manuscript_pack, draft broad-readership sections, and run style validation before finalizing."

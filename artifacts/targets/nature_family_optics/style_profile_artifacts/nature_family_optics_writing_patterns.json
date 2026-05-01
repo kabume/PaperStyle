@@ -1,0 +1,654 @@
+{
+  "profile_name": "nature_family_optics",
+  "generated_at_utc": "2026-05-01T08:33:54+00:00",
+  "source_manifest": "artifacts/targets/nature_family_optics/section_corpus/manifest.json",
+  "empirical_document_count": 20,
+  "journals": {
+    "Nature": 5,
+    "Nature Physics": 3,
+    "Nature Nanotechnology": 2,
+    "Nature Photonics": 10
+  },
+  "title_patterns": {
+    "document_count": 19,
+    "word_count": {
+      "count": 19.0,
+      "min": 4.0,
+      "median": 8.0,
+      "mean": 8.26,
+      "p75": 11.0,
+      "p90": 13.0,
+      "max": 14.0
+    },
+    "character_count": {
+      "count": 19.0,
+      "min": 27.0,
+      "median": 70.0,
+      "mean": 69.32,
+      "p75": 84.0,
+      "p90": 99.0,
+      "max": 121.0
+    },
+    "opening_phrases": [
+      {
+        "phrase": "parity-doublet coherence times",
+        "count": 1
+      },
+      {
+        "phrase": "coherent control of",
+        "count": 1
+      },
+      {
+        "phrase": "a quantum-coherent photon--emitter",
+        "count": 1
+      },
+      {
+        "phrase": "programmable 200 gops",
+        "count": 1
+      },
+      {
+        "phrase": "entanglement assisted non-local",
+        "count": 1
+      },
+      {
+        "phrase": "realization of an",
+        "count": 1
+      }
+    ]
+  },
+  "summary_patterns": {
+    "document_count": 19,
+    "sentence_count": {
+      "count": 19.0,
+      "min": 4.0,
+      "median": 6.0,
+      "mean": 7.47,
+      "p75": 9.0,
+      "p90": 11.0,
+      "max": 14.0
+    },
+    "word_count": {
+      "count": 19.0,
+      "min": 116.0,
+      "median": 160.0,
+      "mean": 184.79,
+      "p75": 232.0,
+      "p90": 264.0,
+      "max": 349.0
+    },
+    "opening_phrases": [
+      {
+        "phrase": "polyatomic molecules provide complex internal",
+        "count": 1
+      },
+      {
+        "phrase": "the amplitude of resonant oscillations",
+        "count": 1
+      },
+      {
+        "phrase": "quantum dots stand out as",
+        "count": 1
+      },
+      {
+        "phrase": "ising machines offer a compelling",
+        "count": 1
+      },
+      {
+        "phrase": "the sensitivity of non-local optical",
+        "count": 1
+      },
+      {
+        "phrase": "to fully exploit the potential",
+        "count": 1
+      }
+    ],
+    "closing_phrases": [
+      {
+        "phrase": "the parity-doublet coherence times achieved",
+        "count": 1
+      },
+      {
+        "phrase": "the highly controllable nature of",
+        "count": 1
+      },
+      {
+        "phrase": "the quality is assessed by",
+        "count": 1
+      },
+      {
+        "phrase": "finally we show that embedding",
+        "count": 1
+      },
+      {
+        "phrase": "demonstrating successful operation of the",
+        "count": 1
+      },
+      {
+        "phrase": "this study highlights the potential",
+        "count": 1
+      }
+    ],
+    "claim_marker_rates": {
+      "contains_here_we": 0.316,
+      "contains_explicit_we_claim": 0.579
+    },
+    "prompt_block": {
+      "typical_sentence_count_range": [
+        4,
+        7
+      ],
+      "empirical_moves": [
+        "Open with a broad field-level framing sentence.",
+        "Narrow to a concrete bottleneck or unresolved question.",
+        "State the main result with an explicit we-claim sentence when appropriate.",
+        "Close by widening significance beyond the immediate subfield."
+      ]
+    }
+  },
+  "section_patterns": {
+    "unheaded_main_text": {
+      "document_frequency": 13,
+      "section_count": 13,
+      "word_count": {
+        "count": 13.0,
+        "min": 414.0,
+        "median": 923.0,
+        "mean": 1712.85,
+        "p75": 2731.0,
+        "p90": 4522.0,
+        "max": 4873.0
+      },
+      "citation_count": {
+        "count": 13.0,
+        "min": 7.0,
+        "median": 35.0,
+        "mean": 37.92,
+        "p75": 49.0,
+        "p90": 57.0,
+        "max": 72.0
+      },
+      "figure_ref_count": {
+        "count": 13.0,
+        "min": 0.0,
+        "median": 1.0,
+        "mean": 1.54,
+        "p75": 3.0,
+        "p90": 4.0,
+        "max": 6.0
+      },
+      "table_ref_count": {
+        "count": 13.0,
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 0.0,
+        "p75": 0.0,
+        "p90": 0.0,
+        "max": 0.0
+      },
+      "lead_phrases": [
+        {
+          "phrase": "ultracold molecules are powerful tools",
+          "count": 1
+        },
+        {
+          "phrase": "coherent interactions between light and",
+          "count": 1
+        },
+        {
+          "phrase": "photonics offers a unique opportunity",
+          "count": 1
+        },
+        {
+          "phrase": "optical interferometry is a well-established",
+          "count": 1
+        },
+        {
+          "phrase": "measuring the energy of electrons",
+          "count": 1
+        },
+        {
+          "phrase": "complexity and related chaotic processes",
+          "count": 1
+        }
+      ],
+      "prompt_block": [
+        "Use the first paragraph to establish the field context, bottleneck, and central claim.",
+        "Let later paragraphs carry the evidence chain without forcing explicit Results/Discussion headings."
+      ]
+    },
+    "methods_like": {
+      "document_frequency": 15,
+      "section_count": 37,
+      "word_count": {
+        "count": 37.0,
+        "min": 33.0,
+        "median": 346.0,
+        "mean": 457.92,
+        "p75": 530.0,
+        "p90": 778.0,
+        "max": 1642.0
+      },
+      "citation_count": {
+        "count": 37.0,
+        "min": 0.0,
+        "median": 1.0,
+        "mean": 1.86,
+        "p75": 2.0,
+        "p90": 7.0,
+        "max": 10.0
+      },
+      "figure_ref_count": {
+        "count": 37.0,
+        "min": 0.0,
+        "median": 1.0,
+        "mean": 0.95,
+        "p75": 1.0,
+        "p90": 2.0,
+        "max": 6.0
+      },
+      "table_ref_count": {
+        "count": 37.0,
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 0.05,
+        "p75": 0.0,
+        "p90": 0.0,
+        "max": 1.0
+      },
+      "lead_phrases": [
+        {
+          "phrase": "the experimental apparatus has been",
+          "count": 1
+        },
+        {
+          "phrase": "once in a single hyperfine",
+          "count": 1
+        },
+        {
+          "phrase": "following the ramsey sequence we",
+          "count": 1
+        },
+        {
+          "phrase": "the membrane thickness is simply",
+          "count": 1
+        },
+        {
+          "phrase": "the sample is characterized in",
+          "count": 1
+        },
+        {
+          "phrase": "expsetupsupp the experimental setup of",
+          "count": 1
+        }
+      ],
+      "prompt_block": [
+        "Treat the section as a procedural block with concise setup, calibration, or fabrication detail.",
+        "Keep claims out unless they are strictly needed to explain the workflow."
+      ]
+    },
+    "other": {
+      "document_frequency": 19,
+      "section_count": 221,
+      "word_count": {
+        "count": 221.0,
+        "min": 29.0,
+        "median": 292.0,
+        "mean": 430.22,
+        "p75": 593.0,
+        "p90": 917.0,
+        "max": 2360.0
+      },
+      "citation_count": {
+        "count": 221.0,
+        "min": 0.0,
+        "median": 1.0,
+        "mean": 2.95,
+        "p75": 4.0,
+        "p90": 8.0,
+        "max": 30.0
+      },
+      "figure_ref_count": {
+        "count": 221.0,
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 0.71,
+        "p75": 1.0,
+        "p90": 2.0,
+        "max": 6.0
+      },
+      "table_ref_count": {
+        "count": 221.0,
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 0.06,
+        "p75": 0.0,
+        "p90": 0.0,
+        "max": 4.0
+      },
+      "lead_phrases": [
+        {
+          "phrase": "in fig",
+          "count": 3
+        },
+        {
+          "phrase": "this work was supported by",
+          "count": 2
+        },
+        {
+          "phrase": "g s",
+          "count": 2
+        }
+      ],
+      "prompt_block": []
+    },
+    "methods": {
+      "document_frequency": 4,
+      "section_count": 4,
+      "word_count": {
+        "count": 4.0,
+        "min": 378.0,
+        "median": 630.0,
+        "mean": 793.5,
+        "p75": 661.0,
+        "p90": 1536.0,
+        "max": 1536.0
+      },
+      "citation_count": {
+        "count": 4.0,
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 0.0,
+        "p75": 0.0,
+        "p90": 0.0,
+        "max": 0.0
+      },
+      "figure_ref_count": {
+        "count": 4.0,
+        "min": 0.0,
+        "median": 0.5,
+        "mean": 1.5,
+        "p75": 1.0,
+        "p90": 5.0,
+        "max": 5.0
+      },
+      "table_ref_count": {
+        "count": 4.0,
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 0.0,
+        "p75": 0.0,
+        "p90": 0.0,
+        "max": 0.0
+      },
+      "lead_phrases": [
+        {
+          "phrase": "microwave resonator the resonator was",
+          "count": 1
+        },
+        {
+          "phrase": "here we present the detailed",
+          "count": 1
+        },
+        {
+          "phrase": "in our experimental setup illustrated",
+          "count": 1
+        },
+        {
+          "phrase": "device design and simulations ansys",
+          "count": 1
+        }
+      ],
+      "prompt_block": [
+        "Use short operational subheadings and procedural sentences.",
+        "Prioritize reproducibility-relevant details over rhetorical transitions."
+      ]
+    },
+    "discussion_or_outlook": {
+      "document_frequency": 13,
+      "section_count": 18,
+      "word_count": {
+        "count": 18.0,
+        "min": 57.0,
+        "median": 296.5,
+        "mean": 369.94,
+        "p75": 524.0,
+        "p90": 777.0,
+        "max": 807.0
+      },
+      "citation_count": {
+        "count": 18.0,
+        "min": 0.0,
+        "median": 6.0,
+        "mean": 6.28,
+        "p75": 8.0,
+        "p90": 12.0,
+        "max": 20.0
+      },
+      "figure_ref_count": {
+        "count": 18.0,
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 0.11,
+        "p75": 0.0,
+        "p90": 0.0,
+        "max": 1.0
+      },
+      "table_ref_count": {
+        "count": 18.0,
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 0.06,
+        "p75": 0.0,
+        "p90": 0.0,
+        "max": 1.0
+      },
+      "lead_phrases": [
+        {
+          "phrase": "we reported a quantum dot",
+          "count": 1
+        },
+        {
+          "phrase": "sec discussion in addition to",
+          "count": 1
+        },
+        {
+          "phrase": "our experiments demonstrate entanglement-assisted non-local",
+          "count": 1
+        },
+        {
+          "phrase": "our work demonstrates a quantum",
+          "count": 1
+        },
+        {
+          "phrase": "in summary we have directly",
+          "count": 1
+        },
+        {
+          "phrase": "ssec final the use of",
+          "count": 1
+        }
+      ],
+      "prompt_block": [
+        "Synthesize what the main result changes, then state scope, limits, or broader implications.",
+        "Keep the tone restrained and evidence-linked rather than aspirational."
+      ]
+    },
+    "introduction": {
+      "document_frequency": 7,
+      "section_count": 7,
+      "word_count": {
+        "count": 7.0,
+        "min": 419.0,
+        "median": 1120.0,
+        "mean": 1271.86,
+        "p75": 1273.0,
+        "p90": 1828.0,
+        "max": 2173.0
+      },
+      "citation_count": {
+        "count": 7.0,
+        "min": 15.0,
+        "median": 29.0,
+        "mean": 34.86,
+        "p75": 39.0,
+        "p90": 41.0,
+        "max": 66.0
+      },
+      "figure_ref_count": {
+        "count": 7.0,
+        "min": 0.0,
+        "median": 1.0,
+        "mean": 0.71,
+        "p75": 1.0,
+        "p90": 1.0,
+        "max": 1.0
+      },
+      "table_ref_count": {
+        "count": 7.0,
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 0.14,
+        "p75": 0.0,
+        "p90": 0.0,
+        "max": 1.0
+      },
+      "lead_phrases": [
+        {
+          "phrase": "sec intro the century-old ising",
+          "count": 1
+        },
+        {
+          "phrase": "quantum networks have emerged as",
+          "count": 1
+        },
+        {
+          "phrase": "the phase of an electromagnetic",
+          "count": 1
+        },
+        {
+          "phrase": "sec introduction photonics is a",
+          "count": 1
+        },
+        {
+          "phrase": "sec intro second-harmonic generation shg",
+          "count": 1
+        },
+        {
+          "phrase": "secintro recent years have witnessed",
+          "count": 1
+        }
+      ],
+      "prompt_block": [
+        "Move from broad scientific context to a concrete unresolved problem.",
+        "End with the specific question or capability that motivates the work."
+      ]
+    },
+    "results": {
+      "document_frequency": 4,
+      "section_count": 5,
+      "word_count": {
+        "count": 5.0,
+        "min": 366.0,
+        "median": 593.0,
+        "mean": 843.0,
+        "p75": 1233.0,
+        "p90": 1532.0,
+        "max": 1532.0
+      },
+      "citation_count": {
+        "count": 5.0,
+        "min": 0.0,
+        "median": 1.0,
+        "mean": 3.0,
+        "p75": 5.0,
+        "p90": 9.0,
+        "max": 9.0
+      },
+      "figure_ref_count": {
+        "count": 5.0,
+        "min": 1.0,
+        "median": 2.0,
+        "mean": 2.4,
+        "p75": 3.0,
+        "p90": 4.0,
+        "max": 4.0
+      },
+      "table_ref_count": {
+        "count": 5.0,
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 0.0,
+        "p75": 0.0,
+        "p90": 0.0,
+        "max": 0.0
+      },
+      "lead_phrases": [
+        {
+          "phrase": "using the model described above",
+          "count": 1
+        },
+        {
+          "phrase": "to minimize the influence of",
+          "count": 1
+        },
+        {
+          "phrase": "to implement the nano-interferometer we",
+          "count": 1
+        },
+        {
+          "phrase": "toc section configuration for light-based",
+          "count": 1
+        },
+        {
+          "phrase": "we developed a programmable nonlinear",
+          "count": 1
+        }
+      ],
+      "prompt_block": [
+        "Lead with the main result sentence, then tie it to the figure or measurement anchor.",
+        "Interpret the observation immediately after stating it; do not bury the claim under setup detail."
+      ]
+    }
+  },
+  "figure_legend_patterns": {
+    "caption_count": 190,
+    "word_count": {
+      "count": 190.0,
+      "min": 5.0,
+      "median": 89.5,
+      "mean": 104.23,
+      "p75": 141.0,
+      "p90": 194.0,
+      "max": 322.0
+    },
+    "opening_phrases": [
+      {
+        "phrase": "the final illumination patterns i",
+        "count": 2
+      },
+      {
+        "phrase": "time trace of the sh",
+        "count": 2
+      },
+      {
+        "phrase": "solid lines experimentally measured spatial",
+        "count": 2
+      }
+    ],
+    "panel_marker_rate": 0.179,
+    "statistics_mention_rate": 0.195,
+    "prompt_block": {
+      "empirical_moves": [
+        "Start with a whole-figure title sentence.",
+        "Walk through panels in display order using concise panel clauses.",
+        "Define error bars, sample sizes, or statistics whenever present.",
+        "Keep the legend self-contained without turning it into a full methods section."
+      ]
+    }
+  },
+  "notes": [
+    "These patterns are empirical cues distilled from the current section corpus, not hard publication rules.",
+    "Normative constraints from the formatting guide and template should still override empirical tendencies when they conflict.",
+    "No LaTeX compilation checks are assumed in this artifact generation workflow."
+  ]
+}

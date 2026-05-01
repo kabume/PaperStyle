@@ -1,0 +1,268 @@
+PaperStyle Results
+Generated at (UTC): 2026-05-01T08:31:11+00:00
+Query name: nature_family_optics_recent_corpus20
+Publication filter start date: 2024-01-01
+Target journals: Nature, Nature Photonics, Nature Physics, Nature Materials, Nature Nanotechnology, Nature Electronics
+Sorting rule: descending by arXiv first submission date
+Topic filter: enabled; accepted journal scopes = Nature Photonics
+LaTeX/source rule: Only keep entries whose arXiv e-print endpoint returns a non-PDF source-like payload.
+
+1. Parity-doublet coherence times in optically trapped polyatomic molecules
+   arXiv upload date: 2026-02-19T16:57:12Z
+   Published journal: Nature
+   Journal publication date: 2026-02-11
+   DOI: https://doi.org/10.1038/s41586-026-10133-2
+   arXiv ID: 2602.17540
+   arXiv title: Parity-Doublet Coherence Times in Optically Trapped Polyatomic Molecules
+   arXiv abstract page: https://arxiv.org/abs/2602.17540
+   arXiv LaTeX/source download: https://arxiv.org/e-print/2602.17540
+   arXiv source MIME type: application/gzip
+   arXiv categories: physics.atom-ph
+   Topic filter reason: title-match: optical
+
+2. Coherent control of magnon–polaritons using an exceptional point
+   arXiv upload date: 2025-11-05T22:47:54Z
+   Published journal: Nature Physics
+   Journal publication date: 2025-08-19
+   DOI: https://doi.org/10.1038/s41567-025-02998-3
+   arXiv ID: 2511.03899
+   arXiv title: Coherent control of magnon-polaritons using an exceptional point
+   arXiv abstract page: https://arxiv.org/abs/2511.03899
+   arXiv LaTeX/source download: https://arxiv.org/e-print/2511.03899
+   arXiv source MIME type: application/gzip
+   arXiv categories: physics.class-ph, physics.optics
+   Topic filter reason: title-match: polariton
+
+3. A quantum-coherent photon–emitter interface in the original telecom band
+   arXiv upload date: 2025-10-10T10:41:57Z
+   Published journal: Nature Nanotechnology
+   Journal publication date: 2026-04-27
+   DOI: https://doi.org/10.1038/s41565-026-02156-7
+   arXiv ID: 2510.09251
+   arXiv title: A quantum-coherent photon--emitter interface in the original telecom band
+   arXiv abstract page: https://arxiv.org/abs/2510.09251
+   arXiv LaTeX/source download: https://arxiv.org/e-print/2510.09251
+   arXiv source MIME type: application/gzip
+   arXiv categories: physics.optics, quant-ph
+   Topic filter reason: title-match: photonics
+
+4. Programmable 200 GOPS Hopfield-inspired photonic Ising machine
+   arXiv upload date: 2025-09-11T16:17:07Z
+   Published journal: Nature
+   Journal publication date: 2025-12-17
+   DOI: https://doi.org/10.1038/s41586-025-09838-7
+   arXiv ID: 2509.09581
+   arXiv title: Programmable 200 GOPS Hopfield-inspired photonic Ising machine
+   arXiv abstract page: https://arxiv.org/abs/2509.09581
+   arXiv LaTeX/source download: https://arxiv.org/e-print/2509.09581
+   arXiv source MIME type: application/gzip
+   arXiv categories: physics.optics, physics.app-ph
+   Topic filter reason: title-match: photonics
+
+5. Entanglement-assisted non-local optical interferometry in a quantum network
+   arXiv upload date: 2025-09-11T13:48:50Z
+   Published journal: Nature
+   Journal publication date: 2026-02-25
+   DOI: https://doi.org/10.1038/s41586-026-10171-w
+   arXiv ID: 2509.09464
+   arXiv title: Entanglement Assisted Non-local Optical Interferometry in a Quantum Network
+   arXiv abstract page: https://arxiv.org/abs/2509.09464
+   arXiv LaTeX/source download: https://arxiv.org/e-print/2509.09464
+   arXiv source MIME type: application/gzip
+   arXiv categories: quant-ph
+   Topic filter reason: title-match: optical
+
+6. Realization of an untrusted intermediate relay architecture using a quantum dot single-photon source
+   arXiv upload date: 2025-08-29T10:02:22Z
+   Published journal: Nature Physics
+   Journal publication date: 2025-08-26
+   DOI: https://doi.org/10.1038/s41567-025-03005-5
+   arXiv ID: 2508.21479
+   arXiv title: Realization of an untrusted intermediate relay architecture using a quantum dot single-photon source
+   arXiv abstract page: https://arxiv.org/abs/2508.21479
+   arXiv LaTeX/source download: https://arxiv.org/e-print/2508.21479
+   arXiv source MIME type: application/gzip
+   arXiv categories: quant-ph
+   Topic filter reason: title-match: photonics
+
+7. Attosecond physics in optical near fields
+   arXiv upload date: 2025-07-03T14:38:27Z
+   Published journal: Nature Physics
+   Journal publication date: 2025-11-12
+   DOI: https://doi.org/10.1038/s41567-025-03093-3
+   arXiv ID: 2507.02673
+   arXiv title: Attosecond physics in optical near fields
+   arXiv abstract page: https://arxiv.org/abs/2507.02673
+   arXiv LaTeX/source download: https://arxiv.org/e-print/2507.02673
+   arXiv source MIME type: application/gzip
+   arXiv categories: physics.optics
+   Topic filter reason: title-match: optical
+
+8. Interferometric measurement of nuclear resonant phase shift with a nanoscale Young double waveguide
+   arXiv upload date: 2025-06-06T07:41:56Z
+   Published journal: Nature Photonics
+   Journal publication date: 2026-04-14
+   DOI: https://doi.org/10.1038/s41566-026-01892-5
+   arXiv ID: 2506.05823
+   arXiv title: Interferometric measurement of nuclear resonant phase shift with a nanoscale Young double waveguide
+   arXiv abstract page: https://arxiv.org/abs/2506.05823
+   arXiv LaTeX/source download: https://arxiv.org/e-print/2506.05823
+   arXiv source MIME type: application/gzip
+   arXiv categories: physics.optics
+   Topic filter reason: journal-scope: Nature Photonics
+
+9. Integrated photonics for continuous-variable quantum optics
+   arXiv upload date: 2025-06-05T08:58:49Z
+   Published journal: Nature Photonics
+   Journal publication date: 2026-04-27
+   DOI: https://doi.org/10.1038/s41566-026-01864-9
+   arXiv ID: 2506.04771
+   arXiv title: Integrated photonics for continuous-variable quantum optics
+   arXiv abstract page: https://arxiv.org/abs/2506.04771
+   arXiv LaTeX/source download: https://arxiv.org/e-print/2506.04771
+   arXiv source MIME type: application/gzip
+   arXiv categories: quant-ph
+   Topic filter reason: journal-scope: Nature Photonics
+
+10. Model-free estimation of the Cramér–Rao bound for deep learning microscopy in complex media
+   arXiv upload date: 2025-05-28T13:17:52Z
+   Published journal: Nature Photonics
+   Journal publication date: 2025-05-28
+   DOI: https://doi.org/10.1038/s41566-025-01657-6
+   arXiv ID: 2505.22330
+   arXiv title: Model-free estimation of the Cramér-Rao bound for deep-learning microscopy in complex media
+   arXiv abstract page: https://arxiv.org/abs/2505.22330
+   arXiv LaTeX/source download: https://arxiv.org/e-print/2505.22330
+   arXiv source MIME type: application/gzip
+   arXiv categories: physics.optics
+   Topic filter reason: journal-scope: Nature Photonics
+
+11. Orders-of-magnitude improvement in precision spectroscopy of an inner-shell orbital clock transition in neutral ytterbium
+   arXiv upload date: 2025-05-07T06:10:57Z
+   Published journal: Nature Photonics
+   Journal publication date: 2026-03-20
+   DOI: https://doi.org/10.1038/s41566-026-01857-8
+   arXiv ID: 2505.04154
+   arXiv title: Orders-of-magnitude improvement in precision spectroscopy of an inner-shell orbital clock transition in neutral ytterbium
+   arXiv abstract page: https://arxiv.org/abs/2505.04154
+   arXiv LaTeX/source download: https://arxiv.org/e-print/2505.04154
+   arXiv source MIME type: application/gzip
+   arXiv categories: physics.atom-ph, hep-ex, hep-ph, nucl-ex
+   Topic filter reason: journal-scope: Nature Photonics
+
+12. Light-based electron aberration corrector
+   arXiv upload date: 2025-04-25T19:35:56Z
+   Published journal: Nature Photonics
+   Journal publication date: 2025-09-23
+   DOI: https://doi.org/10.1038/s41566-025-01760-8
+   arXiv ID: 2504.18661
+   arXiv title: Light-based electron aberration corrector
+   arXiv abstract page: https://arxiv.org/abs/2504.18661
+   arXiv LaTeX/source download: https://arxiv.org/e-print/2504.18661
+   arXiv source MIME type: application/gzip
+   arXiv categories: physics.optics, quant-ph
+   Topic filter reason: journal-scope: Nature Photonics
+
+13. Programmable on-chip nonlinear photonics
+   arXiv upload date: 2025-03-25T17:27:40Z
+   Published journal: Nature
+   Journal publication date: 2025-10-08
+   DOI: https://doi.org/10.1038/s41586-025-09620-9
+   arXiv ID: 2503.19861
+   arXiv title: Programmable on-chip nonlinear photonics
+   arXiv abstract page: https://arxiv.org/abs/2503.19861
+   arXiv LaTeX/source download: https://arxiv.org/e-print/2503.19861
+   arXiv source MIME type: application/gzip
+   arXiv categories: physics.optics, physics.app-ph
+   Topic filter reason: title-match: photonics
+
+14. Subvolt high-speed free-space modulator with electro-optic metasurface
+   arXiv upload date: 2025-03-23T08:38:13Z
+   Published journal: Nature Nanotechnology
+   Journal publication date: 2025-09-10
+   DOI: https://doi.org/10.1038/s41565-025-02000-4
+   arXiv ID: 2503.17986
+   arXiv title: Subvolt high-speed free-space modulator with electro-optic metasurface
+   arXiv abstract page: https://arxiv.org/abs/2503.17986
+   arXiv LaTeX/source download: https://arxiv.org/e-print/2503.17986
+   arXiv source MIME type: application/gzip
+   arXiv categories: physics.optics, physics.app-ph
+   Topic filter reason: title-match: optical
+
+15. Observation of localization of light in linear photonic quasicrystals with diverse rotational symmetries
+   arXiv upload date: 2024-12-24T08:07:23Z
+   Published journal: Nature Photonics
+   Journal publication date: 2024-01-04
+   DOI: https://doi.org/10.1038/s41566-023-01350-6
+   arXiv ID: 2412.18253
+   arXiv title: Observation of localization of light in photonic quasicrystals of diverse symmetries
+   arXiv abstract page: https://arxiv.org/abs/2412.18253
+   arXiv LaTeX/source download: https://arxiv.org/e-print/2412.18253
+   arXiv source MIME type: application/gzip
+   arXiv categories: physics.optics
+   Topic filter reason: journal-scope: Nature Photonics
+
+16. Ultrafast coherent dynamics of microring modulators
+   arXiv upload date: 2024-12-23T21:12:52Z
+   Published journal: Nature Photonics
+   Journal publication date: 2025-06-03
+   DOI: https://doi.org/10.1038/s41566-025-01686-1
+   arXiv ID: 2412.17986
+   arXiv title: Ultrafast Coherent Dynamics of Microring Modulators
+   arXiv abstract page: https://arxiv.org/abs/2412.17986
+   arXiv LaTeX/source download: https://arxiv.org/e-print/2412.17986
+   arXiv source MIME type: application/gzip
+   arXiv categories: physics.optics, physics.app-ph
+   Topic filter reason: journal-scope: Nature Photonics
+
+17. Completely characterizing multimode second-order nonlinear optical quantum processes
+   arXiv upload date: 2024-12-16T23:33:52Z
+   Published journal: Nature Photonics
+   Journal publication date: 2025-11-11
+   DOI: https://doi.org/10.1038/s41566-025-01787-x
+   arXiv ID: 2412.12412
+   arXiv title: Completely characterizing multimode nonlinear-optical quantum processes
+   arXiv abstract page: https://arxiv.org/abs/2412.12412
+   arXiv LaTeX/source download: https://arxiv.org/e-print/2412.12412
+   arXiv source MIME type: application/gzip
+   arXiv categories: quant-ph
+   Topic filter reason: journal-scope: Nature Photonics
+
+18. Reviving holographic photonic integration
+   arXiv upload date: 2024-12-13T07:32:22Z
+   Published journal: Nature Photonics
+   Journal publication date: 2024-04-24
+   DOI: https://doi.org/10.1038/s41566-024-01432-z
+   arXiv ID: 2412.09931
+   arXiv title: Reviving holographic photonic integration
+   arXiv abstract page: https://arxiv.org/abs/2412.09931
+   arXiv LaTeX/source download: https://arxiv.org/e-print/2412.09931
+   arXiv source MIME type: application/gzip
+   arXiv categories: physics.optics
+   Topic filter reason: journal-scope: Nature Photonics
+
+19. Continuously tunable coherent pulse generation in a semiconductor laser
+   arXiv upload date: 2024-11-18T00:13:58Z
+   Published journal: Nature
+   Journal publication date: 2024-11-17
+   DOI: https://doi.org/10.1038/s41586-026-10387-w
+   arXiv ID: 2411.11210
+   arXiv title: Continuously tunable coherent pulse generation in semiconductor lasers
+   arXiv abstract page: https://arxiv.org/abs/2411.11210
+   arXiv LaTeX/source download: https://arxiv.org/e-print/2411.11210
+   arXiv source MIME type: application/gzip
+   arXiv categories: physics.optics
+   Topic filter reason: title-match: laser
+
+20. Advances in quantum imaging
+   arXiv upload date: 2024-11-13T08:07:54Z
+   Published journal: Nature Photonics
+   Journal publication date: 2024-09-30
+   DOI: https://doi.org/10.1038/s41566-024-01516-w
+   arXiv ID: 2411.08415
+   arXiv title: Advances in quantum imaging
+   arXiv abstract page: https://arxiv.org/abs/2411.08415
+   arXiv LaTeX/source download: https://arxiv.org/e-print/2411.08415
+   arXiv source MIME type: application/gzip
+   arXiv categories: quant-ph
+   Topic filter reason: journal-scope: Nature Photonics

@@ -1,0 +1,30 @@
+{
+  "target_spec_id": "nature_family_optics",
+  "corpus_name": "nature_family_optics_section_corpus",
+  "output_dir": "artifacts/targets/nature_family_optics/section_corpus",
+  "empirical_manifest": "artifacts/targets/nature_family_optics/discovery/download_manifest.json",
+  "style_profile_output": "configs/style_profiles/nature_family_optics.json",
+  "source_precedence": [
+    "formatting_guide",
+    "latex_template",
+    "empirical_examples"
+  ],
+  "static_sources": [
+    {
+      "document_id": "guide_nature_formatting",
+      "kind": "formatting_guide",
+      "priority_class": "formatting_guide",
+      "parser": "markdown_guide",
+      "path": "data/targets/nature_family_optics/normative/sn-article-template/Formatting guide.md",
+      "title": "Nature Formatting Guide"
+    },
+    {
+      "document_id": "template_sn_article",
+      "kind": "latex_template",
+      "priority_class": "latex_template",
+      "parser": "latex_template",
+      "path": "data/targets/nature_family_optics/normative/sn-article-template/sn-article.tex",
+      "title": "Springer Nature LaTeX Template"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "figure_id": "figure_06",
+  "index": 6,
+  "label": "fig:S.2",
+  "caption_text": "a. Rabi spectroscopy of the parity-doublet transition 1+ 1- with a low energy drive ( = 5.5 Hz). The transition is sensitive to fluctuations and offsets in the electric field environment. We are able to cancel static, ambient fields in the chamber by minimizing the transition frequency, using the Hz-level Rabi spectroscopy shown here. b. Minimization of the electric field environment along the y -axis in our system. The RF transition frequency is chosen to be 2 Hz below the resonance frequency in the found from the Rabi spectroscopy. In this way, the electric field minimum, which occurs at the lowest transition frequency, corresponds to the lowest value in the plot. Here we find that a 30 mV/cm compensation field best cancels the field along y .",
+  "caption_word_count": 127,
+  "source_sha256": "edd6313c9606a0ea8b5d9467efd05b2c8d36a4bc722738718decbdfcbcaaabf0",
+  "source_document_id": "01_2602.17540",
+  "source_journal": "Nature",
+  "guardrails": [
+    "Treat the caption as the minimum usable metadata for downstream writing and validation.",
+    "Do not widen the caption scope beyond the content already present in the source figure legend."
+  ]
+}

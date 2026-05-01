@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "figure_id": "figure_04",
+  "index": 4,
+  "label": "fig:4",
+  "caption_text": "Decoherence rate dependence on trap depth. The decay in contrast for the Ramsey sequence is measured at several trap depths for 1+ and 1- . The temperature of the molecules during the Ramsey measurement is dependent on the trap depth as a result of adiabatic cooling and scales as U_0 . The sensitivity of the decoherence rate to trap depth is numerically fit to a model which accounts for the spread of light intensities sampled by the molecules and the trap shift dependence (see Supplemental Material [CITATION:Supplemental]). Inset: Magic angle scan. We measure the Ramsey contrast after = 0.45 s as a function of trap polarization angle. The data shown here is for a trap depth of U_0 40 \\textmu K . There is a calibration offset of the angle of up to 0.2 . Error bars represent 68\\% confidence intervals.",
+  "caption_word_count": 141,
+  "source_sha256": "68b2118c94c5e8931b2d70b4292d87b89a263e7daee7ac0136b1409f458d7db0",
+  "source_document_id": "01_2602.17540",
+  "source_journal": "Nature",
+  "guardrails": [
+    "Treat the caption as the minimum usable metadata for downstream writing and validation.",
+    "Do not widen the caption scope beyond the content already present in the source figure legend."
+  ]
+}

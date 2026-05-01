@@ -1,0 +1,894 @@
+{
+  "metadata": {
+    "generated_at_utc": "2026-05-01T08:31:11+00:00",
+    "query_name": "nature_family_optics_recent_corpus20",
+    "top_n_requested": 20,
+    "top_n_returned": 20,
+    "publication_filter": {
+      "from_date": "2024-01-01"
+    },
+    "sorting": {
+      "field": "arxiv_first_submission_date",
+      "order": "desc"
+    },
+    "constraints": {
+      "require_arxiv_source": true
+    },
+    "journals": [
+      {
+        "name": "Nature",
+        "openalex_source_id": "https://openalex.org/S137773608"
+      },
+      {
+        "name": "Nature Photonics",
+        "openalex_source_id": "https://openalex.org/S120392215"
+      },
+      {
+        "name": "Nature Physics",
+        "openalex_source_id": "https://openalex.org/S156274416"
+      },
+      {
+        "name": "Nature Materials",
+        "openalex_source_id": "https://openalex.org/S103895331"
+      },
+      {
+        "name": "Nature Nanotechnology",
+        "openalex_source_id": "https://openalex.org/S7822423"
+      },
+      {
+        "name": "Nature Electronics",
+        "openalex_source_id": "https://openalex.org/S4210239724"
+      }
+    ],
+    "topic_filter": {
+      "enabled": true,
+      "accept_journals_by_scope": [
+        "Nature Photonics"
+      ],
+      "rejected_title_prefixes": [
+        "author correction",
+        "publisher correction",
+        "correction:",
+        "editorial",
+        "news & views",
+        "research briefing",
+        "comment:",
+        "reply to:"
+      ],
+      "title_patterns": [
+        {
+          "label": "optical",
+          "pattern": "\\boptic(?:s|al|ally)?\\b"
+        },
+        {
+          "label": "photonics",
+          "pattern": "\\bphoton(?:ic|ics)?\\b"
+        },
+        {
+          "label": "single-photon",
+          "pattern": "\\bsingle-?photon\\b"
+        },
+        {
+          "label": "laser",
+          "pattern": "\\blaser\\b"
+        },
+        {
+          "label": "spectroscopy",
+          "pattern": "\\bspectros\\w*\\b"
+        },
+        {
+          "label": "spectrometer",
+          "pattern": "\\bspectrometer\\b"
+        },
+        {
+          "label": "waveguide",
+          "pattern": "\\bwaveguide\\b"
+        },
+        {
+          "label": "polariton",
+          "pattern": "\\bpolariton\\w*\\b"
+        },
+        {
+          "label": "plasmon",
+          "pattern": "\\bplasmon\\w*\\b"
+        },
+        {
+          "label": "metasurface",
+          "pattern": "\\bmetasurface\\w*\\b"
+        },
+        {
+          "label": "holography",
+          "pattern": "\\bholograph\\w*\\b"
+        },
+        {
+          "label": "nanophotonics",
+          "pattern": "\\bnanophoton\\w*\\b"
+        },
+        {
+          "label": "microcomb",
+          "pattern": "\\bmicrocomb\\w*\\b"
+        },
+        {
+          "label": "photoluminescence",
+          "pattern": "\\bphotoluminescence\\b"
+        },
+        {
+          "label": "electro-optic",
+          "pattern": "\\belectro-?optic\\b"
+        },
+        {
+          "label": "interferometry",
+          "pattern": "\\binterferometr\\w*\\b"
+        },
+        {
+          "label": "ultraviolet",
+          "pattern": "\\b(?:extreme\\s+)?ultraviolet\\b"
+        },
+        {
+          "label": "attosecond",
+          "pattern": "\\battosecond\\b"
+        },
+        {
+          "label": "light scattering",
+          "pattern": "\\blight scattering\\b"
+        },
+        {
+          "label": "quantum imaging",
+          "pattern": "\\bquantum imaging\\b"
+        },
+        {
+          "label": "optical tweezer",
+          "pattern": "\\boptical tweezer\\w*\\b"
+        }
+      ],
+      "allowed_arxiv_categories_for_borderline": [
+        "physics.optics",
+        "physics.atom-ph",
+        "physics.class-ph",
+        "physics.app-ph",
+        "quant-ph"
+      ],
+      "high_confidence_labels": [
+        "photonics",
+        "single-photon",
+        "laser",
+        "spectroscopy",
+        "spectrometer",
+        "waveguide",
+        "polariton",
+        "plasmon",
+        "metasurface",
+        "holography",
+        "nanophotonics",
+        "microcomb",
+        "photoluminescence",
+        "electro-optic",
+        "interferometry",
+        "light scattering",
+        "quantum imaging",
+        "optical tweezer"
+      ]
+    },
+    "source_availability_rule": "Only keep entries whose arXiv e-print endpoint returns a non-PDF source-like payload.",
+    "human_readable_report": "artifacts/targets/nature_family_optics/discovery/milestone1_results.txt",
+    "stats": {
+      "candidate_count_after_openalex": 52,
+      "title_match_failures": 3,
+      "topic_guard_failures": 4,
+      "source_probe_failures": 12,
+      "selected_count": 20
+    }
+  },
+  "papers": [
+    {
+      "rank": 1,
+      "title": "Parity-doublet coherence times in optically trapped polyatomic molecules",
+      "doi": "https://doi.org/10.1038/s41586-026-10133-2",
+      "journal": {
+        "name": "Nature",
+        "openalex_source_id": "https://openalex.org/S137773608",
+        "publication_date": "2026-02-11"
+      },
+      "openalex": {
+        "id": "https://openalex.org/W7128597716"
+      },
+      "topic_filter": {
+        "label": "optical",
+        "reason": "title-match: optical"
+      },
+      "arxiv": {
+        "id": "2602.17540",
+        "versioned_id": "2602.17540v1",
+        "title": "Parity-Doublet Coherence Times in Optically Trapped Polyatomic Molecules",
+        "published": "2026-02-19T16:57:12Z",
+        "updated": "2026-02-19T16:57:12Z",
+        "doi": "10.1038/s41586-026-10133-2",
+        "categories": [
+          "physics.atom-ph"
+        ],
+        "abstract_url": "https://arxiv.org/abs/2602.17540",
+        "source_url": "https://arxiv.org/e-print/2602.17540",
+        "source_mime_type": "application/gzip",
+        "source_verified": true
+      },
+      "matching": {
+        "title_match_score": 1.0
+      }
+    },
+    {
+      "rank": 2,
+      "title": "Coherent control of magnon–polaritons using an exceptional point",
+      "doi": "https://doi.org/10.1038/s41567-025-02998-3",
+      "journal": {
+        "name": "Nature Physics",
+        "openalex_source_id": "https://openalex.org/S156274416",
+        "publication_date": "2025-08-19"
+      },
+      "openalex": {
+        "id": "https://openalex.org/W4413306715"
+      },
+      "topic_filter": {
+        "label": "polariton",
+        "reason": "title-match: polariton"
+      },
+      "arxiv": {
+        "id": "2511.03899",
+        "versioned_id": "2511.03899v1",
+        "title": "Coherent control of magnon-polaritons using an exceptional point",
+        "published": "2025-11-05T22:47:54Z",
+        "updated": "2025-11-05T22:47:54Z",
+        "doi": "10.1038/s41567-025-02998-3",
+        "categories": [
+          "physics.class-ph",
+          "physics.optics"
+        ],
+        "abstract_url": "https://arxiv.org/abs/2511.03899",
+        "source_url": "https://arxiv.org/e-print/2511.03899",
+        "source_mime_type": "application/gzip",
+        "source_verified": true
+      },
+      "matching": {
+        "title_match_score": 1.0
+      }
+    },
+    {
+      "rank": 3,
+      "title": "A quantum-coherent photon–emitter interface in the original telecom band",
+      "doi": "https://doi.org/10.1038/s41565-026-02156-7",
+      "journal": {
+        "name": "Nature Nanotechnology",
+        "openalex_source_id": "https://openalex.org/S7822423",
+        "publication_date": "2026-04-27"
+      },
+      "openalex": {
+        "id": "https://openalex.org/W4417127561"
+      },
+      "topic_filter": {
+        "label": "photonics",
+        "reason": "title-match: photonics"
+      },
+      "arxiv": {
+        "id": "2510.09251",
+        "versioned_id": "2510.09251v1",
+        "title": "A quantum-coherent photon--emitter interface in the original telecom band",
+        "published": "2025-10-10T10:41:57Z",
+        "updated": "2025-10-10T10:41:57Z",
+        "doi": null,
+        "categories": [
+          "physics.optics",
+          "quant-ph"
+        ],
+        "abstract_url": "https://arxiv.org/abs/2510.09251",
+        "source_url": "https://arxiv.org/e-print/2510.09251",
+        "source_mime_type": "application/gzip",
+        "source_verified": true
+      },
+      "matching": {
+        "title_match_score": 1.0
+      }
+    },
+    {
+      "rank": 4,
+      "title": "Programmable 200 GOPS Hopfield-inspired photonic Ising machine",
+      "doi": "https://doi.org/10.1038/s41586-025-09838-7",
+      "journal": {
+        "name": "Nature",
+        "openalex_source_id": "https://openalex.org/S137773608",
+        "publication_date": "2025-12-17"
+      },
+      "openalex": {
+        "id": "https://openalex.org/W4417436019"
+      },
+      "topic_filter": {
+        "label": "photonics",
+        "reason": "title-match: photonics"
+      },
+      "arxiv": {
+        "id": "2509.09581",
+        "versioned_id": "2509.09581v1",
+        "title": "Programmable 200 GOPS Hopfield-inspired photonic Ising machine",
+        "published": "2025-09-11T16:17:07Z",
+        "updated": "2025-09-11T16:17:07Z",
+        "doi": "10.1038/s41586-025-09838-7",
+        "categories": [
+          "physics.optics",
+          "physics.app-ph"
+        ],
+        "abstract_url": "https://arxiv.org/abs/2509.09581",
+        "source_url": "https://arxiv.org/e-print/2509.09581",
+        "source_mime_type": "application/gzip",
+        "source_verified": true
+      },
+      "matching": {
+        "title_match_score": 1.0
+      }
+    },
+    {
+      "rank": 5,
+      "title": "Entanglement-assisted non-local optical interferometry in a quantum network",
+      "doi": "https://doi.org/10.1038/s41586-026-10171-w",
+      "journal": {
+        "name": "Nature",
+        "openalex_source_id": "https://openalex.org/S137773608",
+        "publication_date": "2026-02-25"
+      },
+      "openalex": {
+        "id": "https://openalex.org/W7131396593"
+      },
+      "topic_filter": {
+        "label": "optical",
+        "reason": "title-match: optical"
+      },
+      "arxiv": {
+        "id": "2509.09464",
+        "versioned_id": "2509.09464v2",
+        "title": "Entanglement Assisted Non-local Optical Interferometry in a Quantum Network",
+        "published": "2025-09-11T13:48:50Z",
+        "updated": "2025-09-12T19:56:06Z",
+        "doi": "10.1038/s41586-026-10171-w",
+        "categories": [
+          "quant-ph"
+        ],
+        "abstract_url": "https://arxiv.org/abs/2509.09464",
+        "source_url": "https://arxiv.org/e-print/2509.09464",
+        "source_mime_type": "application/gzip",
+        "source_verified": true
+      },
+      "matching": {
+        "title_match_score": 1.0
+      }
+    },
+    {
+      "rank": 6,
+      "title": "Realization of an untrusted intermediate relay architecture using a quantum dot single-photon source",
+      "doi": "https://doi.org/10.1038/s41567-025-03005-5",
+      "journal": {
+        "name": "Nature Physics",
+        "openalex_source_id": "https://openalex.org/S156274416",
+        "publication_date": "2025-08-26"
+      },
+      "openalex": {
+        "id": "https://openalex.org/W4413706341"
+      },
+      "topic_filter": {
+        "label": "photonics",
+        "reason": "title-match: photonics"
+      },
+      "arxiv": {
+        "id": "2508.21479",
+        "versioned_id": "2508.21479v1",
+        "title": "Realization of an untrusted intermediate relay architecture using a quantum dot single-photon source",
+        "published": "2025-08-29T10:02:22Z",
+        "updated": "2025-08-29T10:02:22Z",
+        "doi": "10.1038/s41567-025-03005-5",
+        "categories": [
+          "quant-ph"
+        ],
+        "abstract_url": "https://arxiv.org/abs/2508.21479",
+        "source_url": "https://arxiv.org/e-print/2508.21479",
+        "source_mime_type": "application/gzip",
+        "source_verified": true
+      },
+      "matching": {
+        "title_match_score": 1.0
+      }
+    },
+    {
+      "rank": 7,
+      "title": "Attosecond physics in optical near fields",
+      "doi": "https://doi.org/10.1038/s41567-025-03093-3",
+      "journal": {
+        "name": "Nature Physics",
+        "openalex_source_id": "https://openalex.org/S156274416",
+        "publication_date": "2025-11-12"
+      },
+      "openalex": {
+        "id": "https://openalex.org/W4416133531"
+      },
+      "topic_filter": {
+        "label": "optical",
+        "reason": "title-match: optical"
+      },
+      "arxiv": {
+        "id": "2507.02673",
+        "versioned_id": "2507.02673v1",
+        "title": "Attosecond physics in optical near fields",
+        "published": "2025-07-03T14:38:27Z",
+        "updated": "2025-07-03T14:38:27Z",
+        "doi": "10.1038/s41567-025-03093-3",
+        "categories": [
+          "physics.optics"
+        ],
+        "abstract_url": "https://arxiv.org/abs/2507.02673",
+        "source_url": "https://arxiv.org/e-print/2507.02673",
+        "source_mime_type": "application/gzip",
+        "source_verified": true
+      },
+      "matching": {
+        "title_match_score": 1.0
+      }
+    },
+    {
+      "rank": 8,
+      "title": "Interferometric measurement of nuclear resonant phase shift with a nanoscale Young double waveguide",
+      "doi": "https://doi.org/10.1038/s41566-026-01892-5",
+      "journal": {
+        "name": "Nature Photonics",
+        "openalex_source_id": "https://openalex.org/S120392215",
+        "publication_date": "2026-04-14"
+      },
+      "openalex": {
+        "id": "https://openalex.org/W4417078333"
+      },
+      "topic_filter": {
+        "label": "journal-scope",
+        "reason": "journal-scope: Nature Photonics"
+      },
+      "arxiv": {
+        "id": "2506.05823",
+        "versioned_id": "2506.05823v1",
+        "title": "Interferometric measurement of nuclear resonant phase shift with a nanoscale Young double waveguide",
+        "published": "2025-06-06T07:41:56Z",
+        "updated": "2025-06-06T07:41:56Z",
+        "doi": "10.1038/s41566-026-01892-5",
+        "categories": [
+          "physics.optics"
+        ],
+        "abstract_url": "https://arxiv.org/abs/2506.05823",
+        "source_url": "https://arxiv.org/e-print/2506.05823",
+        "source_mime_type": "application/gzip",
+        "source_verified": true
+      },
+      "matching": {
+        "title_match_score": 1.0
+      }
+    },
+    {
+      "rank": 9,
+      "title": "Integrated photonics for continuous-variable quantum optics",
+      "doi": "https://doi.org/10.1038/s41566-026-01864-9",
+      "journal": {
+        "name": "Nature Photonics",
+        "openalex_source_id": "https://openalex.org/S120392215",
+        "publication_date": "2026-04-27"
+      },
+      "openalex": {
+        "id": "https://openalex.org/W4414686771"
+      },
+      "topic_filter": {
+        "label": "journal-scope",
+        "reason": "journal-scope: Nature Photonics"
+      },
+      "arxiv": {
+        "id": "2506.04771",
+        "versioned_id": "2506.04771v2",
+        "title": "Integrated photonics for continuous-variable quantum optics",
+        "published": "2025-06-05T08:58:49Z",
+        "updated": "2025-07-14T07:37:55Z",
+        "doi": null,
+        "categories": [
+          "quant-ph"
+        ],
+        "abstract_url": "https://arxiv.org/abs/2506.04771",
+        "source_url": "https://arxiv.org/e-print/2506.04771",
+        "source_mime_type": "application/gzip",
+        "source_verified": true
+      },
+      "matching": {
+        "title_match_score": 1.0
+      }
+    },
+    {
+      "rank": 10,
+      "title": "Model-free estimation of the Cramér–Rao bound for deep learning microscopy in complex media",
+      "doi": "https://doi.org/10.1038/s41566-025-01657-6",
+      "journal": {
+        "name": "Nature Photonics",
+        "openalex_source_id": "https://openalex.org/S120392215",
+        "publication_date": "2025-05-28"
+      },
+      "openalex": {
+        "id": "https://openalex.org/W4410830885"
+      },
+      "topic_filter": {
+        "label": "journal-scope",
+        "reason": "journal-scope: Nature Photonics"
+      },
+      "arxiv": {
+        "id": "2505.22330",
+        "versioned_id": "2505.22330v1",
+        "title": "Model-free estimation of the Cramér-Rao bound for deep-learning microscopy in complex media",
+        "published": "2025-05-28T13:17:52Z",
+        "updated": "2025-05-28T13:17:52Z",
+        "doi": "10.1038/s41566-025-01657-6",
+        "categories": [
+          "physics.optics"
+        ],
+        "abstract_url": "https://arxiv.org/abs/2505.22330",
+        "source_url": "https://arxiv.org/e-print/2505.22330",
+        "source_mime_type": "application/gzip",
+        "source_verified": true
+      },
+      "matching": {
+        "title_match_score": 1.0
+      }
+    },
+    {
+      "rank": 11,
+      "title": "Orders-of-magnitude improvement in precision spectroscopy of an inner-shell orbital clock transition in neutral ytterbium",
+      "doi": "https://doi.org/10.1038/s41566-026-01857-8",
+      "journal": {
+        "name": "Nature Photonics",
+        "openalex_source_id": "https://openalex.org/S120392215",
+        "publication_date": "2026-03-20"
+      },
+      "openalex": {
+        "id": "https://openalex.org/W4416012429"
+      },
+      "topic_filter": {
+        "label": "journal-scope",
+        "reason": "journal-scope: Nature Photonics"
+      },
+      "arxiv": {
+        "id": "2505.04154",
+        "versioned_id": "2505.04154v2",
+        "title": "Orders-of-magnitude improvement in precision spectroscopy of an inner-shell orbital clock transition in neutral ytterbium",
+        "published": "2025-05-07T06:10:57Z",
+        "updated": "2026-03-21T03:22:47Z",
+        "doi": "10.1038/s41566-026-01857-8",
+        "categories": [
+          "physics.atom-ph",
+          "hep-ex",
+          "hep-ph",
+          "nucl-ex"
+        ],
+        "abstract_url": "https://arxiv.org/abs/2505.04154",
+        "source_url": "https://arxiv.org/e-print/2505.04154",
+        "source_mime_type": "application/gzip",
+        "source_verified": true
+      },
+      "matching": {
+        "title_match_score": 1.0
+      }
+    },
+    {
+      "rank": 12,
+      "title": "Light-based electron aberration corrector",
+      "doi": "https://doi.org/10.1038/s41566-025-01760-8",
+      "journal": {
+        "name": "Nature Photonics",
+        "openalex_source_id": "https://openalex.org/S120392215",
+        "publication_date": "2025-09-23"
+      },
+      "openalex": {
+        "id": "https://openalex.org/W4414419287"
+      },
+      "topic_filter": {
+        "label": "journal-scope",
+        "reason": "journal-scope: Nature Photonics"
+      },
+      "arxiv": {
+        "id": "2504.18661",
+        "versioned_id": "2504.18661v2",
+        "title": "Light-based electron aberration corrector",
+        "published": "2025-04-25T19:35:56Z",
+        "updated": "2025-09-24T11:23:11Z",
+        "doi": "10.1038/s41566-025-01760-8",
+        "categories": [
+          "physics.optics",
+          "quant-ph"
+        ],
+        "abstract_url": "https://arxiv.org/abs/2504.18661",
+        "source_url": "https://arxiv.org/e-print/2504.18661",
+        "source_mime_type": "application/gzip",
+        "source_verified": true
+      },
+      "matching": {
+        "title_match_score": 1.0
+      }
+    },
+    {
+      "rank": 13,
+      "title": "Programmable on-chip nonlinear photonics",
+      "doi": "https://doi.org/10.1038/s41586-025-09620-9",
+      "journal": {
+        "name": "Nature",
+        "openalex_source_id": "https://openalex.org/S137773608",
+        "publication_date": "2025-10-08"
+      },
+      "openalex": {
+        "id": "https://openalex.org/W4414958427"
+      },
+      "topic_filter": {
+        "label": "photonics",
+        "reason": "title-match: photonics"
+      },
+      "arxiv": {
+        "id": "2503.19861",
+        "versioned_id": "2503.19861v1",
+        "title": "Programmable on-chip nonlinear photonics",
+        "published": "2025-03-25T17:27:40Z",
+        "updated": "2025-03-25T17:27:40Z",
+        "doi": "10.1038/s41586-025-09620-9",
+        "categories": [
+          "physics.optics",
+          "physics.app-ph"
+        ],
+        "abstract_url": "https://arxiv.org/abs/2503.19861",
+        "source_url": "https://arxiv.org/e-print/2503.19861",
+        "source_mime_type": "application/gzip",
+        "source_verified": true
+      },
+      "matching": {
+        "title_match_score": 1.0
+      }
+    },
+    {
+      "rank": 14,
+      "title": "Subvolt high-speed free-space modulator with electro-optic metasurface",
+      "doi": "https://doi.org/10.1038/s41565-025-02000-4",
+      "journal": {
+        "name": "Nature Nanotechnology",
+        "openalex_source_id": "https://openalex.org/S7822423",
+        "publication_date": "2025-09-10"
+      },
+      "openalex": {
+        "id": "https://openalex.org/W4414099172"
+      },
+      "topic_filter": {
+        "label": "optical",
+        "reason": "title-match: optical"
+      },
+      "arxiv": {
+        "id": "2503.17986",
+        "versioned_id": "2503.17986v1",
+        "title": "Subvolt high-speed free-space modulator with electro-optic metasurface",
+        "published": "2025-03-23T08:38:13Z",
+        "updated": "2025-03-23T08:38:13Z",
+        "doi": "10.1038/s41565-025-02000-4",
+        "categories": [
+          "physics.optics",
+          "physics.app-ph"
+        ],
+        "abstract_url": "https://arxiv.org/abs/2503.17986",
+        "source_url": "https://arxiv.org/e-print/2503.17986",
+        "source_mime_type": "application/gzip",
+        "source_verified": true
+      },
+      "matching": {
+        "title_match_score": 1.0
+      }
+    },
+    {
+      "rank": 15,
+      "title": "Observation of localization of light in linear photonic quasicrystals with diverse rotational symmetries",
+      "doi": "https://doi.org/10.1038/s41566-023-01350-6",
+      "journal": {
+        "name": "Nature Photonics",
+        "openalex_source_id": "https://openalex.org/S120392215",
+        "publication_date": "2024-01-04"
+      },
+      "openalex": {
+        "id": "https://openalex.org/W4390581956"
+      },
+      "topic_filter": {
+        "label": "journal-scope",
+        "reason": "journal-scope: Nature Photonics"
+      },
+      "arxiv": {
+        "id": "2412.18253",
+        "versioned_id": "2412.18253v1",
+        "title": "Observation of localization of light in photonic quasicrystals of diverse symmetries",
+        "published": "2024-12-24T08:07:23Z",
+        "updated": "2024-12-24T08:07:23Z",
+        "doi": "10.1038/s41566-023-01350-6",
+        "categories": [
+          "physics.optics"
+        ],
+        "abstract_url": "https://arxiv.org/abs/2412.18253",
+        "source_url": "https://arxiv.org/e-print/2412.18253",
+        "source_mime_type": "application/gzip",
+        "source_verified": true
+      },
+      "matching": {
+        "title_match_score": 0.8723
+      }
+    },
+    {
+      "rank": 16,
+      "title": "Ultrafast coherent dynamics of microring modulators",
+      "doi": "https://doi.org/10.1038/s41566-025-01686-1",
+      "journal": {
+        "name": "Nature Photonics",
+        "openalex_source_id": "https://openalex.org/S120392215",
+        "publication_date": "2025-06-03"
+      },
+      "openalex": {
+        "id": "https://openalex.org/W4405783599"
+      },
+      "topic_filter": {
+        "label": "journal-scope",
+        "reason": "journal-scope: Nature Photonics"
+      },
+      "arxiv": {
+        "id": "2412.17986",
+        "versioned_id": "2412.17986v1",
+        "title": "Ultrafast Coherent Dynamics of Microring Modulators",
+        "published": "2024-12-23T21:12:52Z",
+        "updated": "2024-12-23T21:12:52Z",
+        "doi": "10.1038/s41566-025-01686-1",
+        "categories": [
+          "physics.optics",
+          "physics.app-ph"
+        ],
+        "abstract_url": "https://arxiv.org/abs/2412.17986",
+        "source_url": "https://arxiv.org/e-print/2412.17986",
+        "source_mime_type": "application/gzip",
+        "source_verified": true
+      },
+      "matching": {
+        "title_match_score": 1.0
+      }
+    },
+    {
+      "rank": 17,
+      "title": "Completely characterizing multimode second-order nonlinear optical quantum processes",
+      "doi": "https://doi.org/10.1038/s41566-025-01787-x",
+      "journal": {
+        "name": "Nature Photonics",
+        "openalex_source_id": "https://openalex.org/S120392215",
+        "publication_date": "2025-11-11"
+      },
+      "openalex": {
+        "id": "https://openalex.org/W4405562007"
+      },
+      "topic_filter": {
+        "label": "journal-scope",
+        "reason": "journal-scope: Nature Photonics"
+      },
+      "arxiv": {
+        "id": "2412.12412",
+        "versioned_id": "2412.12412v1",
+        "title": "Completely characterizing multimode nonlinear-optical quantum processes",
+        "published": "2024-12-16T23:33:52Z",
+        "updated": "2024-12-16T23:33:52Z",
+        "doi": "10.1038/s41566-025-01787-x",
+        "categories": [
+          "quant-ph"
+        ],
+        "abstract_url": "https://arxiv.org/abs/2412.12412",
+        "source_url": "https://arxiv.org/e-print/2412.12412",
+        "source_mime_type": "application/gzip",
+        "source_verified": true
+      },
+      "matching": {
+        "title_match_score": 0.9161
+      }
+    },
+    {
+      "rank": 18,
+      "title": "Reviving holographic photonic integration",
+      "doi": "https://doi.org/10.1038/s41566-024-01432-z",
+      "journal": {
+        "name": "Nature Photonics",
+        "openalex_source_id": "https://openalex.org/S120392215",
+        "publication_date": "2024-04-24"
+      },
+      "openalex": {
+        "id": "https://openalex.org/W4395074640"
+      },
+      "topic_filter": {
+        "label": "journal-scope",
+        "reason": "journal-scope: Nature Photonics"
+      },
+      "arxiv": {
+        "id": "2412.09931",
+        "versioned_id": "2412.09931v1",
+        "title": "Reviving holographic photonic integration",
+        "published": "2024-12-13T07:32:22Z",
+        "updated": "2024-12-13T07:32:22Z",
+        "doi": "10.1038/s41566-024-01432-z",
+        "categories": [
+          "physics.optics"
+        ],
+        "abstract_url": "https://arxiv.org/abs/2412.09931",
+        "source_url": "https://arxiv.org/e-print/2412.09931",
+        "source_mime_type": "application/gzip",
+        "source_verified": true
+      },
+      "matching": {
+        "title_match_score": 1.0
+      }
+    },
+    {
+      "rank": 19,
+      "title": "Continuously tunable coherent pulse generation in a semiconductor laser",
+      "doi": "https://doi.org/10.1038/s41586-026-10387-w",
+      "journal": {
+        "name": "Nature",
+        "openalex_source_id": "https://openalex.org/S137773608",
+        "publication_date": "2024-11-17"
+      },
+      "openalex": {
+        "id": "https://openalex.org/W4404570690"
+      },
+      "topic_filter": {
+        "label": "laser",
+        "reason": "title-match: laser"
+      },
+      "arxiv": {
+        "id": "2411.11210",
+        "versioned_id": "2411.11210v1",
+        "title": "Continuously tunable coherent pulse generation in semiconductor lasers",
+        "published": "2024-11-18T00:13:58Z",
+        "updated": "2024-11-18T00:13:58Z",
+        "doi": "10.1038/s41586-026-10387-w",
+        "categories": [
+          "physics.optics"
+        ],
+        "abstract_url": "https://arxiv.org/abs/2411.11210",
+        "source_url": "https://arxiv.org/e-print/2411.11210",
+        "source_mime_type": "application/gzip",
+        "source_verified": true
+      },
+      "matching": {
+        "title_match_score": 0.9787
+      }
+    },
+    {
+      "rank": 20,
+      "title": "Advances in quantum imaging",
+      "doi": "https://doi.org/10.1038/s41566-024-01516-w",
+      "journal": {
+        "name": "Nature Photonics",
+        "openalex_source_id": "https://openalex.org/S120392215",
+        "publication_date": "2024-09-30"
+      },
+      "openalex": {
+        "id": "https://openalex.org/W4402992563"
+      },
+      "topic_filter": {
+        "label": "journal-scope",
+        "reason": "journal-scope: Nature Photonics"
+      },
+      "arxiv": {
+        "id": "2411.08415",
+        "versioned_id": "2411.08415v1",
+        "title": "Advances in quantum imaging",
+        "published": "2024-11-13T08:07:54Z",
+        "updated": "2024-11-13T08:07:54Z",
+        "doi": "10.1038/s41566-024-01516-w",
+        "categories": [
+          "quant-ph"
+        ],
+        "abstract_url": "https://arxiv.org/abs/2411.08415",
+        "source_url": "https://arxiv.org/e-print/2411.08415",
+        "source_mime_type": "application/gzip",
+        "source_verified": true
+      },
+      "matching": {
+        "title_match_score": 1.0
+      }
+    }
+  ]
+}

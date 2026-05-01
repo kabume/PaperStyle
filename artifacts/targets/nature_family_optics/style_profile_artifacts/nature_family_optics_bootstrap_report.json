@@ -1,0 +1,331 @@
+{
+  "profile_name": "nature_family_optics",
+  "generated_at_utc": "2026-05-01T08:55:17+00:00",
+  "recipe_path": "configs/corpus_recipes/nature_family_optics.json",
+  "source_precedence": [
+    "formatting_guide",
+    "latex_template",
+    "empirical_examples"
+  ],
+  "corpus": {
+    "corpus_name": "nature_family_optics_section_corpus",
+    "document_count": 22,
+    "documents_by_kind": {
+      "empirical_paper": 20,
+      "formatting_guide": 1,
+      "latex_template": 1
+    }
+  },
+  "journal_coverage": {
+    "targeted": [
+      "Nature",
+      "Nature Photonics",
+      "Nature Physics",
+      "Nature Materials",
+      "Nature Nanotechnology",
+      "Nature Electronics"
+    ],
+    "observed_in_empirical_corpus": [
+      "Nature",
+      "Nature Nanotechnology",
+      "Nature Photonics",
+      "Nature Physics"
+    ],
+    "missing_from_empirical_corpus": [
+      "Nature Electronics",
+      "Nature Materials"
+    ]
+  },
+  "empirical_summary": {
+    "empirical_document_count": 20,
+    "journals": {
+      "Nature": 5,
+      "Nature Physics": 3,
+      "Nature Nanotechnology": 2,
+      "Nature Photonics": 10
+    },
+    "title_word_count": {
+      "count": 19.0,
+      "min": 4.0,
+      "median": 8.0,
+      "mean": 8.26,
+      "p75": 11.0,
+      "p90": 13.0,
+      "max": 14.0
+    },
+    "title_character_count": {
+      "count": 19.0,
+      "min": 27.0,
+      "median": 70.0,
+      "mean": 69.32,
+      "p75": 84.0,
+      "p90": 99.0,
+      "max": 121.0
+    },
+    "abstract_word_count": {
+      "count": 19.0,
+      "min": 116.0,
+      "median": 160.0,
+      "mean": 185.84,
+      "p75": 233.0,
+      "p90": 264.0,
+      "max": 356.0
+    },
+    "body_word_count": {
+      "count": 20.0,
+      "min": 1314.0,
+      "median": 6987.0,
+      "mean": 7881.9,
+      "p75": 9613.0,
+      "p90": 11807.0,
+      "max": 21169.0
+    },
+    "section_count": {
+      "count": 20.0,
+      "min": 2.0,
+      "median": 16.0,
+      "mean": 18.25,
+      "p75": 26.0,
+      "p90": 32.0,
+      "max": 53.0
+    },
+    "figure_count": {
+      "count": 20.0,
+      "min": 1.0,
+      "median": 6.0,
+      "mean": 9.85,
+      "p75": 11.0,
+      "p90": 17.0,
+      "max": 41.0
+    },
+    "table_count": {
+      "count": 20.0,
+      "min": 0.0,
+      "median": 0.5,
+      "mean": 0.85,
+      "p75": 1.0,
+      "p90": 2.0,
+      "max": 4.0
+    },
+    "equation_environment_count_total": {
+      "count": 20.0,
+      "min": 0.0,
+      "median": 7.0,
+      "mean": 15.0,
+      "p75": 14.0,
+      "p90": 28.0,
+      "max": 87.0
+    },
+    "reference_count_from_citation_keys": {
+      "count": 20.0,
+      "min": 7.0,
+      "median": 55.0,
+      "mean": 62.15,
+      "p75": 65.0,
+      "p90": 106.0,
+      "max": 149.0
+    },
+    "figure_caption_word_count": {
+      "count": 190.0,
+      "min": 5.0,
+      "median": 89.5,
+      "mean": 104.4,
+      "p75": 141.0,
+      "p90": 194.0,
+      "max": 322.0
+    },
+    "table_caption_word_count": {
+      "count": 16.0,
+      "min": 8.0,
+      "median": 41.0,
+      "mean": 58.5,
+      "p75": 57.0,
+      "p90": 138.0,
+      "max": 260.0
+    },
+    "common_headings": [
+      {
+        "heading_key": "acknowledgements",
+        "label": "Acknowledgements",
+        "document_frequency": 17
+      },
+      {
+        "heading_key": "unheaded_main_text",
+        "label": "Unheaded main text",
+        "document_frequency": 13
+      },
+      {
+        "heading_key": "methods",
+        "label": "Methods",
+        "document_frequency": 12
+      },
+      {
+        "heading_key": "author_contributions",
+        "label": "Author contributions",
+        "document_frequency": 11
+      },
+      {
+        "heading_key": "competing_interests",
+        "label": "Competing interests",
+        "document_frequency": 9
+      },
+      {
+        "heading_key": "discussion_or_outlook",
+        "label": "Discussion / Outlook",
+        "document_frequency": 8
+      },
+      {
+        "heading_key": "results",
+        "label": "Results",
+        "document_frequency": 7
+      },
+      {
+        "heading_key": "introduction",
+        "label": "Introduction",
+        "document_frequency": 7
+      },
+      {
+        "heading_key": "data_availability",
+        "label": "Data availability",
+        "document_frequency": 7
+      },
+      {
+        "heading_key": "challenges and applications",
+        "label": "Challenges And Applications",
+        "document_frequency": 5
+      },
+      {
+        "heading_key": "code_availability",
+        "label": "Code availability",
+        "document_frequency": 4
+      },
+      {
+        "heading_key": "experimental setup",
+        "label": "Experimental Setup",
+        "document_frequency": 3
+      },
+      {
+        "heading_key": "references",
+        "label": "References",
+        "document_frequency": 3
+      },
+      {
+        "heading_key": "folding lattice proteins",
+        "label": "Folding Lattice Proteins",
+        "document_frequency": 2
+      },
+      {
+        "heading_key": "number partitioning",
+        "label": "Number Partitioning",
+        "document_frequency": 2
+      }
+    ],
+    "notes": [
+      "Empirical body-word counts are inflated because many arXiv sources include Methods, appendices, or embedded supplementary sections.",
+      "Normative article budgets from the formatting guide should override raw empirical body length distributions when they conflict."
+    ]
+  },
+  "template_evidence": [
+    {
+      "source_type": "latex_template",
+      "evidence": "Please do not use \\input{...} to include other tex files.       %%"
+    },
+    {
+      "source_type": "latex_template",
+      "evidence": "separately and not embedded in the \\TeX\\ document itself.       %%"
+    }
+  ],
+  "guide_evidence": [
+    {
+      "source_type": "formatting_guide",
+      "constraint": "summary_paragraph",
+      "evidence": "Articles start with a fully referenced summary paragraph, ideally of no more than 200 words."
+    },
+    {
+      "source_type": "formatting_guide",
+      "constraint": "title_length",
+      "evidence": "Titles do not exceed two lines in print, equating to 75 characters including spaces."
+    },
+    {
+      "source_type": "formatting_guide",
+      "constraint": "subheading_length",
+      "evidence": "Subheadings may be up to 40 characters including spaces."
+    },
+    {
+      "source_type": "formatting_guide",
+      "constraint": "methods_position",
+      "evidence": "The Methods section is in the main text file, following the figure legends."
+    },
+    {
+      "source_type": "formatting_guide",
+      "constraint": "methods_no_display_items",
+      "evidence": "The Methods section cannot contain figures or tables."
+    },
+    {
+      "source_type": "formatting_guide",
+      "constraint": "figure_legend_budget",
+      "evidence": "Each figure legend should begin with a brief title and be fewer than 300 words."
+    },
+    {
+      "source_type": "formatting_guide",
+      "constraint": "reference_style",
+      "evidence": "References are numbered sequentially and cited as superscripts rather than brackets."
+    },
+    {
+      "source_type": "formatting_guide",
+      "constraint": "figure_size",
+      "evidence": "Nature standard figure sizes are 90 mm single column and 180 mm double column."
+    }
+  ],
+  "template_summary": {
+    "documentclass": {
+      "class_name": "sn-jnl",
+      "options": [
+        "pdflatex",
+        "sn-mathphys-num"
+      ],
+      "raw_options": "pdflatex,sn-mathphys-num"
+    },
+    "include_directives": [],
+    "selected_comment_directives": [
+      {
+        "source_type": "latex_template",
+        "evidence": "Please do not use \\input{...} to include other tex files.       %%"
+      },
+      {
+        "source_type": "latex_template",
+        "evidence": "separately and not embedded in the \\TeX\\ document itself.       %%"
+      }
+    ]
+  },
+  "guide_sections": [
+    "Formatting guide",
+    "Formats for Nature contributions",
+    "Articles",
+    "Matters Arising and Corrections",
+    "Other contributions to Nature",
+    "The editorial process",
+    "Presubmission enquiries",
+    "Readability",
+    "Format of Articles",
+    "Titles",
+    "Text",
+    "Methods",
+    "References",
+    "End notes",
+    "Life sciences and behavioural & social sciences reporting guidelines",
+    "Tables",
+    "Figure legends",
+    "Figures",
+    "Figure quality",
+    "Third party rights",
+    "Figure costs",
+    "Production-quality figures",
+    "Extended Data",
+    "Supplementary Information",
+    "Chemical structures and characterization of chemical materials",
+    "Registered Reports",
+    "Submission",
+    "Other Nature Research journals"
+  ]
+}
