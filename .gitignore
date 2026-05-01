@@ -12,12 +12,16 @@ notes/
 data/targets/*/raw_sources/**
 !data/targets/*/raw_sources/
 !data/targets/*/raw_sources/README.md
+!data/targets/*/raw_sources/README-cn.md
 data/targets/*/normative/**
 !data/targets/*/normative/
 !data/targets/*/normative/README.md
+!data/targets/*/normative/README-cn.md
 !data/targets/*/normative/*/
 !data/targets/*/normative/*/README.md
+!data/targets/*/normative/*/README-cn.md
 !data/targets/nature_family_optics/normative/sn-article-template/Formatting guide.md
+!data/targets/nature_family_optics/normative/sn-article-template/Formatting guide-cn.md
 
 # Environment and virtualenvs
 .env

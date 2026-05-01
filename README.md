@@ -1,5 +1,7 @@
 # PaperStyle
 
+[中文说明](README-cn.md)
+
 PaperStyle is a reusable repository for **top-journal writing-style distillation** and **agent skill delivery**.
 
 The project is not limited to the current `nature-family-optics` sample room. The intended workflow is:
